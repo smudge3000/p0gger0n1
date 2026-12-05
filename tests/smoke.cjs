@@ -1683,6 +1683,10 @@ const activitySlotHtml=a.dailyPlanSlotEditor("2011-05-23","Afternoon",a.mayCalen
 check("Daily Plan exposes the activity checklist by default",activitySlotHtml.includes('class="daily-plan-accordion daily-plan-candidate-accordion" open')&&activitySlotHtml.includes("Activity checklist"));
 check("Activity checklist progress has accessible progressbar semantics",activitySlotHtml.includes('role="progressbar"')&&activitySlotHtml.includes('aria-label="Afternoon activity checklist progress"')&&activitySlotHtml.includes("completed"));
 check("Daily Plan activity checkboxes have item-specific accessible names",activitySlotHtml.includes('aria-label="Mark ')&&activitySlotHtml.includes("complete for ")&&activitySlotHtml.includes("(Afternoon)"));
+check("App provides keyboard skip navigation and labelled navigation landmarks",html.includes('class="skip-link" href="#main"')&&html.includes('id="main" tabindex="-1"')&&html.includes('role="navigation" aria-label="Primary navigation"'));
+check("Daily Plan has a persistent polite status region for completion updates",html.includes('id="appStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true"')&&html.includes("Completed: '+planFocus.label"));
+check("Daily Plan activity checkboxes preserve focus after updates",html.includes("next?.focus({preventScroll:true})")&&html.includes("focused?.dataset?.planCheck"));
+check("Daily Plan activity controls meet a 44px touch target",html.includes("min-height:44px;padding:8px 6px")&&html.includes("width:24px;height:24px;min-width:24px"));
 a.setDate("2011-06-01");
 const rescueDashboard=a.rescueDashboardCard();
 check("Rescue summary includes a labelled progress meter beside its deadline",rescueDashboard.includes('role="progressbar"')&&rescueDashboard.includes('aria-label="Confirmed rescue progress"')&&rescueDashboard.includes("Next deadline"));
