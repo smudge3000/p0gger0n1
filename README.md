@@ -1,3 +1,13 @@
+## v0.8.30 mobile navigation accessibility — verification checkpoint (2026-12-05)
+
+**Verified code/test commit:** `da383824845ebed23b0640507486ec0f8bc1dfea`  
+**Actions #2778:** [run 47574166017](https://github.com/smudge3000/p0gger0n1/actions/runs/47574166017) passed on code/test commit `76e04c1eb62dd0e4f66e7cb5a2c9100c58394ccc`: smoke **1,141/1,141**, preview integrity **24 scripts / 30 offline assets**, desktop/mobile Playwright browser QA passed, zero uncaught browser errors. Six screenshots uploaded: [browser QA artifact](https://github.com/smudge3000/p0gger0n1/actions/runs/47574166017/artifacts/15955029064).
+
+- Browser checks cover closed-drawer inert/hidden state, keyboard traversal exclusion, focus entry, Escape/toggle/destination restoration, and forward/reverse focus order between header, navigation and main.
+- Root `index.html` and `preview/v0.8.30/index.html` are synchronized on the research branch.
+- This is automated browser evidence, not proof of full keyboard accessibility. Manual keyboard-only traversal, real screen-reader testing and physical-device/touch testing remain outstanding.
+- Production root, published preview, PR #87 and deployment state were not changed.
+
 ## v0.8.30 navigation regression-test harness compatibility — 2026-12-05
 
 The first automated attempts exposed test-harness compatibility issues, not browser interaction failures: the lightweight smoke DOM does not implement `window.matchMedia` or `Element.removeAttribute`, and one existing assertion expected the old route-close implementation. The app now has a safe non-browser-test fallback for `matchMedia`, writes the explicit desktop `aria-hidden="false"` state through the harness-supported API, and the smoke assertion matches the new focus-restoration sequence. The failed runs are retained as failed checkpoints; only a later exact-head successful run can verify the final candidate.
