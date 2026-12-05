@@ -194,6 +194,14 @@ async function goMobile(page, name) {
     assert.equal(await mobileNav.evaluate(el => el.inert), false, 'opening mobile drawer restores its navigation controls');
     assert.equal(await mobileNav.getAttribute('aria-hidden'), 'false', 'open mobile drawer is exposed to assistive technology');
     assert.equal(await mobilePage.evaluate(() => document.activeElement?.closest('#nav')?.id), 'nav', 'opening drawer moves focus to its first navigation destination');
+    const mobileNavButtons = mobileNav.locator('button[data-go]');
+    await mobileNavButtons.last().focus();
+    await mobilePage.keyboard.press('Tab');
+    assert.equal(await mobilePage.evaluate(() => document.activeElement?.closest('#main')?.id), 'main', 'open-drawer Tab order continues from navigation into main content');
+    await mobileNavButtons.first().focus();
+    await mobilePage.keyboard.press('Shift+Tab');
+    assert.equal(await mobilePage.evaluate(() => document.activeElement.id), 'date', 'open-drawer reverse Tab order returns from navigation to the final header control');
+    await mobileNavButtons.first().focus();
     await mobilePage.keyboard.press('Escape');
     assert.equal(await mobileNav.evaluate(el => el.inert), true, 'Escape closes and inerts the mobile drawer');
     assert.equal(await mobilePage.evaluate(() => document.activeElement.id), 'menuToggle', 'Escape restores focus to the menu toggle');
