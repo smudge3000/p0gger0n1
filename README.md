@@ -1,3 +1,13 @@
+## Current continuation checkpoint — v0.8.30 accessibility + June/July readiness (2026-12-05)
+
+- Branch: research/full-game-database-foundation; starting HEAD 8bdd0501440618a3057ef4b4907f429d194a90f4; exact-head Actions #2781 passed.
+- The mobile drawer automated regression now covers closed-state keyboard/AT exclusion, focus entry, Escape, close restoration and forward/reverse focus order. Manual keyboard-only, actual screen-reader and physical-device/touch QA remain outstanding.
+- This continuation adds a programmatic current-page state to the primary navigation and regression assertions; root and v0.8.30 preview HTML stay synchronized.
+- June and July remain formally CLOSED (June 390/390; July 403/403) but the retrospective player-facing readiness gate is PARTIAL, not a full-playthrough pass. Existing datebooks, answers, deadlines and selected acquisition notes are useful; story choices, Social Link answer coverage, Marie triggers, full quest lifecycles, encounter preparation, logistics and exhaustive missables remain incomplete or evidence-limited.
+- See PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md for the detailed June/July findings and next steps. No monthly closure or aggregate was reopened or changed.
+
+---
+
 ## v0.8.30 mobile navigation accessibility — verification checkpoint (2026-12-05)
 
 **Verified code/test commit:** `da383824845ebed23b0640507486ec0f8bc1dfea`  
