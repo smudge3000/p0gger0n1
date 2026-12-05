@@ -181,6 +181,21 @@ async function goMobile(page, name) {
       assert.ok(await page.locator('#main .daily-plan-daybook').isVisible(), date + ' has a player-facing datebook');
       assert.ok(await page.locator('#main .daily-plan-overview').isVisible(), date + ' exposes weather and time-slot context');
       assert.ok(await page.locator('#main .daily-plan-priority-panel').isVisible(), date + ' surfaces its indexed priorities before the datebook details');
+      const datedQuestCards = page.locator('#main .daily-plan-quests article.daily-plan-entry');
+      const datedQuestCount = await datedQuestCards.count();
+      for (let questIndex = 0; questIndex < datedQuestCount; questIndex++) {
+        const questCard = datedQuestCards.nth(questIndex);
+        const questLink = questCard.locator('button[data-quest-id]');
+        assert.equal(await questLink.count(), 1, date + ' quest opportunity has exactly one link to its existing journal record');
+        const questId = await questLink.getAttribute('data-quest-id');
+        const questText = await questCard.innerText();
+        assert.ok(questText.includes('Q' + questId), date + ' quest link ID matches its card');
+        assert.ok(questText.includes('Not accepted · check availability'), date + ' separates availability from acceptance');
+        for (const stage of ['Availability:', 'Quest prerequisites:', 'Deadline status:', 'Objective / in progress:', 'Hand-in:', 'Recorded reward']) {
+          assert.ok(questText.includes(stage), date + ' Q' + questId + ' exposes lifecycle stage ' + stage);
+        }
+        assert.equal(await questLink.getAttribute('aria-label'), 'Open quest Q' + questId + ' in Quest Journal', date + ' Q' + questId + ' link has a descriptive accessible name');
+      }
     }
     const priorityCases = [
       ['2011-06-04', 'Final day to rescue'],
