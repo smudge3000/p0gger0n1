@@ -1,3 +1,9 @@
+### Test-harness corrections
+
+- Actions #2769 and #2771 failed before preview/browser QA because the lightweight smoke DOM lacked `window.matchMedia` and `removeAttribute`; both compatibility assumptions have been removed.
+- Actions #2774 reached the full smoke assertions (1,140/1,141) and failed only because the existing navigation-label assertion still expected the previous route-close sequence. The assertion has been updated to cover the new focus-restoring sequence.
+- These failures are not treated as passes. Recheck the exact final branch head and require a fresh complete smoke + desktop/mobile browser run before considering the implementation verified.
+
 ## v0.8.30 mobile keyboard-navigation follow-up — implementation checkpoint (2026-12-05)
 
 - Closed-drawer state is now synchronized across `inert`, `aria-hidden` and CSS visibility on mobile; desktop removes the mobile-only hidden/inert state and retains the existing primary navigation landmark.
