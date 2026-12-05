@@ -1,3 +1,14 @@
+## June/July quest lifecycle visibility and navigation — 2026-12-05
+
+- Daily Plan quest opportunities now render in the visible Plan area, outside the collapsed secondary datebook/reference disclosure. This also works on dates without a full datebook record.
+- Every quest card type links to its existing Quest Journal record: upcoming opportunities, disputed acceptance-window checks and manually tracked requests. The journal opens filtered to the matching Q number. Link labels/descriptions clarify that navigation does not accept a quest or change save/tracker state.
+- Cards distinguish guide-reported availability, prerequisites/access gates, unaccepted status, objective/in-progress action, hand-in, recorded reward, deadline confidence, item routes and evidence caveats. Recorded rewards are explicitly qualified by the source caveats below them.
+- Added practical routes for Q20–Q35 and Q38; Q37 retains its existing route. No duplicate quest/item database or inferred inventory, acceptance or completion was introduced.
+- Browser regression now sweeps all 61 June/July dates and validates each rendered quest card's journal link and lifecycle fields, alongside targeted Q20/Q25/Q31/Q34/Q38 route checks. Actions #2847 passed smoke, preview integrity and desktop/mobile browser QA.
+- Root and v0.8.30 preview HTML and daily-life data are synchronized. June (390/390) and July (403/403) remain CLOSED. Overall walkthrough readiness remains PARTIAL / NOT PASSED.
+
+---
+
 ## June/July quest navigation and browser-test correction — 2026-12-05
 
 - Each upcoming Daily Plan quest card now has a direct **Open Qxx in Quest Journal** link. It opens the existing journal filtered to that exact quest record, rather than a generic unfiltered journal view.
