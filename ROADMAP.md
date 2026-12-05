@@ -1,17 +1,20 @@
-## v0.8.30 Daily Plan and Rescue Tracker polish — in progress
+## v0.8.30 player-informed accessibility follow-up — current checkpoint
 
-**Branch:** `research/full-game-database-foundation`  
-**Branch candidate (not deployed):** v0.8.30  
-**Base checkpoint:** actual branch HEAD `44eb07a6325a8b733338158a0dba8077bbc6ab9f`.
+**Code/test candidate:** `9569772f6e6f1c6e82c006cdb488215fc2b3741d`  
+**Actions #2755:** 1,141/1,141 smoke checks and preview integrity passed; desktop/mobile browser QA was still in progress at the time of this checkpoint.
 
-- Synchronize the dashboard rescue count with all six existing rescue records and the full tracker’s saved completion state.
-- Fix double-escaped safe markup in Quest Journal item/acquisition descriptions.
-- Keep date-specific activities and one-time events visible near the top of the Daily Plan; move secondary datebook, source-confidence, coverage, progress and long-term reference blocks behind disclosures.
-- Make Afternoon and Evening `Schedule source:` provenance individually expandable.
-- Preserve the existing rescue deadline and recommendation semantics, no-missed-state model, seven-day spoiler boundary, source uncertainty, platform labels and existing localStorage/save data.
-- Add regression checks for rescue-summary synchronization, quest-description markup, schedule-source disclosure, visible date-specific activity and collapsed secondary content.
-- v0.8.29 remains the published preview; production root remains v0.8.25. v0.8.30 is not published or promoted. PR #87 remains untouched.
-- Verification status: pending final smoke and browser QA against the exact candidate commit.
+- Fixed Daily Plan checkbox focus loss after check/uncheck; focus returns to the same date/slot/activity control.
+- Added a persistent polite status announcement for activity completion/reopening.
+- Raised Daily Plan activity checkbox hit areas to at least 44px with 24px controls.
+- Added a skip link, explicit primary navigation landmark, main focus target and accurate mobile menu labels.
+- Fixed mobile drawer layering so the close control is not covered by the backdrop.
+- Added browser regression checks for keyboard focus retention, live status, touch-target size, skip navigation and drawer operation.
+- Existing muted-text contrast ratios meet WCAG AA in both themes; focus ring exceeds 3:1 non-text contrast.
+- Research/source/gameplay data and save schema remain unchanged. Candidate root and isolated preview index stay synchronized.
+- Physical-device and real screen-reader testing remain outstanding. Automated browser QA must not be described as physical-device or assistive-technology verification.
+- No production-root changes, merge, PR #87 edits or deployment.
+
+## v0.8.30 Daily Plan and Rescue Tracker polish — historical starting checkpoint
 
 ## Visual QA follow-up — 2026-12-05
 
