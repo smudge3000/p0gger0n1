@@ -153,6 +153,11 @@ async function goMobile(page, name) {
     await questPage.locator('.daily-plan-quests [data-quest-id="20"]').click();
     assert.equal(await questPage.locator('#questQuery').inputValue(), 'Q20', 'Daily Plan quest link opens the matching filtered Quest Journal record');
     assert.ok((await questPage.locator('#main').innerText()).includes("Please Feed the Cat"), 'linked Quest Journal record displays the corresponding existing quest');
+    const itemRouteJump = questPage.locator('.quest-item-dependencies button[data-go="Inventory"]').first();
+    assert.equal(await itemRouteJump.count(), 1, 'Quest Journal item details link to the existing Inventory route table');
+    await itemRouteJump.click();
+    assert.ok((await questPage.locator('#main').innerText()).includes('Quest-linked item acquisition routes'), 'item-route navigation opens the existing acquisition table');
+    assert.ok((await questPage.locator('#main').innerText()).includes('Q20'), 'the acquisition table retains the linked quest identifier');
     await go(questPage, 'Today');
     await questPage.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     await questPage.locator('#date').fill('2011-06-11'); await questPage.locator('#date').press('Tab');

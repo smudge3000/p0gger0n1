@@ -1588,6 +1588,9 @@ const allQuestPage=a.questPage();
 check("Quest Journal All tab makes the full 69-quest set discoverable",allQuestPage.includes("Quest journal")&&allQuestPage.includes("Q69")&&allQuestPage.includes("Q1"));
 check("Quest Journal includes unaccepted requests without requiring encounter confirmation",a.questIdentityVisible(a.quests.find(q=>q[0]===1))&&allQuestPage.includes("Q1"));
 check("Quest Journal exposes the All filter by default",a.questPage().includes('data-tab="All"'));
+const itemRouteQuest=a.quests.find(q=>a.questItemDependencies?.[q[0]]?.items?.length&&!a.spoilerFar(q[2]));
+const itemRouteDetail=itemRouteQuest?a.questItemDependencyHtml(itemRouteQuest):"";
+check("Quest Journal acquisition details link to the existing Inventory route table",!!itemRouteQuest&&itemRouteDetail.includes('data-go="Inventory"')&&itemRouteDetail.includes('aria-label="Open quest-linked item acquisition routes in Inventory"'));
 
 
 const dailyCheckKey="Yosuke|Junes (Zoel Vita) / Classroom Building 2F (weekday location references)";

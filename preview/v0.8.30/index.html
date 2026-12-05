@@ -790,7 +790,7 @@ function questItemDependencySummaryHtml(q){
  if(!record||spoilerFar(q[2]))return '';
  if(record.kind==='interaction')return '<p class="small"><b>Item requirement:</b> no retained inventory item is recorded for this interaction.</p>';
  if(!record.items?.length)return '';
- return '<div class="quest-item-summary"><b>Required items and routes:</b><ul>'+record.items.map(item=>'<li>'+dailyPlanDetailText(item.name,q[2])+' ×'+esc(item.quantity)+' · '+dailyPlanDetailText(item.location,q[2])+' · '+dailyPlanDetailText(item.route,q[2])+(item.caveat?' <span class="small">('+dailyPlanDetailText(item.caveat,q[2])+')</span>':'')+'</li>').join('')+'</ul><p class="small">Source: '+esc(record.items.map(x=>x.source).filter(Boolean).filter((x,i,a)=>a.indexOf(x)===i).join(' / '))+' · platform labels remain source-specific.</p></div>';
+ return '<div class="quest-item-summary"><b>Required items and routes:</b><ul>'+record.items.map(item=>'<li>'+dailyPlanDetailText(item.name,q[2])+' ×'+esc(item.quantity)+' · '+dailyPlanDetailText(item.location,q[2])+' · '+dailyPlanDetailText(item.route,q[2])+(item.caveat?' <span class="small">('+dailyPlanDetailText(item.caveat,q[2])+')</span>':'')+'</li>').join('')+'</ul><p class="small">Source: '+esc(record.items.map(x=>x.source).filter(Boolean).filter((x,i,a)=>a.indexOf(x)===i).join(' / '))+' · platform labels remain source-specific.</p><p><button data-go="Inventory" aria-label="Open quest-linked item acquisition routes in Inventory">Open acquisition route table in Inventory →</button></p></div>';
 }
 function questItemDependencyHtml(q){
  const record=questItemDependencies?.[q[0]];
@@ -805,7 +805,7 @@ function questItemDependencyHtml(q){
   if(source.includes('GameRiv'))urls.push('<a href="https://gameriv.com/persona-4-golden-all-side-quests/" target="_blank" rel="noopener noreferrer">GameRiv</a>');
   return '<li><b>'+name+' ×'+esc(item.quantity)+'</b> <span class="pill">'+esc(item.role||'quest item')+'</span><p><b>Where:</b> '+location+'</p><p>'+route+'</p><p class="small"><b>Evidence:</b> '+esc(source)+' · '+esc(platform)+(urls.length?' · '+urls.join(' / '):'')+'</p>'+caveat+'</li>';
  }).join('');
- return '<details class="quest-item-dependencies"><summary>Required items and acquisition routes ('+record.items.length+')</summary><ul>'+rows+'</ul>'+(record.caveat?'<p class="small">'+dailyPlanDetailText(record.caveat,q[2])+'</p>':'')+'</details>';
+ return '<details class="quest-item-dependencies"><summary>Required items and acquisition routes ('+record.items.length+')</summary><ul>'+rows+'</ul>'+(record.caveat?'<p class="small">'+dailyPlanDetailText(record.caveat,q[2])+'</p>':'')+'<p><button data-go="Inventory" aria-label="Open quest-linked item acquisition routes in Inventory">Open acquisition route table in Inventory →</button></p></details>';
 }
 function questInventoryRoutes(){
  const rows=[];
