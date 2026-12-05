@@ -1,3 +1,12 @@
+## June/July quest navigation and browser-test correction — 2026-12-05
+
+- Each upcoming Daily Plan quest card now has a direct **Open Qxx in Quest Journal** link. It opens the existing journal filtered to that exact quest record, rather than a generic unfiltered journal view.
+- Browser QA now exercises this navigation and the Q20 fish route, Q25 date conflict, Q31 separate material/job path, Q34 quantity disagreement and Q38 garden input/output route. Quest-specific assertions run in an isolated fresh browser save so the test does not try to move the tracked game date backwards after the 61-date sweep. Route disclosures are opened explicitly for assertions; the seven-day spoiler confirmation remains enabled.
+- Actions #2804 confirmed smoke 1,141/1,141 and preview integrity, but its browser test failed because the quest assertions ran after the test had advanced the saved date beyond the dates under test. The corrected assertions are in the current candidate; verify the exact final HEAD's Actions run before claiming browser QA passes.
+- Root and v0.8.30 preview HTML are synchronized. Root and preview daily-life data are synchronized. June (390/390) and July (403/403) remain CLOSED.
+
+---
+
 ## Preview data synchronization — 2026-12-05
 
 - Synchronized `preview/v0.8.30/data/daily-life.js` with the canonical `data/daily-life.js` after adding the June/July quest guidance. The preview integrity check caught the missing data copy; both copies now have the same blob SHA.
