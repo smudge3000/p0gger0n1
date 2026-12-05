@@ -1,3 +1,11 @@
+## v0.8.30 mobile navigation accessibility — successful code/test QA (2026-12-05)
+
+- **Actions #2778** [run 47574166017](https://github.com/smudge3000/p0gger0n1/actions/runs/47574166017) passed on code/test HEAD `76e04c1eb62dd0e4f66e7cb5a2c9100c58394ccc`: smoke **1,141/1,141**, preview integrity **24 scripts / 30 offline assets**, desktop/mobile browser QA passed and zero uncaught browser errors.
+- Regression coverage verifies the drawer cannot receive focus while closed; closed/open AT visibility state; focus entry and return; Escape; route selection; and forward/reverse Tab movement across header, navigation and main.
+- Six desktop/mobile screenshots are attached to [artifact 15955029064](https://github.com/smudge3000/p0gger0n1/actions/runs/47574166017/artifacts/15955029064).
+- Root and isolated preview HTML are synchronized. No gameplay data, source/research records, save schema, production root, PR #87 or deployment changed.
+- **Manual validation remains outstanding:** actual screen-reader use, physical-device/touch interaction and a human keyboard-only review. Do not describe the app as fully keyboard accessible based on automated tests.
+
 ### Test-harness corrections
 
 - Actions #2769 and #2771 failed before preview/browser QA because the lightweight smoke DOM lacked `window.matchMedia` and `removeAttribute`; both compatibility assumptions have been removed.
