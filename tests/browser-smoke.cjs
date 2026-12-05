@@ -141,9 +141,9 @@ async function goMobile(page, name) {
     await questPage.locator('#date').fill('2011-06-01');
     await questPage.locator('#date').press('Tab');
     await questPage.waitForFunction(() => !!document.querySelector('#main .daily-plan-quests'), null, { timeout: 10000 });
+    assert.ok(await questPage.locator('#main .daily-plan-quests').isVisible(), 'quest opportunities are visible in the Daily Plan without opening secondary datebook details');
     await questPage.locator('.daily-plan-quest-steps').evaluateAll(els => els.forEach(el => { el.open = true; }));
     const juneQuestPlan = await questPage.locator('#main .daily-plan-quests').innerText();
-    console.log('Quest opportunity debug:', JSON.stringify({inputDate: await questPage.locator('#date').inputValue(), storedDate: await questPage.evaluate(() => JSON.parse(localStorage.getItem('inaba-log-v01') || '{}').date), questText: await questPage.locator('#main .daily-plan-quests').textContent(), visibleText: await questPage.locator('#main .daily-plan-quests').innerText()}));
     assert.ok(juneQuestPlan.includes('Not accepted · check availability'), 'upcoming quest cards distinguish availability from acceptance');
     assert.ok(juneQuestPlan.includes('fish') && juneQuestPlan.includes('Samegawa River'), 'upcoming June quest exposes registered fish acquisition');
     assert.ok(juneQuestPlan.includes('Q25') && juneQuestPlan.includes('June 7'), 'Q25 date disagreement remains visible');
