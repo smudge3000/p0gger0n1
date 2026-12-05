@@ -10,6 +10,58 @@
 
 ---
 
+## Mobile navigation accessibility acceptance criteria — 2026-12-05
+
+**Purpose:** define the pass/fail standard for the v0.8.30 mobile navigation drawer and the manual accessibility follow-up. These are acceptance criteria, not a claim that the current candidate has passed every item. Use WCAG 2.2 Level AA as the target for the reviewed interaction; this checklist is not a formal conformance certification.
+
+### 1. Closed and open state
+
+- The menu control is a native button with a clear, state-appropriate accessible name (for example, “Open navigation” / “Close navigation”), an accurate `aria-expanded` value and an `aria-controls` reference to the drawer.
+- The drawer has a named navigation landmark. The current page is exposed programmatically (for example, `aria-current="page"`) as well as visually.
+- When closed, the drawer is not visible, cannot receive pointer or keyboard interaction, contains no sequential-focus stops, and is excluded from the accessibility tree. Off-screen positioning alone is not sufficient; use `hidden`, `inert` plus the appropriate accessibility state, or an equivalent robust mechanism.
+- When open, the drawer and its links are exposed to assistive technology and keyboard users. The toggle's expanded state matches the actual state. Desktop navigation remains exposed and usable rather than inheriting the mobile closed state.
+- State changes do not create duplicate IDs, duplicate navigation announcements, stale expanded state or hidden-but-focusable descendants.
+
+### 2. Keyboard and focus behavior
+
+- The menu opens with Enter and Space. Every destination is reachable using Tab and Shift+Tab, and activates with Enter.
+- Opening moves focus to the first meaningful drawer destination (or another clearly documented, logical entry point). Focus is never lost to the document body.
+- As a non-modal navigation disclosure, the drawer does not trap focus: forward and reverse traversal follows a predictable order through the header, open navigation and main content. Background content remains operable while open unless the implementation is deliberately changed to a modal pattern and its full modal requirements are met.
+- Escape closes the drawer. The menu toggle, backdrop/outside close and destination selection also close it where supported.
+- Closing without navigation returns focus to the menu toggle. After destination navigation, focus must land at a useful, announced destination context; if the current implementation restores the toggle, verify that it does not leave focus behind on an obsolete or hidden view.
+- Focus indicators are clearly visible, have sufficient contrast, are not clipped by the drawer and are not hidden behind sticky headers, overlays or other content. No keyboard trap or unexpected focus jump is allowed.
+
+### 3. Screen-reader and semantics
+
+- The menu button announces as a button, its purpose and expanded/collapsed state. The navigation landmark has a meaningful, non-duplicated name.
+- Links announce meaningful destination names, not icon-only or ambiguous labels. Current-page state is announced.
+- Opening, closing and navigation do not produce confusing duplicate announcements, unexplained focus loss or inaccessible controls.
+- Test real assistive technology, not only DOM attributes or automated accessibility snapshots. Record browser, OS, assistive technology and versions, plus any observed announcement differences.
+
+### 4. Touch, layout and visual access
+
+- The toggle, close affordance and every destination are comfortably tappable. Aim for 44 × 44 CSS px minimum touch areas; where a smaller target is used, it must satisfy WCAG 2.2 AA Target Size (Minimum) 24 × 24 CSS px or a documented spacing exception.
+- At 200% zoom and a 320 CSS px viewport, content remains usable without clipped destinations or two-dimensional page scrolling. The drawer must not cover the only way to close it.
+- Text contrast meets 4.5:1 for normal text and 3:1 for large text. Focus indicators and meaningful control boundaries meet at least 3:1 contrast against adjacent colors.
+- The drawer remains usable in portrait and landscape, with browser text enlargement and increased system text size. Motion is non-essential and respects `prefers-reduced-motion`.
+
+### 5. Required manual test pass
+
+1. **Keyboard-only:** start with the page loaded and no mouse/touch. Traverse the header, open the drawer, visit every destination, move forward into main content and reverse back through the drawer; test Enter, Space, Escape, close toggle, backdrop and destination activation. Repeat with the drawer initially closed and after a page change.
+2. **Screen reader:** test at minimum VoiceOver with Safari on iOS and TalkBack with Chrome on Android. Also test one desktop screen-reader/browser combination (NVDA with Firefox or Chrome, or VoiceOver with Safari). Confirm names, roles, expanded state, landmark navigation, current-page state, focus order and destination context.
+3. **Physical device/touch:** test at least one real iOS device and one real Android device at narrow and larger phone widths. Verify open/close affordances, scrolling, orientation changes, target spacing, browser zoom/text scaling and that the drawer does not obstruct the page.
+4. **Regression:** repeat the automated closed-state exclusion, focus entry/restoration, Escape/toggle/destination close, header-navigation-main order, desktop exposure and browser-console checks. Keep the existing root/preview synchronization check.
+
+### 6. Pass/fail and evidence
+
+- **Pass:** every applicable criterion above succeeds in the manual sessions and automated regressions; no keyboard trap, unreachable control, focus loss, misleading state, screen-reader-inaccessible destination or blocking touch/layout defect remains.
+- **Fail / remains open:** any critical interaction is unavailable to keyboard or assistive-technology users, closed content remains focusable/announced, focus is lost or obscured, a close route is unavailable, or a tested viewport/device makes navigation unusable. Record lesser issues with reproduction steps and severity; do not silently waive them.
+- Store the tested device/browser/AT matrix, date, pass/fail per criterion, reproducible defects and retest result in the audit. Automated browser success alone is not a manual accessibility pass.
+
+**Current status:** the drawer's automated closed/open state and focus regressions are documented as passing on the earlier implementation checkpoint. Actions #2857/#2858 do not constitute the manual sessions above. Keyboard-only manual traversal, actual screen-reader sessions and physical-device/touch QA remain **OUTSTANDING**. Overall player-facing readiness remains **PARTIAL / NOT PASSED**.
+
+---
+
 ## Exact-head Actions #2856 verification — 2026-12-05
 
 - Verified branch `research/full-game-database-foundation` at exact HEAD `8fdaeded640e49e19de96b5d4cf1a9c677c70796`; Actions #2856 [run 47580532862](https://github.com/smudge3000/p0gger0n1/actions/runs/47580532862) completed successfully on that exact commit.
