@@ -1214,3 +1214,16 @@ Verification: research candidate HEAD `0737fbc072be06fbb3b61766cfd50792a331cfb5`
 Additional deadline and accessibility pass (same candidate): the Today and Plan views now show a compact next-seven-in-game-days reminder sheet from the existing deadline index. It respects the existing seven-day future-detail boundary and links to the full Missables list. Daily Plan activity checkboxes now announce the specific activity, date and time slot to assistive technology. No source research, canonical game data, localStorage key or save schema changed.
 
 The research branch's `preview/v0.8.30/index.html` is synchronized with the candidate root for isolated QA. The **published main-branch preview remains unchanged** at v0.8.30; main production root remains v0.8.25. PR #87 remains open/draft/unmerged and untouched. No merge or deployment occurred.
+
+
+## v0.8.30 player-informed accessibility follow-up — 2026-12-05
+
+- Code/test candidate: `9569772f6e6f1c6e82c006cdb488215fc2b3741d`; Actions #2755 [run 47573018587](https://github.com/smudge3000/p0gger0n1/actions/runs/47573018587) passed **1,141/1,141** smoke checks and 24-script / 30-asset preview integrity. Desktop/mobile browser QA was still running at this checkpoint; do not claim it passed.
+- Fixed a real Daily Plan keyboard issue: checkbox updates rerendered the page and discarded focus. The updated handler restores focus to the same date/slot/activity checkbox and announces completion or reopening in a persistent polite status region.
+- Increased Daily Plan activity checkbox targets to at least 44px high with 24px controls.
+- Added a skip-to-main-content link, explicit primary navigation landmark, main landmark focus target and accurate mobile menu open/close labels.
+- Browser QA exposed a mobile drawer issue: the backdrop intercepted the close button. The open-state header now layers above the backdrop and drawer so the labelled close control remains operable. Browser regression coverage checks opening, closing and destination selection.
+- Contrast calculations for existing muted text meet WCAG AA for normal text: 4.93:1 in light mode and 7.31:1 in dark mode. Existing focus-ring contrast is 3.83:1 against the light paper and 3.85:1 against the dark card.
+- No canonical game data, research classifications, sources, localStorage key or save schema changed. The candidate root and isolated `preview/v0.8.30/index.html` are synchronized.
+- Physical-device testing and actual screen-reader testing remain outstanding. Automated browser/DOM checks do not establish real assistive-technology compatibility.
+- Published main preview remains unchanged; production root remains v0.8.25. PR #87 remains open/draft/unmerged and untouched. No merge or deployment.
