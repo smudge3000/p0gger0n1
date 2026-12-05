@@ -220,6 +220,7 @@ async function goMobile(page, name) {
     assert.ok(await mobilePage.locator('[role="progressbar"][aria-label$="activity checklist progress"]').count() > 0, 'mobile activity checklists expose accessible progress when candidates are indexed');
     const mobileActivityCheckboxLabel = await mobilePage.locator('[data-plan-check="true"]').first().getAttribute('aria-label');
     assert.match(mobileActivityCheckboxLabel || '', /^Mark .+ complete for .+ \(Afternoon\)$/, 'mobile activity checkboxes have item-specific accessible names');
+    assert.ok(await mobilePage.locator('[data-plan-check="true"]').first().evaluate(el => el.parentElement.getBoundingClientRect().height >= 44), 'mobile activity checkbox label meets the 44px touch-target height');
     await mobilePage.locator('#date').fill('2011-08-23');
     await mobilePage.locator('#date').press('Tab');
     await mobilePage.waitForFunction(() => document.querySelector('#main .daily-plan-day-activities')?.innerText.includes('Beach outing and homework choice'), null, { timeout: 10000 });
