@@ -1,3 +1,15 @@
+## Exact-head Actions #2857 verification — 2026-12-05
+
+- Verified branch `research/full-game-database-foundation` at exact HEAD `aa2462d85d67e4bfd9764b789da4324d0fb76d27`. Actions #2857 [run 47580844080](https://github.com/smudge3000/p0gger0n1/actions/runs/47580844080) completed successfully on that exact commit.
+- Smoke tests passed **1,142/1,142**; isolated v0.8.30 preview integrity passed **24 scripts / 30 offline assets**.
+- Desktop browser QA passed for Calendar, Combat, Daily Plan, Quest Journal, Inventory and Rescue Tracker. Mobile browser QA passed for Calendar, Combat dock, weakness filter, quick dungeon selector, Daily Plan, Quest Journal, Inventory and Rescue Tracker.
+- Selected date and rescue checklist persistence passed. Offline reload passed with 30 cached assets. **0 browser errors**.
+- Six desktop/mobile screenshots are available in [artifact 15958601913](https://github.com/smudge3000/p0gger0n1/actions/runs/47580844080/artifacts/15958601913).
+- Automated browser QA does not replace manual keyboard-only traversal, actual screen-reader sessions or physical-device/touch testing. Overall player-facing walkthrough readiness remains **PARTIAL / NOT PASSED**.
+- June (390/390) and July (403/403) remain CLOSED. No gameplay data, app code, UI, tests, save structures, PR #87, production root, merge or deployment changed in this verification-only follow-up.
+
+---
+
 ## Exact-head Actions #2856 verification — 2026-12-05
 
 - Verified branch `research/full-game-database-foundation` at exact HEAD `8fdaeded640e49e19de96b5d4cf1a9c677c70796`; Actions #2856 [run 47580532862](https://github.com/smudge3000/p0gger0n1/actions/runs/47580532862) completed successfully on that exact commit.
