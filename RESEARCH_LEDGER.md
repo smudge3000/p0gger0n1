@@ -1,3 +1,12 @@
+## June–July quest lifecycle crosswalk — 2026-12-05
+
+- New focused reference: `JUNE_JULY_QUEST_LIFECYCLE_AUDIT.md` maps the date-listed quest opportunities Q20–Q38 to their existing prerequisites, givers, item/action requirements, acquisition routes, quantities, hand-ins, rewards and caveats.
+- Evidence owners remain `data/daily-life.js`, `QUEST_RESEARCH_AUDIT.md`, `ITEM_ACQUISITION_RESEARCH_AUDIT.md` and `SOURCES.md`. No duplicate quest or item catalogue was created.
+- The existing-source evidence is sufficient for practical route summaries but does not settle Q21/Q22 progress/reward semantics, Q25/Q32 first dates, Q33 floors, Q34 quantity or Q35 reward/deadline differences. Preserve those as disputed/provisional.
+- June 390/390 and July 403/403 remain CLOSED. The retrospective player-facing readiness gate remains PARTIAL / NOT PASSED. No formal classifications, central aggregates, canonical game data, UI, tests or save structures changed.
+
+---
+
 ## June/July Daily Plan priority surfacing — 2026-12-05
 
 - The June/July date-specific practical plan and selected missable reminders are now visible in a **Plan first** panel above the two free-time planning slots instead of being buried in collapsed reference disclosures.
