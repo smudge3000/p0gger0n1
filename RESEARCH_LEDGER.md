@@ -1,3 +1,12 @@
+## v0.8.30 mobile navigation keyboard-accessibility implementation — 2026-12-05
+
+- Addressed the identified mobile drawer gap: off-canvas closed navigation is now inert, `aria-hidden="true"` and CSS-hidden; opening reverses those states. Desktop navigation remains exposed and non-inert.
+- Focus enters the first navigation destination when opened. Escape, toggle close, backdrop close and destination selection return focus to the menu toggle.
+- Added Playwright regression checks for closed-drawer sequential keyboard exclusion, open/closed AT visibility state, focus entry and restoration, Escape, destination close, and forward/reverse focus order between header, drawer and main content.
+- Root and isolated preview HTML were synchronized; no canonical gameplay data, research evidence/classifications, sources, spoiler policy, platform labels, localStorage key or save schema changed.
+- This is automated browser evidence only. Manual keyboard-only traversal, actual screen-reader testing and physical-device/touch QA remain outstanding; do not claim full keyboard accessibility.
+- Final exact branch HEAD and matching Actions run must be checked after the documentation commits. No production-root changes, PR #87 changes, merge or deployment.
+
 ## v0.8.30 Daily Plan and Rescue Tracker polish — 2026-12-05
 
 - Continued from the actual research branch HEAD `44eb07a6325a8b733338158a0dba8077bbc6ab9f`, not the stale supplied handoff SHA.
