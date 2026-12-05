@@ -1,3 +1,12 @@
+## v0.8.30 mobile keyboard-navigation follow-up — implementation checkpoint (2026-12-05)
+
+- Closed-drawer state is now synchronized across `inert`, `aria-hidden` and CSS visibility on mobile; desktop removes the mobile-only hidden/inert state and retains the existing primary navigation landmark.
+- Opening the mobile drawer moves focus to its first destination. Escape, toggle close, backdrop close and route selection close it and restore focus to the menu toggle.
+- The browser regression suite now covers closed drawer exclusion from sequential focus, hidden/exposed assistive-technology state, focus entry/restoration, Escape, destination selection and forward/reverse focus movement across header → navigation → main.
+- Root `index.html` and `preview/v0.8.30/index.html` are synchronized. Existing information hierarchy and all gameplay/research/save boundaries are preserved.
+- **Do not call keyboard accessibility fully verified:** browser automation checks DOM/focus behaviour only. Actual screen-reader, manual keyboard-only and physical-device/touch testing remain outstanding.
+- Final exact-head Actions verification is pending after the documentation commits. No production-root change, PR #87 modification, merge or deployment.
+
 ## v0.8.30 player-informed accessibility follow-up — current checkpoint
 
 **Verified branch HEAD:** `d5f7fa1fe857d13eac0ff9fde7d80d5c5f20a3df`  
