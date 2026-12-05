@@ -723,3 +723,54 @@ The already-registered Megami Tensei Wiki shop references were directly inspecte
 These are Japanese-guidebook-derived community reference tables, not direct Switch capture or a December in-game inventory observation. No December-specific ordinary-shop restock snapshot is established. Do not claim that omitted goods are unavailable or that a shop is closed. The complete Tanaka offer table has no December row and next lists January 10; that is separate from ordinary store stock.
 
 **Revised blocker:** baseline recurring shop information can be documented, but date-aware inventory availability and Daidara's current material-unlock stock remain partial. This does not change the readiness decision: **NOT PASSED**.
+
+## June–July retrospective playthrough-readiness audit — 2026-12-05
+
+**Status: PARTIAL; do not describe June or July as fully walkthrough-ready yet.** This is a retrospective player-facing audit only. It does not reopen either monthly research closure, change date/category classifications, or alter central coverage aggregates. April and May remain untouched.
+
+### What is already usable
+
+- June has 30/30 dates and 390/390 date/category classifications; July has 31/31 dates and 403/403 classifications. Both original monthly research closures remain closed with documented evidence limitations.
+- Both month datebooks contain date-specific weather, free-time restrictions, event/practical notes, selected missable reminders, and date-specific source/confidence context. The Daily Plan can use the shared schedule index for conditional daytime/evening candidates and save-persistent activity checklists.
+- The existing answer catalogue has 118 records overall (51 classroom, 42 exam, 23 cooking, 2 homework); the prior audit identifies eight June and 17 July dated answer records. Existing exact answers are surfaced by the Daily Plan when indexed and date-eligible.
+- Existing quest, item and equipment owners are reused. June/July notes already connect selected quest requests to item sources, locations, quantities and deadlines. The June 4 and July 9 rescue deadlines are present.
+- Selected book, shop, TV Shopping, seed, fishing and exchange opportunities are recorded with purchase/stock/acquisition states kept separate. July's Poly-land opportunity and exam Knowledge target are identified as important planning reminders.
+
+### Why the player-facing gate is still partial
+
+| Area | Current readiness | Remaining player-facing risk |
+|---|---|---|
+| Daily dates, weather and time restrictions | Ready for indexed records | Some schedule candidates are guide-listed opportunities, not guaranteed appearances or complete Switch rosters. |
+| Classroom, cooking and exam answers | Ready for indexed matches | The answer catalogue is not exhaustive; missing prompts/ranks must remain unknown, not implied absent. |
+| Story choices and effects | Partial | No complete June–July prompt, all-options, best-answer and effect catalogue. |
+| Social Link rank answers | Partial | social-progression.js has 23 progression records, not complete character/rank/club-route coverage. |
+| Marie poems and dated mini-events | Partial | First-visit/trigger stage, prerequisites and recoverability are not comprehensively modelled. Optional hangouts remain metadata-only. |
+| Quest lifecycles | Partial | The 69-quest owner and existing acquisition edges are useful, but not every active June/July request has a complete accept → item/source → hand-in → reward → last-safe-date path surfaced in one place. |
+| Encounter preparation | Partial | Reference links exist, but there is no complete encounter-by-encounter preparation plan tied to feasible acquisition/fusion routes and the player's confirmed roster. |
+| Jobs, invitations and outings | Partial | Some invitation receipt/acceptance/availability stages, job/weather gates and route-specific rank conditions remain disputed or conditional. |
+| Books, shops and TV Shopping | Partial | Item-level shop inventory and some stock dates/prices remain incomplete or platform/source-dependent. |
+| Missables and deadlines | Partial | Important known dates are surfaced, but an exhaustive permanent-reward, invitation, book and last-safe-completion sweep is not established. |
+
+### Material June/July caveats that must remain visible
+
+- June: Quest 25's June 5/7 availability disagreement; Yukiko invitation trigger June 11/12; Croco Fur item timing and job prerequisites; June 6/10 Shiroku Pub item-level stock; June 26 TV Shopping price/label; and June 27 Jester/Hunger Fusion Forecast disagreement.
+- July: July 3 day-off invitation date/weekday discrepancy; July 12 evening-weather disagreement; July 15 invitation's route-specific rank gates; July 18 exam-reward differences and Knowledge target; Quest 38's July 24/25 availability disagreement; July 26 doll-permanence conflict; July 1 forecast's limited corroboration; and July 18 forecast terminology.
+- These are documented evidence limitations, not reasons to silently select a universal answer. Preserve source platform labels and the absence of direct date-by-date North American Switch capture.
+
+### Accessibility/usability implementation checkpoint
+
+- The v0.8.30 candidate now exposes aria-current="page" on the active primary-navigation destination, matching the existing quick-navigation semantics. This gives assistive technology a programmatic current-page state when the single-page view changes.
+- Regression assertions were added for the initial Today destination and the Calendar destination after navigation. Root index.html and preview/v0.8.30/index.html are kept synchronized.
+- Existing automated checks cover skip-link focus, selected activity checkbox focus retention and status messaging, progress semantics, activity checkbox names, and mobile drawer open/closed focus behaviour.
+- **Manual QA is still outstanding:** full human keyboard-only traversal, real screen-reader sessions (including VoiceOver on iOS/macOS and at least one desktop screen reader), and physical-device touch testing have not been performed. Do not claim full accessibility or a passed manual audit from Playwright/DOM checks.
+
+### Next readiness work
+
+1. Keep the June/July closure records and aggregates unchanged; work only on the retrospective player-facing gaps.
+2. Audit each date's Today/Plan view for the critical action, exact answer where available, time/location/prerequisite, deadline or missable state, and a clear link to the relevant detailed reference.
+3. Prioritize incomplete story-choice and Social Link answer coverage, Marie trigger-stage clarity, active quest acquisition-to-hand-in paths, and mandatory encounter preparation. Research only named gaps using existing registered sources; preserve all source/platform disagreements.
+4. Review books, shops, Tanaka, exchanges, weather and jobs as practical logistics, without treating a stock date as proof of purchase or an optional candidate as guaranteed.
+5. Keep the seven-day detail boundary, optional-event metadata-only policy, and save-state boundaries. Do not infer the user's inventory, roster, quest acceptance or completed activities.
+6. Complete the manual keyboard and actual screen-reader/device sessions before calling the accessibility review passed.
+
+No June/July source discovery, formal closure change, aggregate change, canonical gameplay-data change, save-schema change, production-root change, PR #87 modification, merge or deployment is recorded by this audit.
