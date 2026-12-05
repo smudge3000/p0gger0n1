@@ -1,3 +1,16 @@
+## June/July quest-to-item navigation follow-up — 2026-12-05
+
+- Added direct navigation from both Daily Plan quest item summaries and Quest Journal acquisition details to the existing Inventory page's quest-linked item acquisition table.
+- The destination reuses the existing quest-item dependency owner and preserves Q-number, quantity, acquisition location/route, caveat, source and platform labels. No duplicate item database, inventory inference or save-state changes.
+- Regression coverage now checks the Daily Plan → Inventory route table and Quest Journal → Inventory route table paths. The Quest Journal destination is opened through its existing disclosure; navigation does not change quest status.
+- The first browser attempt exposed a test-only issue: the test tried to click a control inside a collapsed disclosure. The test now opens that disclosure before activating the link. No application defect was identified in that failed assertion.
+- Code/test commit `6d18fd47bbe6ccb4678c872beb3aad39cba183dd`; Actions #2855 [run 47580374842](https://github.com/smudge3000/p0gger0n1/actions/runs/47580374842) passed on that exact HEAD: **1,142/1,142 smoke checks**, preview integrity **24 scripts / 30 offline assets**, and desktop/mobile browser QA. Browser coverage included the new two-way navigation paths, 61 June/July dates, Calendar, Combat, Daily Plan, Quest Journal, Inventory, Rescue Tracker, save persistence and offline reload; zero uncaught browser errors. Six screenshots were uploaded to [artifact 15957598407](https://github.com/smudge3000/p0gger0n1/actions/runs/47580374842/artifacts/15957598407).
+- Root and isolated v0.8.30 preview HTML are identical. The canonical and preview daily-life data copies remain synchronized. June (390/390) and July (403/403) remain CLOSED; overall player-facing readiness remains PARTIAL / NOT PASSED.
+- Accessibility status is unchanged: automated browser/DOM checks pass, but full manual keyboard-only traversal, real screen-reader testing and physical-device/touch testing remain outstanding.
+- No new sources, gameplay facts, canonical quest/item data, save schema, production-root change, PR #87 edit, merge or deployment.
+
+---
+
 ## June/July quest lifecycle implementation and verification — 2026-12-05
 
 **Quest lifecycle visibility and navigation: implemented and browser-verified. Overall player-facing readiness remains PARTIAL / NOT PASSED.**
