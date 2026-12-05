@@ -1,3 +1,13 @@
+## June/July quest navigation and verification follow-up — 2026-12-05
+
+- Added a per-card link from Daily Plan quest opportunities to the exact existing Quest Journal record. The journal opens filtered to the selected Q number; no duplicate quest data is created.
+- Corrected browser regression setup to use a separate clean save context for June/July quest checks, avoiding backwards date selection after the 61-day datebook sweep. The test opens step disclosures when validating hidden practical details and preserves the seven-day spoiler confirmation.
+- Targeted quest checks cover Q20 fish acquisition, Q25 date conflict, Q31 separate item/job routes, Q34 quantity conflict and Q38 gardening inputs/outputs. Exact-head Actions verification is still required.
+- Remaining readiness gaps are full 69-quest stage navigation/coverage, story choices, Social Link answers/persona requirements, Marie triggers/recoverability, encounter preparation, jobs/invitations/shops/exchanges/TV stock and exhaustive permanent rewards/last-safe dates. Manual keyboard, screen-reader and physical-device QA remain outstanding.
+- June 390/390 and July 403/403 remain CLOSED.
+
+---
+
 ## June/July quest lifecycle UI — 2026-12-05
 
 - Daily Plan now connects dated request opportunities to the existing Quest Journal and item-acquisition owners within the seven-day window. It shows prerequisites/access context, item routes, practical preparation and caveats while explicitly distinguishing unaccepted opportunities from user-tracked accepted/collected states.
