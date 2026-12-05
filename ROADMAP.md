@@ -1,18 +1,17 @@
 ## v0.8.30 player-informed accessibility follow-up — current checkpoint
 
-**Code/test candidate:** `9569772f6e6f1c6e82c006cdb488215fc2b3741d`  
-**Actions #2755:** 1,141/1,141 smoke checks and preview integrity passed; desktop/mobile browser QA was still in progress at the time of this checkpoint.
+**Verified branch HEAD:** `d5f7fa1fe857d13eac0ff9fde7d80d5c5f20a3df`  
+**Actions #2759:** [run 47573155298](https://github.com/smudge3000/p0gger0n1/actions/runs/47573155298) passed on the exact HEAD: smoke **1,141/1,141**, preview integrity **24 scripts / 30 offline assets**, desktop/mobile browser QA passed.
 
-- Fixed Daily Plan checkbox focus loss after check/uncheck; focus returns to the same date/slot/activity control.
-- Added a persistent polite status announcement for activity completion/reopening.
-- Raised Daily Plan activity checkbox hit areas to at least 44px with 24px controls.
-- Added a skip link, explicit primary navigation landmark, main focus target and accurate mobile menu labels.
-- Fixed mobile drawer layering so the close control is not covered by the backdrop.
-- Added browser regression checks for keyboard focus retention, live status, touch-target size, skip navigation and drawer operation.
-- Existing muted-text contrast ratios meet WCAG AA in both themes; focus ring exceeds 3:1 non-text contrast.
-- Research/source/gameplay data and save schema remain unchanged. Candidate root and isolated preview index stay synchronized.
-- Physical-device and real screen-reader testing remain outstanding. Automated browser QA must not be described as physical-device or assistive-technology verification.
-- No production-root changes, merge, PR #87 edits or deployment.
+- Browser QA exercised Calendar, Combat, Today, Daily Plan, Quest Journal, Inventory and Rescue Tracker at desktop and mobile viewports. It verified skip-link focus, checkbox focus retention after updates, polite completion/reopening announcements, accessible progressbar semantics, item-specific checkbox names, 44px activity hit areas, mobile navigation open/close/destination selection, save persistence, 30 cached assets, offline reload and zero uncaught browser errors. Six screenshots were uploaded to the run artifact.
+- Focus/accessibility review is partial, not a completed keyboard audit: skip navigation and activity-checkbox focus retention are automated, but full keyboard-only traversal and logical focus order have not been tested.
+- **Next material issue to address:** the closed mobile drawer is visually translated off-canvas but its controls do not appear to be removed from sequential keyboard focus. Verify with a keyboard-focused browser regression, then make the closed drawer inert/hidden to assistive technology and restore focus appropriately when opening/closing, without changing desktop navigation semantics.
+- The completion status region and progress labels exist in the DOM, but actual screen-reader announcement and interaction remain untested. Physical-device/touch testing remains outstanding. Contrast ratios are calculations, not physical-display measurements.
+- Information hierarchy remains practical: Today leads with one save-informed next action, followed by urgent reminders and secondary suggestions; Plan surfaces dated near-term deadlines, current-day activities and per-slot progress. No further aesthetic redesign is indicated.
+- Research/source/gameplay data, save schema and storage key are unchanged. Candidate root and isolated preview index remain synchronized.
+- Published main preview remains v0.8.30; production root remains v0.8.25. PR #87 remains open/draft/unmerged and untouched. No production-root change, merge or deployment.
+
+### Preserved release and pull-request history
 
 ### Preserved release and pull-request history
 
