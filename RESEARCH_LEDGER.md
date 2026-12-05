@@ -1,3 +1,13 @@
+## June/July quest lifecycle visibility, hand-in and navigation — 2026-12-05
+
+- Daily Plan quest opportunities are now rendered outside the collapsed secondary datebook/reference details. The same opportunity lookup runs for dates without a full datebook record.
+- Upcoming, acceptance-window and manually tracked quest cards all link to the existing Quest Journal entry using the matching Q number. Link navigation does not alter status or save state.
+- Upcoming cards separately label guide-reported availability, prerequisites/access gates, not-accepted status, objective/in-progress action, hand-in, recorded reward, deadline confidence, registered item dependencies, and source/platform caveats. Reward labels remain qualified where the sources disagree.
+- Browser regression sweeps June 1–July 31 and checks each rendered quest card's Q-number link, accessible name and lifecycle fields. Targeted routes validate Q20 fish, Q25 date conflict, Q31 separate equipment/job gates, Q34 item-quantity/platform conflict and Q38 seedling/crop stages.
+- Actions #2847 passed smoke, isolated preview integrity and desktop/mobile browser QA. Root/preview HTML and daily-life data copies match. No monthly coverage status changed; June 390/390 and July 403/403 remain CLOSED.
+
+---
+
 ## June/July quest-card navigation and QA — 2026-12-05
 
 - Daily Plan opportunity cards now deep-link to the matching existing Quest Journal record using the Q number as the journal search filter. Availability remains guide-reported and explicitly not accepted; user tracker status remains manual.
