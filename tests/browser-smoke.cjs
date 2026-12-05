@@ -161,6 +161,7 @@ async function goMobile(page, name) {
     await questPage.locator('#date').fill('2011-07-03'); await questPage.locator('#date').press('Tab');
     await questPage.locator('.daily-plan-quest-steps').evaluateAll(els => els.forEach(el => { el.open = true; }));
     const july34Plan = await questPage.locator('#main .daily-plan-quests').innerText();
+    console.log('Q34 Daily Plan debug:', july34Plan);
     assert.ok(july34Plan.includes('Thick Hides') && july34Plan.includes('five') && july34Plan.includes('ten'), 'Q34 quantity disagreement remains visible');
     await questPage.locator('#date').fill('2011-07-24'); await questPage.locator('#date').press('Tab');
     await questPage.locator('.daily-plan-quest-steps').evaluateAll(els => els.forEach(el => { el.open = true; }));
