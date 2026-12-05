@@ -64,12 +64,14 @@ async function goMobile(page, name) {
     assert.equal(await page.locator('#nav').getAttribute('role'), 'navigation', 'primary sidebar is exposed as a navigation landmark');
     assert.equal(await page.locator('#nav').evaluate(el => el.inert), false, 'desktop primary navigation remains available to keyboard and assistive technology');
     assert.equal(await page.locator('#nav').getAttribute('aria-hidden'), 'false', 'desktop primary navigation is not hidden from assistive technology');
+    assert.equal(await page.locator('#nav button[data-go="Today"]').getAttribute('aria-current'), 'page', 'primary navigation exposes the current page to assistive technology');
     const skipLink = page.locator('.skip-link');
     await skipLink.focus();
     assert.ok(await skipLink.isVisible(), 'keyboard focus reveals the skip-to-main link');
     await skipLink.click();
     assert.equal(await page.evaluate(() => document.activeElement.id), 'main', 'skip link moves keyboard focus to the main content landmark');
     await go(page, 'Calendar');
+    assert.equal(await page.locator('#nav button[data-go="Calendar"]').getAttribute('aria-current'), 'page', 'primary navigation updates the current page after route changes');
     await page.locator('#main button[data-act="nextmonth"]').click();
     await page.waitForTimeout(500);
     const calendarDebug = await page.evaluate(() => {
