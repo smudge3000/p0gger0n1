@@ -1,3 +1,15 @@
+## June/July Daily Plan priority surfacing — 2026-12-05
+
+- The June/July date-specific practical plan and selected missable reminders are now visible in a **Plan first** panel above the two free-time planning slots instead of being buried in collapsed reference disclosures.
+- The panel distinguishes ordinary daily guidance from time-sensitive / potentially missable reminders and explicitly warns that guide notes do not confirm the user's save state.
+- The change is limited to June and July; other months retain the existing Suggested checks disclosure. Root and v0.8.30 preview HTML are synchronized.
+- Browser smoke now sweeps all 61 June/July dates for a rendered datebook, weather/time overview and visible priority panel, plus key content regressions on eight dates.
+- This is a presentation improvement only. June (390/390) and July (403/403) remain CLOSED; retrospective player-facing readiness remains PARTIAL / NOT PASSED. Story choices, Social Link answer coverage, Marie triggers, full quest/item paths, encounter preparation and exhaustive missables remain gaps. Manual keyboard, screen-reader and physical-device QA remain outstanding.
+- No new sources, canonical gameplay-data changes, save-schema changes, aggregate changes, production-root changes, PR #87 edits, merge or deployment.
+- Verify the exact final branch HEAD against its automatic GitHub Actions run before claiming the new tests pass.
+
+---
+
 ## v0.8.30 accessibility + June/July readiness continuation — 2026-12-05
 
 - Starting exact HEAD 8bdd0501440618a3057ef4b4907f429d194a90f4 passed Actions #2781 (run 47574357172).

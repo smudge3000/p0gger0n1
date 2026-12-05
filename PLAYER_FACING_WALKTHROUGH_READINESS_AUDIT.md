@@ -774,3 +774,36 @@ These are Japanese-guidebook-derived community reference tables, not direct Swit
 6. Complete the manual keyboard and actual screen-reader/device sessions before calling the accessibility review passed.
 
 No June/July source discovery, formal closure change, aggregate change, canonical gameplay-data change, save-schema change, production-root change, PR #87 modification, merge or deployment is recorded by this audit.
+
+
+## June–July Daily Plan priority surfacing and datebook sweep — 2026-12-05
+
+**Implementation scope:** Retrospective player-facing usability only. June (390/390) and July (403/403) monthly research closures remain CLOSED; no formal classifications or central coverage aggregates were changed.
+
+### Finding and change
+
+The June/July date records already supplied a date-specific practical summary through `record.priorities` and selected one-time reminders through `record.missables`. However, the Daily Plan placed the former inside a collapsed “Suggested checks” disclosure and the latter inside the expanded “More for this date” reference drawer. This buried exactly the information a player needs to see first.
+
+The v0.8.30 candidate now presents a visible **Plan first** panel between the day-at-a-glance overview and the two free-time planning slots for every June and July date. It surfaces:
+- the existing date-specific practical plan;
+- separately labelled time-sensitive / potentially missable reminders;
+- an explicit note that guide-indexed reminders are not confirmation of the player's save state and that conditions/source notes still matter.
+
+The old duplicate missable display is suppressed for June/July inside the secondary reference drawer. Other months retain their existing “Suggested checks” disclosure and datebook behavior. Root `index.html` and `preview/v0.8.30/index.html` remain synchronized. No canonical gameplay facts, date records, save schema, progress state or source classifications were changed.
+
+### Automated 61-date player-facing sweep
+
+The browser regression suite now visits every date from June 1–30 and July 1–31 through the Daily Plan date control and asserts that each date displays:
+- a datebook section;
+- the weather and time-slot overview;
+- the visible practical-priority panel.
+
+Additional content assertions protect high-impact examples and known evidence caveats on June 4, June 11, June 17, July 3, July 17, July 18, July 24 and July 26. These are automated UI/data-consumer regression checks, not a claim of independent human gameplay verification or complete factual coverage of every activity on all 61 dates.
+
+### Readiness decision
+
+**Player-facing readiness remains PARTIAL / NOT PASSED.** This change fixes a presentation gap, not the underlying content gaps. Story-choice option/effect coverage, comprehensive Social Link rank answers, Marie trigger/recoverability detail, complete quest lifecycle and item routes, encounter-specific preparation, conditional jobs/invitations, item-level shop stock and an exhaustive permanent missable sweep remain incomplete or evidence-limited. Preserve all June/July conflicts already recorded in this audit.
+
+Manual full keyboard traversal, actual screen-reader sessions and physical-device/touch QA remain outstanding. Automated browser tests cannot replace those sessions.
+
+No new sources were discovered. Only the existing registered source pool is retained. No monthly closure reopening, central aggregate change, production-root change, PR #87 modification, merge, deployment or publication was made by this implementation.

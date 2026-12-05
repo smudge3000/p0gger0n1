@@ -128,6 +128,36 @@ async function goMobile(page, name) {
     await page.waitForTimeout(250);
     assert.ok(await page.locator('details.daily-plan-candidate-accordion').count() >= 2, 'Afternoon and Evening candidate lists remain available');
     assert.equal(await page.locator('details.daily-plan-candidate-accordion').evaluateAll(els => els.every(el => el.open)), true, 'Afternoon and Evening activity checklists start expanded');
+    // June and July retrospective player-readiness: every date must render a datebook,
+    // weather/time overview and the newly surfaced practical-priority panel.
+    const juneJulyDates = [
+      ...Array.from({ length: 30 }, (_, i) => '2011-06-' + String(i + 1).padStart(2, '0')),
+      ...Array.from({ length: 31 }, (_, i) => '2011-07-' + String(i + 1).padStart(2, '0'))
+    ];
+    for (const date of juneJulyDates) {
+      await page.locator('#date').fill(date);
+      await page.locator('#date').press('Tab');
+      await page.waitForFunction(() => !!document.querySelector('#main .daily-plan-date-nav'), null, { timeout: 10000 });
+      assert.ok(await page.locator('#main .daily-plan-daybook').isVisible(), date + ' has a player-facing datebook');
+      assert.ok(await page.locator('#main .daily-plan-overview').isVisible(), date + ' exposes weather and time-slot context');
+      assert.ok(await page.locator('#main .daily-plan-priority-panel').isVisible(), date + ' surfaces its indexed priorities before the datebook details');
+    }
+    const priorityCases = [
+      ['2011-06-04', 'Final day to rescue'],
+      ['2011-06-11', 'Yukiko'],
+      ['2011-06-17', 'Courage Rank 4'],
+      ['2011-07-03', 'Quest 34'],
+      ['2011-07-17', 'Poly-land'],
+      ['2011-07-18', 'Knowledge Rank 4'],
+      ['2011-07-24', 'Quest 38'],
+      ['2011-07-26', 'Jack Frost Doll']
+    ];
+    for (const [date, expected] of priorityCases) {
+      await page.locator('#date').fill(date);
+      await page.locator('#date').press('Tab');
+      await page.waitForFunction(() => !!document.querySelector('#main .daily-plan-priority-panel'), null, { timeout: 10000 });
+      assert.ok((await page.locator('#main .daily-plan-priority-panel').innerText()).includes(expected), date + ' surfaces the expected date-specific priority or caveat');
+    }
     assert.ok(await page.locator('[role="progressbar"][aria-label$="activity checklist progress"]').count() > 0, 'activity checklists expose accessible completion progress when candidates are indexed');
     const activityCheckboxLabel = await page.locator('[data-plan-check="true"]').first().getAttribute('aria-label');
     assert.match(activityCheckboxLabel || '', /^Mark .+ complete for .+ \(Afternoon\)$/, 'activity checkboxes identify the activity they complete to assistive technology');
