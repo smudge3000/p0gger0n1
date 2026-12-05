@@ -1,3 +1,15 @@
+## June–July quest lifecycle follow-up — 2026-12-05
+
+**Disposition: useful lifecycle evidence consolidated; player-facing readiness remains PARTIAL / NOT PASSED.** See `JUNE_JULY_QUEST_LIFECYCLE_AUDIT.md` for the full June/July Q20–Q38 crosswalk.
+
+The existing quest journal and item research already support practical chains for the June and July requests, including the Q31 material → shop unlock → apprentice exchange → separate uniform purchase chain, Q32 → Q38 fishing/gardening dependency, Q34 material-to-equipment unlock, and Q35's continuation from Q30. The crosswalk distinguishes date-listed availability from acceptance and completion, and keeps quantities, hand-ins and rewards separate.
+
+The important unresolved claims remain Q21/Q22 reward and feeding-count semantics, Q25 and Q32 earliest dates, Q33 floor bands, Q34 hide quantity, Q35 reward label and the later conservative cutoff versus listed availability end. The Q31 job/Okina access gate and Q38 garden growth interval remain source-reported conditions, not direct Switch verification. No new source discovery was performed; the approved pool is exhausted for this pass.
+
+This is a documentation/evidence consolidation only. June (390/390) and July (403/403) remain CLOSED; no formal classifications, aggregates, canonical quest data, UI, tests or save state changed. Existing Daily Plan **Plan first** presentation remains in place. A future implementation should link dated opportunities into the existing Quest Journal and acquisition detail rather than create another database. Story choices, Social Link rank answers, Marie triggers, encounter preparation, practical logistics and exhaustive missables remain separate partial areas. Manual keyboard-only, actual screen-reader and physical-device/touch QA remain outstanding.
+
+---
+
 # December 2011 closure — 2026-12-04
 
 **December is CLOSED for current research purposes, with documented evidence limitations.** The formal research gate and player-facing content-readiness gate are **PASS WITH DOCUMENTED LIMITATIONS**. This is not a claim that every game fact is independently verified on North American Nintendo Switch.
