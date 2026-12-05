@@ -1,3 +1,12 @@
+## June/July quest lifecycle UI — 2026-12-05
+
+- Within the seven-day opportunity window, Daily Plan quest cards now expose registered prerequisites/access gates, existing quest-linked item routes, practical steps and evidence caveats. Cards are labelled **Not accepted · check availability**; no save state is inferred.
+- Quest Journal status controls and accepted/collected Daily Plan entries clarify that statuses are manually selected only after confirming in-game.
+- Added practical steps for Q20–Q35 and Q38 using existing quest guidance and item-dependency owners. Q37 retains its existing chest route. Disputed dates, rewards, quantities, floors, job gates and gardening timing remain visible.
+- June/July **Plan first** remains. June 390/390 and July 403/403 remain CLOSED. No duplicate database or save schema was introduced.
+
+---
+
 ## June–July quest lifecycle crosswalk — 2026-12-05
 
 - Added `JUNE_JULY_QUEST_LIFECYCLE_AUDIT.md`, a practical crosswalk for June/July quest opportunities Q20–Q38. It reuses the existing 69-quest journal and item-acquisition research; it is not a duplicate database.
