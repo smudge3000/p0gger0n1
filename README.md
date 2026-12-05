@@ -1,3 +1,11 @@
+## June–July quest lifecycle crosswalk — 2026-12-05
+
+- Added `JUNE_JULY_QUEST_LIFECYCLE_AUDIT.md`, a practical crosswalk for June/July quest opportunities Q20–Q38. It reuses the existing 69-quest journal and item-acquisition research; it is not a duplicate database.
+- The crosswalk separates working availability dates, giver/location, prerequisite, required item/action, acquisition route, quantity, hand-in, reward and uncertainty. It preserves Q21/Q22, Q25, Q32, Q33, Q34 and Q35 disagreements, plus the Q31 job/Okina gates and Q32→Q38 garden chain.
+- June (390/390) and July (403/403) remain CLOSED. Player-facing walkthrough readiness remains PARTIAL / NOT PASSED. No canonical data, UI, tests, save schema or monthly classifications changed.
+
+---
+
 ## June/July Daily Plan priority surfacing — 2026-12-05
 
 - The June/July date-specific practical plan and selected missable reminders are now visible in a **Plan first** panel above the two free-time planning slots instead of being buried in collapsed reference disclosures.
