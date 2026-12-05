@@ -148,6 +148,7 @@ async function goMobile(page, name) {
     assert.ok(juneQuestPlan.includes('fish') && juneQuestPlan.includes('Samegawa River'), 'upcoming June quest exposes registered fish acquisition');
     assert.ok(juneQuestPlan.includes('Q25') && juneQuestPlan.includes('June 7'), 'Q25 date disagreement remains visible');
     assert.ok(juneQuestPlan.includes('Preparation and completion route'), 'upcoming quest includes actionable steps before acceptance');
+    assert.ok(juneQuestPlan.includes('Objective / in progress:') && juneQuestPlan.includes('Hand-in:') && juneQuestPlan.includes('Recorded reward'), 'quest cards distinguish objective, hand-in and recorded reward');
     assert.ok(await questPage.locator('.daily-plan-quests [data-quest-id="20"]').count() === 1, 'each dated opportunity links to its existing Quest Journal record');
     await questPage.locator('.daily-plan-quests [data-quest-id="20"]').click();
     assert.equal(await questPage.locator('#questQuery').inputValue(), 'Q20', 'Daily Plan quest link opens the matching filtered Quest Journal record');
