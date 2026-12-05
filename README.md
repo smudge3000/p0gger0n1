@@ -1,3 +1,10 @@
+## Preview data synchronization — 2026-12-05
+
+- Synchronized `preview/v0.8.30/data/daily-life.js` with the canonical `data/daily-life.js` after adding the June/July quest guidance. The preview integrity check caught the missing data copy; both copies now have the same blob SHA.
+- The prior smoke suite passed 1,141/1,141, but the preview-integrity step correctly failed on the stale data copy and skipped browser QA. A fresh exact-head run is required after this synchronization.
+
+---
+
 ## June/July quest lifecycle UI — 2026-12-05
 
 - Within the seven-day opportunity window, Daily Plan quest cards now expose registered prerequisites/access gates, existing quest-linked item routes, practical steps and evidence caveats. Cards are labelled **Not accepted · check availability**; no save state is inferred.
