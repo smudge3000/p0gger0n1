@@ -1,3 +1,12 @@
+## v0.8.30 mobile navigation accessibility — successful automated verification (2026-12-05)
+
+- Actions #2778 [run 47574166017](https://github.com/smudge3000/p0gger0n1/actions/runs/47574166017) passed on the implementation/test commit `76e04c1eb62dd0e4f66e7cb5a2c9100c58394ccc`: **1,141/1,141** smoke checks; preview integrity **24 scripts / 30 offline assets**; desktop/mobile Playwright QA passed; zero uncaught browser errors.
+- Browser tests now cover closed-drawer inert/aria-hidden/visibility state, sequential keyboard exclusion, focus into the first nav destination, Escape and toggle close restoration, destination-selection restoration, and forward/reverse focus order between header, nav and main.
+- Six screenshots were uploaded as artifact 15955029064. Root and preview index files are synchronized.
+- Earlier #2769, #2771 and #2774 failed during iteration for harness compatibility and one stale smoke assertion; these were corrected before #2778. The failed runs are not counted as passes.
+- Automated tests do not establish real screen-reader compatibility or full manual keyboard accessibility. Manual keyboard-only, screen-reader and physical-device/touch testing remain outstanding.
+- No gameplay data, research evidence/classifications, source policy, spoiler/platform rules, save schema, production root, PR #87 or deployment changed.
+
 ### Regression test iteration notes
 
 - Actions #2769: failed at initialization because the Node smoke DOM has no `window.matchMedia`; added a non-browser fallback.
