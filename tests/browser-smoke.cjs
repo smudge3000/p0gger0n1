@@ -71,6 +71,9 @@ async function goMobile(page, name) {
     assert.equal(await page.locator('#menuToggle').getAttribute('aria-label'), 'Close navigation', 'navigation toggle announces its open state');
     await page.locator('#menuToggle').click();
     assert.equal(await page.locator('#menuToggle').getAttribute('aria-label'), 'Open navigation', 'navigation toggle announces its closed state');
+    await page.locator('#menuToggle').click();
+    await page.locator('#nav button[data-go="Calendar"]').click();
+    assert.equal(await page.locator('#menuToggle').getAttribute('aria-label'), 'Open navigation', 'navigation label remains accurate when a destination closes the drawer');
     await go(page, 'Calendar');
     await page.locator('#main button[data-act="nextmonth"]').click();
     await page.waitForTimeout(500);
