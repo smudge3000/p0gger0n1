@@ -1,3 +1,14 @@
+## v0.8.30 mobile keyboard-navigation follow-up — 2026-12-05
+
+**TL;DR:** The mobile navigation drawer now has an explicit closed/open accessibility state. When closed it is visually hidden, inert to keyboard focus and hidden from assistive technology. Opening moves focus to the first destination; Escape, the toggle, backdrop and destination selection close it and restore focus to the menu toggle. Desktop navigation remains a normal, exposed navigation landmark.
+
+- Applied the same candidate markup and behaviour to root `index.html` and `preview/v0.8.30/index.html`; the two files are synchronized.
+- Extended Playwright coverage for closed-drawer keyboard exclusion, assistive-technology visibility state, focus entry, Escape and toggle restoration, destination-close restoration, and forward/reverse focus order between header, navigation and main content.
+- No game data, research/source records, spoiler/platform rules, save schema, localStorage key or player progress changed.
+- **Verification pending:** check the exact final branch HEAD and matching Actions run before reporting test success. Automated browser tests do not establish complete keyboard accessibility or real assistive-technology compatibility.
+- **Still outstanding:** manual keyboard-only review on real devices, actual screen-reader testing and physical-device/touch testing. No such manual session is claimed.
+- No production-root change, merge, PR #87 modification or deployment.
+
 ## Current UI follow-up — 2026-12-05 (v0.8.30 candidate)
 
 **TL;DR:** The published v0.8.29 preview has passed its browser QA. A focused v0.8.30 usability update is now being prepared on the research branch; it is not deployed or promoted.
