@@ -141,6 +141,7 @@ async function goMobile(page, name) {
     await questPage.locator('#date').fill('2011-06-01');
     await questPage.locator('#date').press('Tab');
     await questPage.waitForFunction(() => !!document.querySelector('#main .daily-plan-quests'), null, { timeout: 10000 });
+    await questPage.locator('.daily-plan-quest-steps').evaluateAll(els => els.forEach(el => { el.open = true; }));
     const juneQuestPlan = await questPage.locator('#main .daily-plan-quests').innerText();
     assert.ok(juneQuestPlan.includes('Not accepted · check availability'), 'upcoming quest cards distinguish availability from acceptance');
     assert.ok(juneQuestPlan.includes('fish') && juneQuestPlan.includes('Samegawa River'), 'upcoming June quest exposes registered fish acquisition');
