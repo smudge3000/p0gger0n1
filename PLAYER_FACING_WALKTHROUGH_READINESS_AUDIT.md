@@ -1,3 +1,19 @@
+## June/July quest lifecycle implementation and verification — 2026-12-05
+
+**Quest lifecycle visibility and navigation: implemented and browser-verified. Overall player-facing readiness remains PARTIAL / NOT PASSED.**
+
+Daily Plan now displays dated quest opportunities in the visible Plan area instead of burying them in the collapsed secondary datebook disclosure. This also works on dates with no full datebook record. Upcoming opportunities, disputed acceptance-window checks and manually tracked accepted/collected requests each link directly to the existing Quest Journal record filtered to the matching Q number. Navigation does not accept a quest, update tracker state or infer anything from the game save.
+
+Upcoming cards separately show guide-reported availability, quest prerequisites/access gates, an explicit not-accepted label, objective/in-progress action, hand-in instruction, recorded reward (qualified by source caveats), deadline confidence, registered item acquisition routes and evidence/platform disagreements. Detailed preparation steps remain expandable. The existing **Plan first** hierarchy is retained.
+
+Practical steps cover Q20–Q35 and Q38; Q37 retains its existing route. Conflicts remain visible, including Q21 reward, Q22 feeding counts, Q25 earliest date/seedling yield, Q32 first date/TV offer timing, Q33 floor ranges, Q34 five-versus-ten Thick Hides and Golden/non-Golden distinction, Q35 reward and last-safe-date disagreement, Q31's two separate item paths/job gate, and Q38 seedling/growth estimates. No unresolved claim was silently promoted to verified Switch fact.
+
+Regression coverage now sweeps all 61 June/July dates and checks each rendered card's matching Q-number journal link, accessible name, availability/acceptance distinction, prerequisite and deadline labels, objective, hand-in and reward. Targeted routes cover Q20 fish acquisition, Q25 date disagreement, Q31 equipment/job gates, Q34 quantity/platform disagreement and Q38 garden inputs/outputs. Actions #2847 passed 1,141/1,141 smoke checks, isolated v0.8.30 preview integrity, and desktop/mobile browser QA; browser screenshots were uploaded by the workflow.
+
+June (390/390) and July (403/403) remain CLOSED. Remaining gaps: full lifecycle/source verification for the entire 69-quest journal beyond the date-linked cards; story-choice options/effects; Social Link answer and Persona requirements; Marie triggers/recoverability; encounter preparation; jobs/invitations/shops/exchanges/TV Shopping stock; exhaustive permanent rewards and last-safe dates. Automated browser accessibility checks passed, but manual keyboard-only, actual screen-reader and physical-device/touch testing remain outstanding.
+
+---
+
 ## June/July quest navigation follow-up — 2026-12-05
 
 Daily Plan quest opportunity cards now link directly to their corresponding Quest Journal entry. Selecting a card's Q-number action opens the existing journal with that quest pre-filtered, making the handoff from date-specific planning to the full prerequisite, item route, reward and tracker controls more direct. The journal continues to expose the all-quests view and manually selected statuses; no inventory, acceptance or completion is inferred.
