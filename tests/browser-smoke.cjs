@@ -190,9 +190,16 @@ async function goMobile(page, name) {
         const questId = await questLink.getAttribute('data-quest-id');
         const questText = await questCard.innerText();
         assert.ok(questText.includes('Q' + questId), date + ' quest link ID matches its card');
-        assert.ok(questText.includes('Not accepted · check availability'), date + ' separates availability from acceptance');
-        for (const stage of ['Availability:', 'Quest prerequisites:', 'Deadline status:', 'Objective / in progress:', 'Hand-in:', 'Recorded reward']) {
-          assert.ok(questText.includes(stage), date + ' Q' + questId + ' exposes lifecycle stage ' + stage);
+        if (questText.includes('Quest timing check')) {
+          assert.ok(questText.includes('Not accepted · check availability'), date + ' timing check remains an unaccepted request');
+          assert.ok(questText.includes('possible last date to accept') && questText.includes('timing is disputed'), date + ' preserves the disputed acceptance window');
+        } else if (questText.includes('Not accepted · check availability')) {
+          for (const stage of ['Availability:', 'Quest prerequisites:', 'Deadline status:', 'Objective / in progress:', 'Hand-in:', 'Recorded reward']) {
+            assert.ok(questText.includes(stage), date + ' Q' + questId + ' exposes lifecycle stage ' + stage);
+          }
+        } else {
+          assert.ok(questText.includes('Accepted') || questText.includes('Collected'), date + ' tracked quest card reflects only its manually selected status');
+          assert.ok(questText.includes('Current objective:') && questText.includes('Reward:'), date + ' tracked quest card separates objective and reward');
         }
         assert.equal(await questLink.getAttribute('aria-label'), 'Open quest Q' + questId + ' in Quest Journal', date + ' Q' + questId + ' link has a descriptive accessible name');
       }
