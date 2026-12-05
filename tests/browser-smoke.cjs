@@ -152,12 +152,15 @@ async function goMobile(page, name) {
     assert.equal(await questPage.locator('#questQuery').inputValue(), 'Q20', 'Daily Plan quest link opens the matching filtered Quest Journal record');
     assert.ok((await questPage.locator('#main').innerText()).includes("Please Feed the Cat"), 'linked Quest Journal record displays the corresponding existing quest');
     await questPage.locator('#date').fill('2011-06-11'); await questPage.locator('#date').press('Tab');
+    await questPage.locator('.daily-plan-quest-steps').evaluateAll(els => els.forEach(el => { el.open = true; }));
     const june31Plan = await questPage.locator('#main .daily-plan-quests').innerText();
     assert.ok(june31Plan.includes('Golden Cloth') && june31Plan.includes('Hospital Janitor'), 'Q31 shows distinct material and job-gated purchase routes');
     await questPage.locator('#date').fill('2011-07-03'); await questPage.locator('#date').press('Tab');
+    await questPage.locator('.daily-plan-quest-steps').evaluateAll(els => els.forEach(el => { el.open = true; }));
     const july34Plan = await questPage.locator('#main .daily-plan-quests').innerText();
     assert.ok(july34Plan.includes('Thick Hides') && july34Plan.includes('five') && july34Plan.includes('ten'), 'Q34 quantity disagreement remains visible');
     await questPage.locator('#date').fill('2011-07-24'); await questPage.locator('#date').press('Tab');
+    await questPage.locator('.daily-plan-quest-steps').evaluateAll(els => els.forEach(el => { el.open = true; }));
     const july38Plan = await questPage.locator('#main .daily-plan-quests').innerText();
     assert.ok(july38Plan.includes('Tetracorn') && july38Plan.includes('Makaracorn') && july38Plan.includes('Seedling'), 'Q38 distinguishes garden input and crop outputs');
     await questContext.close();
