@@ -1687,6 +1687,7 @@ check("App provides keyboard skip navigation and labelled navigation landmarks",
 check("Daily Plan has a persistent polite status region for completion updates",html.includes('id="appStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true"')&&html.includes("Completed: '+planFocus.label"));
 check("Daily Plan activity checkboxes preserve focus after updates",html.includes("next?.focus({preventScroll:true})")&&html.includes("focused?.dataset?.planCheck"));
 check("Daily Plan activity controls meet a 44px touch target",html.includes("min-height:44px;padding:8px 6px")&&html.includes("width:24px;height:24px;min-width:24px"));
+check("Navigation toggle label stays accurate after route changes",html.includes("mt.setAttribute('aria-label','Open navigation')}render();window.scrollTo(0,0)"));
 a.setDate("2011-06-01");
 const rescueDashboard=a.rescueDashboardCard();
 check("Rescue summary includes a labelled progress meter beside its deadline",rescueDashboard.includes('role="progressbar"')&&rescueDashboard.includes('aria-label="Confirmed rescue progress"')&&rescueDashboard.includes("Next deadline"));
