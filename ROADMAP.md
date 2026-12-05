@@ -1,3 +1,12 @@
+## June–July quest lifecycle crosswalk — 2026-12-05
+
+- Reused the existing quest journal, quest audit and item-acquisition audit to map June/July opportunities Q20–Q38 into practical lifecycle sequences. See `JUNE_JULY_QUEST_LIFECYCLE_AUDIT.md`.
+- The existing source pool has already been reviewed for this quest pass; no new sources were discovered. Named date, reward, quantity and floor conflicts remain explicit.
+- Next implementation need: link datebook quest opportunities to the existing Quest Journal/acquisition details and distinguish available, accepted, in-progress and completed states without inferring save progress or duplicating the item database. This remains a separate implementation step.
+- June and July remain CLOSED (390/390; 403/403). Retrospective walkthrough readiness remains PARTIAL / NOT PASSED. Manual keyboard, screen-reader and physical-device QA remain outstanding.
+
+---
+
 ## June/July Daily Plan priority surfacing — 2026-12-05
 
 - The June/July date-specific practical plan and selected missable reminders are now visible in a **Plan first** panel above the two free-time planning slots instead of being buried in collapsed reference disclosures.
