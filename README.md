@@ -1227,3 +1227,13 @@ The research branch's `preview/v0.8.30/index.html` is synchronized with the cand
 - No canonical game data, research classifications, sources, localStorage key or save schema changed. The candidate root and isolated `preview/v0.8.30/index.html` are synchronized.
 - Physical-device testing and actual screen-reader testing remain outstanding. Automated browser/DOM checks do not establish real assistive-technology compatibility.
 - Published main preview remains unchanged; production root remains v0.8.25. PR #87 remains open/draft/unmerged and untouched. No merge or deployment.
+
+
+## v0.8.30 usability QA checkpoint — 2026-12-05
+
+- Exact research branch HEAD: `d5f7fa1fe857d13eac0ff9fde7d80d5c5f20a3df`. Actions #2759 [run 47573155298](https://github.com/smudge3000/p0gger0n1/actions/runs/47573155298) passed on that exact SHA: smoke **1,141/1,141**, preview integrity **24 scripts / 30 offline assets**, and desktop/mobile Playwright browser QA.
+- Browser coverage exercised Calendar, Combat, Today, Daily Plan, Quest Journal, Inventory and Rescue Tracker; skip-link focus, activity-checkbox focus retention, polite completion/reopening status, progressbar semantics, item-specific checkbox names, 44px activity hit areas, mobile drawer operation, save persistence, offline reload and zero uncaught browser errors. Six desktop/mobile screenshots are attached to the Actions run artifact.
+- Keyboard review is **partial**: skip navigation and focus retention were automated, but complete keyboard-only traversal and focus order were not. Code inspection identifies a likely mobile issue to verify/fix next: the off-canvas navigation is translated out of view when closed, but its controls are not visibly removed from keyboard navigation (no inert/hidden state is applied).
+- Completion announcements and progress labels are present in the DOM; actual screen-reader output/interaction has not been tested. Physical-device/touch testing also remains outstanding. CSS contrast ratios are calculated, not measured on physical displays.
+- Visual hierarchy review: Today presents one save-informed next action before secondary urgent reminders and optional suggestions; Plan surfaces near-term dated deadlines, current-day activities and per-slot progress. No further decorative redesign is warranted from this pass.
+- No gameplay data, source records, research classifications, save schema or storage key changed. Research branch only; production root remains v0.8.25, published preview remains v0.8.30, PR #87 remains open/draft/untouched. No merge or deployment.
