@@ -152,6 +152,8 @@ async function goMobile(page, name) {
     await questPage.locator('.daily-plan-quests [data-quest-id="20"]').click();
     assert.equal(await questPage.locator('#questQuery').inputValue(), 'Q20', 'Daily Plan quest link opens the matching filtered Quest Journal record');
     assert.ok((await questPage.locator('#main').innerText()).includes("Please Feed the Cat"), 'linked Quest Journal record displays the corresponding existing quest');
+    await go(questPage, 'Today');
+    await questPage.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     await questPage.locator('#date').fill('2011-06-11'); await questPage.locator('#date').press('Tab');
     await questPage.locator('.daily-plan-quest-steps').evaluateAll(els => els.forEach(el => { el.open = true; }));
     const june31Plan = await questPage.locator('#main .daily-plan-quests').innerText();
