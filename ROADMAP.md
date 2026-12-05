@@ -1,3 +1,14 @@
+## June/July quest lifecycle visibility and navigation — 2026-12-05
+
+- Moved the quest lifecycle panel out of the collapsed secondary datebook disclosure so it is visible in the normal Daily Plan. Dates without a full datebook record still show applicable quest opportunities.
+- Added direct filtered journal navigation from upcoming, acceptance-window and manually tracked quest cards.
+- Separated guide-reported availability, prerequisites, manual acceptance/tracker status, objective/in-progress work, hand-in, recorded reward, deadline confidence, item acquisition and evidence caveats.
+- Regression coverage sweeps all June/July dates (61 dates) and checks each rendered quest card link and its lifecycle fields. Targeted route checks cover Q20, Q25, Q31, Q34 and Q38. Exact-head Actions #2847 passed 1,141/1,141 smoke checks, isolated preview integrity and desktop/mobile browser QA.
+- Remaining readiness gaps: complete 69-quest lifecycle/source verification beyond indexed cards; story choices; Social Link answers/Persona requirements; Marie triggers/recoverability; encounter preparation; jobs/invitations/shops/exchanges/TV Shopping; exhaustive permanent rewards and last-safe dates. Manual keyboard-only, actual screen-reader and physical-device/touch QA remain outstanding.
+- June 390/390 and July 403/403 remain CLOSED. Overall readiness remains PARTIAL / NOT PASSED.
+
+---
+
 ## June/July quest navigation and verification follow-up — 2026-12-05
 
 - Added a per-card link from Daily Plan quest opportunities to the exact existing Quest Journal record. The journal opens filtered to the selected Q number; no duplicate quest data is created.
