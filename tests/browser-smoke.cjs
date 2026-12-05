@@ -63,7 +63,7 @@ async function goMobile(page, name) {
     await openApp(page);
     assert.equal(await page.locator('#nav').getAttribute('role'), 'navigation', 'primary sidebar is exposed as a navigation landmark');
     assert.equal(await page.locator('#nav').evaluate(el => el.inert), false, 'desktop primary navigation remains available to keyboard and assistive technology');
-    assert.equal(await page.locator('#nav').getAttribute('aria-hidden'), null, 'desktop primary navigation is not hidden from assistive technology');
+    assert.equal(await page.locator('#nav').getAttribute('aria-hidden'), 'false', 'desktop primary navigation is not hidden from assistive technology');
     const skipLink = page.locator('.skip-link');
     await skipLink.focus();
     assert.ok(await skipLink.isVisible(), 'keyboard focus reveals the skip-to-main link');
