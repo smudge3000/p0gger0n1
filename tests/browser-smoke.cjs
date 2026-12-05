@@ -147,6 +147,10 @@ async function goMobile(page, name) {
     assert.ok(juneQuestPlan.includes('fish') && juneQuestPlan.includes('Samegawa River'), 'upcoming June quest exposes registered fish acquisition');
     assert.ok(juneQuestPlan.includes('Q25') && juneQuestPlan.includes('June 7'), 'Q25 date disagreement remains visible');
     assert.ok(juneQuestPlan.includes('Preparation and completion route'), 'upcoming quest includes actionable steps before acceptance');
+    assert.ok(await questPage.locator('.daily-plan-quests [data-quest-id="20"]').count() === 1, 'each dated opportunity links to its existing Quest Journal record');
+    await questPage.locator('.daily-plan-quests [data-quest-id="20"]').click();
+    assert.equal(await questPage.locator('#questQuery').inputValue(), 'Q20', 'Daily Plan quest link opens the matching filtered Quest Journal record');
+    assert.ok((await questPage.locator('#main').innerText()).includes("Please Feed the Cat"), 'linked Quest Journal record displays the corresponding existing quest');
     await questPage.locator('#date').fill('2011-06-11'); await questPage.locator('#date').press('Tab');
     const june31Plan = await questPage.locator('#main .daily-plan-quests').innerText();
     assert.ok(june31Plan.includes('Golden Cloth') && june31Plan.includes('Hospital Janitor'), 'Q31 shows distinct material and job-gated purchase routes');
