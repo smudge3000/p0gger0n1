@@ -1,3 +1,17 @@
+## June/July quest lifecycle player-facing pass — 2026-12-05
+
+**Targeted implementation complete; overall readiness remains PARTIAL / NOT PASSED pending exact-head CI and manual QA.**
+
+Within the Daily Plan's seven-day opportunity window, upcoming quest cards now connect datebook opportunities to the existing quest prerequisite/access summary, item acquisition dependencies, practical steps and source caveats. Cards are labelled **Not accepted · check availability**. They do not imply acceptance, item ownership or completed steps. Accepted/collected sections explain that statuses are user-selected tracker values only.
+
+Practical steps were added for Q20–Q35 and Q38; Q37 retains its existing chest route. Unresolved claims remain visible: Q21 reward; Q22 feeding counts/Guardian use; Q25 earliest date and seedling yield; Q32 start date and Tanaka stock dates; Q33 floor bands; Q34 five-versus-ten Thick Hides; Q35 reward and November timing; Q31's separate Iai Katana/Mop and job/Okina-gated Uniform path; Q38 seedling quantity/growth interval. Existing item-dependency data remains authoritative for item names, quantities, locations, roles and provenance.
+
+Regression coverage was added for upcoming-state labelling, Q20 fish route, Q25 date conflict, Q31 job gate, Q34 quantity conflict and Q38 garden input/output. The June/July **Plan first** panel is retained. June (390/390) and July (403/403) remain CLOSED. No duplicate database, save schema or inferred personal progress was added.
+
+Still partial: complete 69-quest stage coverage and deep links; story-choice options/effects; Social Link rank-answer coverage and Persona requirements; Marie trigger/recoverability; encounter preparation tied to feasible acquisition/fusion; jobs/invitations/shops/exchanges/TV Shopping stock; exhaustive permanent rewards and last-safe dates. Manual keyboard-only, actual screen-reader and physical-device/touch QA remain outstanding.
+
+---
+
 ## June–July quest lifecycle follow-up — 2026-12-05
 
 **Disposition: useful lifecycle evidence consolidated; player-facing readiness remains PARTIAL / NOT PASSED.** See `JUNE_JULY_QUEST_LIFECYCLE_AUDIT.md` for the full June/July Q20–Q38 crosswalk.
