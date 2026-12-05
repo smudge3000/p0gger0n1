@@ -14,6 +14,11 @@
 - Physical-device and real screen-reader testing remain outstanding. Automated browser QA must not be described as physical-device or assistive-technology verification.
 - No production-root changes, merge, PR #87 edits or deployment.
 
+### Preserved release and pull-request history
+
+The earlier June–July readiness records remain historical context: `v0.8.25 live`; `Branch candidate (not deployed):** v0.8.30`; PR #85 is merged; PR #86 and PR #87 remain separately documented. The `research/june-july-playthrough-readiness` branch retains its June candidate state and July closure state. The current exact branch head and latest smoke result are tracked on the pull request. These historical notes do not authorize changes to PR #87 or a merge of the active research branch.
+
+
 ## v0.8.30 Daily Plan and Rescue Tracker polish — historical starting checkpoint
 
 ## Visual QA follow-up — 2026-12-05
