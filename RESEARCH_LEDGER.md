@@ -1,3 +1,15 @@
+## v0.8.30 accessibility and June/July readiness checkpoint — 2026-12-05
+
+- Starting branch HEAD 8bdd0501440618a3057ef4b4907f429d194a90f4 was verified; exact-head Actions #2781 (run 47574357172) passed.
+- Mobile drawer automated focus/visibility tests passed on the preceding implementation checkpoint (Actions #2778). Full manual keyboard-only, real screen-reader and physical-device/touch QA remain outstanding.
+- Added active-page semantics to the primary navigation and regression assertions for Today and Calendar. Root and v0.8.30 preview HTML are synchronized.
+- June and July formal closure records remain closed (June 390/390; July 403/403). Retrospective player-facing readiness remains PARTIAL. This does not reopen monthly classifications or change central coverage aggregates.
+- Existing useful coverage: full June/July date records, weather and slot restrictions, selected event/action notes, indexed answers, candidate schedules, selected quest/item routes, book/shop/TV notes, and June 4 / July 9 rescue deadlines.
+- Main readiness gaps: incomplete story prompt/options/effects; partial Social Link rank-answer records; incomplete Marie trigger/recoverability model; incomplete quest lifecycle presentation; encounter preparation not tied to feasible acquisition routes; conditional/disputed job/invitation/outings; partial shop inventory; and no proven exhaustive missable sweep.
+- Month-specific conflicts remain in PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md. Reuse existing sources and preserve platform labels; no new sources or formal closure changes in this pass.
+
+---
+
 ## v0.8.30 mobile navigation accessibility — successful automated verification (2026-12-05)
 
 - Actions #2778 [run 47574166017](https://github.com/smudge3000/p0gger0n1/actions/runs/47574166017) passed on the implementation/test commit `76e04c1eb62dd0e4f66e7cb5a2c9100c58394ccc`: **1,141/1,141** smoke checks; preview integrity **24 scripts / 30 offline assets**; desktop/mobile Playwright QA passed; zero uncaught browser errors.
