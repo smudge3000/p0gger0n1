@@ -405,3 +405,12 @@ A new chat should read the four core governing files and this ledger, then inspe
 - No canonical game data, research classifications, sources, localStorage key or save schema changed. The candidate root and isolated `preview/v0.8.30/index.html` are synchronized.
 - Physical-device testing and actual screen-reader testing remain outstanding. Automated browser/DOM checks do not establish real assistive-technology compatibility.
 - Published main preview remains unchanged; production root remains v0.8.25. PR #87 remains open/draft/unmerged and untouched. No merge or deployment.
+
+
+### v0.8.30 player-informed usability QA — 2026-12-05
+
+- Verified branch HEAD `d5f7fa1fe857d13eac0ff9fde7d80d5c5f20a3df` and exact-head Actions #2759 [run 47573155298](https://github.com/smudge3000/p0gger0n1/actions/runs/47573155298): smoke 1,141/1,141, preview integrity 24 scripts / 30 offline assets, desktop/mobile browser QA passed.
+- Browser run covered Calendar, Combat, Today, Daily Plan, Quest Journal, Inventory and Rescue Tracker, including skip link, checkbox focus retention, live completion status, progressbar and checkbox naming semantics, 44px activity target, mobile drawer interactions, save persistence and offline reload. Zero uncaught browser errors; six screenshots uploaded.
+- Automated keyboard coverage remains limited to skip-link focus and Daily Plan checkbox focus retention; full keyboard-only traversal/focus order is not verified. Code review flags the closed mobile off-canvas drawer as likely remaining in sequential keyboard focus because it is translated off-screen without inert/hidden state. Treat as the next targeted implementation and regression-test item.
+- The live status and progress semantics are markup-level evidence only; no actual screen-reader session has occurred. Physical-device/touch QA remains outstanding. Contrast ratios remain calculated values.
+- No source discovery, gameplay evidence changes, canonical data changes, research classification changes, save-schema changes or storage-key changes. No production-root changes, PR #87 edits, merge or deployment.
