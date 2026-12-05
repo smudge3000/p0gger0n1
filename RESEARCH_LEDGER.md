@@ -1,3 +1,12 @@
+## June/July quest-card navigation and QA — 2026-12-05
+
+- Daily Plan opportunity cards now deep-link to the matching existing Quest Journal record using the Q number as the journal search filter. Availability remains guide-reported and explicitly not accepted; user tracker status remains manual.
+- Browser regression assertions now use an isolated fresh browser context for June/July checks, so the app's no-backwards-date behavior and seven-day future-detail confirmation are respected. Practical-step disclosures are explicitly opened when their contents are tested.
+- Added a navigation regression plus the Q20/Q25/Q31/Q34/Q38 practical-route checks. Await exact final-head Actions before claiming browser QA passed.
+- No duplicate database, save-state inference or monthly closure changes. June 390/390 and July 403/403 remain CLOSED.
+
+---
+
 ## June/July quest lifecycle UI — 2026-12-05
 
 - Daily Plan now surfaces existing June/July quest lifecycle evidence inside the seven-day opportunity window, reusing `questPracticalGuidance` and `questItemDependencies` attached to the 69 existing quests.
