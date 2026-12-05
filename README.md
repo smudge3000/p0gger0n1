@@ -1,3 +1,9 @@
+## Accessibility acceptance standard — 2026-12-05
+
+The v0.8.30 mobile navigation drawer's detailed pass/fail criteria and manual test protocol are recorded in `PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md`. Automated checks cover drawer state and focus behavior, but manual keyboard-only, real screen-reader and physical-device/touch sessions remain outstanding. Overall player-facing readiness remains **PARTIAL / NOT PASSED** until those sessions are documented.
+
+---
+
 ## Exact-head Actions #2857 verification — 2026-12-05
 
 - Verified branch `research/full-game-database-foundation` at exact HEAD `aa2462d85d67e4bfd9764b789da4324d0fb76d27`. Actions #2857 [run 47580844080](https://github.com/smudge3000/p0gger0n1/actions/runs/47580844080) completed successfully on that exact commit.
