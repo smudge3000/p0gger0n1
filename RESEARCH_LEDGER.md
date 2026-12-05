@@ -1,3 +1,15 @@
+## Exact-head Actions #2856 verification — 2026-12-05
+
+- Verified branch `research/full-game-database-foundation` at exact HEAD `8fdaeded640e49e19de96b5d4cf1a9c677c70796`; Actions #2856 [run 47580532862](https://github.com/smudge3000/p0gger0n1/actions/runs/47580532862) completed successfully on that exact commit.
+- Smoke job passed **1,142/1,142** checks. Isolated v0.8.30 preview integrity passed **24 scripts / 30 offline assets**.
+- Desktop browser QA passed for Calendar, Combat, Daily Plan, Quest Journal, Inventory and Rescue Tracker. Mobile browser QA passed for Calendar, Combat dock, weakness filter, quick dungeon selector, Daily Plan, Quest Journal, Inventory and Rescue Tracker.
+- Save persistence passed for the selected date and rescue checklist. Offline reload passed with 30 cached assets. **0 browser errors**.
+- Six screenshots (desktop/mobile Calendar, Combat and Daily Plan) are available in [artifact 15958795135](https://github.com/smudge3000/p0gger0n1/actions/runs/47580532862/artifacts/15958795135).
+- This verifies the documentation HEAD and isolated v0.8.30 candidate; it does not replace manual keyboard-only, screen-reader or physical-device/touch QA.
+- No application code, canonical gameplay data, UI, tests, save schema, PR #87, production root, merge or deployment changed in this verification follow-up.
+
+---
+
 ## June/July quest-to-item navigation follow-up — 2026-12-05
 
 - Added direct navigation from both Daily Plan quest item summaries and Quest Journal acquisition details to the existing Inventory page's quest-linked item acquisition table.
