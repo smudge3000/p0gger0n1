@@ -1,3 +1,15 @@
+## v0.8.30 accessibility + June/July readiness continuation — 2026-12-05
+
+- Starting exact HEAD 8bdd0501440618a3057ef4b4907f429d194a90f4 passed Actions #2781 (run 47574357172).
+- Automated mobile-drawer focus/visibility regression is in place. The primary navigation now exposes the active destination with aria-current="page"; regression checks cover Today and Calendar route state.
+- Remaining accessibility gate: manual keyboard-only traversal, actual screen-reader sessions and physical-device/touch testing. Automated Playwright/DOM assertions do not count as manual completion.
+- June (390/390) and July (403/403) monthly research closures remain CLOSED. Their retrospective player-facing walkthrough readiness is PARTIAL, not passed. Do not reopen their formal monthly matrices or change central aggregates.
+- Prioritized June/July work: audit daily priority presentation; fill only evidence-backed gaps in story-choice answers, Social Link rank answers, Marie trigger stages, quest item-to-hand-in paths, encounter preparation, practical logistics and exhaustive missables. Reuse existing owners; do not duplicate catalogues or infer save state.
+- See PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md for the full gap inventory and documented month-specific conflicts.
+- Production root, PR #87, branch merge and deployment remain protected.
+
+---
+
 ## v0.8.30 mobile navigation accessibility — successful code/test QA (2026-12-05)
 
 - **Actions #2778** [run 47574166017](https://github.com/smudge3000/p0gger0n1/actions/runs/47574166017) passed on code/test HEAD `76e04c1eb62dd0e4f66e7cb5a2c9100c58394ccc`: smoke **1,141/1,141**, preview integrity **24 scripts / 30 offline assets**, desktop/mobile browser QA passed and zero uncaught browser errors.
