@@ -1672,7 +1672,7 @@ const activityPlanHtml=a.dailyPlanDatebookContent("2011-05-23");
 check("Date-specific activities are promoted above secondary Daily Plan reference material",activityPlanHtml.includes("<h4>Activities today</h4>")&&activityPlanHtml.indexOf("Test activity event")<activityPlanHtml.indexOf("More for this date"));
 activityRecord.interactions=oldInteractions;
 const compactPlanHtml=a.dailyPlanner();
-check("Secondary progress and long-term reference blocks are tucked into a collapsed Daily Plan section",compactPlanHtml.includes("<summary>My progress and longer-term planning</summary>")&&compactPlanHtml.includes("<summary>More for this date · reminders, quests and reference notes</summary>"));
+check("Secondary progress and long-term reference blocks are tucked into a collapsed Daily Plan section",compactPlanHtml.includes("<summary>My progress and longer-term planning</summary>")&&compactPlanHtml.includes("<summary>More for this date · reminders and reference notes</summary>"));
 
 
 // v0.8.30 player-informed usability: action priority, visible checklists and accessible progress.
