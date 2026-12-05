@@ -1,3 +1,12 @@
+## June/July quest lifecycle UI — 2026-12-05
+
+- Daily Plan now surfaces existing June/July quest lifecycle evidence inside the seven-day opportunity window, reusing `questPracticalGuidance` and `questItemDependencies` attached to the 69 existing quests.
+- Cards explicitly say **Not accepted · check availability** and show prerequisites/access gates, item routes, practical steps and evidence caveats. Accepted/collected labels are user-entered tracker states only; no inventory or save progress is inferred.
+- Practical steps added for Q20–Q35 and Q38. Tests cover fish acquisition, Q25 date conflict, Q31 job gate, Q34 quantity conflict and Q38 seedling/crop distinction.
+- June 390/390 and July 403/403 remain CLOSED. No formal coverage rows or aggregates changed. Overall readiness remains PARTIAL / NOT PASSED; manual accessibility QA remains.
+
+---
+
 ## June–July quest lifecycle crosswalk — 2026-12-05
 
 - New focused reference: `JUNE_JULY_QUEST_LIFECYCLE_AUDIT.md` maps the date-listed quest opportunities Q20–Q38 to their existing prerequisites, givers, item/action requirements, acquisition routes, quantities, hand-ins, rewards and caveats.
