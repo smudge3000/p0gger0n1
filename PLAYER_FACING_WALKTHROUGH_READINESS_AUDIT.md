@@ -1,3 +1,13 @@
+## June/July quest navigation follow-up — 2026-12-05
+
+Daily Plan quest opportunity cards now link directly to their corresponding Quest Journal entry. Selecting a card's Q-number action opens the existing journal with that quest pre-filtered, making the handoff from date-specific planning to the full prerequisite, item route, reward and tracker controls more direct. The journal continues to expose the all-quests view and manually selected statuses; no inventory, acceptance or completion is inferred.
+
+Browser regressions cover the Daily Plan → Quest Journal link and targeted Q20/Q25/Q31/Q34/Q38 route/caveat details. The quest checks now run in a separate fresh browser context to respect the app's saved-date behavior; disclosure contents are opened for the assertions. The previous run's smoke and preview-integrity checks passed, while browser QA failed because the test attempted to view earlier June dates after its main sweep had already advanced the saved date. That was a test sequencing defect; a fresh exact-head run is required to establish the corrected result.
+
+June (390/390) and July (403/403) remain CLOSED. Overall player-facing readiness remains PARTIAL / NOT PASSED. Manual keyboard-only, actual screen-reader and physical-device/touch testing remain outstanding.
+
+---
+
 ## June/July quest lifecycle player-facing pass — 2026-12-05
 
 **Targeted implementation complete; overall readiness remains PARTIAL / NOT PASSED pending exact-head CI and manual QA.**
