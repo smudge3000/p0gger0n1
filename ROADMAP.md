@@ -1,3 +1,12 @@
+## June/July quest lifecycle UI — 2026-12-05
+
+- Daily Plan now connects dated request opportunities to the existing Quest Journal and item-acquisition owners within the seven-day window. It shows prerequisites/access context, item routes, practical preparation and caveats while explicitly distinguishing unaccepted opportunities from user-tracked accepted/collected states.
+- Added targeted regressions for Q20 fish acquisition, Q25 date conflict, Q31 job gate, Q34 quantity disagreement and Q38 garden input/output stages.
+- Remaining: full 69-quest lifecycle completeness and deep links; story choices, Social Link rank answers, Marie trigger/recoverability, encounter preparation, jobs/invitations/shops/exchanges/TV Shopping stock and exhaustive permanent-missable coverage. Manual keyboard, screen-reader and physical-device QA remain outstanding.
+- June (390/390) and July (403/403) remain CLOSED; walkthrough readiness remains PARTIAL / NOT PASSED pending validation.
+
+---
+
 ## June–July quest lifecycle crosswalk — 2026-12-05
 
 - Reused the existing quest journal, quest audit and item-acquisition audit to map June/July opportunities Q20–Q38 into practical lifecycle sequences. See `JUNE_JULY_QUEST_LIFECYCLE_AUDIT.md`.
