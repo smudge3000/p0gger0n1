@@ -1,3 +1,10 @@
+### Regression test iteration notes
+
+- Actions #2769: failed at initialization because the Node smoke DOM has no `window.matchMedia`; added a non-browser fallback.
+- Actions #2771: failed at initialization because the smoke DOM element stub has no `removeAttribute`; desktop mode now explicitly sets `aria-hidden="false"`.
+- Actions #2774: smoke reached **1,140/1,141** and failed on the pre-existing route-label assertion, which still matched the old route-close implementation. Updated that assertion to the new navigation sync/focus-restoration sequence.
+- None of these failed attempts is counted as successful verification. A fresh run on the final documentation-inclusive HEAD is required.
+
 ## v0.8.30 mobile navigation keyboard-accessibility implementation — 2026-12-05
 
 - Addressed the identified mobile drawer gap: off-canvas closed navigation is now inert, `aria-hidden="true"` and CSS-hidden; opening reverses those states. Desktop navigation remains exposed and non-inert.
