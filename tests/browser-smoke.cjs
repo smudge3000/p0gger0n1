@@ -128,6 +128,34 @@ async function goMobile(page, name) {
     await page.waitForTimeout(250);
     assert.ok(await page.locator('details.daily-plan-candidate-accordion').count() >= 2, 'Afternoon and Evening candidate lists remain available');
     assert.equal(await page.locator('details.daily-plan-candidate-accordion').evaluateAll(els => els.every(el => el.open)), true, 'Afternoon and Evening activity checklists start expanded');
+    // Run quest-opportunity assertions in a fresh save context so the test never
+    // attempts to move the saved date backwards after the June/July date sweep.
+    const questContext = await browser.newContext({ viewport: { width: 1440, height: 1000 }, serviceWorkers: 'allow', ignoreHTTPSErrors: true });
+    const questPage = await questContext.newPage();
+    questPage.setDefaultTimeout(15000);
+    questPage.setDefaultNavigationTimeout(20000);
+    questPage.on('dialog', dialog => dialog.accept());
+    questPage.on('pageerror', error => errors.push('quest desktop: ' + error.message));
+    await openApp(questPage);
+    await questPage.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
+    await questPage.locator('#date').fill('2011-06-01');
+    await questPage.locator('#date').press('Tab');
+    await questPage.waitForFunction(() => !!document.querySelector('#main .daily-plan-quests'), null, { timeout: 10000 });
+    const juneQuestPlan = await questPage.locator('#main .daily-plan-quests').innerText();
+    assert.ok(juneQuestPlan.includes('Not accepted · check availability'), 'upcoming quest cards distinguish availability from acceptance');
+    assert.ok(juneQuestPlan.includes('fish') && juneQuestPlan.includes('Samegawa River'), 'upcoming June quest exposes registered fish acquisition');
+    assert.ok(juneQuestPlan.includes('Q25') && juneQuestPlan.includes('June 7'), 'Q25 date disagreement remains visible');
+    assert.ok(juneQuestPlan.includes('Preparation and completion route'), 'upcoming quest includes actionable steps before acceptance');
+    await questPage.locator('#date').fill('2011-06-11'); await questPage.locator('#date').press('Tab');
+    const june31Plan = await questPage.locator('#main .daily-plan-quests').innerText();
+    assert.ok(june31Plan.includes('Golden Cloth') && june31Plan.includes('Hospital Janitor'), 'Q31 shows distinct material and job-gated purchase routes');
+    await questPage.locator('#date').fill('2011-07-03'); await questPage.locator('#date').press('Tab');
+    const july34Plan = await questPage.locator('#main .daily-plan-quests').innerText();
+    assert.ok(july34Plan.includes('Thick Hides') && july34Plan.includes('five') && july34Plan.includes('ten'), 'Q34 quantity disagreement remains visible');
+    await questPage.locator('#date').fill('2011-07-24'); await questPage.locator('#date').press('Tab');
+    const july38Plan = await questPage.locator('#main .daily-plan-quests').innerText();
+    assert.ok(july38Plan.includes('Tetracorn') && july38Plan.includes('Makaracorn') && july38Plan.includes('Seedling'), 'Q38 distinguishes garden input and crop outputs');
+    await questContext.close();
     // June and July retrospective player-readiness: every date must render a datebook,
     // weather/time overview and the newly surfaced practical-priority panel.
     const juneJulyDates = [
@@ -173,24 +201,6 @@ async function goMobile(page, name) {
     await page.screenshot({ path: path.join(output, 'desktop-daily-plan.png'), fullPage: true });
     await page.locator('#date').fill('2011-06-01');
     await page.locator('#date').press('Tab');
-    // June/July quest opportunities show evidence-linked preparation without inferring save state.
-    await page.locator('#date').fill('2011-06-01'); await page.locator('#date').press('Tab');
-    await page.waitForFunction(() => !!document.querySelector('#main .daily-plan-quests'), null, { timeout: 10000 });
-    const juneQuestPlan = await page.locator('#main .daily-plan-quests').innerText();
-    assert.ok(juneQuestPlan.includes('Not accepted · check availability'), 'upcoming quest cards distinguish availability from acceptance');
-    assert.ok(juneQuestPlan.includes('Fish') && juneQuestPlan.includes('Samegawa River'), 'upcoming June quest exposes registered fish acquisition');
-    assert.ok(juneQuestPlan.includes('Q25') && juneQuestPlan.includes('June 7'), 'Q25 date disagreement remains visible');
-    assert.ok(juneQuestPlan.includes('Preparation and completion route'), 'upcoming quest includes actionable steps before acceptance');
-    await page.locator('#date').fill('2011-06-11'); await page.locator('#date').press('Tab');
-    const june31Plan = await page.locator('#main .daily-plan-quests').innerText();
-    assert.ok(june31Plan.includes('Golden Cloth') && june31Plan.includes('Hospital Janitor'), 'Q31 shows distinct material and job-gated purchase routes');
-    await page.locator('#date').fill('2011-07-03'); await page.locator('#date').press('Tab');
-    const july34Plan = await page.locator('#main .daily-plan-quests').innerText();
-    assert.ok(july34Plan.includes('Thick Hide') && july34Plan.includes('five') && july34Plan.includes('ten'), 'Q34 quantity disagreement remains visible');
-    await page.locator('#date').fill('2011-07-24'); await page.locator('#date').press('Tab');
-    const july38Plan = await page.locator('#main .daily-plan-quests').innerText();
-    assert.ok(july38Plan.includes('Tetracorn') && july38Plan.includes('Makaracorn') && july38Plan.includes('Seedling'), 'Q38 distinguishes garden input and crop outputs');
-    await page.locator('#date').fill('2011-06-01'); await page.locator('#date').press('Tab');
     await go(page, 'Quests');
     assert.ok((await page.locator('#main').innerText()).toLowerCase().includes('quest'), 'Quest Journal content renders');
     assert.ok(await page.locator('.quest-item-dependencies span[data-visible-identity-name="true"]').count() > 0, 'quest item/acquisition descriptions render safe formatted text');
