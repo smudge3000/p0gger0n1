@@ -176,6 +176,7 @@ async function goMobile(page, name) {
     await questPage.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     await questPage.locator('#date').fill('2011-06-03'); await questPage.locator('#date').press('Tab');
     await questPage.waitForFunction(() => !!document.querySelector('#main .daily-plan-quests'), null, { timeout: 10000 });
+    await questPage.locator('.daily-plan-quest-summary').evaluateAll(els => els.forEach(el => { el.open = true; }));
     assert.ok(await questPage.locator('.daily-plan-quests [data-quest-id="20"]').count() === 1, 'each dated opportunity links to its existing Quest Journal record');
     await questPage.locator('.daily-plan-quests [data-quest-id="20"]').click();
     assert.equal(await questPage.locator('#questQuery').inputValue(), 'Q20', 'Daily Plan quest link opens the matching filtered Quest Journal record');
