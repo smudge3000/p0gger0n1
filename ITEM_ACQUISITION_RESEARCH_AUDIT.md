@@ -586,3 +586,15 @@ Sources reused: the already-registered RPG Site and GameRiv quest guides; regist
 The user authorized a bounded usability integration. The Inventory page now exposes the eight quest-linked Daidara material-sale unlocks already documented in this audit, with base prices and direct Quest Journal links. The table is collapsed by default and does not create an inventory checklist, alter save data or establish a second item catalogue. It distinguishes the sale quantity from the additional retained hand-in quantities for Q33, Q46, Q62 and Q63.
 
 The 34 Shiroku Pub exchange outputs remain documented in this audit and are not yet integrated into the site. The complete equipment catalogue, all shop/exchange routes and direct Switch verification remain out of scope for this small UI crosswalk. No source discovery or SOURCES.md change was made.
+
+
+## 16. v0.8.31 connected exchange review — 2026-12-05
+
+The remaining Shiroku Pub exchange relationships were reviewed against the existing quest-item dependency model and Inventory rendering.
+
+- The registered Shiroku Pub source's 34 exchange outputs remain transcribed in this audit. Do not add all 34 as a second item catalogue or bulk-expand the Inventory page.
+- The quest-relevant Guardian → Mondo Stone → Animal Paw chain is already represented in `questItemDependencies[67]`, including the eight Magatsu Xandrite input and the distinction between exchange output / hand-in and final quest reward. The existing Inventory “Quest-linked item acquisition routes” table renders those dependency rows when they are within the applicable reveal window.
+- Keep the Q60 and Q67 Guardian uses distinct. Consumption, repeatability and whether a second fish is needed remain unresolved; never imply that one Guardian satisfies both routes.
+- Pub stock markers, unknown availability rows, repeatability and quantity limits remain caveated in the source audit. The current integration is sufficient for the connected quest route; no standalone 34-row Pub catalogue is justified by the present gameplay need.
+- The v0.8.31 Inventory crosswalk separately exposes the eight Daidara material-sale equipment unlocks. Retained quest hand-in quantities remain separate from additional sale quantities. No new source, canonical item database or inventory inference was introduced.
+
