@@ -1481,8 +1481,6 @@ Prioritize immediately useful recommendations, deadlines, acquisition routes and
 - GitHub Pages deployment #155 passed on that same main HEAD.
 - The main-branch root `index.html` and `preview/v0.8.30/index.html` both contain v0.8.30 source at this checkpoint. The live site may still display v0.8.29 to the user; a successful Pages workflow and repository source do not prove what their browser currently renders. Treat live visibility as **user-reported v0.8.29 / not yet resolved** until the deployed response and browser cache are checked. Do not claim the user's device has v0.8.30.
 - PR #87 remains open, draft and untouched. Never alter it.
-- **Isolated preview:** `preview/v0.8.32/` is the candidate site; the historical `preview/v0.8.31/` snapshot is restored and unchanged.
-- **Verification:** Actions #3024 passed **1,169/1,169 smoke checks**, preview integrity (**24 scripts, 30 offline assets**), and desktop/mobile Playwright QA. Browser errors: **0**. Offline reload and saved-date/rescue-checklist persistence passed. [Actions run and screenshots artifact](https://github.com/smudge3000/p0gger0n1/actions/runs/47610200926).
-- **Not tested:** physical iPhone Safari. v0.8.31 remains the published GitHub Pages version; v0.8.32 is not merged or deployed.
+
 
 Older entries below that describe v0.8.30 as unpublished, prohibit publication despite later authorization, or name older branch heads are historical checkpoints only. Use the exact current refs above and reverify before any subsequent change.
