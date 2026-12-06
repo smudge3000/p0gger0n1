@@ -25,6 +25,7 @@ const aiHandoff=fs.readFileSync('AI_WORKING_README.md','utf8');
 const strategist=fs.readFileSync('app/strategist.js','utf8');
 const coverage=fs.readFileSync('app/coverage.js','utf8');
 const expansion=fs.readFileSync('data/expansion.js','utf8');
+const v0836Expansion=fs.readFileSync('preview/v0.8.36/data/expansion.js','utf8');
 const personaIndex=fs.readFileSync('data/persona-index.js','utf8');
 const personaSkills=fs.readFileSync('data/persona-skills.js','utf8');
 const personaFusion=fs.readFileSync('data/persona-fusion.js','utf8');
@@ -1807,6 +1808,7 @@ check('Afternoon and Evening time costs are explicit',html.includes('Uses your A
 check('Hide completed activities is reversible and retains completion state',html.includes('Hide completed activities')&&html.includes('dailyPlanHideCompleted&&checked')&&html.includes("case'togglecompleted'"));
 check('Datebook and deadlines precede generic recommendations and compact jump navigation exists',html.indexOf('plan-datebook')<html.indexOf('plan-deadlines')&&html.indexOf('plan-deadlines')<html.indexOf('plan-recommendations')&&html.includes('daily-plan-jump-nav'));
 check('v0.8.36 preview mirrors root HTML',v0836Preview===html&&v0836Preview.includes('v0.8.36'));
+check('v0.8.36 preview mirrors the updated Social Link directory module',v0836Expansion===expansion);
 // Exact-head regression coverage for the plan-first checklist and Persona cross-navigation.
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
