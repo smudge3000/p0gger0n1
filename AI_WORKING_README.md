@@ -3145,3 +3145,14 @@ After the Persona research target is complete, the user's actual playthrough fee
 - Keep the first- versus second-Hospital-Janitor-shift activation conflict separate from preferred dialogue answers.
 - Next research priorities: row-level datebook/book/one-time-opportunity reconciliation; Sayoko cross-check against existing Neoseeker and Vita-labelled references where accessible; specific job/weather, ordinary-shop stock/access, Shiroku repeatability and Tanaka first-acquisition evidence.
 - No new sources, canonical data, classifications, aggregates, app/UI, tests, save changes, merge or deployment. GitHub Pages only; never Netlify.
+
+
+
+## 2026-12-06 registered-source permanent-opportunity follow-up
+
+- Verify the newest main commit and exact-commit Actions before continuing; this follow-up is documentation-only.
+- Reopened registered Steam Sayoko guide: answer extraction still single-readable-source evidence; Understanding 5 condition retained; no CP values. Neoseeker and Zoel Vita pages remain inaccessible; preserve first- versus second-Hospital-Janitor-shift conflict and platform labels.
+- Registered Golden Yomenaido page says Golden books remain on sale after additions; book stock dates are not expiry dates. Q18's May 23 availability is not an expiry.
+- Registered Shiroku Store page lists 20% bad-weather discount (including snow in Golden) and dated stock. Pub has 34 exchange outputs; some dates are unknown. Akihiko's repeatable Ryugu Stone reward does not prove every equipment exchange is repeatable.
+- Registered Tanaka table offers two sets per listed date, one order per offer, with August 21 shifted to Monday August 22 because Sunday TV access is unavailable. Missing table dates are not proof of no broadcast or no other acquisition route.
+- **Still incomplete:** enumerate and reconcile every existing monthly datebook missables, books, one-time trigger and quest-deadline row against its existing owner. No exhaustive claim, new source, second catalogue, canonical data/classification/aggregate, UI, tests or save changes. No merge/deployment. GitHub Pages only; never Netlify. PR #87 untouched; PR #107 remains draft.
