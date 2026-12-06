@@ -175,8 +175,7 @@ async function goMobile(page, name) {
     await questPage.locator('.daily-plan-quests [data-quest-id="20"]').click();
     assert.equal(await questPage.locator('#questQuery').inputValue(), 'Q20', 'Daily Plan quest link opens the matching filtered Quest Journal record');
     assert.ok((await questPage.locator('#main').innerText()).includes("Please Feed the Cat"), 'linked Quest Journal record displays the corresponding existing quest');
-    await questPage.locator('.quest-item-dependencies').first().locator('summary').click();
-    const itemRouteJump = questPage.locator('.quest-item-dependencies button[data-go="Inventory"]').first();
+    const itemRouteJump = questPage.locator('.quest-sheet-row .quest-item-dependencies button[data-go="Inventory"]').first();
     assert.equal(await itemRouteJump.count(), 1, 'Quest Journal item details link to the existing Inventory route table');
     await itemRouteJump.click();
     assert.ok((await questPage.locator('#main').innerText()).includes('Quest-linked item acquisition routes'), 'item-route navigation opens the existing acquisition table');
@@ -265,6 +264,8 @@ async function goMobile(page, name) {
     await page.locator('#date').press('Tab');
     await go(page, 'Quests');
     assert.ok((await page.locator('#main').innerText()).toLowerCase().includes('quest'), 'Quest Journal content renders');
+    assert.ok(await page.locator('.quest-sheet-head').isVisible(), 'desktop Quest Journal presents the visible column headings');
+    assert.ok(await page.locator('.quest-sheet-row').count() > 0, 'desktop Quest Journal presents visible quest rows');
     assert.ok(await page.locator('.quest-item-dependencies span[data-visible-identity-name="true"]').count() > 0, 'quest item/acquisition descriptions render safe formatted text');
     assert.equal(await page.locator('.quest-item-dependencies').evaluateAll(els => els.some(el => el.textContent.includes('<span data-visible-identity-name'))), false, 'Quest Journal does not display HTML tags as description text');
     await go(page, 'Inventory');
@@ -394,6 +395,8 @@ async function goMobile(page, name) {
     await mobilePage.screenshot({ path: path.join(output, 'mobile-daily-plan.png'), fullPage: true });
     await goMobile(mobilePage, 'Quests');
     assert.ok((await mobilePage.locator('#main').innerText()).toLowerCase().includes('quest'), 'mobile Quest Journal renders');
+    assert.ok(await mobilePage.locator('.quest-sheet-row').count() > 0, 'mobile Quest Journal keeps all quest fields visible in stacked rows');
+    assert.ok(await mobilePage.locator('.quest-sheet-cell[data-label="Your progress"] select').first().isVisible(), 'mobile Quest Journal exposes manual progress without opening a detail sheet');
     await goMobile(mobilePage, 'Inventory');
     assert.ok((await mobilePage.locator('#main h1').innerText()).toLowerCase().includes('inventory'), 'mobile Inventory renders');
     await goMobile(mobilePage, 'Rescue Tracker');
