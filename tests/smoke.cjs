@@ -1733,7 +1733,7 @@ a.go("Social links");
 check("Social Link answers are integrated into Social Links, not a separate navigation section",output().includes("Full Social Link answer finder")&&!output().includes('data-go="Social Link answers"'));
 check("Social Link columns group Persona matches with rank and label schedule clearly",output().includes("Rank &amp; Persona")&&output().includes("Availability &amp; requirements"));
 a.go("Combat");
-check("Combat reference separates level and HP and removes the Seen checklist",output().includes("<th>Level</th>")&&output().includes("<th>HP</th>")&&!output().includes("data-seen="));
+check("Combat reference separates level and HP into scannable enemy cards and removes the Seen checklist",output().includes("enemy-reference-card")&&output().includes("Lv ")&&output().includes(" HP")&&!output().includes("data-seen="));
 a.go("My save");
 check("My Save starts with a manual-progress overview and upcoming reminders",output().includes("Playthrough overview")&&output().includes("Upcoming reminders"));
 a.go("Answers");
