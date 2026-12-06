@@ -499,7 +499,7 @@ async function goMobile(page, name) {
     assert.equal((await mobilePage.locator('#main h1').innerText()).trim(), 'Dungeon hub', 'mobile Preparation opens the Dungeon hub');
     assert.equal(await mobilePage.locator('.dungeon-check-groups').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile preparation checklist groups stack in one column');
     assert.equal(await mobilePage.locator('.dungeon-tool-links').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile dungeon reference links stack in one column');
-    assert.ok(await mobilePage.locator('button[data-go="Inventory"]').isVisible(), 'mobile Dungeon hub keeps inventory navigation available');
+    assert.ok(await mobilePage.locator('.dungeon-tool-link button[data-go="Inventory"]').isVisible(), 'mobile Dungeon hub keeps inventory navigation available');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-dungeon-hub.png'), fullPage: true });
     await goMobile(mobilePage, 'Combat');
     assert.equal(await mobilePage.locator('.combat-dock').isVisible(), true, 'mobile Combat dock is visible');
