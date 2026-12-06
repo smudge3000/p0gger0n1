@@ -24,7 +24,7 @@ jobs:
       - name: Verify isolated v0.8.36 preview assets
         run: node tests/preview-smoke.cjs
   browser-qa:
-    if: github.event_name == 'push' && (startsWith(github.ref, 'refs/heads/research/') || startsWith(github.ref, 'refs/heads/gameplay-feedback/'))
+    if: github.event_name == 'push' && (startsWith(github.ref, 'refs/heads/research/') || startsWith(github.ref, 'refs/heads/gameplay-feedback/') || startsWith(github.ref, 'refs/heads/qa/'))
     needs: smoke
     runs-on: ubuntu-24.04
     timeout-minutes: 15
