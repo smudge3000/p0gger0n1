@@ -1,3 +1,12 @@
+## v0.8.35 practical Daily Plan actions — 2026-12-06
+
+- Individual Add to plan actions append a chosen Afternoon/Evening candidate to the matching date and slot without overwriting existing notes or marking completion. The generic bulk-fill action is removed.
+- Afternoon and Evening time costs are explicit; free errands remain separately grouped as no-slot activities.
+- Datebook and deadline information precede generic suggestions. Compact in-page jumps link to Activities, Datebook, Deadlines, Suggestions, Progress and the seven-day outlook.
+- Hide completed activities is reversible and filters checked rows without changing saved completion state.
+- No gameplay data or source research changes. Quest acceptance, inventory ownership and activity completion remain manual. Existing save structure, spoiler limits, optional-hangout metadata-only handling and GitHub Pages-only deployment are preserved.
+- Exact-head smoke, preview integrity, desktop/mobile browser QA, persistence and offline checks remain required. Physical iPhone Safari remains NOT RUN.
+
 ## v0.8.34 Plan-first usability refinement — 2026-12-06
 
 - **Navigation:** Daily Plan is now the default home and the former Overview tab is retired. It repeated recommendations, rescue progress and deadline reminders already shown in the Plan. Level and rescue progress remain visible in the compact status strip; the Plan keeps the actionable recommendations, rescue card and deadline radar.
