@@ -174,7 +174,7 @@ check('initial date',a.state.date==='2011-05-26');
 check('saved level',a.state.level===25);
 check('quest preservation',a.state.quest[6]==='Completed');
 check('planner preservation',a.state.slots['2011-05-26'].Afternoon.done);
-check('Today answer shown',output().includes('Attendance logs'));
+check('Today answer shown in Daily Plan',output().includes('Today’s answers')&&output().includes('Attendance logs'));
 check('Daily Plan shows selected-date weather',output().includes('Cloudy')&&output().includes('Afternoon'));
 a.go('Answers');check('Answers navigation',output().includes('Answer finder'));
 a.setMode('Today');check('today filter',output().includes('Attendance logs')&&!output().includes('Balance beam'));
@@ -188,7 +188,7 @@ handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:'calend
 handlers.change({target:{id:'timelineReveal',checked:false}});a.setDate('2011-05-26');a.go('Calendar');check('calendar date navigation',output().includes('data-date="2011-05-23"')&&!/data-date="2011-05-(?:0[1-9]|1[0-9]|2[0-2])"/.test(output()));
 a.setDate('2011-09-01');check('September calendar',output().includes('data-date="2011-09-30"'));
 a.setDate('2012-03-20');check('March calendar',output().includes('data-date="2012-03-20"'));
-a.go('Today');check('later date does not retain the earlier date selection',a.state.date==='2012-03-20'&&output().includes('Today at a glance'));
+a.go('Today');check('later date does not retain the earlier date selection',a.state.date==='2012-03-20'&&output().includes('Selected date &amp; priorities'));
 a.setDate('2011-04-11');a.shiftDay(-1);check('earliest date bounded',a.state.date==='2011-04-11');
 a.shiftDay(1);check('next day',a.state.date==='2011-04-12');
 confirmReferencedIdentities(a,a.quests.find(q=>q[0]===6));
@@ -200,7 +200,7 @@ check('all 119 answers unique',a.schoolAnswers.length===119&&new Set(a.schoolAns
 check('310 weather date entries',Object.keys(a.dailyWeather).length===310);
 check('offline data cached',sw.includes('./data/daily-life.js')&&sw.includes('./data/may-calendar.js'));
 check('daybook coverage audited',coverage.includes('May 23–31 day/night activity index'));
-a.setDate('2011-08-28');a.go('Today');check('homework displayed',output().includes('Platypus venom')&&output().includes('Male'));
+a.setDate('2011-08-28');a.go('Today');check('homework displayed in the date-specific Plan answer card',output().includes('Platypus venom')&&output().includes('Male'));
 a.setDate('2011-06-08');a.go('Today');check('June answer displayed',output().includes('Balance beam'));
 a.setDate('2011-05-26');a.go('Today');
 check('Daily Plan is the default home and Overview is no longer a duplicate tab',html.includes("let homeTab='Plan'")&&html.includes("const homeTabs=[['Plan','Plan'],['Battle','Battle'],['Collect','Collect'],['Guide','Guide']]")&&output().includes('Selected date &amp; priorities')&&output().includes('Activity checklist')&&!output().includes('Next recommended action'));
@@ -812,7 +812,7 @@ for(const pageName of Object.values(spoilerAuditApp.sections).flat()){
  check('Rendered '+pageName+' screen applies the generic-reference visibility policy',spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>entry.type==='major_reveal'&&!spoilerAuditApp.identityIsConfirmed(entry)&&!(pageName==='Social links'&&entry.type==='social'&&knownSocialNameSet.has(entry.name.toLowerCase()))&&!((['Today','Plan','Calendar','Sources','Missables'].includes(pageName))&&(entry.type==='social'||entry.type==='persona'||entry.type==='interaction'))&&!(pageName==='Combat'&&entry.type==='encounter')&&!(pageName==='Personas'&&entry.type==='persona')&&hasIdentity(surface,entry.name)).length===0);
 }
 spoilerAuditApp.go('Today');
-for(const tabName of ['Overview','Plan','Battle','Collect','Guide']){
+for(const tabName of ['Plan','Battle','Collect','Guide']){
  tab(tabName);
  const surface=visibleSurface(output());
  const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>entry.type==='major_reveal'&&!spoilerAuditApp.identityIsConfirmed(entry)&&hasIdentity(surface,entry.name));
