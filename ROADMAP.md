@@ -1,10 +1,12 @@
-## Accessibility follow-up — criteria and manual record prepared (2026-12-05)
+## Personal-use iPhone usability follow-up — 2026-12-06
 
-- The v0.8.30 mobile navigation drawer now has a written, testable acceptance specification in `PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md`: closed-state exclusion, semantic toggle/landmark state, predictable keyboard/focus behavior, real screen-reader announcements, touch targets, zoom/reflow, contrast, reduced motion and a device test matrix.
-- Treat the drawer as a non-modal navigation disclosure unless its interaction is deliberately redesigned as a modal; do not introduce a focus trap for the current non-modal pattern.
-- Automated regressions are not a substitute for manual keyboard-only traversal, real iOS VoiceOver/Safari and Android TalkBack/Chrome sessions, desktop screen-reader coverage, and physical-device/touch review.
-- An execution-ready session template is available in `ACCESSIBILITY_MANUAL_TEST_RECORD.md`. It records device/browser/assistive-technology metadata, keyboard-only actions, screen-reader announcements, touch/layout checks, defects and retests. It also separates 320 CSS px reflow from 200% text resizing and distinguishes the preferred 44px target from the WCAG 2.2 AA 24px minimum (subject to exceptions).
-- **Status: OPEN / MANUAL TESTS NOT RUN.** No human test session has been evidenced. Do not mark accessibility or overall player-facing readiness passed until the required sessions and retests are recorded. This is documentation-only; no application code, UI, tests, save structures or gameplay data changed.
+- Product target: a personal, mobile-friendly HTML guide for iPhone Safari, dark mode by default, with the most important plans/deadlines/actions surfaced first and intuitive touch/check-off interactions.
+- Broad WCAG-style public-audience testing is not the current acceptance target. The relevant human check is a real iPhone Safari touch/layout session with VoiceOver off, once the exact v0.8.30 candidate can be opened on the phone.
+- iPhone touch/layout remains **NOT RUN**. The optional VoiceOver session also remains **NOT RUN**, but is not a required gate. Desktop and Android environments remain **BLOCKED / NOT IN SCOPE**, not blockers. Large-text/zoom and exact 320 CSS px checks are not required for this personal-use target.
+- The exact v0.8.30 candidate remains unpublished; v0.8.29 must not be substituted. Do not publish/deploy without explicit authorization.
+- Keep this manual record honest, but do not hold up personal-use readiness on unavailable devices or optional assistive-technology sessions. The manual accessibility record remains OPEN as an uncompleted record, not as a release gate.
+
+---
 
 ---
 
