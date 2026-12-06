@@ -674,3 +674,50 @@ No new sources were added. No canonical gameplay data, classifications, aggregat
 ## 19. Sayoko (Devil) Social Link answer research pointer — 2026-12-06
 
 The registered Steam Community “Persona 4 Golden Social Links” guide includes a rank-by-rank Sayoko answer summary. The extracted preferred responses and their one stated Understanding 5 condition are recorded in PRACTICAL_GUIDE_RESEARCH_READINESS.md under “Sayoko (Devil) preferred-answer evidence”. The guide gives no numerical CP values; do not invent them. The structured data/social-progression.js owner remains unpopulated for Sayoko, so this is source research only. Platform/build is unspecified by the Steam page, and this is not direct North American Switch evidence. The separate one-versus-two Hospital Janitor shift activation conflict remains open.
+
+
+
+## 20. Registered-source follow-up: books, shops, exchanges, Tanaka and Sayoko — 2026-12-06
+
+This follow-up re-opened only sources already listed in SOURCES.md. It narrows several claims but does **not** complete the requested row-by-row monthly datebook reconciliation. No datebook rows, gameplay classifications, canonical data or aggregates were changed.
+
+### Books and datebook opportunity interpretation
+
+- The registered Golden-specific Central Shopping District / Yomenaido page states that **Golden books remain on sale after later books are added**. Its dated list gives stock-addition dates, not expiry dates. Therefore the Golden book rows currently represented by that source should not be labelled missable merely because a later book is added. This is distinct from the original Persona 4 stock rule printed on the same page; do not transfer that rule to Golden.
+- The registered datebook records the Q18 / The Gentle Way book exchange from May 23 onward. May 23 is the request's availability start; the existing quest evidence says it can be completed later. Keep this quest-reward book separate from bookstore stock and from a one-time event reward.
+- The shop source lists Golden Yomenaido additions through World Class Bugs on November 11. That supports no later addition in that particular table; it does not prove the store closes, that no other book source exists, or that every datebook book/event opportunity has been reconciled.
+- **Disposition:** no Golden bookstore expiry has been established by these registered records. The datebook books and missables rows still require date-by-date reconciliation against quest, Social Link, event and item owners before a comprehensive opportunity index can be claimed.
+
+### Ordinary shops and weather/access
+
+- The registered Golden-specific Shiroku page lists a baseline set plus dated stock additions. It explicitly says Shiroku Store gives a 20% discount in bad weather and, in Golden, also during snow. This is a conditional price rule, not an access gate or a guarantee that a particular item is in stock.
+- The page's Golden stock table lists April 18 additions (including Revival Bead, Stimulant, Goho-M, Vanish Ball, Firecracker, Ice Cube, Pinwheel and Ball Lightning), May 18 additions (including Ointment, Medical Kit, Royal Jelly, Dokudami Tea, Mouthwash and Sedative), June 5 additions (including San-zun Tama, Dry Ice, Yashichi and Tesla Coil) and August 13 additions (Antibiotic Gel, Macca Leaf and Balm of Life). Treat each date as a source-listed stock start, not a datebook expiry or proof of purchase.
+- The registered Croco Fur page lists the Cleaning Uniform at ¥14,800 only after starting the Hospital Janitor job. Separate Vita and XBSX guide records disagree about whether June 11 or June 19 is the practical purchase date; preserve that platform/source conflict. The quest's mention of the uniform is not proof that it is already purchasable.
+- The registered Yomenaido page's Golden-specific retention rule means book additions are cumulative, unlike the original Persona 4 stock replacement rule. Do not flatten those two game versions into one shop schedule.
+- **Disposition:** ordinary-shop evidence remains partial but useful: stock start, access prerequisite, weather discount and price are distinct facts. No complete all-date inventory/access audit has been established.
+
+### Shiroku Pub: access, inputs and repeatability
+
+- The registered page says the Store becomes the Pub at night in Golden. Its exchange table lists 34 outputs with jewel inputs and stock markers; some rows have explicit dates (April 18, May 1, June 6, July 11 and later), while several early rows show ?. Do not convert ? into a date or a claim of unavailable stock.
+- The same page documents Akihiko's insect-feeding sequence: one insect per day; each new insect type yields a Ryugu Stone the first time, and after the protagonist has introduced Genji Beetles, every five Genji Beetles fed yields another Ryugu Stone. This is evidence for a repeatable jewel-generation route, not proof that every Pub equipment exchange is unlimited or repeatable.
+- The exchange table lists input quantities for each output. The page does not explicitly settle whether a given exchange can be repeated indefinitely, whether any stock limit applies, or whether all exchanges are accessible from the first Pub visit. Preserve the earlier distinction between the April 19 bug trade and the unresolved earliest jewel-based equipment exchange; do not use the fish-hook/bug interaction as proof of jewel exchange access.
+- Q60 and Q67 still use a Samegawa Guardian in separate actions. The general exchange table does not answer Guardian consumption/reuse. Keep the required total unresolved.
+
+### Tanaka's Amazing Commodities: selected offers versus complete first acquisition
+
+- The registered Golden Tanaka table says the program occurs on Sundays and offers a choice of one of two sets per listed offer. It lists item bundles, quantities and prices for selected dates. The source's own calendar note explains the August 21 offer is listed for Monday August 22 because the TV cannot be used on Sunday; retain the date/weekday exception rather than normalizing it away.
+- The table includes the June 5 Inaba Trout offer and September 11 Inaba Trout ×4 offer, matching existing item/quest route notes. These are alternative acquisition routes, not proof of how many fish the player owns or whether an offer was purchased. Other listed examples include June 5 Red Goldfish/Amber Seema, July 3 Peach Seeds/Soul Drops and October 2 Red Goldfish/Bait; retain each bundle's exact quantities and choice structure when citing it.
+- The source's table does not establish that every omitted Sunday had no broadcast, that all items are exclusive to Tanaka, or that a particular item has no earlier/later first-acquisition route. The source is an English community-maintained, Japanese-guidebook-derived reference, not direct North American Switch capture.
+- **Disposition:** keep the existing datebook offer rows as positive dated evidence. Do not call the Tanaka register complete or infer a missed purchase from an omitted row. A first-acquisition audit still requires comparing each item against shops, exchanges, drops, fishing, gardening and quest rewards.
+
+### Sayoko cross-check status
+
+- The already-registered Steam Community guide was directly reopened. It confirms the previously extracted rank response wording, including the Understanding 5 condition for Comfort her at Rank 4→5; it gives no numerical CP values. The page is English, posted June 13, 2020 and updated June 27, 2020; platform/build is not established by the page.
+- The already-registered Neoseeker Sayoko page and Zoel Vita walkthrough were attempted again but remained inaccessible through the available page reader. The repository's existing Neoseeker indexed excerpt still says the Devil link starts on the first job day; Steam and Zoel say the Hospital Janitor job must be worked twice. No new independent readable answer table was obtained.
+- **Disposition:** answer wording remains a single-readable-source extraction, not multi-source consensus. Keep CP values unknown, the Understanding 5 gate intact, the first-versus-second-shift activation disagreement open, and Zoel explicitly Vita-labelled. Do not claim direct North American Switch verification.
+
+### Bounded datebook reconciliation status and next pass
+
+The requested month-by-month row reconciliation is **not complete**. This pass checked existing source owners and selected positive datebook examples; it did not enumerate every monthly missables, books, one-time trigger, quest deadline, job shift or shop row. The next pass must enumerate those existing rows in place and reconcile each against its current quest/Social Link/item/event owner, recording one of: permanent reward, one-time trigger, limited stock, quest deadline, conservative target, confirmed hard expiry, conditional or unknown. Do not create a second catalogue, reopen closed monthly classifications, or treat missing/blank fields as negative evidence.
+
+No new sources, canonical gameplay data, formal classifications, aggregates, app/UI, tests or save changes were added.
