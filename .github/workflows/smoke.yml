@@ -63,7 +63,7 @@ jobs:
         env:
           INABA_PREVIEW_URL: https://127.0.0.1:4173/
           INABA_EXPECTED_VERSION: v0.8.37
-          INABA_CACHE_NAME: inaba-web-v0837-persona-guide-1
+          INABA_CACHE_NAME: inaba-web-v0837-enemy-routes-floors-2
           INABA_SCOPE_SUFFIX: /
         run: node tests/browser-smoke.cjs
       - name: Upload v0.8.37 browser QA screenshots
