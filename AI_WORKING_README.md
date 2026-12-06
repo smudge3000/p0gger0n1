@@ -49,6 +49,19 @@ If repository documents disagree, identify the conflict and use the newest expli
 - Do not address the user by name unless explicitly asked.
 - Be clear about what was actually checked, changed, committed or tested. Never imply work is complete when it is not.
 
+## Personal-use product and usability priority — 2026-12-06
+
+Inaba Log is primarily a private, single-user companion for the user's own Persona 4 Golden playthrough, not a public accessibility-conformance project. Prioritize the actual use case:
+
+- Deliver the guide as a straightforward, mobile-friendly HTML site that works well in iPhone Safari.
+- Keep the visual theme dark by default; protect comfortable dark-mode reading as a core product requirement.
+- Put the most important daily plans, deadlines, actions and practical guidance first. Make them easy to scan, tap, interact with and check off.
+- Favor useful hierarchy, compact reference tables/sheets, charts where they clarify information, and intuitive touch controls over decorative redesign.
+- Manual iPhone touch/layout usability is the relevant human check. VoiceOver, large-text/zoom, desktop and Android checks may remain documented as optional or unavailable; they are not release/readiness blockers unless the user explicitly asks to broaden the accessibility target.
+- Keep honest test statuses. Do not mark an unperformed session as passed, but do not let unavailable public-audience test environments hold up the user's personal-use goals.
+
+This product-priority note supersedes the earlier assumption that broad multi-platform accessibility conformance is a required manual acceptance gate for the user's personal guide. It does not authorize publishing or deploying an unpublished candidate.
+
 ## 3. Spoiler and privacy boundaries
 
 - Preserve the seven-day future-detail spoiler boundary in player-facing guidance.
