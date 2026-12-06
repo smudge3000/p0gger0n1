@@ -1,0 +1,126 @@
+# Enemy reference coverage audit — 2026-12-06
+
+## TL;DR
+
+The current enemy reference contains **60 indexed enemy records across three areas**, but that is a working dataset, not a complete-game denominator:
+
+- **14 Castle** records: level, HP and weakness fields; no structured floor map.
+- **21 Steamy Bathhouse** records: level, HP and weakness fields; the separate floor index independently lists all 21 unique normal/rain-only enemies across ten floors.
+- **25 Marukyu Striptease** records: level, HP, weakness, floor-band and affinity-note fields. Floor bands are present in data, but the UI currently does not expose a Marukyu floor selector.
+- **24 quest enemy-drop route records** already exist in the quest-item dependency crosswalk. These are guide-reported routes, not guaranteed drops or proof of drop rates/repeatability.
+- **No enemy skill lists** are structured in the current 60-row enemy dataset.
+- Blank weakness fields and missing notes mean **not recorded in this field**, not neutral affinity or proof that no weakness/resistance exists.
+
+No new sources were discovered, no canonical enemy or quest records were changed, and no direct North American Switch verification is claimed.
+
+## Scope and method
+
+Audited the existing candidate-branch data and its registered evidence notes only:
+
+- `index.html`: `shadows` enemy records and the current Combat/Enemies & Floors renderer.
+- `data/expansion.js`: `thirdShadows` Marukyu records.
+- `data/bathhouse.js`: ten-floor Steamy Bathhouse normal/rain-only encounter and chest index.
+- `data/daily-life.js`: 69 quest records and `questItemDependencies`.
+- `SOURCES.md`: existing enemy/floor provenance and explicit limitations.
+- `ITEM_ACQUISITION_RESEARCH_AUDIT.md`: Q1–69 item-route crosswalk and unresolved dependencies.
+
+This is a field-coverage audit of the current repository, not a claim that all in-game enemies or all source pages have been exhaustively enumerated.
+
+## Current record coverage
+
+| Area | Records | Weakness recorded | Weakness blank | Other notes | Floor data in enemy record |
+|---|---:|---:|---:|---:|---|
+| Castle | 14 | 12 | 2 | 4 | No structured floor field; a few source notes mention bands |
+| Steamy Bathhouse | 21 | 17 | 4 | 9 | Separate ten-floor encounter index |
+| Marukyu Striptease | 25 | 15 | 10 | 22 | Floor bands on all 25 records |
+| **Total** | **60** | **44** | **16** | **35** | Mixed by area |
+
+The 60-row count is the current indexed dataset size, **not** a full-game expected count. No source-supported total enemy denominator has been established here. Do not turn the missing rows or blank fields into negative facts.
+
+### Affinity detail
+
+- Castle/Bathhouse's six-field enemy rows have one weakness string and one free-text note. Four notes add affinity-like context (for example, null, drain, repel or resist statements); the rest are encounter labels, quest/material notes, rarity notes or floor hints.
+- Marukyu's 25 records have 15 non-empty weakness fields and 10 blank weakness fields. Twenty-two records carry free-text notes; those notes include resist, absorb, reflect, null and rainy-only context. Multiple affinity terms can appear in one note.
+- These note fields are not a normalized affinity matrix. Do not display a missing element as normal damage, or convert prose into structured resistance values without field-by-field evidence review.
+- The records do not contain enemy skill/attack lists, ailment susceptibility matrices, drop rates, drop probabilities, guaranteed-drop flags, or repeatability conditions.
+
+## Floor and encounter coverage
+
+### Steamy Bathhouse
+
+The existing `data/bathhouse.js` reference contains ten floors, 95 normal-spawn occurrences representing 18 unique enemies, and 17 rainy-only occurrences representing three unique enemies. Together these are 21 unique names, matching the 21 Bathhouse enemy rows in `index.html`.
+
+This is useful positive encounter-presence evidence, not an item-drop table. It also contains regular and rare chest contents. Keep chest contents distinct from enemy drops. The current UI's reached-floor filter is appropriately based on this floor index and the player's explicit highest-reached setting.
+
+Known encounter-versus-quest-floor differences remain unresolved, including:
+- Dancing Hand: floor index and quest item route do not have identical floor bands.
+- Grave Beetle: floor index and Q29's item-route band differ.
+
+These are not proof that either source is wrong; they describe different evidence types and should remain source-scoped.
+
+### Marukyu Striptease
+
+All 25 existing `thirdShadows` rows include a floor-band field, alongside level, HP, listed weakness and a short affinity/encounter note. This means useful floor guidance already exists for this area in the current data. The current Combat UI appends the floor band to the note, but does not offer a floor selector comparable to the Bathhouse selector.
+
+A later UI pass may expose a Marukyu floor filter using these existing bands, but must preserve:
+- comma-separated/disjoint bands (for example, an enemy present on 1–2F and 7–10F);
+- rain-only conditions;
+- broad bands such as 3–10F;
+- the special `Any` Treasure Hand value;
+- the Vita-labelled provenance in `SOURCES.md`.
+
+Do not silently treat an inclusive band as proof of exact spawn frequency, or infer that an enemy appears on every encounter roll.
+
+### Castle
+
+The 14 Castle records have no structured floor-band field. A small number of quest or note records include guide-reported floor ranges, but there is no complete Castle floor index in the current audited data. Do not create a Castle floor selector from those fragments.
+
+## Quest-material and enemy-drop coverage
+
+The current `questItemDependencies` crosswalk contains **24 enemy-drop role records** across Q4, Q5, Q6, Q16, Q17, Q23, Q24, Q26, Q27, Q28, Q29, Q35, Q36, Q39, Q44, Q48, Q49, Q50, Q51, Q52, Q56, Q57, Q58 and Q59. The crosswalk preserves each route's enemy, area/floor wording, source label, platform caveat and known conflict where recorded.
+
+These routes are useful quest-navigation evidence, but:
+- they do not establish drop rate, guaranteed drop, repeatability, or exact encounter conditions unless a source explicitly does so;
+- a quest material may be separate from a Daidara sale-to-unlock quantity or an optional equipment goal;
+- Q47 Power Rock and Q51 Fine Coal share a documented Power Castle drop-state dependency; finish Q47 before accepting Q51, following the existing source-scoped warning;
+- Q33, Q34, Q46, Q47, Q62, Q63 and Q66 include separate material-sale, purchase, hand-in or exchange steps; do not collapse these into one generic drop route;
+- Q60/Q67 Guardian consumption and reuse remain unresolved.
+
+The current enemy-card shortcuts are narrower than the quest crosswalk: three enemy notes have explicit numbered quest references (Trance Twins/Q17, Laughing Table/Q16, Heat Balance/Q6). Dancing Hand's Thick Hide note does not itself include a numbered quest link. Most of the 24 route records are discoverable through the Quest Journal/Inventory crosswalk, not directly from their matching enemy card.
+
+### Farming coverage
+
+The repository supports a **quest-target lookup** for the 24 enemy-drop routes above. It does not support a general farming recommender:
+- no drop rates or expected battles are indexed;
+- no guaranteed/repeatable drop behavior is established;
+- enemy presence and item-drop floor bands sometimes differ;
+- rare Shadows, rain-only spawns and quest-state-dependent drop changes need separate conditions;
+- some material quantities are reserved for hand-in while additional quantities are sold to unlock equipment.
+
+The correct current presentation is “source-reported quest target / route” with its caveat, not “best farm”, “guaranteed drop” or “farm X on floor Y”.
+
+## Source and platform boundaries
+
+- The Marukyu floor/level/HP/affinity data is attributed in `SOURCES.md` to the existing GameFAQs Persona 4 Golden Dungeons guide, which is Vita-labelled. It is not direct North American Switch evidence.
+- The Bathhouse ten-floor normal/rainy encounter and chest reference is attributed to the already-registered Persona 4 Golden Wiki dungeon-floor reference. Its source URL is intentionally omitted from the spoiler-safe source index as already documented.
+- Quest enemy-drop routes reuse the already-registered RPG Site and GameRiv Golden quest guides, with platform/build unspecified where the source does not state one. Existing per-quest disagreements and other registered-source caveats remain authoritative.
+- Castle enemy record provenance is not fully field-levelled in the current six-column array. Do not assign a source to an individual Castle weakness or floor note unless its existing registered record explicitly supports that attribution.
+- No new sources were discovered or added. No direct North American Switch capture was performed.
+
+## Practical gaps and next evidence actions
+
+1. **Enemy-to-quest linking:** use exact enemy-name matches between the 24 existing quest enemy-drop routes and current enemy records to provide direct Quest Journal shortcuts. Keep route floors, source and caveat visible; do not convert route rows into guaranteed drops.
+2. **Marukyu floor filtering:** assess a floor selector backed only by the existing 25 floor-band strings. Preserve disjoint ranges, rain-only flags and `Any`; no new encounter claims are needed for the initial implementation.
+3. **Castle coverage:** keep area-level navigation until a complete, registered floor reference can support a floor selector. Existing quest-specific fragments can remain clearly labelled as quest-route evidence.
+4. **Affinity normalization:** only normalize individual resistance/absorb/reflect/null claims after a source-level comparison. Preserve all current free-text notes until that audit is complete.
+5. **Enemy skills and drop behavior:** remain explicit data gaps. Do not add skill lists, ailment immunities, rates, guarantees or farming rankings from inference.
+6. **Audit the source owner before changing records:** update `SOURCES.md` and the relevant research ledger with any material provenance/status change. Keep UI display rules, source confidence, player Seen state and encounter-confirmation safeguards separate.
+
+## Disposition
+
+- **Evidence coverage audit:** complete for the current enemy records and existing quest enemy-drop crosswalk.
+- **Canonical data changes:** none.
+- **New sources:** none.
+- **UI changes:** none in this audit.
+- **North American Switch verification:** not performed.
+- **Next practical candidate:** enemy-to-quest navigation and a bounded Marukyu floor selector, subject to explicit implementation authorization; otherwise retain the current tested UI.
