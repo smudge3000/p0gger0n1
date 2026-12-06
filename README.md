@@ -1592,3 +1592,8 @@ The Persona Tier Lists and Best Personas for Your Level sections were refreshed 
 ## 2026-12-06 — enemy reference coverage audit
 
 The existing enemy dataset and quest-material links have been audited in `ENEMY_REFERENCE_COVERAGE_AUDIT.md`. It currently contains 60 enemy records across the Castle area, Bathhouse area and third-dungeon area, plus 24 quest enemy-drop routes. This is not a complete-game enemy denominator: blank affinity fields are unknown/not recorded, enemy skill lists and drop-rate/repeatability data are absent, Bathhouse has a ten-floor reference, Marukyu has floor bands on its 25 existing records, and Castle has no complete floor map. No canonical records or UI changed and no new sources were added. Guide-reported routes are not guaranteed drops; no direct North American Switch verification is claimed.
+
+
+## v0.8.37 enemy reference usability update — 2026-12-06
+
+Enemy cards now link to matching Quest Journal records using exact-name matches in existing source-reported item routes. Quest hand-in and equipment-unlock materials are labelled separately from encounter/affinity notes, with source/platform/caveat context retained. The third-area enemy view now filters the 25 existing records by numbered floor bands and a separate Any/special value; disjoint ranges and rain-only conditions remain explicit. No canonical records or sources changed, no direct North American Switch verification is claimed, and no drop-rate or farming model is implied. Daily Plan remains primary; Dungeon Hub, Boss Guide and Persona preparation links remain in place. See `ENEMY_REFERENCE_COVERAGE_AUDIT.md` for the evidence boundary.
