@@ -1,9 +1,9 @@
-## Dark-mode default follow-up — 2026-12-05
+## Permanent dark mode — 2026-12-05
 
-- The research-branch v0.8.30 candidate now opens in dark mode by default. The initial body class prevents a light-mode flash while the saved state is loaded.
-- An existing saved theme choice is respected, including an explicit saved light-mode preference. The existing inaba-log-v01 save key and save structure are unchanged.
-- The browser theme-color follows the active theme; the web-app manifest now uses the dark background/theme colors.
-- Root index.html and preview/v0.8.30/index.html are byte-identical. No gameplay data, research classifications, checklist behavior, or save fields changed.
+- The research-branch v0.8.30 candidate is dark-only: new saves, existing saves, imported backups and future saves all render dark.
+- Legacy `dark: false` values normalize on load; every save writes `dark: true`. The `inaba-log-v01` storage key and save schema remain unchanged, and gameplay progress is preserved.
+- The Settings page explains that dark mode is always on; the light-mode toggle is removed. Browser theme-color and installed-app manifest colors remain dark.
+- Root `index.html` and `preview/v0.8.30/index.html` remain byte-identical, as do their manifests.
 - The exact-candidate iPhone Safari touch/layout session remains **NOT RUN**. v0.8.30 remains unpublished; no deployment, PR #87 change, or production-root change was made.
 
 ---
