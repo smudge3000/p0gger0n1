@@ -1,3 +1,17 @@
+## Live publication checkpoint — 2026-12-06
+
+<badge>Published to main</badge>
+
+- **Live site:** https://smudge3000.github.io/p0gger0n1/
+- **Release:** v0.8.30, dark-only.
+- **Published commit:** `fc82396122d4e572ec0dad9f5cc6a7237de3be28`
+- **Publication PR:** [#100](https://github.com/smudge3000/p0gger0n1/pull/100), merged.
+- **Post-merge Actions:** #2907 [run 47600351794](https://github.com/smudge3000/p0gger0n1/actions/runs/47600351794) passed.
+- Root `index.html` and `preview/v0.8.30/index.html` are identical. Both manifests use the dark theme.
+- Quest Journal now uses visible desktop columns and fully visible mobile stacked rows, with item-needed / upcoming-deadline filters and sorting. Progress remains manual.
+- The user authorized this publication. PR #87 remains open, draft and untouched. No Netlify.
+- **Physical iPhone Safari touch/layout testing remains NOT RUN.** Automated desktop/mobile browser QA passed; that is not a substitute for the physical-device session.
+
 ## Quest Journal visible-column update — 2026-12-06
 
 - Replaced the text-heavy quest cards and expandable practical-detail sheets with a visible-column Quest Journal. Desktop uses a compact multi-column sheet; mobile presents the same fields as stacked rows. The user explicitly prefers seeing useful information immediately without opening each quest.
