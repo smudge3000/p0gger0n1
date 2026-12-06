@@ -1,3 +1,77 @@
+# Focused practical content and research gap audit — 2026-12-06
+
+## Plain-English result
+
+This pass reuses the current research owners and registered English-language sources. It does not reopen a closed month, repeat the 69-quest audit, repeat the final 226-Persona acceptance audit, or claim direct North American Nintendo Switch verification.
+
+**Overall finding:** the remaining problem is a combination of partial evidence coverage and disconnected practical presentation. Several domains already have meaningful records; do not interpret a missing supplemental row, blank field, inaccessible page or omitted guide entry as proof that the underlying game content is absent.
+
+## 1. Social Link answers, progression and availability
+
+- The current `data/social-progression.js` contains **39 mixed records**, including selectable-answer transitions, story/quest progression, a locked transition, stat gates and date/deadline reminders. This is not 39 complete rank-answer sets and is not an all-character/all-rank denominator.
+- Selectable dialogue answers and base CP values exist for a selected subset. Some rows include next-rank point targets, a 1.51 matching-Arcana multiplier assumption, candidate dates, stat gates or branch notes. Many character/rank/route combinations are not represented. Treat unrepresented answers as unknown, not as having no special answer.
+- Keep selectable answer points distinct from automatic scene CP, side-link CP, next-rank requirements and a rank-up actually occurring. For example, the Justice 4→5 record explicitly excludes an automatic scene beat from selectable answers; Nanako's 2→3 Expression gate is disputed between registered sources.
+- Availability remains candidate evidence, not a guaranteed daily roster. The datebook, Golden-calendar matrix, Vita/PC/XBSX-labelled walkthroughs and indexed-only excerpts have different scope and limitations. Empty candidate lists do not establish no availability.
+- Matching Persona guidance must continue to mean a matching-Arcana Persona in stock when the interaction occurs; it does not mean the Persona is equipped or that a rank-up is guaranteed. The existing Persona Arcana cross-link and 1.51 explanation are useful, but the data does not provide a complete character/rank-to-relevant-Persona recommendation map.
+- Existing source owners to reuse: `data/social-progression.js`, `data/early-calendar-research.js`, the monthly datebooks, `FULL_GAME_RESEARCH_DATABASE.md` and the Social Link sections of `SOURCES.md`.
+
+**Remaining gap:** a source-complete rank/branch matrix with answer coverage, point basis, stat and story gates, next-rank requirements, route/platform scope and date-specific candidate evidence. Do not fill gaps by copying another Persona game's answers or treating selected-route candidate lists as exhaustive.
+
+## 2. Persona database acceptance
+
+- The authoritative target remains **226 individual forms**: 205 standalone Golden Personas plus 21 party evolution forms.
+- Profile-level records exist for **226/226**, while full acceptance remains **0/226**. This is an evidence-acceptance gap, not a missing roster.
+- The final shared-gap audit and final individual-profile acceptance pass are already complete in `PERSONA_DATABASE_RESEARCH.md` sections 79–80. Do not repeat profile extraction, the 8,178 normal-fusion pair generation, the category-screen audit or broad source searches.
+- Shared blockers already dispositioned: no complete P4G individual-skill inheritance exception list; the Golden Ailment inheritance row is absent; category compatibility is not proof that a named skill transfers; exact higher-level Persona encounter/Shuffle Time floors, rates and guaranteed acquisition conditions are incomplete; skill-card donor/price data is not a complete first-acquisition audit; no direct North American Switch capture; and party `statsm` remains uninterpreted.
+- Preserve named profile exceptions and source conflicts in section 80, including Kamui Ice null versus drain, the 21 affinity-disagreement profiles, skill-effect disagreements, acquisition-route disagreements, and White Rider/Belial/Hachiman formula counts. Page omissions remain omissions, not negative evidence.
+
+**Remaining gap:** only named-claim follow-up if a registered source becomes newly accessible, a concrete contradiction is found in already-held evidence, or reproducible North American Switch evidence is supplied/authorized. No new broad Persona research pass is justified.
+
+## 3. Permanent missables, last-safe dates and quest dependencies
+
+- The 69-quest audit is complete as a source review; 43 supplemental `questPracticalGuidance` entries do not imply the other 26 core quest records are empty. Reuse `QUEST_RESEARCH_AUDIT.md`, `ITEM_ACQUISITION_RESEARCH_AUDIT.md` and `data/daily-life.js`.
+- The Q47/Q51 dependency is a high-impact practical warning: finish Q47's Power Rock collection, Daidara purchase and hand-in before accepting Q51, because the registered RPG Site source reports that Q51 acceptance blocks the Q47 drop. Keep this as a guide-reported dependency, not a Switch capture.
+- Preserve the documented twin chain and conservative November 16 target only for Q30, Q35, Q36, Q43 and Q52; do not transfer that target to Q53. Keep acceptance date, last date to accept, conservative completion target and confirmed hard expiry as different concepts.
+- Other named quest uncertainties remain source-scoped, including Q21/Q22 feeding counts/reward, Q33/Q34 floor and quantity claims, Q35 reward/deadline, Q41 reward, Q44–47 floors/date/reward, Q51 floor, Q52 prerequisite/date, Q55 prerequisite, Q57 reward label, Q60 fishing conditions, Q67 intermediate exchange versus final reward, and Q68/Q69 date/answer wording.
+- The broad missable sweep is not proven exhaustive. Known deadline and one-time reward records are useful but do not prove every missable, dependency, last-safe date or save-dependent route has been found. Empty deadline fields are not “no deadline” findings.
+
+**Remaining gap:** a cross-domain, evidence-backed dependency/last-safe-date review for permanent rewards, time-limited books, quest chains, rescue/route conditions and other one-time actions. Reuse the named existing quest and datebook findings; do not restart month classifications or repeat the quest audit.
+
+## 4. Practical logistics: jobs, shops, exchanges and TV Shopping
+
+- Existing foundations include embedded book/job/item structures, monthly/datebook logistics, Tanaka offer notes, Shiroku Store/Pub stock references, Croco Fur notes and the re-opened Daidara equipment/material/price table.
+- `ITEM_ACQUISITION_RESEARCH_AUDIT.md` already records 69 quest records, 43 supplemental practical guidance entries, the absence of a complete connected item/equipment catalogue, and the need to reconcile existing embedded owners before normalizing anything. Do not create a duplicate catalogue.
+- Shiroku Pub's 34 exchange outputs and Daidara material-sale thresholds are useful evidence, but they do not equal a complete dated, player-actionable stock history. Preserve the distinction between an item being listed, stock date, access to the shop, required input ownership, performing the exchange and receiving the output.
+- Tanaka offers are itemized for selected dates and item routes, not a complete first-acquisition or all-date stock ledger. A TV Shopping broadcast date, a bundle offer, a quest acceptance date and an item already owned are different facts.
+- Six job definitions and selected route examples exist, but complete unlock/access requirements, stat gates, weekday/weather schedules, job acceptance and completed shift state are not uniformly connected. Treat dated job entries as conditional candidates; never infer that a job was accepted or a shift completed.
+- The registered sources include platform-labelled XBSX/Vita material and platform-unspecified Golden references. None should be represented as direct North American Switch capture.
+
+**Remaining gap:** reconcile the existing job/shop/TV/exchange facts into a connected evidence map (access → date/stock → price/input → action → output/reward), retaining source/platform and repeatability uncertainty. First audit the embedded canonical owners; do not migrate or normalize data in this research-only pass.
+
+## 5. Marie and spoiler-conscious story choices
+
+- Existing Marie records distinguish the first Velvet Room entry poem trigger from outdoor Aeon availability. The poem is not a universal fixed-date event; the first-entry stage and route-dependent dates must remain separate.
+- The December references support a general availability window and Rank 10 before the December dungeon clear, but do not settle one universal final usable slot. Preserve December 22 as a conservative Christmas-event preservation target, the December 23 route/transition disagreement and Marie checkpoint, and December 24 as the separate absolute dungeon deadline.
+- The Marie trigger-stage/recoverability model is still incomplete: first entry, poem, outdoor appearance, Aeon rank progression, clear-state dependency and last-safe opportunity must not be collapsed into one availability flag. Optional meetings and invitations remain metadata-only.
+- Story-choice coverage is not complete. School/exam answers and selected Social Link answer rows are not a substitute for a complete source-supported inventory of consequential story prompts, options and practical effects. Do not put plot summaries, scene outcomes or future revelations into progress summaries. Preserve the seven-day spoiler boundary and only add choice detail when the exact evidence and display policy support it.
+
+**Remaining gap:** targeted, spoiler-safe trigger and recoverability evidence for Marie plus a source-complete index of consequential choice prompts/options/effects. No plot walkthrough expansion is authorized by this audit.
+
+## 6. Encounter preparation connected to feasible acquisition
+
+- Existing enemy weakness/mechanics, Persona profiles, skill definitions, fusion references, equipment/material records and quest-item routes provide useful pieces.
+- The missing player-facing connection is a complete evidence-backed preparation chain for mandatory encounters: encounter requirement → documented enemy mechanics → useful Persona/skill options → protagonist-level and fusion constraints → feasible acquisition/fusion/card/equipment/item route before the encounter.
+- A weakness match or a Persona listed in a dungeon pool is not proof that the player can obtain it at the required time, on the relevant route or at a guaranteed floor. Preserve encounter-confirmation and spoiler safeguards.
+
+**Remaining gap:** join the existing combat, Persona, fusion, item and equipment evidence only where the route and timing are supported. Do not invent “best build” recommendations or claim guaranteed acquisition.
+
+## Disposition and next work
+
+1. **Do not restart completed work:** December and other closed months remain closed; the 69-quest review and final 226-Persona shared/individual audits remain complete at their documented scope.
+2. **Do not broaden the source pool:** use only references already registered in `SOURCES.md`; no new source discovery.
+3. **Research-first boundary remains:** this audit changes documentation only. It does not alter canonical gameplay data, formal classifications, central aggregates, application code, UI, tests, save structures or deployment.
+4. **Best next research action:** create a bounded evidence map for permanent missables and practical logistics, while only reopening named Social Link/Marie/story/encounter claims where existing registered evidence is specific enough to resolve a concrete gap. Persona research waits for a qualifying evidence change.
+
 ## New user-authorized practical research task — item acquisition
 
 A separate item/equipment acquisition audit is now active by explicit user direction. It does not reopen December or any closed month. The initial repository inventory is documented in [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md): 69 quest records and 43 supplemental guidance entries already exist, but item and equipment facts remain distributed across quest text, enemy references, shop notes and the application. There is no complete connected item/equipment catalogue. The next task is a quest-item dependency crosswalk using existing evidence, followed by a targeted review of registered shop/equipment sources. This is research/documentation only; no canonical data, application/UI, tests or save structures are authorized.
