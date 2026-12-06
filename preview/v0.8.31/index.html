@@ -820,7 +820,7 @@ function questAccessSummaryHtml(q){
  const gates=q[7]?.length?'<p class="small"><b>Separate access gates:</b> '+q[7].map(k=>esc(questFlags[k]||k)).join(' · ')+'</p>':'<p class="small"><b>Separate access gates:</b> No structured gate is recorded; other conditions may still apply.</p>';
  const practical=questPracticalGuidance?.[q[0]],availabilityNote=practical?.availabilityNote||'',deadline=questDeadlineLabel(q);
  const details='<details class="quest-access-evidence"><summary>Evidence and availability notes</summary><p class="small">Dates are guide-reported opportunities, not guaranteed NPC appearances. Platform caveats remain claim-specific; no direct North American Switch capture is implied.</p>'+(availabilityNote?'<p class="small">'+dailyPlanDetailText(availabilityNote,q[2])+'</p>':'')+'</details>';
- return '<div class="quest-access-summary">'+prereqs+gates+'<p class="small"><b>Deadline status:</b> '+esc(deadline||'No deadline established in the structured record; unknown does not mean no deadline.')+'</p>'+details+'</div>';
+ return '<div class="quest-access-summary"><p class="small"><b>Availability:</b> First listed '+esc(dateLabel(q[2]))+'; this is a guide-reported opportunity, not a guaranteed NPC appearance.</p>'+prereqs+gates+'<p class="small"><b>Deadline status:</b> '+esc(deadline||'No deadline established in the structured record; unknown does not mean no deadline.')+'</p>'+details+'</div>';
 }
 function questItemDependencySummaryHtml(q){
  const record=questItemDependencies?.[q[0]];
