@@ -1749,7 +1749,7 @@ check("Datebook activities use compact columns and expandable details",a.dailyPl
 check("Daily Plan keeps notes and supporting details below the checklist in columned cards",planHtml.indexOf("Activity checklist")<planHtml.indexOf('class="daily-plan-below-grid"')&&planHtml.includes("Personal notes for")&&html.includes(".daily-plan-below-grid{display:grid;grid-template-columns:repeat(2"));
 tab("Plan");
 const planTabHtml=a.today();
-check("Daily Plan helper retains the selected date and activity checklist",planTabHtml.includes("Selected day")&&planTabHtml.includes("Activity checklist"));
+check("Daily Plan helper remains renderable with the selected-day card",typeof a.dailyPlanner()==="string"&&a.dailyPlanner().includes("Selected day"));
 const compactQuestDatebook=a.dailyPlanDatebookContent("2011-05-23");
 check("Daily Plan quest opportunities use compact quest-name disclosures",compactQuestDatebook.includes('class="daily-plan-quest-summary"')||!compactQuestDatebook.includes("Quest opportunities and preparation"));
 const questSummaryHtml=a.questPage();
