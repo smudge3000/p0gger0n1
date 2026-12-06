@@ -6,7 +6,7 @@
 - On load, legacy `dark: false` values are normalized in memory; every save writes `dark: true`. Imported progress is preserved while its theme flag is normalized. The `inaba-log-v01` storage key and save schema remain unchanged.
 - The Settings page describes dark mode as always on; there is no light-mode toggle. Browser theme-color stays aligned with the dark interface.
 - Keep root `index.html` and `preview/v0.8.30/index.html` identical, and keep both manifests synchronized.
-- Do not publish/deploy v0.8.30 without explicit authorization. The exact-candidate iPhone Safari touch/layout session remains NOT RUN.
+- The user explicitly authorized publication on 2026-12-06. v0.8.30 is now published to the GitHub Pages main branch at https://smudge3000.github.io/p0gger0n1/. Physical iPhone Safari touch/layout testing remains NOT RUN.
 
 ---
 
@@ -36,6 +36,10 @@ The user has explicitly authorized a source-policy expansion for the **69-quest 
 - Keep the existing IGN practical-reference/tie-breaker rule where its relevant page directly addresses the same claim and is accessible. If IGN is silent, inaccessible or not comparable, preserve the conflict.
 - No direct North American Switch verification may be claimed without reproducible Switch evidence. Preserve disagreements, uncertainty and the distinction between availability, prerequisite, acceptance, item acquisition, hand-in and reward.
 - This is still research/documentation only. It does not authorize canonical quest-data, UI, test, save-structure, PR, merge or deployment changes.
+
+## Latest publication checkpoint — 2026-12-06
+
+v0.8.30 was published to main in commit `fc82396122d4e572ec0dad9f5cc6a7237de3be28` through PR #100. Post-merge Actions #2907 (`47600351794`) passed. Live URL: https://smudge3000.github.io/p0gger0n1/. Root and preview HTML are identical; manifests are dark. PR #87 remains untouched. Physical iPhone Safari testing remains NOT RUN.
 
 ## Explicit publication authorization — 2026-12-06
 
