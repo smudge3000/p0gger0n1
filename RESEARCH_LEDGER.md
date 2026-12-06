@@ -572,3 +572,13 @@ A new chat should read the four core governing files and this ledger, then inspe
 
 
 - Follow-up extraction found Sayoko's preferred rank responses in the already-registered Steam Community Social Links guide. The source lists rank 1→2 through 9→10, including the Understanding 5 condition at rank 4→5; it provides no numerical CP values. Findings are documented in PRACTICAL_GUIDE_RESEARCH_READINESS.md. This does not change data/social-progression.js or claim direct Switch verification.
+
+
+
+## 2026-12-06 — registered-source follow-up on permanent opportunities and Sayoko
+
+Re-opened only sources already registered in SOURCES.md. Steam Sayoko guide remained readable; registered Neoseeker Sayoko and Zoel Vita pages remained inaccessible to the page reader. The Sayoko answer extraction is still single-readable-source evidence: preserve the Understanding 5 conditional answer, no CP values, and first-versus-second Hospital Janitor shift conflict.
+
+The registered Golden Yomenaido page explicitly says Golden books remain on sale after later additions; dated rows are stock starts, not expiry dates. The registered Shiroku page supplies bad-weather/snow discount and dated stock additions, plus a 34-output Pub exchange table with some unknown dates. Its repeatable five-Genji-Beetle Ryugu Stone reward establishes a renewable jewel route, not universal Pub exchange repeatability. The registered Tanaka table has two selectable sets per listed offer, one order per offer, and an August 21 offer shown on Monday August 22 due to the Sunday TV restriction. These findings narrow the prior unknowns but do not establish complete monthly stock, broadcast, first-acquisition or datebook coverage.
+
+The requested row-by-row reconciliation of every monthly missables, books, one-time trigger and quest-deadline entry remains outstanding. Existing datebook/quest/Social Link owners must be reconciled in place; no second catalogue and no exhaustive claim. No source discovery, gameplay data, classifications, aggregates, UI, tests or save changes.
