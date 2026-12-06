@@ -1,16 +1,20 @@
-## Current accessibility checkpoint — 2026-12-05
+## Current personal-use and iPhone usability checkpoint — 2026-12-06
 
-The exact v0.8.30 candidate remains unpublished. Branch HEAD before this documentation update was `b6697bd8e1840a3438bddc69991f4d4a790190ea`; Actions #2866 ([run 47587065552](https://github.com/smudge3000/p0gger0n1/actions/runs/47587065552)) passed on that exact HEAD: **1,142/1,142 smoke checks**, preview integrity **24 scripts / 30 offline assets**, automated desktop/mobile browser QA, offline reload and zero browser errors. These automated checks do not count as manual accessibility acceptance.
+Inaba Log is a personal guide for one user. The practical product priorities are a mobile-friendly HTML site, dark mode by default, strong visual hierarchy for the most important plans/deadlines/actions, and intuitive iPhone touch interaction. Broad public-audience accessibility conformance is not the current acceptance target.
 
-The tester currently has **an iPhone only**. The manual record now separates two planned iPhone sessions (VoiceOver + Safari; touch/layout with VoiceOver off) from unavailable desktop/Android environments. No iPhone session has been performed yet. The exact v0.8.30 candidate is not currently accessible from the phone, and published v0.8.29 is not a substitute. iPhone sessions remain **NOT RUN**; Android, desktop keyboard/screen-reader and exact 320 CSS px responsive checks remain **BLOCKED** by unavailable hardware/test environment. Overall manual accessibility gate remains **OPEN / NOT PASSED**.
+The tester has an iPhone only. Keep the iPhone touch/layout session **NOT RUN** until it is actually performed on the exact v0.8.30 candidate. The optional VoiceOver session is also **NOT RUN**, but VoiceOver is not a required gate. Desktop and Android checks remain **BLOCKED / NOT IN SCOPE** for this single-user workflow, not release blockers. Large-text/zoom and exact 320 CSS px checks are not required acceptance items.
 
-Do not publish/deploy v0.8.30 without explicit authorization. See `ACCESSIBILITY_MANUAL_TEST_RECORD.md` for session steps, status definitions and evidence fields.
+The exact v0.8.30 candidate remains unpublished and is not currently accessible from the phone. Published v0.8.29 is not acceptance evidence for v0.8.30. Do not publish/deploy without explicit authorization.
+
+Latest verified branch HEAD: `be8484fdb0d8bd5c74030b0b01f9c6037a33b573`. Actions #2868 ([run 47595314595](https://github.com/smudge3000/p0gger0n1/actions/runs/47595314595)) completed successfully on that exact HEAD. The prior v0.8.30 automated evidence remains 1,142/1,142 smoke checks, preview integrity 24 scripts / 30 offline assets, automated desktop/mobile browser QA, offline reload and zero browser errors. This does not count as an iPhone manual session.
+
+See `ACCESSIBILITY_MANUAL_TEST_RECORD.md` for the reduced, honest manual record.
 
 ---
 
-## Accessibility manual testing
+## Manual iPhone usability check
 
-The mobile navigation acceptance criteria are in `PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md`. Use `ACCESSIBILITY_MANUAL_TEST_RECORD.md` to record actual keyboard-only, screen-reader and physical-device sessions. Current manual status: **NOT RUN / OPEN**. Automated CI success does not count as a manual accessibility pass.
+Use `ACCESSIBILITY_MANUAL_TEST_RECORD.md` for the one relevant hands-on check: operate the exact candidate in iPhone Safari with VoiceOver off, checking navigation, tap targets, scrolling, orientation, dark-mode readability and the ability to use the guide comfortably. The optional VoiceOver checklist is retained for reference only. The manual accessibility record remains open as a record of unperformed checks, but it is not a blocker to the personal-use product direction.
 
 ---
 
