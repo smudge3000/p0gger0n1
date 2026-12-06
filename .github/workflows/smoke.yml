@@ -21,7 +21,7 @@ jobs:
           node-version: 22
       - name: Run smoke tests
         run: node tests/smoke.cjs
-      - name: Verify isolated v0.8.34 preview assets
+      - name: Verify isolated v0.8.35 preview assets
         run: node tests/preview-smoke.cjs
   browser-qa:
     if: github.event_name == 'push' && (startsWith(github.ref, 'refs/heads/research/') || startsWith(github.ref, 'refs/heads/gameplay-feedback/'))
@@ -45,22 +45,22 @@ jobs:
           python3 -c "import http.server,ssl; server=http.server.ThreadingHTTPServer(('127.0.0.1',4173),http.server.SimpleHTTPRequestHandler); context=ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER); context.load_cert_chain('/tmp/inaba-preview.crt','/tmp/inaba-preview.key'); server.socket=context.wrap_socket(server.socket,server_side=True); server.serve_forever()" > /tmp/inaba-preview-server.log 2>&1 &
           echo $! > /tmp/inaba-preview-server.pid
           for attempt in $(seq 1 30); do
-            if curl -k -fsS https://127.0.0.1:4173/preview/v0.8.34/ > /dev/null; then exit 0; fi
+            if curl -k -fsS https://127.0.0.1:4173/preview/v0.8.35/ > /dev/null; then exit 0; fi
             sleep 1
           done
           cat /tmp/inaba-preview-server.log
           exit 1
-      - name: Verify v0.8.34 candidate on desktop and mobile browsers
+      - name: Verify v0.8.35 candidate on desktop and mobile browsers
         env:
-          INABA_PREVIEW_URL: https://127.0.0.1:4173/preview/v0.8.34/
-          INABA_EXPECTED_VERSION: v0.8.34
-          INABA_CACHE_NAME: inaba-web-v0834-gameplay-feedback-1
-          INABA_SCOPE_SUFFIX: /preview/v0.8.34/
+          INABA_PREVIEW_URL: https://127.0.0.1:4173/preview/v0.8.35/
+          INABA_EXPECTED_VERSION: v0.8.35
+          INABA_CACHE_NAME: inaba-web-v0835-gameplay-feedback-1
+          INABA_SCOPE_SUFFIX: /preview/v0.8.35/
         run: node tests/browser-smoke.cjs
-      - name: Upload v0.8.34 browser QA screenshots
+      - name: Upload v0.8.35 browser QA screenshots
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: v0.8.34-browser-qa
+          name: v0.8.35-browser-qa
           path: artifacts/browser-qa/
           if-no-files-found: warn
