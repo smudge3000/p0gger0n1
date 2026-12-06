@@ -160,6 +160,12 @@ async function goMobile(page, name) {
     const personaDetailBox = await page.locator('.persona-index-detail').boundingBox();
     assert.ok(personaDetailBox.x > personaListBox.x, 'selected Persona details sit beside the index list on desktop');
     assert.ok(await page.locator('.persona-index-detail .card h2').count() > 0, 'selected Persona details appear immediately in the side panel');
+    const skillDisclosure = page.locator('.persona-index-detail details.persona-skill-details').first();
+    assert.ok(await skillDisclosure.count() > 0, 'full natural skill progression is available in a disclosure');
+    assert.equal(await skillDisclosure.evaluate(el => el.open), false, 'long natural skill lists start collapsed to keep Persona details scannable');
+    await skillDisclosure.locator('summary').click();
+    assert.equal(await skillDisclosure.evaluate(el => el.open), true, 'natural skill progression expands on demand');
+    await skillDisclosure.locator('summary').click();
     assert.ok(await page.locator('#personaIndexSort').count()===1 && await page.locator('#personaIndexCoverage').count()===1, 'Persona Index exposes sorting and profile-coverage filters');
     // Exercise the new functionality on the isolated preview at the exact candidate head.
     // Confirm responsive comparison content is rendered from the synchronized preview bundle.
@@ -178,6 +184,12 @@ async function goMobile(page, name) {
     assert.equal(await page.locator('.persona-compare-panel').count(), 0, 'Persona comparison can be cleared');
     await page.locator('#personaIndexCoverage').selectOption('all');
     await page.locator('#personaIndexSort').selectOption('level');
+    const personaSocialButton = page.locator('.persona-index-detail [data-act="personaSocialArcana"]').first();
+    const personaArcana = await personaSocialButton.getAttribute('data-arcana');
+    await personaSocialButton.click();
+    assert.equal(await page.locator('#socialDirectoryQuery').inputValue(), personaArcana, 'Persona details navigate to Social Links filtered by the matching Arcana');
+    await go(page, 'Personas');
+    await page.locator('[data-act="personaTab"][data-tab="Index"]').click();
     await go(page, 'Today');
     await page.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     await page.locator('#date').fill('2011-08-23');
@@ -198,6 +210,8 @@ async function goMobile(page, name) {
     await page.waitForTimeout(250);
     assert.ok(await page.locator('details.daily-plan-candidate-accordion').count() >= 2, 'Afternoon and Evening candidate lists remain available');
     assert.equal(await page.locator('details.daily-plan-candidate-accordion').evaluateAll(els => els.every(el => el.open)), true, 'Afternoon and Evening activity checklists start expanded');
+    assert.equal(await page.locator('.daily-plan-candidate-accordion [data-act="addplanactivity"]').count(), 0, 'Daily Plan candidates do not duplicate the completion checklist with Add to Plan');
+    assert.ok(await page.locator('.daily-plan-candidate-accordion [data-plan-check="true"]').count() > 0, 'Daily Plan candidates retain the single Done checklist action');
     // Run quest-opportunity assertions in a fresh save context so the test never
     // attempts to move the saved date backwards after the June/July date sweep.
     const questContext = await browser.newContext({ viewport: { width: 1440, height: 1000 }, serviceWorkers: 'allow', ignoreHTTPSErrors: true });
