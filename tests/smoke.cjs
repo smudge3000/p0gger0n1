@@ -1807,6 +1807,7 @@ check('Afternoon and Evening time costs are explicit',html.includes('Uses your A
 check('Hide completed activities is reversible and retains completion state',html.includes('Hide completed activities')&&html.includes('dailyPlanHideCompleted&&checked')&&html.includes("case'togglecompleted'"));
 check('Datebook and deadlines precede generic recommendations and compact jump navigation exists',html.indexOf('plan-datebook')<html.indexOf('plan-deadlines')&&html.indexOf('plan-deadlines')<html.indexOf('plan-recommendations')&&html.includes('daily-plan-jump-nav'));
 check('v0.8.36 preview mirrors root HTML',v0836Preview===html&&v0836Preview.includes('v0.8.36'));
+// Exact-head regression coverage for the plan-first checklist and Persona cross-navigation.
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
