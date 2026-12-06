@@ -1551,3 +1551,10 @@ Prioritize immediately useful recommendations, deadlines, acquisition routes and
 
 
 Older entries below that describe v0.8.30 as unpublished, prohibit publication despite later authorization, or name older branch heads are historical checkpoints only. Use the exact current refs above and reverify before any subsequent change.
+
+
+## 2026-12-06 research checkpoint — permanent-opportunity owner reconciliation
+
+The current `main` research/documentation checkpoint is `396141554a0e5d1e4e235310afcb9a0ce61d0753`; Actions #3336 (run `47696980272`) passed on that exact commit. The existing monthly datebook opportunity reminders have been reconciled against their existing quest, Social Link, book, item, rescue and event owners. See ITEM_ACQUISITION_RESEARCH_AUDIT.md section 21, PRACTICAL_GUIDE_RESEARCH_READINESS.md and RESEARCH_LEDGER.md.
+
+This is a bounded owner reconciliation, not an exhaustive permanent-opportunity catalogue. No new sources, gameplay data, classifications, aggregates, UI, tests or save changes were made. The remaining source-limited gaps (Sayoko cross-check/activation, job access/weather, ordinary-shop stock, Shiroku exchange repeatability, Tanaka first acquisition and Q60/Q67 Guardian reuse) remain open. Closed months remain closed. No merge or deployment was authorized.
