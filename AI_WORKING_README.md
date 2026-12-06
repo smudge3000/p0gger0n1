@@ -1,5 +1,7 @@
 ## v0.8.31 user-feedback usability pass — 2026-12-06
 
+- Current hold: PR #101 remains open and unmerged. Do not merge it without explicit user authorization. PR #87 remains open, draft and untouched. No v0.8.31 deployment has been made.
+
 - Branch candidate (not deployed):** v0.8.31 — exact-head verification passed on research commit f5cadce873385656c59e0a62cd35b290269902f2; focused publishing PR #101 is open and unmerged.
 - Priority 2 integration: Inventory exposes a collapsed, eight-row Daidara material-sale unlock crosswalk with direct Quest Journal links. This reuses the existing item audit; it is not a new item catalogue. The 34 Shiroku Pub exchange outputs remain documented but are not yet integrated into the site.
 - Priority 3 checkpoint: Persona research remains 226/226 profile-level records and 0/226 fully accepted. The existing shared-gap and final acceptance audits were reused; no new source discovery or unsupported acceptance promotion occurred.
@@ -13,7 +15,8 @@
 - Implemented in this candidate: Social Link answers moved inside Social Links; Social Links columns group Persona matches with rank; Quest Journal defaults to Open while retaining All; Combat removes Seen tracking and separates Level/HP; quest-linked item title markup no longer double-escapes formatted text; Missables filters to the selected in-game month; Answers reference material is collapsed; My Save adds a manual-progress overview; Skills is consolidated under Tier Lists.
 - Quest Journal supporting evidence, route steps and caveats are tucked into disclosures while key requirements, routes, deadlines and next actions remain visible.
 - Combat coverage is limited to the existing Castle, Bathhouse and third-dungeon structured enemy records. Later-dungeon encounters/floor/chest data are not yet researched in the registered project data; do not invent them.
-- Persona picks remain explicitly provisional and subjective. A full-game Persona ranking requires a separate evidence-led recommendation pass. The connected Item/Equipment usability audit and remaining Persona Database research are not completed by this UI pass.
+- Persona shortlist review: the existing 31 level-based picks are explicitly provisional and role-based, not a complete ranking. The interface now labels role tags and rationale as editorial, distinguishes them from sourced profile facts, and links only to registered Persona references. The 226-form database remains 226/226 profile-level records and 0/226 fully accepted; sections 79–82 document the blockers and recommendation limits.
+- Item/Equipment review: the eight Daidara material-sale unlocks are exposed as a compact crosswalk. The 34 Shiroku Pub outputs remain in the research audit, while the quest-linked exchange chain is already connected through the existing Inventory acquisition routes. Do not build a second exchange catalogue.
 - Reuse existing source records only. No source policy or registered source changed, so SOURCES.md is unchanged. Preserve the existing save key/schema and manual progress; no inferred inventory, quest acceptance or completion.
 - Exact-head verification is complete. Keep PR #101 unmerged until the user explicitly authorizes live publication. PR #87 remains untouched. Physical iPhone Safari testing remains **NOT RUN**.
 
