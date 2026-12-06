@@ -630,3 +630,42 @@ This section connects the existing acquisition crosswalk to datebook missables, 
 3. Reconcile dated stock/access/price evidence for ordinary shops and Tanaka without treating selected datebooks as exhaustive.
 4. Resolve Shiroku access, stock and repeatability only where the registered source text supports it; keep the existing 34-output transcription as the source owner.
 5. Keep unresolved claims and platform/build labels visible. No new sources, no direct North American Switch claim, no canonical data/UI/test/save changes.
+
+
+## 18. Bounded permanent-reward and one-time-opportunity evidence pass — 2026-12-06
+
+This is a source-scoped evidence register assembled from the existing quest audit, item dependency crosswalk, registered datebook/calendar owners and registered written guides. It is intentionally **not exhaustive**: the monthly datebook missables fields, book opportunities, one-time triggers and quest deadlines have not yet been reconciled row-by-row across every datebook. No omitted row or blank deadline is treated as proof that an opportunity is repeatable or has no expiry.
+
+### Evidence register
+
+| Opportunity / reward | Type | Dependency / last-safe action | Evidence status | Confidence boundary |
+|---|---|---|---|---|
+| Q47 Invincible Mini route | Quest reward + mutually exclusive item opportunity | Collect the eight Power Rocks, sell them to Daidara to unlock the Mini, purchase it and complete Q47 **before accepting Q51** | **Supported, source-scoped** | RPG Site reports Q51 acceptance blocks the Q47 Power Rock drop. This is guide evidence, not direct North American Switch capture. |
+| Q51 Fine Coal route | Quest item / conflicting drop state | Do not accept Q51 until Q47's Power Rock collection, purchase and hand-in are complete | **Supported dependency; exact route remains source-scoped** | Reuses the Q47/Q51 conflict in the completed quest audit. |
+| Q30 → Q35 → Q36 → Q52 → Q53 twin-request chain; Q43 separate Q30 branch | Quest chain with conservative completion target | Complete Q30, Q35, Q36, Q43 and Q52 by the conservative **Nov 16** target where sources say “before Nov 17”; do not transfer this target to Q53 | **Supported conservative target; hard expiry not independently established** | Keep quest availability, acceptance cutoff and completion target distinct. Reuse the completed 69-quest audit. |
+| Q24 → Q51; Q32 → Q38; Q54 → Q61; Q66 → Q67 | Prerequisite / multi-stage acquisition dependencies | Preserve prerequisite order and the intermediate material, fish, shop and exchange steps; do not collapse them into a single reward or assume shared items are reusable | **Supported dependencies with conditional/unknown edges** | Q60/Q67 Guardian consumption and repeatability remain unknown; Q64 and Q67 reward-role conflicts remain open. |
+| Daidara material-sale equipment unlocks (Q31, Q34, Q47, Q66 and other crosswalked routes) | Limited material threshold → shop unlock → purchase | Keep sale quantity, quest-retained quantity, equipment purchase and any later hand-in/exchange separate | **Supported as source-documented unlock chains; stock/repeatability varies or is unknown** | Not automatically a permanent reward or a missable. The registered Daidara table is guide-derived, not Switch capture. |
+| Marie / December route checkpoint | Conditional route milestone and conservative planning target | Preserve the documented Dec 22 conservative Christmas-preservation target, Dec 23 route/transition disagreement and Dec 24 dungeon deadline as three different claims | **Conditional / source-conflicted** | Reuse the existing Marie/story readiness notes; no universal final usable slot or complete trigger/recoverability model is established. |
+| Books and datebook one-time opportunities | Potential permanent reward / one-time trigger | Reconcile each dated book/event trigger with its prerequisite, acquisition and last-safe action before assigning a deadline | **Unknown pending row-level datebook reconciliation** | Existing book and event notes are distributed; no complete cross-datebook book-opportunity inventory has been proven. |
+| Job unlocks, shop access, Shiroku Pub exchanges and Tanaka offers | Access / stock / exchange opportunities, not automatically permanent rewards | Verify access date, stat gate, weekday/time/weather, offer date, stock quantity, exchange inputs and repeatability separately | **Partial / conditional / unknown by owner** | Selected examples exist; no complete all-date schedule, ordinary-shop stock history, Pub repeatability ledger or Tanaka first-acquisition history is established. |
+
+### Classification rules retained
+
+- **Permanent reward:** an outcome that remains obtainable once its documented conditions are met; do not use this label merely because an item is listed as a quest reward.
+- **One-time trigger:** a unique event/interaction/offer opportunity; its trigger is distinct from the reward and from whether the player has already used it.
+- **Limited stock:** a dated or quantity-limited offer; do not infer a permanent missable from a single dated stock note.
+- **Quest deadline:** a source-stated acceptance or completion cutoff.
+- **Conservative planning target:** an earlier safe date recommended to avoid route risk; not a confirmed hard expiry.
+- **Confirmed hard expiry:** reserve this label for a source-supported cutoff that actually makes the opportunity unavailable.
+- Each claim must retain **supported**, **source-conflicted**, **conditional** or **unknown** status, source identity, platform/build label and whether the source was directly accessible or represented only by an indexed excerpt.
+
+### Explicit unresolved work
+
+1. Reconcile the missables and book/event opportunity rows in each existing monthly datebook against the existing quest and Social Link deadline owners. This is the missing step before a broader cross-domain list can be called complete.
+2. Reconcile job schedules/weather/access against the six embedded job definitions and existing jobShifts; distinguish application, accepted job, eligible shift, completed shift and link activation.
+3. Reconcile ordinary-shop dated stock/access/price notes without treating selected dates as complete stock history.
+4. Keep the existing 34-output Shiroku Pub transcription as the source owner; resolve only specific access, dated stock and repeatability claims. Do not create a duplicate catalogue.
+5. Reconcile Tanaka offer dates and item bundles against first-acquisition routes; selected broadcasts do not prove every offer or repeatability.
+6. Keep Q60 and Q67 Guardian uses separate until consumption/reuse evidence is resolved.
+
+No new sources were added. No canonical gameplay data, classifications, aggregates, app/UI, tests or save data changed.
