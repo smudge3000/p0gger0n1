@@ -1,3 +1,13 @@
+## Current-HEAD verification follow-up — 2026-12-06
+
+- Actions [#3501 / 47717669549](https://github.com/smudge3000/p0gger0n1/actions/runs/47717669549) ran on exact documentation HEAD `4191281135946cf00265daf1df9edea3db2b68ee`. All three jobs passed: smoke **1,214/1,214**, preview integrity (**24 scripts / 27 offline assets**), and desktop/mobile Playwright browser QA. Offline reload passed, browser errors **0**, and screenshot artifact [16015719799](https://github.com/smudge3000/p0gger0n1/actions/runs/47717669549/artifacts/16015719799) was uploaded.
+- The run log confirms checkout of the exact SHA above. This is distinct from #3496, which verified app/test commit `9e8797093098ba2f1f528486dc07e4e969145c8b`; #3501 verifies the later documentation HEAD with unchanged application behavior.
+- Browser QA preserved the Boss Guide and Daily Plan navigation, mobile combat dock, date/rescue save persistence, offline reload, and zero browser errors. No application, gameplay-data, or save-schema changes were made in this follow-up.
+- The #3501 screenshots include desktop/mobile Boss Guide, Daily Plan, Dungeon Hub, Combat, Calendar, Persona Level Guide, and Social Links. Artifact is the source of truth for the exact current-HEAD captures.
+- No merge or deployment. PR #87 remains untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
+
+---
+
 ## Final v0.8.37 Boss Guide verification — 2026-12-06
 
 - **Exact-head Actions PASS:** run [#3496 / 47717203133](https://github.com/smudge3000/p0gger0n1/actions/runs/47717203133) ran on exact candidate head `9e8797093098ba2f1f528486dc07e4e969145c8b`: smoke **1,214/1,214**, archived preview integrity passed (**24 scripts / 27 offline assets**), desktop/mobile Playwright browser QA passed, offline reload passed, and browser errors **0**. Screenshot artifact: [16015713747](https://github.com/smudge3000/p0gger0n1/actions/runs/47717203133/artifacts/16015713747).
