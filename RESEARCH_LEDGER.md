@@ -561,3 +561,11 @@ A new chat should read the four core governing files and this ledger, then inspe
 - Automated keyboard coverage remains limited to skip-link focus and Daily Plan checkbox focus retention; full keyboard-only traversal/focus order is not verified. Code review flags the closed mobile off-canvas drawer as likely remaining in sequential keyboard focus because it is translated off-screen without inert/hidden state. Treat as the next targeted implementation and regression-test item.
 - The live status and progress semantics are markup-level evidence only; no actual screen-reader session has occurred. Physical-device/touch QA remains outstanding. Contrast ratios remain calculated values.
 - No source discovery, gameplay evidence changes, canonical data changes, research classification changes, save-schema changes or storage-key changes. No production-root changes, PR #87 edits, merge or deployment.
+
+
+## Permanent opportunity and Sayoko answer follow-up — 2026-12-06
+
+- Added a bounded, source-scoped opportunity register to ITEM_ACQUISITION_RESEARCH_AUDIT.md section 18. It records Q47-before-Q51, the conservative Nov 16 twin-chain target, conditional quest dependencies, Daidara material-sale unlocks, Marie's separate December planning/route claims, and the incomplete datebook/book, job, shop, Shiroku and Tanaka evidence.
+- The register is explicitly not exhaustive. It distinguishes permanent reward, one-time trigger, limited stock, quest deadline, conservative planning target and confirmed hard expiry; unknown or absent datebook fields are not evidence of no deadline.
+- Sayoko (Devil) has no structured character record in data/social-progression.js. Registered sources disagree on first- versus second-Hospital-Janitor-shift link activation. This is separate from her preferred dialogue answers, which remain an unfilled rank-by-rank research gap. Next answer pass should extract selectable choices and preferred responses from existing registered sources, retaining CP distinctions and platform labels.
+- No source discovery, canonical data/classification/aggregate, UI, tests, save changes, merge or deployment.
