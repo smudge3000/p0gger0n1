@@ -582,7 +582,7 @@ async function goMobile(page, name) {
     await mobilePage.locator('#main .daily-plan-date-nav').waitFor({ state: 'visible', timeout: 10000 });
     assert.ok(await mobilePage.locator('#main .daily-plan-reference-grid>.daily-plan-reference').count() >= 2, 'mobile Daily Plan keeps supporting planning material in collapsed references');
     assert.equal(await mobilePage.locator('#main .daily-plan-support-grid').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile supporting cards stack in one column');
-    assert.equal(await mobilePage.locator('#main h3').filter({ hasText: 'What is happening' }).count(), 0, 'mobile Daily Plan does not show an empty datebook placeholder');
+    assert.ok(await mobilePage.locator('#plan-datebook .daily-plan-day-activities').count() > 0, 'mobile Daily Plan shows indexed datebook activities instead of an empty placeholder');
     const mobileSupportingCards = await mobilePage.locator('#main .daily-plan-reference-grid>.daily-plan-reference').evaluateAll(els => els.slice(0, 2).map(el => { const r = el.getBoundingClientRect(); return { x: r.x, y: r.y }; }));
     assert.ok(mobileSupportingCards.length === 2 && mobileSupportingCards[1].y > mobileSupportingCards[0].y && Math.abs(mobileSupportingCards[1].x - mobileSupportingCards[0].x) < 2, 'mobile supporting cards stack in a single column');
     assert.equal(await mobilePage.locator('details.daily-plan-candidate-accordion').evaluateAll(els => els.every(el => el.open)), true, 'mobile Afternoon and Evening activity checklists start expanded');
