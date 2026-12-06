@@ -582,3 +582,20 @@ Re-opened only sources already registered in SOURCES.md. Steam Sayoko guide rema
 The registered Golden Yomenaido page explicitly says Golden books remain on sale after later additions; dated rows are stock starts, not expiry dates. The registered Shiroku page supplies bad-weather/snow discount and dated stock additions, plus a 34-output Pub exchange table with some unknown dates. Its repeatable five-Genji-Beetle Ryugu Stone reward establishes a renewable jewel route, not universal Pub exchange repeatability. The registered Tanaka table has two selectable sets per listed offer, one order per offer, and an August 21 offer shown on Monday August 22 due to the Sunday TV restriction. These findings narrow the prior unknowns but do not establish complete monthly stock, broadcast, first-acquisition or datebook coverage.
 
 The requested row-by-row reconciliation of every monthly missables, books, one-time trigger and quest-deadline entry remains outstanding. Existing datebook/quest/Social Link owners must be reconciled in place; no second catalogue and no exhaustive claim. No source discovery, gameplay data, classifications, aggregates, UI, tests or save changes.
+
+
+## 2026-12-06 — monthly datebook opportunity-owner reconciliation
+
+Reconciled the explicit existing datebook `missables`, book, invitation-trigger and deadline reminders against their current owners. The detailed date-and-owner table and claim boundaries are recorded in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 21; this ledger entry records the research outcome, not a duplicate catalogue.
+
+Key dispositions:
+- April 25 White Miso and April 29 rescue deadline remain item/event and rescue owners.
+- May 29 Witch Detective and July 17 Poly-land remain conditional Strength invitation/book routes; May 30 expired milk remains a May 30-only versus May 30–June 1 source conflict.
+- August 10 O-Cha Way and August 21 Divine Way remain conditional sports/festival book rewards; Sep 27 Who Am I? remains Q45's quest-book reward.
+- Oct 13's Tanaka bundles remain one-of-two TV Shopping offers, not proof of purchase or exclusive first acquisition. Nov 1 final Yomenaido additions are cumulative Golden stock, not expiry.
+- Nov 16 remains a conservative completion target for Q30/Q35/Q36/Q43/Q52; Q5's July/August acceptance/completion claims remain disputed; Q53 is not assigned the Nov 16 cutoff.
+- December-to-March route/save/trigger rows remain with their existing story, Social Link, event, rescue and quest owners. Dec 22 recommendation, Dec 23 invitation/destination conflict and Dec 24 absolute rescue deadline are distinct.
+- Q60/Q67 Guardian reuse remains unresolved; Shiroku Pub's renewable Ryugu Stone route does not establish repeatability of all 34 exchanges; Tanaka's selected offer table does not establish complete first-acquisition coverage.
+- Sayoko remains one-readable-source answer evidence with inaccessible cross-checks and unresolved first-/second-shift activation.
+
+Only registered SOURCES.md references were reused. No new sources, gameplay data, formal classifications, aggregates, application/UI, tests, save changes, PR edits, merge or deployment. No closed month was reopened; no exhaustive coverage claim is made.
