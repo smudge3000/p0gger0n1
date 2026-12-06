@@ -1,3 +1,13 @@
+## Dark-mode default — 2026-12-05
+
+- **Completed:** made dark mode the first-load default for the v0.8.30 research candidate, with the initial HTML class preventing a light flash.
+- Preserved existing saved theme preferences and the inaba-log-v01 storage key/schema.
+- Aligned the browser theme-color and installed web-app manifest colors with dark mode; the browser theme-color follows the active saved preference.
+- Kept the root candidate and isolated preview HTML byte-identical. No visual redesign, gameplay-data changes, research reopening, or new controls.
+- **Still NOT RUN:** exact-candidate iPhone Safari touch/layout session. Do not substitute v0.8.29 or publish/deploy v0.8.30 without explicit authorization.
+
+---
+
 ## Personal-use iPhone usability follow-up — 2026-12-06
 
 - Product target: a personal, mobile-friendly HTML guide for iPhone Safari, dark mode by default, with the most important plans/deadlines/actions surfaced first and intuitive touch/check-off interactions.
