@@ -101,6 +101,7 @@ async function goMobile(page, name) {
     assert.equal(await page.locator('.combat-dock').isVisible(), false, 'the mobile Combat dock stays hidden on desktop');
     assert.ok(await page.locator('#enemyq').isVisible(), 'desktop enemy search remains available');
     assert.ok(await page.locator('#weak').isVisible(), 'desktop weakness selector remains available');
+    assert.ok(await page.locator('#weak option').filter({ hasText: 'Unrecorded' }).count(), 'blank weakness values are not presented as neutral affinities');
     assert.ok(await page.locator('#combatFloor').isVisible(), 'desktop floor selector is available for the Bathhouse');
     assert.ok(await page.locator('.dungeon-reference-nav button[data-go="Preparation"]').isVisible(), 'enemy lookup links back to the Dungeon hub');
     assert.ok(await page.locator('.dungeon-reference-nav button[data-go="Bosses"]').isVisible(), 'enemy lookup links directly to the Boss guide');
