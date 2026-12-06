@@ -217,3 +217,28 @@ This is a connected evidence/status map over existing owners, not a new catalogu
 5. **Next evidence pass:** prioritize a permanent-reward/one-time-opportunity index against existing datebook and quest owners, then fill only named job/shop/Tanaka/Guardian gaps where registered sources contain specific evidence. Do not claim exhaustive coverage if the source set cannot establish it.
 
 No canonical gameplay data, classifications, aggregates, app code, UI, tests, save structures, PRs, merge or deployment changed in this documentation-only pass.
+
+
+## Focused follow-up: Sayoko answers and one-time opportunity readiness — 2026-12-06
+
+### Sayoko (Devil) Social Link answer coverage
+
+- The current data/social-progression.js has no Sayoko character record. The existing mixed-record count is not a complete rank-answer denominator, and the absence of Sayoko rows must be treated as **unknown / missing structured coverage**, not as evidence that her responses have no preferred answers.
+- The registered sources already distinguish her Hospital Janitor unlock from link activation. Neoseeker's dedicated Sayoko page says the link starts on the first job day; Steam's P4G Social Links guide and Zoel's Vita-labelled walkthrough say to work the Hospital Janitor job twice. Preserve this conflict. Do not collapse job posting, application/acceptance, each shift, and Devil link activation.
+- The next answer-research task should extract every rank's selectable prompts and choices, source-stated preferred response and CP values, and any route/scene context from the already registered Sayoko/Devil Social Link references. Keep selectable-answer CP separate from automatic scene CP, side-link CP, matching-Arcana bonus, next-rank requirement and actual rank-up.
+- Preserve each source's platform/build label. Zoel is explicitly Vita-labelled; Steam hosting does not establish a specific capture platform; Neoseeker's platform/build is unspecified. No direct North American Switch claim without reproducible evidence.
+- Until that extraction and cross-check is complete, expose no guessed best-answer values. Mark unrepresented ranks unknown.
+
+### Permanent reward / one-time opportunity evidence
+
+The bounded register is in ITEM_ACQUISITION_RESEARCH_AUDIT.md, section 18. It currently supports the Q47-before-Q51 item lock and the conservative Nov 16 twin-chain target, preserves the December Marie planning/route distinctions, and identifies the remaining datebook/book-opportunity reconciliation as incomplete. It is not an exhaustive missables list.
+
+### Highest-value next improvements
+
+1. Add a source-complete Sayoko answer set before expanding other partial Social Link answer records; this is directly useful during play and has a clear missing structured owner.
+2. Build a datebook-to-existing-owner reconciliation for book triggers, one-time rewards and deadline reminders, without creating a second missables catalogue.
+3. Connect each critical quest dependency to a player-facing last-safe action only when the source supports it; keep conservative targets visually distinct from hard deadlines.
+4. Continue the narrow job, ordinary-shop, Shiroku and Tanaka evidence gaps recorded in section 18.
+5. Later, connect encounter preparation to feasible Persona/skill/item acquisition routes; do not recommend a Persona solely because its affinity matches an enemy weakness.
+
+No gameplay data, classifications, aggregates, app/UI, tests or save structures changed.
