@@ -1,5 +1,15 @@
 # PERMANENT AI WORKING INSTRUCTIONS — READ THIS FIRST
 
+## Permanent dark-mode rule — 2026-12-05
+
+- The Inaba Log interface is dark-only: new saves, existing saves, imported backups and future saves must all render dark.
+- On load, legacy `dark: false` values are normalized in memory; every save writes `dark: true`. Imported progress is preserved while its theme flag is normalized. The `inaba-log-v01` storage key and save schema remain unchanged.
+- The Settings page describes dark mode as always on; there is no light-mode toggle. Browser theme-color stays aligned with the dark interface.
+- Keep root `index.html` and `preview/v0.8.30/index.html` identical, and keep both manifests synchronized.
+- Do not publish/deploy v0.8.30 without explicit authorization. The exact-candidate iPhone Safari touch/layout session remains NOT RUN.
+
+---
+
 ## Current Persona Database Research Directive — 2026-12-05
 
 The active Persona Database target is every applicable individual form through base level 100, including 205 standalone Golden records and 21 party-member evolution forms (226 individual forms total). The highest standalone base level is 93; all party forms are also below level 100. Do not expand beyond level 100 without explicit user approval.
