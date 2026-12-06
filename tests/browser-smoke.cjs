@@ -120,12 +120,14 @@ async function goMobile(page, name) {
     await page.locator('#date').press('Tab');
     await page.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     const planContent = await page.locator('#main').innerText();
-    assert.ok(planContent.includes('Selected day') && planContent.indexOf('Selected day') < planContent.indexOf('Activity checklist'), 'Plan separates the selected date from the activity checklist');
+    assert.ok(planContent.includes('Selected date & priorities') && planContent.indexOf('Selected date & priorities') < planContent.indexOf('Activity checklist'), 'Plan combines the selected date and priorities above the activity checklist');
     assert.ok(planContent.includes('Activity checklist') && planContent.indexOf('Activity checklist') < planContent.indexOf('What should I do next?'), 'Plan puts next steps directly after the checklist');
     assert.ok(!planContent.includes('My daily plan') && !planContent.includes('Today’s practical plan'), 'Plan removes duplicate plan headings');
     assert.ok(await page.locator('#main .daily-plan-below-grid').count() > 0, 'supporting plan content uses a columned card grid');
     assert.ok(!planContent.includes('Mark this time slot complete'), 'Plan avoids a redundant time-slot completion control');
     assert.ok(planContent.includes('Upcoming deadlines and one-time events'), 'Plan surfaces near-term deadlines');
+    assert.ok(planContent.includes('Next 7 days'), 'Plan shows the seven-day outlook by default');
+    assert.equal(await page.locator('#main .timeline-compact .timeline-row').count(), 7, 'Plan displays exactly seven compact upcoming dates');
     assert.ok((await page.locator('#main').innerText()).includes('May 29'), 'Plan gives the next indexed opportunity a visible date');
     assert.ok(await page.locator('#main .daily-plan-date-nav').count() > 0, 'Daily Plan date navigation renders');
     assert.match(await page.locator('.dash-stats').innerText(), /Rescues\s+0\/6/, 'the mini rescue tracker summarizes all six rescues');
