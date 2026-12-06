@@ -235,6 +235,12 @@ async function goMobile(page, name) {
     assert.equal(await page.locator('.persona-compare-panel').count(), 0, 'Persona comparison can be cleared');
     await page.locator('#personaIndexCoverage').selectOption('all');
     await page.locator('#personaIndexSort').selectOption('level');
+    const personaBuildButton = page.locator('.persona-index-detail [data-act="personaCoach"]').first();
+    const selectedPersonaName = (await page.locator('.persona-index-detail .card h2').first().innerText()).split(' · Lv ')[0];
+    await personaBuildButton.click();
+    assert.ok((await page.locator('#main').innerText()).includes('Skill coach · build & inheritance'), 'Persona detail opens the build and inheritance coach directly');
+    assert.equal(await page.locator('#coachTarget').inputValue(), selectedPersonaName, 'build coach opens on the Persona selected in the index');
+    await page.locator('[data-act="personaTab"][data-tab="Index"]').click();
     const personaSocialButton = page.locator('.persona-index-detail [data-act="personaSocialArcana"]').first();
     const personaArcana = await personaSocialButton.getAttribute('data-arcana');
     await personaSocialButton.click();
