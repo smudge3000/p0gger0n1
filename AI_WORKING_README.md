@@ -1,7 +1,7 @@
 ## v0.8.34 Plan-first usability refinement — 2026-12-06
 
 - **Navigation:** Daily Plan is now the default home and the former Overview tab is retired. It repeated recommendations, rescue progress and deadline reminders already shown in the Plan. Level and rescue progress remain visible in the compact status strip; the Plan keeps the actionable recommendations, rescue card and deadline radar.
-- **Date preview:** tapping a date in the Plan's seven-day outlook previews that date in the Plan itself. The preview remains separate from the saved in-game date and tracked progress. The full Calendar remains available through the Plan's calendar action. Returning to Today always opens Plan.
+- **Date preview:** tapping a date in the Plan's seven-day outlook previews that date in the Plan itself. The preview remains separate from the saved in-game date and tracked progress. The full Calendar remains available through the Plan's calendar action. Returning to Today always opens Plan and resets the preview to the saved game date.
 - **Plan content:** date-specific classroom, cooking and homework answers remain available in the selected date's Plan; fixed late-game skip dates are explicitly labelled as having no regular playable day. Time-sensitive recommendations, deadlines and rescue reminders appear before answer/reference cards.
 - **Scope:** no save-schema/storage-key changes, gameplay-data edits, research changes, or automatic progress inference. GitHub Pages only. Candidate remains unpublished pending explicit authorization.
 
