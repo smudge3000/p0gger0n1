@@ -1477,18 +1477,16 @@ function tierListsPage(){
   ['Physical damage',p=>/physical/i.test(p[2])],
   ['Elemental & magic coverage',p=>/fire|ice|electric|wind|light|dark|magic|almighty/i.test(p[2])],
   ['Healing & SP sustain',p=>/healing|recovery|sp/i.test(p[2])],
-  ['Support, defense & utility',p=>/defense|support|opener|utility/i.test(p[2])]
+  ['Support, defense & utility',p=>/defense|support|opener|utility/i.test(p[2])],
+  ['Flexible / general-purpose',p=>/favorite|flexible/i.test(p[2])]
  ];
  const roleCards=groups.map(([title,match])=>{
   const picks=levelPicks.filter(match).sort((a,b)=>a[1]-b[1]);
-  const rows=picks.map(([name,base,role,why])=>[
-   '<button class="text-button" data-act="openPersonaProfile" data-target="'+esc(name)+'">'+esc(name)+'</button>',
-   'Lv '+base,
-   esc(role),
-   esc(why),
-   base<=lv?'<span class="pill">Level met</span>':'<span class="small">+'+(base-lv)+' levels</span>'
-  ]);
-  return '<details class="tier-persona-group" open><summary><b>'+title+'</b><span class="small"> · '+picks.length+' candidates</span></summary>'+tbl(['Persona','Base level','Role','Why consider it','Your level'],rows)+'</details>';
+  const rows=picks.map(([name,base,role,why])=>{
+   const levelNote=base<=lv?'Within your level':'Target · '+(base-lv)+' levels above';
+   return '<article class="fusion-recipe"><div class="row"><button class="text-button" data-act="openPersonaProfile" data-target="'+esc(name)+'">'+esc(name)+' →</button><span class="pill">Lv '+base+'</span></div><p class="small">'+esc(role)+' · '+esc(levelNote)+'</p><p>'+esc(why)+'</p></article>';
+  }).join('');
+  return '<details class="tier-persona-group" open><summary><b>'+title+'</b><span class="small"> · '+picks.length+' candidates</span></summary>'+rows+'</details>';
  }).join('');
  const daily=[['S','Confirmed deadlines and accepted requests'],['S','Missable invitations (confirmed characters only)'],['S','Ready rank-ups (confirmed links only)'],['A','Rainy-day shopping and shrine errands'],['A','Jobs with confirmed links'],['B','Extra grinding']];
  return heading('Reference','Tier lists','Practical, context-dependent guides. Persona recommendations are grouped by role, not presented as universal power rankings.')+
