@@ -66,3 +66,8 @@ The following references are already in `SOURCES.md`. They describe a separate l
 - Optional encounter Electric/save-first advice remains unverified; exact first-action date remains conservative.
 - The later-encounter source cluster has not been integrated into an individual player-facing card. Its source disagreements and platform labels remain separate.
 - No new source discovery, source-register expansion, canonical gameplay data, save schema, quest/inventory ownership, confirmation gates, PR #87, merge or deployment changed. PR #107 remains draft. GitHub Pages only; never Netlify.
+
+
+## Later documentation smoke result
+
+Actions [#3490 / run 47717067166](https://github.com/smudge3000/p0gger0n1/actions/runs/47717067166) ran on documentation commit `9c247be2e719dc5399a462b23927ef98d81d6a10`. Preview integrity passed; smoke was 1,213/1,214 because the public README summary included a non-allowlisted dungeon/source label. That wording was removed in commit `d6f4ceb9d8bd637a33ab92f685d46349a6152887`. Browser QA was skipped. No matching Actions rerun has yet been returned for the corrected README or application/test fix.
