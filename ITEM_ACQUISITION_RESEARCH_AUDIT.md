@@ -669,3 +669,8 @@ This is a source-scoped evidence register assembled from the existing quest audi
 6. Keep Q60 and Q67 Guardian uses separate until consumption/reuse evidence is resolved.
 
 No new sources were added. No canonical gameplay data, classifications, aggregates, app/UI, tests or save data changed.
+
+
+## 19. Sayoko (Devil) Social Link answer research pointer — 2026-12-06
+
+The registered Steam Community “Persona 4 Golden Social Links” guide includes a rank-by-rank Sayoko answer summary. The extracted preferred responses and their one stated Understanding 5 condition are recorded in PRACTICAL_GUIDE_RESEARCH_READINESS.md under “Sayoko (Devil) preferred-answer evidence”. The guide gives no numerical CP values; do not invent them. The structured data/social-progression.js owner remains unpopulated for Sayoko, so this is source research only. Platform/build is unspecified by the Steam page, and this is not direct North American Switch evidence. The separate one-versus-two Hospital Janitor shift activation conflict remains open.
