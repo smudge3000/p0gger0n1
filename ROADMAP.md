@@ -2418,3 +2418,16 @@ No new research, source discovery, canonical gameplay data, localStorage key or 
 
  
 The second pass adds a next-seven-in-game-days deadline/reminder sheet to Today and Plan, preserving the seven-day spoiler boundary, and item/date/slot-specific accessible names for Daily Plan activity checkboxes. No canonical gameplay data or save structure changed. Published main preview and production root were not changed. Next: manual keyboard/focus-order, screen-reader announcement, touch-target and contrast checks; then use player feedback to prioritize the next hierarchy adjustment. Do not merge or deploy.
+
+
+## Next gameplay usability pass — 2026-12-06
+
+**Authorized implementation:** turn the Plan tab into the first decision point and make Social Links substantially more interactive without redesigning the site.
+
+- Daily Plan: promote the save-informed next-action briefing above the detailed datebook; add conditional Social Link answer and active quest-item recommendations when data exists.
+- Social Links: separate character/Arcana, manual rank progress, schedule/requirements and next-rank answers into distinct columns; add search; show answers in expandable controls; adapt to labelled stacked sections on phones.
+- Quest and dungeon prep: reuse existing quest-linked item dependencies and route notes for accepted/collected requests in the preparation view.
+- Errands: group same-location datebook shop/stock/exchange opportunities to reduce unnecessary backtracking.
+- Persona workflow: retain and link the existing roster, Skill Coach and fusion tools rather than creating another data owner.
+
+Acceptance: preserve dark-only mode, save compatibility, encounter confirmation, source provenance and the seven-day spoiler boundary. No deployment, production-root change or PR #87 modification. Exact-head Actions and browser QA are required; physical iPhone Safari remains a separate manual check.

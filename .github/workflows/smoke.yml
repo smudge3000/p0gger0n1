@@ -54,7 +54,7 @@ jobs:
         env:
           INABA_PREVIEW_URL: https://127.0.0.1:4173/preview/v0.8.30/
           INABA_EXPECTED_VERSION: v0.8.30
-          INABA_CACHE_NAME: inaba-web-v0830-daily-plan-rescue-polish-1
+          INABA_CACHE_NAME: inaba-web-v0830-social-links-next-action-1
           INABA_SCOPE_SUFFIX: /preview/v0.8.30/
         run: node tests/browser-smoke.cjs
       - name: Upload v0.8.30 browser QA screenshots

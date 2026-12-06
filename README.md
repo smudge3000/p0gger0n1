@@ -1401,3 +1401,17 @@ The research branch's `preview/v0.8.30/index.html` is synchronized with the cand
 - Completion announcements and progress labels are present in the DOM; actual screen-reader output/interaction has not been tested. Physical-device/touch testing also remains outstanding. CSS contrast ratios are calculated, not measured on physical displays.
 - Visual hierarchy review: Today presents one save-informed next action before secondary urgent reminders and optional suggestions; Plan surfaces near-term dated deadlines, current-day activities and per-slot progress. No further decorative redesign is warranted from this pass.
 - No gameplay data, source records, research classifications, save schema or storage key changed. Research branch only; production root remains v0.8.25, published preview remains v0.8.30, PR #87 remains open/draft/untouched. No merge or deployment.
+
+
+## 2026-12-06 — gameplay-first planning and Social Link dashboard
+
+- The Plan tab now opens with the save-informed **What should I do next?** briefing instead of hiding it below the daily planner. It surfaces urgent reminders, useful next actions, conditional Social Link answer opportunities and active quest-item preparation when existing save/reference data supports them.
+- The Social Links page is reorganized into four information columns: **Social Link**, **Your rank**, **Schedule & requirements**, and **Next-rank answers**. Search filters by name or Arcana. Rank progress remains manually controlled, and dialogue answers are expandable in their own column.
+- On narrow screens, the Social Link columns become clearly labelled stacked sections rather than forcing a tiny four-column table onto a phone.
+- Club-specific Strength and Sun dialogue answers are filtered by the selected sports/cultural club. If the branch is unknown, the page asks the player to set it rather than showing the wrong answers.
+- Existing encounter confirmation, seven-day future-detail hiding, source notes, stat gates and uncertainty labels remain in force. No rank-up is inferred from dialogue answers.
+- Dungeon preparation now includes accepted/collected quest material requests and their existing item quantities/acquisition routes. No duplicate item catalogue was created.
+- Daily Plan logistics group same-location shop, stock, TV Shopping and exchange reminders when the datebook supplies matching locations. These remain recommendations, not confirmations of purchase or completion.
+- Existing Persona roster, Skill Coach, fusion and inventory tools remain the source of truth; no duplicate Persona builder was introduced.
+- Save key/schema, personal progress defaults, canonical gameplay data, source records and research classifications are unchanged. Root and preview HTML remain synchronized.
+- Candidate remains unpublished. No production deployment or PR #87 change. Exact-head automated smoke and desktop/mobile browser QA are required before this candidate is considered verified. Physical iPhone Safari testing remains NOT RUN.

@@ -5,7 +5,7 @@ const path = require('node:path');
 const { chromium } = require('playwright');
 
 const expectedVersion = process.env.INABA_EXPECTED_VERSION || 'v0.8.30';
-const cacheName = process.env.INABA_CACHE_NAME || 'inaba-web-v0830-daily-plan-rescue-polish-1';
+const cacheName = process.env.INABA_CACHE_NAME || 'inaba-web-v0830-social-links-next-action-1';
 const expectedScope = process.env.INABA_SCOPE_SUFFIX || '/preview/v0.8.30/';
 const url = process.env.INABA_PREVIEW_URL || 'https://127.0.0.1:4173/preview/v0.8.30/';
 const output = path.resolve('artifacts/browser-qa');
@@ -99,6 +99,17 @@ async function goMobile(page, name) {
     assert.ok(await page.locator('#enemyq').isVisible(), 'desktop Combat search remains available');
     assert.ok(await page.locator('#weak').isVisible(), 'desktop Combat weakness selector remains available');
     await page.screenshot({ path: path.join(output, 'desktop-combat.png') });
+    await go(page, 'Social links');
+    assert.equal(await page.locator('.social-directory-head [role="columnheader"]').count(), 4, 'Social Links separates identity, rank, schedule and answers into four columns');
+    await page.locator('#socialDirectoryQuery').fill('Yukiko');
+    assert.ok((await page.locator('.social-directory-row').first().innerText()).includes('Yukiko'), 'Social Link search filters the directory by character');
+    await page.screenshot({ path: path.join(output, 'desktop-social-links.png'), fullPage: true });
+    await page.setViewportSize({ width: 390, height: 844 });
+    assert.equal(await page.locator('.social-directory-head').evaluate(el => getComputedStyle(el).display), 'none', 'mobile Social Links hides the wide table header');
+    assert.ok(await page.locator('.social-directory-cell[data-label="Next-rank answers"]').first().isVisible(), 'mobile Social Links keeps the answers section visible and labelled');
+    assert.equal(await page.locator('.social-directory-row').first().evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile Social Links stacks the four columns into one readable column');
+    await page.screenshot({ path: path.join(output, 'mobile-social-links.png'), fullPage: true });
+    await page.setViewportSize({ width: 1440, height: 1000 });
     await go(page, 'Today');
     await page.locator('#nav button[data-go="Today"]').click();
     assert.ok(await page.locator('.next-action-primary').isVisible(), 'Today leads with one save-informed next action');
@@ -106,7 +117,9 @@ async function goMobile(page, name) {
     await page.locator('#date').fill('2011-05-26');
     await page.locator('#date').press('Tab');
     await page.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
-    assert.ok((await page.locator('#main').innerText()).includes('Upcoming deadlines and one-time events'), 'Plan surfaces near-term deadlines');
+    const planContent = await page.locator('#main').innerText();
+    assert.ok(planContent.includes('What should I do next?') && planContent.indexOf('What should I do next?') < planContent.indexOf('My daily plan'), 'Plan leads with the save-informed next-action briefing');
+    assert.ok(planContent.includes('Upcoming deadlines and one-time events'), 'Plan surfaces near-term deadlines');
     assert.ok((await page.locator('#main').innerText()).includes('May 29'), 'Plan gives the next indexed opportunity a visible date');
     assert.ok(await page.locator('#main .daily-plan-date-nav').count() > 0, 'Daily Plan date navigation renders');
     assert.match(await page.locator('.dash-stats').innerText(), /Rescues\s+0\/6/, 'the mini rescue tracker summarizes all six rescues');
