@@ -145,6 +145,7 @@ async function goMobile(page, name) {
     assert.ok(await page.locator('.dungeon-reference-nav button[data-go="Combat"]').isVisible(), 'Boss guide links back to enemy and floor lookup');
     assert.ok(await page.locator('.dungeon-reference-nav button[data-act="personaCoach"]').isVisible(), 'Boss guide links to Persona preparation');
     assert.equal(await page.locator('.boss-guide-grid').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 2, 'desktop Boss Guide uses a two-column encounter layout');
+    assert.equal(await page.locator('.boss-guide-grid .card').filter({ hasText: 'Later-area boss reference' }).count(), 1, 'desktop Boss Guide renders the later-area placeholder only once when its gate is reached');
     assert.ok(await page.locator('.boss-evidence-banner').isVisible(), 'Boss Guide shows the source/platform coverage limitation');
     await page.locator('[data-check="spoilerEncounter1Reached"]').check();
     await page.locator('[data-check="spoilerEncounter2Reached"]').check();
@@ -620,14 +621,18 @@ async function goMobile(page, name) {
     const reducedMotionDuration = await mobilePage.locator('#backdrop').evaluate(el => parseFloat(getComputedStyle(el).transitionDuration));
     assert.ok(reducedMotionDuration <= 0.001, 'reduced-motion preference suppresses drawer transition');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-daily-plan.png'), fullPage: true });
+    await mobilePage.evaluate(() => { const key='inaba-log-v01'; const saved=JSON.parse(localStorage.getItem(key)||'{}'); saved.done={...(saved.done||{}),spoilerThirdDungeonReached:true}; localStorage.setItem(key,JSON.stringify(saved)); });
+    await mobilePage.reload();
     await goMobile(mobilePage, 'Bosses');
     assert.ok(await mobilePage.locator('.boss-evidence-banner').isVisible(), 'mobile Boss Guide shows its evidence limitation');
+    assert.equal(await mobilePage.locator('.boss-guide-grid .card').filter({ hasText: 'Later-area boss reference' }).count(), 1, 'mobile Boss Guide renders the later-area placeholder only once when its gate is reached');
     assert.equal(await mobilePage.locator('.boss-guide-grid').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile Boss Guide stacks encounter cards in one column');
     await mobilePage.locator('[data-check="spoilerEncounter1Reached"]').check();
     await mobilePage.locator('[data-check="spoilerEncounter2Reached"]').check();
     const mobileBossPhases = await mobilePage.locator('.boss-phase h3').allTextContents();
     assert.ok(['Before','During','After'].every(x => mobileBossPhases.includes(x)), 'confirmed mobile boss cards show the three practical phases');
     assert.ok(await mobilePage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'mobile Boss Guide has no horizontal overflow');
+    await mobilePage.evaluate(() => window.scrollTo(0, 0));
     await mobilePage.screenshot({ path: path.join(output, 'mobile-boss-guide.png'), fullPage: true });
     await goMobile(mobilePage, 'Quests');
     assert.equal(await mobilePage.locator('.quest-tabs button.active').innerText(), 'Open', 'Quest Journal defaults to Open');
