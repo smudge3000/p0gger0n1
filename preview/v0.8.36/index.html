@@ -487,7 +487,7 @@ function dailyPlanDatebookContent(d){
  const coverageHtml='<details class="daily-plan-accordion"><summary>Calendar coverage audit <span class="small">· '+coverageAudit.categories.length+' categories</span></summary><p class="small">An empty or missing field is not proof that nothing happens. The statuses below describe research and indexing, not your personal completion.</p>'+coverageRows+'<p class="small">Accepted quest deadlines remain personalized to quests marked Accepted or Collected in your save; they are not guide defaults.</p></details>';
  const fox=record.fox&&identityIsConfirmed({name:'Fox',type:'social',arcana:'Hermit'})?'<p><b>Shrine availability:</b> '+esc(record.fox)+'</p>':'';
  const eventHtml=otherEvents.length?dailyPlanEventRows(otherEvents,d):'<p class="small">No other fixed events or one-time interactions indexed for this date.</p>';
- const activityHtml=otherEvents.length?'<section class="daily-plan-day-activities"><h4>Activities today</h4><div class="daily-plan-event-grid">'+dailyPlanCompactEventRows(otherEvents,d)+'</div></section>':'';
+ const activityHtml=(otherEvents.length||answerHtml)?'<section class="daily-plan-day-activities"><h4>Activities today</h4><div class="daily-plan-event-grid">'+answerHtml+(otherEvents.length?dailyPlanCompactEventRows(otherEvents,d):'')+'</div></section>':'';
  // Keep questLifecycleHtml outside this collapsed reference block so date-linked requests remain visible in the primary Plan view.
  const moreHtml='<details class="daily-plan-accordion daily-plan-more-details"><summary>More for this date · reminders and reference notes</summary>'+missables+priorityToday+triggeredAnswerHtml+socialAnswerHtml+preparationHtml+fox+studyHtml+extrasHtml+jobShiftHtml+usefulToday+dailyPlanPersonalNotesContent(d)+coverageHtml+sourceStatus+'</details>';
  const hasDatebookContext=!!(record.partialDatebook||record.availabilitySource||record.dayLinks?.length||record.nightLinks?.length||record.weather||record.priorities?.length||record.missables?.length||dateEvents.length||answerHtml);
@@ -529,7 +529,6 @@ function dailyPlanner(){
  const activityDone=slots.reduce((n,slot)=>n+Object.values(state.dailyActivities?.[d]?.[slot]||{}).filter(Boolean).length,0);
  const selectedDayCard='<section class="card daily-plan-selected-day"><h2>Selected date &amp; priorities</h2>'+dateNav+dateActions+dayTypeHtml+overview+priorityHtml+storyModeNotice+'</section>';
  const checklistCard='<section class="card daily-plan-checklist" id="plan-activities"><h2>Activity checklist</h2><div class="daily-plan-schedule-head"><div><p class="small">Choose individual activities with Add to plan. Tick Done only after completing one in-game.</p><p class="small"><b>Time costs:</b> Afternoon and Evening choices use that time slot. Free errands and other no-slot activities are labelled separately.</p></div><span class="pill">'+activityDone+' checked</span></div><div class="daily-plan-filter-row"><label class="check"><input type="checkbox" data-act="togglecompleted" '+(dailyPlanHideCompleted?'checked':'')+'> Hide completed activities</label><span class="small">'+(dailyPlanHideCompleted?'Completed items hidden · progress retained':'Completed items shown')+'</span></div>'+slotsHtml+'<p class="small">Guide candidates are not guaranteed appearances or rank-ups. Check your actual schedule, rank, route and prerequisites.</p></section>';
- const answerCard=!futureHidden&&(answerRows(d).length||examInfo(d)||examEvents.some(x=>x[2]===d))?todayAnswers(d):'';
  const identifiedCard=(id,markup)=>markup?markup.replace('class="card','id="'+id+'" class="card'):'';
  const focusCards=[
   identifiedCard('plan-recommendations',strategistBriefCard()),
@@ -538,7 +537,6 @@ function dailyPlanner(){
  ].filter(Boolean).join('');
  const focusGrid='<section class="daily-plan-focus-grid" id="plan-focus" aria-label="Top actions and reminders">'+focusCards+'</section>';
  const datebookCard='<section id="plan-datebook">'+card('Datebook & notes',dailyPlanDatebookContent(d))+'</section>';
- const answersDetails=answerCard?'<details class="daily-plan-reference" id="plan-answers"><summary>School, cooking &amp; homework answers</summary>'+answerCard+'</details>':'';
  const progressDetails='<details class="daily-plan-reference" id="plan-progress"><summary>Progress &amp; Social Link planning</summary>'+card('Progress & planning',dailyPlanProgressContent(d,day)+socialPlanProgressionPanels())+'</details>';
  const outlookDetails='<details class="daily-plan-reference" id="plan-outlook"><summary>Next 7 days <span class="small">· preview another date without changing your save date</span></summary>'+card('Next 7 days',nearbyTimeline())+'</details>';
  const referenceGrid='<section class="daily-plan-reference-grid" aria-label="Supporting references">'+answersDetails+progressDetails+outlookDetails+'</section>';
