@@ -124,9 +124,9 @@ async function goMobile(page, name) {
     await page.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     const planContent = await page.locator('#main').innerText();
     assert.ok(planContent.includes('Selected date & priorities') && planContent.indexOf('Selected date & priorities') < planContent.indexOf('Activity checklist'), 'Plan combines the selected date and priorities above the activity checklist');
-    assert.ok(planContent.includes('Activity checklist') && planContent.indexOf('What should I do next?') < planContent.indexOf('Activity checklist'), 'Plan puts save-informed next actions before the checklist');
+    assert.ok(planContent.includes('Activity checklist') && planContent.indexOf('Activity checklist') < planContent.indexOf('What should I do next?'), 'Plan keeps save-informed next steps below the checklist');
     assert.ok(!planContent.includes('My daily plan') && !planContent.includes('Today’s practical plan'), 'Plan removes duplicate plan headings');
-    assert.ok(await page.locator('#main .daily-plan-focus-grid').count() > 0 && await page.locator('#main .daily-plan-reference-grid').count() > 0, 'Plan separates top actions from the compact reference grid');
+    assert.ok(await page.locator('#main .daily-plan-support-grid').count() > 0 && await page.locator('#main .daily-plan-reference-grid').count() > 0, 'Plan separates top actions from the compact reference grid');
     assert.ok(!planContent.includes('Mark this time slot complete'), 'Plan avoids a redundant time-slot completion control');
     assert.ok(planContent.includes('Upcoming deadlines and one-time events'), 'Plan surfaces near-term deadlines');
     assert.ok(planContent.includes('Next 7 days'), 'Plan keeps the seven-day outlook available as a secondary reference');
