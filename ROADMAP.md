@@ -8,7 +8,7 @@
 - **Inventory:** quest-linked acquisition rows are limited to visible, currently available, non-completed quests in the existing manual Quest Journal state. No inventory ownership or quest completion is inferred.
 - Existing save schema, manual state, source/platform caveats, seven-day spoiler boundary and encounter-confirmation safeguards are preserved. PR #87 remains open, draft and untouched.
 - **Isolated preview:** `preview/v0.8.32/` is the candidate site; the historical `preview/v0.8.31/` snapshot is restored and unchanged.
-- **Verification:** Actions #3024 passed **1,169/1,169 smoke checks**, preview integrity (**24 scripts, 30 offline assets**), and desktop/mobile Playwright QA. Browser errors: **0**. Offline reload and saved-date/rescue-checklist persistence passed. [Actions run and screenshots artifact](https://github.com/smudge3000/p0gger0n1/actions/runs/47610200926).
+- **Verification:** Actions #3031 passed **1,169/1,169 smoke checks**, preview integrity (**24 scripts, 30 offline assets**), and desktop/mobile Playwright QA. Browser errors: **0**. Offline reload and saved-date/rescue-checklist persistence passed. [Actions run](https://github.com/smudge3000/p0gger0n1/actions/runs/47610377105) · [desktop/mobile screenshots](https://github.com/smudge3000/p0gger0n1/actions/runs/47610377105/artifacts/15971191273).
 - **Not tested:** physical iPhone Safari. v0.8.31 remains the published GitHub Pages version; v0.8.32 is not merged or deployed.
 
 ## v0.8.31 published release — 2026-12-06
