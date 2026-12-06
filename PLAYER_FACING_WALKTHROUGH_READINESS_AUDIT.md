@@ -41,11 +41,13 @@
 ### 4. Touch, layout and visual access
 
 - The toggle, close affordance and every destination are comfortably tappable. Aim for 44 × 44 CSS px minimum touch areas; where a smaller target is used, it must satisfy WCAG 2.2 AA Target Size (Minimum) 24 × 24 CSS px or a documented spacing exception.
-- At 200% zoom and a 320 CSS px viewport, content remains usable without clipped destinations or two-dimensional page scrolling. The drawer must not cover the only way to close it.
+- At a 320 CSS px viewport, content reflows without loss of information/functionality or two-dimensional page scrolling except where content inherently requires it (WCAG 2.2 SC 1.4.10). Test 200% text resizing separately (SC 1.4.4); do not treat one as proof of the other. The drawer must not cover the only way to close it.
 - Text contrast meets 4.5:1 for normal text and 3:1 for large text. Focus indicators and meaningful control boundaries meet at least 3:1 contrast against adjacent colors.
 - The drawer remains usable in portrait and landscape, with browser text enlargement and increased system text size. Motion is non-essential and respects `prefers-reduced-motion`.
 
 ### 5. Required manual test pass
+
+Use the execution-ready [ACCESSIBILITY_MANUAL_TEST_RECORD.md](ACCESSIBILITY_MANUAL_TEST_RECORD.md) for session metadata, required environment coverage, individual keyboard/screen-reader/touch checks, defect logging and pass/fail disposition. Each required environment needs its own recorded session. Leave unperformed checks as NOT RUN or BLOCKED, never PASS.
 
 1. **Keyboard-only:** start with the page loaded and no mouse/touch. Traverse the header, open the drawer, visit every destination, move forward into main content and reverse back through the drawer; test Enter, Space, Escape, close toggle, backdrop and destination activation. Repeat with the drawer initially closed and after a page change.
 2. **Screen reader:** test at minimum VoiceOver with Safari on iOS and TalkBack with Chrome on Android. Also test one desktop screen-reader/browser combination (NVDA with Firefox or Chrome, or VoiceOver with Safari). Confirm names, roles, expanded state, landmark navigation, current-page state, focus order and destination context.
