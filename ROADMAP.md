@@ -2635,3 +2635,10 @@ The user explicitly authorized implementation of the high-priority Persona guide
 - Persona Index navigation is available from recommendation cards. No roster or encounter-confirmation state is changed by navigation.
 
 This reuses existing records and registered sources; no new source discovery, canonical Persona records, fusion/acquisition data, classifications or aggregates were added. Level is not treated as power or availability. No direct North American Switch verification is claimed. App label and service-worker cache key advanced to v0.8.37. Next gameplay-led review should use the user's actual play session feedback to refine role groupings and shortlist usefulness; do not expand into a full 226-form ranking without new evidence and explicit scope.
+
+
+## 2026-12-06 — enemy reference evidence coverage
+
+Completed the bounded existing-data audit in `ENEMY_REFERENCE_COVERAGE_AUDIT.md`. Current coverage: 60 enemy records (14 Castle, 21 Steamy Bathhouse, 25 Marukyu Striptease), 24 quest enemy-drop routes, ten Bathhouse floor records, and floor bands already present on all 25 Marukyu enemy rows. There is no full-game enemy denominator, no structured enemy skill list, and no drop-rate/guaranteed-drop/repeatability data. Sixteen enemy rows have blank weakness fields; do not interpret them as neutral. Castle floor coverage remains insufficient for a floor selector. The current enemy cards directly link only three numbered quest notes; most of the existing 24 routes are still discoverable through the Quest Journal/Inventory crosswalk.
+
+**Next candidate improvements (not yet authorized):** exact-name enemy-to-quest shortcuts for the existing route records, then a bounded Marukyu floor selector using the current floor-band fields. Keep disjoint ranges, rain-only conditions, `Any`, source/platform provenance and all unresolved quest-floor disagreements. No new sources, canonical data, UI or test changes were made in this audit.
