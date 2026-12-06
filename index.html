@@ -198,6 +198,20 @@ header .version{display:inline-block;white-space:nowrap;font-size:11px;font-weig
 .combat-filter-field{display:grid;gap:5px;min-width:150px;flex:1;font-size:12px;font-weight:800}
 .combat-filter-field input,.combat-filter-field select{width:100%;min-height:42px}
 .combat-match-count{padding:10px 4px}
+.enemy-reference-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.enemy-reference-card{min-width:0;border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--paper)}
+.enemy-reference-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.enemy-reference-head h3{margin:0 0 5px;font-size:16px}
+.enemy-reference-meta{display:flex;gap:6px;flex-wrap:wrap}
+.enemy-reference-meta span,.enemy-weakness-tag{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:3px 7px;font-size:11px;font-weight:750}
+.enemy-reference-hp{white-space:nowrap;font-size:13px;font-weight:850}
+.enemy-reference-detail{margin-top:10px}
+.enemy-reference-detail .eyebrow{margin-bottom:5px}
+.enemy-weakness-tags{display:flex;gap:5px;flex-wrap:wrap}
+.enemy-weakness-tag{color:var(--green)}
+.enemy-reference-note{font-size:13px;margin:4px 0 0}
+.enemy-reference-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
+.enemy-reference-actions button{min-height:36px;padding:6px 10px;font-size:12px}
 .dungeon-reference-nav{align-items:center;flex-wrap:wrap}
 .dungeon-reference-nav button:first-child{margin-right:auto}
 .combat-bottom-links{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
@@ -205,7 +219,7 @@ header .version{display:inline-block;white-space:nowrap;font-size:11px;font-weig
 .combat-dock-floor{display:flex;align-items:center;gap:8px;min-width:0}
 .combat-dock-floor label{font-size:12px;font-weight:800}
 .combat-dock-floor select{min-width:0;flex:1;min-height:44px}
-@media(max-width:760px){.dungeon-hub-shortcuts{grid-template-columns:1fr}.combat-filter-bar{display:grid;grid-template-columns:1fr 1fr;align-items:end}.combat-filter-field:first-child{grid-column:1/-1}.combat-match-count{padding:4px 0}.dungeon-reference-nav button{min-height:42px}.combat-bottom-links{display:grid;grid-template-columns:1fr 1fr}.combat-bottom-links button{min-height:42px}}
+@media(max-width:760px){.dungeon-hub-shortcuts{grid-template-columns:1fr}.combat-filter-bar{display:grid;grid-template-columns:1fr 1fr;align-items:end}.combat-filter-field:first-child{grid-column:1/-1}.combat-match-count{padding:4px 0}.enemy-reference-list{grid-template-columns:1fr}.enemy-reference-card{padding:11px}.dungeon-reference-nav button{min-height:42px}.combat-bottom-links{display:grid;grid-template-columns:1fr 1fr}.combat-bottom-links button{min-height:42px}}
 .dungeon-hub-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
 .dungeon-hub-grid>.card{min-width:0}.dungeon-hub-grid>.card.full{grid-column:1/-1}
 .dungeon-prep-progress{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
@@ -903,9 +917,15 @@ function combat(){
  const areas='<div class="bar tabs dungeon-reference-nav"><button data-go="Preparation">← Dungeon hub</button><button data-dungeon="Bathhouse" class="'+(filters.dungeon==='Bathhouse'?'active':'')+'">Steamy Bathhouse</button><button data-dungeon="Castle" class="'+(filters.dungeon==='Castle'?'active':'')+'">Yukiko’s Castle</button>'+(dungeonAvailable('Marukyu')?'<button data-dungeon="Marukyu" class="'+(filters.dungeon==='Marukyu'?'active':'')+'">Marukyu Striptease</button>':'')+'<button data-go="Bosses" class="push">Boss guide →</button></div>';
  const floorControl=filters.dungeon==='Bathhouse'?'<label class="combat-filter-field">Floor<select id="combatFloor"><option value="all" '+(filters.floor==='all'?'selected':'')+'>All reached floors</option>'+Array.from({length:reached},(_,i)=>'<option value="'+(i+1)+'" '+(String(filters.floor)===String(i+1)?'selected':'')+'>'+(i+1)+'F</option>').join('')+'</select></label>':'';
  const laterGate=state.date>='2011-06-18'&&!state.done?.spoilerThirdDungeonReached?card('Later-area access',spoilerNotice('Reference entries remain hidden until you confirm that you have reached this area.')+check('spoilerThirdDungeonReached','I have reached this area')):'';
- const resultContent=rows.length?tbl(['Enemy','Level','HP','Weakness','Resistances / notes'],rowData):'<p class="small">No indexed enemies match this dungeon, floor and filter combination. Try another floor or clear the weakness/search filters. This does not mean the floor has no other encounters.</p>';
+ const enemyCards=rows.map(x=>{
+  const weaknesses=x[4]?x[4].split(',').filter(Boolean):[];
+  const questMatch=String(x[5]||'').match(/(?:Quest\\s*|Q)(\\d+)/i);
+  const note=safeIdentityText(x[5]||'No additional note indexed.');
+  return '<article class="enemy-reference-card"><div class="enemy-reference-head"><div><h3>'+esc(safeIdentityText(x[1]))+'</h3><div class="enemy-reference-meta"><span>Lv '+esc(x[2])+'</span><span>Area: '+esc(filters.dungeon==='Bathhouse'?'Steamy Bathhouse':filters.dungeon==='Castle'?'Castle':'Marukyu')+'</span></div></div><div class="enemy-reference-hp">'+esc(x[3])+' HP</div></div><div class="enemy-reference-detail"><span class="eyebrow">Weak to</span><div class="enemy-weakness-tags">'+(weaknesses.length?weaknesses.map(w=>'<span class="enemy-weakness-tag">'+esc(w)+'</span>').join(''):'<span class="small">No weakness recorded in this index</span>')+'</div></div><div class="enemy-reference-detail"><span class="eyebrow">Other indexed notes</span><p class="enemy-reference-note">'+esc(note)+'</p></div>'+(questMatch?'<div class="enemy-reference-actions"><button data-go="Quests" data-quest-id="'+Number(questMatch[1])+'" aria-label="Open Quest '+Number(questMatch[1])+' in Quest Journal">Open Q'+Number(questMatch[1])+' →</button></div>':'')+'</article>';
+ }).join('');
+ const resultContent=rows.length?'<div class="enemy-reference-list">'+enemyCards+'</div>':'<p class="small">No indexed enemies match this dungeon, floor and filter combination. Try another floor or clear the weakness/search filters. This does not mean the floor has no other encounters.</p>';
  const floorHint=filters.dungeon==='Bathhouse'?'<p class="small">Floor filtering uses the recorded Steamy Bathhouse floor lists and only offers floors you have marked as reached in My save. Rain-only encounters are listed separately in each floor reference.</p>':'<p class="small">Floor-by-floor listings are not currently indexed for this area. Enemy details below are area-level references; no floor placement is inferred.</p>';
- return heading('TV World','Enemies & floors','Choose a dungeon, narrow to a reached floor, then filter by weakness or search the indexed enemy details.')+laterGate+areas+'<div class="combat-filter-bar"><label class="combat-filter-field">Search<input type="search" id="enemyq" placeholder="Enemy, weakness, material or note…" value="'+esc(filters.q)+'"></label>'+floorControl+'<label class="combat-filter-field">Weakness<select id="weak">'+opt(['all','Physical','Fire','Ice','Electric','Wind','Light','Dark','None'],filters.weak)+'</select></label><span class="small combat-match-count">'+rows.length+' matches</span></div>'+card(filters.floor==='all'?'Indexed enemies':('Floor '+filters.floor+'F · indexed encounters'),resultContent)+floorHint+(filters.dungeon==='Bathhouse'?bathhouseFloorGuide():card('Floor coverage','<p>Floor-by-floor enemy and chest records for this area have not yet been indexed. The current table does not assign enemies to floors.</p>'))+'<div class="combat-bottom-links"><button data-go="Preparation">Dungeon hub</button><button data-go="Bosses">Boss guide</button><button data-go="Quests">Quest journal</button></div>'+combatQuickControls();
+ return heading('TV World','Enemies & floors','Choose a dungeon, narrow to a reached floor, then filter by weakness or search the indexed enemy details.')+laterGate+areas+'<div class="combat-filter-bar"><label class="combat-filter-field">Search<input type="search" id="enemyq" placeholder="Enemy, weakness, material or note…" value="'+esc(filters.q)+'"></label>'+floorControl+'<label class="combat-filter-field">Weakness<select id="weak">'+opt(['all','Physical','Fire','Ice','Electric','Wind','Light','Dark','None'],filters.weak)+'</select></label><span class="small combat-match-count">'+rows.length+' matches</span></div>'+card(filters.floor==='all'?'Indexed enemies':('Floor '+filters.floor+'F · indexed encounters'),resultContent)+floorHint+(filters.dungeon==='Bathhouse'?bathhouseFloorGuide():card('Floor coverage','<p>Floor-by-floor enemy and chest records for this area have not yet been indexed. The current table does not assign enemies to floors.</p>'))+'<div class="combat-bottom-links"><button data-go="Preparation">Dungeon hub</button><button data-go="Bosses">Boss guide</button><button data-go="Personas">Persona builds & skills</button><button data-go="Quests">Quest journal</button></div>'+combatQuickControls();
 }
 
 function thirdBossCard(){if(!state.done?.spoilerThirdDungeonReached)return '';return card('Later-area boss reference','<p>Later-area boss details are not yet indexed. This section remains generic until the encounter is separately researched and spoiler-gated.</p>')}
