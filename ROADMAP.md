@@ -2449,3 +2449,43 @@ Acceptance: preserve dark-only mode, save compatibility, encounter confirmation,
 - Root and `preview/v0.8.30` app assets are synchronized. The service-worker cache was advanced for this candidate.
 - Social Links retains the daily availability panel and existing rank-choice details alongside the new rank/answer columns.
 - The research candidate remains unpublished. No production deployment, PR #87 change, or save-schema change. Physical iPhone Safari testing remains NOT RUN.
+
+
+## Current agreed roadmap — 2026-12-06
+
+This is the active priority order. It supersedes older handoffs that would continue broad UI/accessibility redesign, repeat completed item research, or add features without gameplay evidence.
+
+### 1. Focused Item and Equipment usability audit
+
+Inspect the existing Item, Equipment, Inventory, Quest Journal, Daily Plan and acquisition-reference experience as one connected workflow. Reuse the existing item/quest records and acquisition chains. Check whether a player can quickly understand:
+- what an item/material is needed for and in what quantity;
+- where and how it is obtained, including dungeon/floor/enemy, shop, exchange and intermediate-item steps;
+- which requirements are quest-related versus equipment materials;
+- Daidara unlock conditions and relevant equipment routes;
+- important deadlines and recommended acquisition timing;
+- how to move directly between related records and the next useful action.
+
+First map what is already present. Separate missing evidence from information that exists but is hard to find or poorly presented. Make only improvements that solve a demonstrated usability problem. Do not rebuild the item database, duplicate quest/item records, infer inventory ownership or quest completion, or add maintenance-heavy tracking. Preserve save compatibility and existing manual progress.
+
+### 2. Complete Persona Database research
+
+Continue the existing research toward full acceptance of all 226 applicable individual forms, within the already approved scope. Read the research ledger and relevant evidence first. Reuse completed research, investigate only concrete remaining gaps, and preserve source provenance, platform limitations, uncertainty and disagreements. Do not expand the target or silently infer missing field meanings.
+
+### 3. Gameplay-led refinement
+
+After Persona research is complete, return to the user's actual playthrough. The user's reports of missing, confusing, hard-to-find or poorly prioritized information should drive the next changes. Do not invent a new feature roadmap or turn the guide into a spreadsheet-maintenance obligation.
+
+### Product principles
+
+- Inaba Log is a decision-support guide, not a second job.
+- Make today's priorities, useful recommendations, deadlines, acquisition routes and next actions easy to see.
+- Favor visible, concise information and direct navigation over extra taps and hidden detail sheets.
+- Use checklists and manual tracking only when they reduce cognitive load.
+- Do not infer inventory ownership, quest acceptance or completion.
+- Preserve the dark-only direction, mobile usability, spoiler boundaries, source provenance, platform labels and save compatibility.
+- GitHub Pages only. Never Netlify. PR #87 remains untouched. Do not merge the research branch wholesale.
+- Physical iPhone Safari testing remains NOT RUN until actually performed.
+
+### Publication note
+
+The v0.8.30 candidate was merged via PR #100 at `fc82396122d4e572ec0dad9f5cc6a7237de3be28`. Main Actions #2914 and GitHub Pages deployment #155 both passed on main HEAD `6b096020a9e9b938bddd4325848cf890c3960251`. However, the user reports still seeing v0.8.29. Repository source and successful deployment are not sufficient to declare the user's live view updated; investigate the actual deployed response/cache before claiming resolution.
