@@ -161,6 +161,7 @@ async function goMobile(page, name) {
     assert.ok(personaDetailBox.x > personaListBox.x, 'selected Persona details sit beside the index list on desktop');
     assert.ok(await page.locator('.persona-index-detail .card h2').count() > 0, 'selected Persona details appear immediately in the side panel');
     assert.ok(await page.locator('#personaIndexSort').count()===1 && await page.locator('#personaIndexCoverage').count()===1, 'Persona Index exposes sorting and profile-coverage filters');
+    // Exercise the new functionality on the isolated preview at the exact candidate head.
     await page.locator('#personaIndexSort').selectOption('name');
     assert.equal(await page.locator('#personaIndexSort').inputValue(), 'name', 'Persona sort mode can be changed');
     await page.locator('#personaIndexCoverage').selectOption('full');
