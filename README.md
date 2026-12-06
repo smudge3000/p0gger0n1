@@ -1564,3 +1564,8 @@ This is a bounded owner reconciliation, not an exhaustive permanent-opportunity 
 
 - Completed a bounded reinspection of already-registered evidence for job lifecycle, shop access/stock, exchange repeatability, TV Shopping acquisition alternatives and multi-quest fish reuse. The detailed source findings and unresolved limits remain in the existing research audit/readiness/ledger documents.
 - This was documentation-only: no gameplay data, classifications, aggregates, application/UI, tests or save structures changed. No source discovery, merge or deployment. PR #87 remains untouched; PR #107 remains draft.
+
+
+## v0.8.37 Persona guide usability update — 2026-12-06
+
+The Persona Tier Lists and Best Personas for Your Level sections were refreshed using the existing 31 curated recommendations. The level guide now shows current-level options and near-term targets, with role/rationale/build guidance visible before encounter confirmation; fusion and acquisition details remain protected. The Tier Lists page groups recommendations by practical role instead of using unsupported universal S/A/B ratings. Persona Index navigation is available from each recommendation. No canonical Persona records, fusion data, save schema or source pool changed. See section 84 of `PERSONA_DATABASE_RESEARCH.md` for scope and evidence limits.
