@@ -598,3 +598,35 @@ The remaining Shiroku Pub exchange relationships were reviewed against the exist
 - Pub stock markers, unknown availability rows, repeatability and quantity limits remain caveated in the source audit. The current integration is sufficient for the connected quest route; no standalone 34-row Pub catalogue is justified by the present gameplay need.
 - The v0.8.31 Inventory crosswalk separately exposes the eight Daidara material-sale equipment unlocks. Retained quest hand-in quantities remain separate from additional sale quantities. No new source, canonical item database or inventory inference was introduced.
 
+
+
+## 17. Permanent missables and practical logistics evidence map — 2026-12-06
+
+This section connects the existing acquisition crosswalk to datebook missables, jobs, ordinary shops, Shiroku exchanges and Tanaka offers. It is a research map only; it does not add a second catalogue or change canonical data.
+
+### Existing owner and evidence map
+
+| Relationship | Existing owner/evidence | Status and unresolved edge |
+|---|---|---|
+| Permanent reward / one-time opportunity → date or trigger → last-safe action | Monthly datebooks' `missables`, book and event notes; core quest date/prerequisite/deadline fields; `QUEST_RESEARCH_AUDIT.md` | Useful selected reminders and known dependencies exist, but no exhaustive cross-domain missable/one-time reward register is established. Blank deadline fields and absent entries are not proof of no deadline. Keep acceptance cutoff, conservative completion target, hard expiry and trigger separate. |
+| Job → unlock/stat gate → weekday/time/weather → shift | Six-job summary in `index.html`; datebook `jobShifts`; selected calendar/job research | Six jobs and selected stat/schedule examples are present. Full unlock/acceptance lifecycle, weather exceptions and date/platform reconciliation are partial. A candidate shift is not proof of accepted/completed work. |
+| Shop → access/date stock → price/input → purchase | Existing datebook `shopStock`; registered Yomenaido, Shiroku Store, Croco Fur, Souzai and Daidara notes | Selected dates/prices and the Daidara equipment/material table exist. No complete ordinary-shop stock history. A listed item, dated stock, access, purchase and owned state remain separate. |
+| Shiroku Pub → input items → exchange → output → repeatability | Registered 34-output Pub transcription; April 18 six-exchange audit; Q67 dependency | Selected inputs/outputs and stock markers are documented. Earliest access, full quantities, all stock windows and repeatability remain partial. Preserve April 19 bug trade versus April 20 jewel exchange. |
+| Tanaka broadcast → date/offer bundle → item route → first acquisition | Selected datebook offer records and registered broadcast notes | Selected offers exist; no complete all-date bundle/price/first-acquisition history. Do not treat a missing offer row as proof of no broadcast or item availability. |
+| Quest prerequisite → item acquisition → material sale/exchange → hand-in → reward | 69 core quest records; 43 supplemental guidance entries; this audit's sections 8–16 | Reuse the completed quest audit and crosswalk. Preserve Q47-before-Q51, Q24→Q51, Q32→Q38, Q54→Q61, Q66→Q67, Q60/Q67 Guardian reuse uncertainty, Q64 answer/reward mismatch and Q67 exchange-output/reward disagreement. |
+
+### High-value dependency warnings
+
+- Q47 must be fully completed and handed in before Q51 is accepted, based on the RPG Site-reported Power Rock drop lock. This is guide evidence, not Switch capture.
+- Daidara unlock materials are sold to unlock equipment; the equipment purchase and any apprentice exchange are separate steps. Keep Q31, Q34, Q47 and Q66 roles/quantities distinct.
+- Q60 and Q67 both require a Samegawa Guardian for different actions. Consumption, reuse and total quantity remain unknown; do not assume a single fish satisfies both.
+- Q54's Steak Skewer/dog sequence precedes Q61's five-distinct-fish/five-day cat sequence. Keep visit/day wording and the stat gate source-scoped.
+- Q67's Guardian → Mondo Stone → Animal Paw exchange is already represented in the existing dependency model and Inventory route. Do not add a duplicate Pub catalogue.
+
+### Next evidence priorities
+
+1. Cross-check datebook missables and existing quest deadlines to assemble a source-scoped list of permanent rewards and one-time opportunities, marking last-safe dates only where supported.
+2. Reconcile job unlock, stat, schedule and weather claims across the six embedded job definitions and existing datebook shifts.
+3. Reconcile dated stock/access/price evidence for ordinary shops and Tanaka without treating selected datebooks as exhaustive.
+4. Resolve Shiroku access, stock and repeatability only where the registered source text supports it; keep the existing 34-output transcription as the source owner.
+5. Keep unresolved claims and platform/build labels visible. No new sources, no direct North American Switch claim, no canonical data/UI/test/save changes.
