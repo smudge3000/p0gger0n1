@@ -1,3 +1,9 @@
+## v0.8.34 Plan-first usability refinement — 2026-12-06
+
+- **Navigation:** Daily Plan is now the default home and the former Overview tab is retired. It repeated recommendations, rescue progress and deadline reminders already shown in the Plan. Level and rescue progress remain visible in the compact status strip; the Plan keeps the actionable recommendations, rescue card and deadline radar.
+- **Date preview:** tapping a date in the Plan's seven-day outlook previews that date in the Plan itself. The preview remains separate from the saved in-game date and tracked progress. The full Calendar remains available through the Plan's calendar action.
+- **Scope:** no save-schema/storage-key changes, gameplay-data edits, research changes, or automatic progress inference. GitHub Pages only. Candidate remains unpublished pending explicit authorization.
+
 ## v0.8.34 gameplay feedback candidate — 2026-12-06
 
 - **Status:** verified focused Plan usability candidate on `gameplay-feedback/v0.8.34`, in draft PR [#104](https://github.com/smudge3000/p0gger0n1/pull/104). Not merged or published. GitHub Pages remains the only deployment target.
