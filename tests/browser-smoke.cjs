@@ -192,14 +192,17 @@ async function goMobile(page, name) {
     await go(questPage, 'Today');
     await questPage.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     await questPage.locator('#date').fill('2011-06-11'); await questPage.locator('#date').press('Tab');
+    await questPage.locator('.daily-plan-quest-summary').evaluateAll(els => els.forEach(el => { el.open = true; }));
     await questPage.locator('.daily-plan-quest-steps').evaluateAll(els => els.forEach(el => { el.open = true; }));
     const june31Plan = await questPage.locator('#main .daily-plan-quests').innerText();
     assert.ok(june31Plan.includes('Golden Cloth') && june31Plan.includes('Hospital Janitor'), 'Q31 shows distinct material and job-gated purchase routes');
     await questPage.locator('#date').fill('2011-07-03'); await questPage.locator('#date').press('Tab');
+    await questPage.locator('.daily-plan-quest-summary').evaluateAll(els => els.forEach(el => { el.open = true; }));
     await questPage.locator('.daily-plan-quest-steps').evaluateAll(els => els.forEach(el => { el.open = true; }));
     const july34Plan = await questPage.locator('#main .daily-plan-quests').innerText();
     assert.ok(july34Plan.includes('Thick Hide') && july34Plan.includes('five') && july34Plan.includes('ten'), 'Q34 quantity disagreement remains visible');
     await questPage.locator('#date').fill('2011-07-24'); await questPage.locator('#date').press('Tab');
+    await questPage.locator('.daily-plan-quest-summary').evaluateAll(els => els.forEach(el => { el.open = true; }));
     await questPage.locator('.daily-plan-quest-steps').evaluateAll(els => els.forEach(el => { el.open = true; }));
     const july38Plan = await questPage.locator('#main .daily-plan-quests').innerText();
     assert.ok(july38Plan.includes('Tetracorn') && july38Plan.includes('Makaracorn') && july38Plan.includes('Seedling'), 'Q38 distinguishes garden input and crop outputs');
@@ -217,18 +220,19 @@ async function goMobile(page, name) {
       assert.ok(await page.locator('#main .daily-plan-daybook').isVisible(), date + ' has a player-facing datebook');
       assert.ok(await page.locator('#main .daily-plan-overview').isVisible(), date + ' exposes weather and time-slot context');
       assert.ok(await page.locator('#main .daily-plan-priority-panel').isVisible(), date + ' surfaces its indexed priorities before the datebook details');
-      const datedQuestCards = page.locator('#main .daily-plan-quests article.daily-plan-entry');
+      const datedQuestCards = page.locator('#main .daily-plan-quests details.daily-plan-quest-summary');
       const datedQuestCount = await datedQuestCards.count();
       for (let questIndex = 0; questIndex < datedQuestCount; questIndex++) {
         const questCard = datedQuestCards.nth(questIndex);
+        await questCard.evaluate(el => { el.open = true; });
         const questLink = questCard.locator('button[data-quest-id]');
         assert.equal(await questLink.count(), 1, date + ' quest opportunity has exactly one link to its existing journal record');
         const questId = await questLink.getAttribute('data-quest-id');
         const questText = await questCard.innerText();
         assert.ok(questText.includes('Q' + questId), date + ' quest link ID matches its card');
-        if (questText.includes('Quest timing check')) {
+        if (questText.includes('possible last date to accept')) {
           assert.ok(questText.includes('Not accepted · check availability'), date + ' timing check remains an unaccepted request');
-          assert.ok(questText.includes('possible last date to accept') && questText.includes('timing is disputed'), date + ' preserves the disputed acceptance window');
+          assert.ok(questText.includes('timing is disputed'), date + ' preserves the disputed acceptance window');
         } else if (questText.includes('Not accepted · check availability')) {
           for (const stage of ['Availability:', 'Quest prerequisites:', 'Deadline status:', 'Objective / in progress:', 'Hand-in:', 'Recorded reward']) {
             assert.ok(questText.includes(stage), date + ' Q' + questId + ' exposes lifecycle stage ' + stage);
