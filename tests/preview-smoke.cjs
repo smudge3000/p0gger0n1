@@ -30,7 +30,7 @@ for (const icon of manifest.icons || []) {
   assert.ok(fs.existsSync(path.join(previewRoot, icon.src)), 'candidate manifest icon exists: ' + icon.src);
 }
 for (const file of ['index.html', 'sw.js', ...new Set([...scripts, ...assets].map(x => x.replace(/^\.\//, '')).filter(Boolean))]) {
-  if (/\\.png$/i.test(file)) {
+  if (/\.png$/i.test(file)) {
     assert.ok(fs.statSync(path.join(previewRoot, file)).size > 100, 'candidate binary image asset exists: ' + file);
     continue;
   }
