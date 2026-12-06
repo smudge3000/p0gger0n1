@@ -104,8 +104,8 @@ async function goMobile(page, name) {
     assert.ok(await page.locator('.dungeon-hub-intro').isVisible(), 'Dungeon hub explains the preparation flow and checklist progress');
     assert.equal(await page.locator('.dungeon-check-groups').count(), 1, 'Dungeon hub groups checks by party, Persona and quest needs');
     assert.equal(await page.locator('.dungeon-tool-link').count(), 5, 'Dungeon hub provides five direct dungeon reference destinations');
-    assert.ok(await page.locator('button[data-go="Combat"]').isVisible(), 'Dungeon hub links to enemy and floor lookup');
-    assert.ok(await page.locator('button[data-go="Bosses"]').isVisible(), 'Dungeon hub links to the boss guide');
+    assert.ok(await page.locator('.dungeon-tool-link button[data-go="Combat"]').isVisible(), 'Dungeon hub links to enemy and floor lookup');
+    assert.ok(await page.locator('.dungeon-tool-link button[data-go="Bosses"]').isVisible(), 'Dungeon hub links to the boss guide');
     await page.screenshot({ path: path.join(output, 'desktop-dungeon-hub.png'), fullPage: true });
     await go(page, 'Social links');
     assert.equal(await page.locator('.social-directory-head [role="columnheader"]').count(), 4, 'Social Links separates identity, rank, schedule and answers into four columns');
