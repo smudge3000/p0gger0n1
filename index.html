@@ -919,7 +919,7 @@ function combat(){
  const laterGate=state.date>='2011-06-18'&&!state.done?.spoilerThirdDungeonReached?card('Later-area access',spoilerNotice('Reference entries remain hidden until you confirm that you have reached this area.')+check('spoilerThirdDungeonReached','I have reached this area')):'';
  const enemyCards=rows.map(x=>{
   const weaknesses=x[4]?x[4].split(',').filter(Boolean):[];
-  const questMatch=String(x[5]||'').match(/(?:Quest\\s*|Q)(\\d+)/i);
+  const questMatch=String(x[5]||'').match(/(?:Quest\s*|Q)(\d+)/i);
   const note=safeIdentityText(x[5]||'No additional note indexed.');
   return '<article class="enemy-reference-card"><div class="enemy-reference-head"><div><h3>'+esc(safeIdentityText(x[1]))+'</h3><div class="enemy-reference-meta"><span>Lv '+esc(x[2])+'</span><span>Area: '+esc(filters.dungeon==='Bathhouse'?'Steamy Bathhouse':filters.dungeon==='Castle'?'Castle':'Marukyu')+'</span></div></div><div class="enemy-reference-hp">'+esc(x[3])+' HP</div></div><div class="enemy-reference-detail"><span class="eyebrow">Weak to</span><div class="enemy-weakness-tags">'+(weaknesses.length?weaknesses.map(w=>'<span class="enemy-weakness-tag">'+esc(w)+'</span>').join(''):'<span class="small">No weakness recorded in this index</span>')+'</div></div><div class="enemy-reference-detail"><span class="eyebrow">Other indexed notes</span><p class="enemy-reference-note">'+esc(note)+'</p></div>'+(questMatch?'<div class="enemy-reference-actions"><button data-go="Quests" data-quest-id="'+Number(questMatch[1])+'" aria-label="Open Quest '+Number(questMatch[1])+' in Quest Journal">Open Q'+Number(questMatch[1])+' →</button></div>':'')+'</article>';
  }).join('');
