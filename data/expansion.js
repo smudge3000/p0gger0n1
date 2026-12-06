@@ -98,33 +98,42 @@ function dailyScheduleCard(d){
  const r=scheduleDay(d),slots=r?'<p><b>Free time:</b> Day '+esc(slotLabels[r[2]])+' · Night '+esc(slotLabels[r[3]])+'</p>'+(r[4]?'<p>'+esc(safeIdentityText(r[4]))+'</p>':''):'<p class="small">Exact time-slot restrictions are not indexed for this date.</p>';
  return card('Daily availability · '+dateLabel(d),'<p><b>Weather:</b> '+esc(weatherFor(d).join(' · '))+'</p>'+slots+'<p><b>Encounter-confirmed Social Links:</b> '+(candidates.length?candidates.map(([l,s])=>esc(l[1])+' ('+esc(s)+')').join(' · '):'None to display yet')+'</p><p class="small">Guide-sourced candidates stay hidden until you confirm meeting the corresponding person. A calendar date alone never confirms an encounter.</p>');
 }
+let socialDirectoryQuery='';
 function socialDirectoryPage(){
  const knownNames=new Set(['Yosuke','Chie','Yukiko','Nanako','Dojima','Marie','Adachi','Margaret','Kanji','Eri'].map(n=>n.toLowerCase()));
  const rows=linkDirectory.filter(([arc,n])=>identityIsConfirmed({name:n,type:'social',arcana:arc})||knownNames.has(String(n).toLowerCase()));
- const confirmedRows=rows.filter(([arc,n])=>identityIsConfirmed({name:n,type:'social',arcana:arc}));
- const knownOnlyRows=rows.filter(([arc,n])=>!identityIsConfirmed({name:n,type:'social',arcana:arc}));
- const nameOnly=([arc,n])=>'<div class="fusion-recipe"><div class="row"><b><span data-visible-identity-name="true">'+esc(n)+'</span></b><span class="pill">'+esc(arc)+'</span></div><p class="small">Name visible · encounter details locked</p><p class="small">Schedules, rank choices, locations and character-specific requirements appear after you confirm meeting this person.</p></div>';
+ const query=socialDirectoryQuery.trim().toLowerCase();
+ const matches=rows.filter(([arc,n])=>!query||[arc,n].join(' ').toLowerCase().includes(query));
+ const confirmedRows=matches.filter(([arc,n])=>identityIsConfirmed({name:n,type:'social',arcana:arc}));
+ const knownOnlyRows=matches.filter(([arc,n])=>!identityIsConfirmed({name:n,type:'social',arcana:arc}));
+ const dayNames=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+ const header='<div class="social-directory-head" role="row"><div role="columnheader">Social Link</div><div role="columnheader">Your rank</div><div role="columnheader">Schedule &amp; requirements</div><div role="columnheader">Next-rank answers</div></div>';
+ const nameOnly=([arc,n])=>'<div class="social-directory-row social-directory-locked" role="row"><div class="social-directory-cell" role="cell" data-label="Social Link"><b><span data-visible-identity-name="true">'+esc(n)+'</span></b><span class="pill">'+esc(arc)+'</span></div><div class="social-directory-cell" role="cell" data-label="Your rank"><span class="small">Not tracked yet</span></div><div class="social-directory-cell" role="cell" data-label="Schedule & requirements"><span class="small">Confirm your encounter to unlock personal schedule and route details.</span></div><div class="social-directory-cell social-directory-answers" role="cell" data-label="Next-rank answers"><span class="small">Answers appear after encounter confirmation.</span></div></div>';
  const confirmedCards=confirmedRows.map(l=>{
   const [arc,n,start,time,daysList,rain,loc,req,stat,min]=l;
-  const rank=Number(state.links[arc]||0),futureHidden=spoilerFar(start);
-  const status=futureHidden?'Future availability hidden until within seven days.':linkStatus(l,state.date);
-  const timeText=futureHidden?'Hidden until within seven days':time;
-  const startText=futureHidden?'Hidden until within seven days':dateLabel(start);
-  const dayNames=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  const rank=Number(state.links[arc]||0),futureHidden=spoilerFar(start),status=futureHidden?'Future availability hidden until within seven days.':linkStatus(l,state.date);
   const scheduleText=futureHidden?'Hidden until within seven days':(Array.isArray(daysList)&&daysList.length?daysList.map(d=>dayNames[d]).join(', '):time);
   const locationText=futureHidden?'Hidden until within seven days':safeIdentityText(loc,'Location details hidden until encounter confirmation.');
-  const rainText=futureHidden?'':rain===true?'Can meet in rain':rain===false?'Usually unavailable in rain':'Weather/condition-dependent';
   const sensitiveRoute=/\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June|July|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b|\b(?:girl|boy|man|woman|stranger|unknown person)\b/i.test(req||'');
-  const routeText=futureHidden||sensitiveRoute||hasUnconfirmedCharacterReference(req)?'Additional route details hidden until they fall within the seven-day window or the relevant encounter is confirmed.':safeIdentityText(req,'Additional route details hidden until encounter confirmation.');
-  const statText=!futureHidden&&stat?esc(stat)+' '+esc(min):'';
+  const routeText=futureHidden||sensitiveRoute||hasUnconfirmedCharacterReference(req)?'Additional route details are kept out of view until the relevant date or encounter.':safeIdentityText(req,'Additional route details hidden until encounter confirmation.');
+  const rainText=futureHidden?'':rain===true?'Can meet in rain':rain===false?'Usually unavailable in rain':'Weather / condition-dependent';
   const matched=state.roster.filter(p=>p.arcana===arc).map(p=>esc(p.name)+' · Lv '+esc(p.level)).join(', ');
-  return '<div class="fusion-recipe"><div class="row"><b>'+esc(n)+'</b><span class="pill">'+esc(arc)+'</span></div><p class="small">'+esc(timeText)+' · Starts '+esc(startText)+' · '+esc(scheduleText)+'</p><p>'+esc(locationText)+' · '+esc(status)+(rainText?' · '+esc(rainText):'')+'</p>'+(statText?'<p class="small">Stat gate: '+statText+'</p>':'')+'<p class="small">'+esc(routeText)+'</p><label class="small">Rank '+select('links.'+arc,Array.from({length:11},(_,i)=>i),rank)+'</label>'+(matched?'<p class="small">Matching Personas in your roster: '+matched+'</p>':'')+rankChoiceCard(arc,rank)+'</div>';
+  const branchRequired=arc==='Strength'?'sports club':arc==='Sun'?'cultural club':'';
+  const branchValue=arc==='Strength'?state.club:arc==='Sun'?state.culture:'';
+  const branchMatch=r=>!r.branch||(r.branch==='basketball'&&state.club==='Basketball')||(r.branch==='soccer'&&state.club==='Soccer')||(r.branch==='music'&&state.culture==='Music')||(r.branch==='drama'&&state.culture==='Drama');
+  const nextAnswers=rank<10?socialProgressionAnswers.filter(r=>r.arcana===arc&&r.kind==='dialogue'&&Number(r.rankFrom)===rank&&socialProgressionIdentityVisible(r)&&socialProgressionRankAvailable(r)&&branchMatch(r)):[];
+  const answerHtml=rank>=10?'<span class="small">Link maxed.</span>':nextAnswers.length?nextAnswers.map(socialProgressionRecordHtml).join(''):(branchRequired&&!branchValue||branchRequired&&branchValue==='Unknown')?'<span class="small">Set your '+branchRequired+' in My Save to show the correct answer branch.</span>':'<span class="small">No selectable dialogue record indexed for this next rank. Story / quest progression and missing records are kept separate.</span>';
+  const progress='<div class="social-rank-progress"><b>Rank '+rank+' / 10</b><div class="meter" role="progressbar" aria-label="'+esc(n)+' Social Link rank progress" aria-valuemin="0" aria-valuemax="10" aria-valuenow="'+rank+'"><i style="width:'+rank*10+'%"></i></div><label class="small">Update after playing '+select('links.'+arc,Array.from({length:11},(_,i)=>i),rank)+'</label></div>';
+  const timing=futureHidden?'Hidden until within seven days':esc(time)+' · Starts '+esc(dateLabel(start))+' · '+esc(scheduleText);
+  const gate=!futureHidden&&stat?'<p class="small"><b>Stat gate:</b> '+esc(stat)+' '+esc(min)+'</p>':'';
+  return '<div class="social-directory-row" role="row"><div class="social-directory-cell" role="cell" data-label="Social Link"><b>'+esc(n)+'</b><span class="pill">'+esc(arc)+'</span><span class="small">'+(matched?'Matching Personas: '+matched:'No matching Persona currently recorded')+'</span></div><div class="social-directory-cell" role="cell" data-label="Your rank">'+progress+'</div><div class="social-directory-cell" role="cell" data-label="Schedule & requirements"><b>'+esc(status)+'</b><p class="small">'+timing+'</p><p>'+esc(locationText)+'</p>'+(rainText?'<p class="small">'+esc(rainText)+'</p>':'')+gate+'<p class="small">'+esc(routeText)+'</p>'+rankChoiceCard(arc,rank)+'</div><div class="social-directory-cell social-directory-answers" role="cell" data-label="Next-rank answers">'+answerHtml+'</div></div>';
  });
- const directoryContent=[...knownOnlyRows.map(nameOnly),...confirmedCards];
- return heading('Daily life','Social Links','Known names are available for navigation. Schedules and character-specific details remain encounter-gated.')+
- dailyScheduleCard(state.date)+card('Answer finder','<p>Look up the next rank-up dialogue, stat-gated alternatives and source notes for encounter-confirmed links.</p><button class="primary" data-go="Social Link answers">Open Social Link answer finder →</button>')+card('Social Link directory',directoryContent.join(''),'full')+
- card('Weekly schedule estimates','<p class="small">Weekly schedules are shown only for encounter-confirmed links. They are separate from date-specific guide candidates and are not guaranteed appearances or rank-ups.</p>')+
- '<p class="small">Knowing a character’s name does not confirm meeting them. Only a recorded Social Link rank or explicit encounter confirmation unlocks schedules, rank choices, locations and associated details. The seven-day future-detail boundary remains separate.</p>';
+ const directory=confirmedCards.concat(knownOnlyRows.map(nameOnly));
+ return heading('Daily life','Social Links','A practical dashboard for your tracked ranks, availability and next-rank dialogue. Update ranks after you play; suggestions never change your save automatically.')+
+ dailyScheduleCard(state.date)+card('Find a Social Link','<label class="small" for="socialDirectoryQuery">Search by character or Arcana</label><input id="socialDirectoryQuery" type="search" placeholder="Search names or Arcana…" value="'+esc(socialDirectoryQuery)+'"><div class="social-directory-summary"><b>'+confirmedRows.length+' tracked / encounter-confirmed</b><span class="small">'+rows.length+' visible names · rank and schedule details remain encounter-gated</span></div><p class="small">The rank column is your manual progress. The answers column shows only indexed answers for the next rank and the selected club branch. A best answer does not guarantee a rank-up.</p>')+
+ card('Social Link dashboard','<div class="social-directory-table" role="table" aria-label="Social Link progress and next-rank answers">'+header+directory.join('')+'</div>','full')+
+ card('Weekly schedule estimates & schedule notes','<p class="small">Weekly schedules and date-specific candidates are estimates, not guaranteed appearances. Check the actual in-game schedule, story restrictions, weather and prerequisites. Future date details remain hidden beyond the seven-day boundary.</p><button data-go="Social Link answers">Open the full answer finder →</button><button data-go="Calendar">Open calendar →</button>')+
+ '<p class="small">Name visibility does not confirm an encounter. Personal ranks and schedules are shown only for confirmed links. No hidden relationship points or rank-up readiness are inferred.</p>';
 }
 
 

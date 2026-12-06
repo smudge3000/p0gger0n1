@@ -151,7 +151,7 @@ The first source-backed answer dataset and the three progression panels are now 
 
 Keep the user's current save snapshot as conversation context only unless they explicitly ask to enter it into the app. Do not add personal save data to default seed data. Any future UI must let the user manually update their date, level, links and stats without overwriting existing saves.
 
-Maintain encounter-based identity confirmation and the independent seven-day future-detail boundary. The fact that the user knows a name, has a rank, has a date, or meets a level does not independently authorize unrelated character/story details. Do not reveal December–January calendar specifics beyond the already approved high-level Marie deadline and the January return nuance for the two family links. Do not start fishing or bug-catching research.
+Maintain encounter-based identity confirmation and the independent seven-day future-detail boundary. The fact that the user knows a name, has a rank, has a date, or meets a level does not independently authorize unrelated character/story details. Internal calendar research now includes the complete December–March period, but do not reveal future story specifics in chat or expose them on user-facing surfaces beyond the approved seven-day detail window. Fishing and bug-catching are included in the full-game research scope, but should not preempt the remaining calendar evidence work.
 
 ## 7. Sources and confidence notes
 
@@ -275,3 +275,31 @@ Validation: GitHub Actions run 46340223785 passed **565/565** smoke checks with 
 ## Publication status — v0.8.4 (2026-11-29)
 
 The 20-record Social Link answer finder and three Daily Plan progression references are published in v0.8.4. PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`; GitHub Pages deployment run 46341206460 and post-merge main smoke run 46341207225 succeeded. Final PR-head mocked-DOM run 46340453991 passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725`. Exact CP values added in stages 2 and 3 remain single-source from GameFAQs TenSquare3; no independent exact-CP verification is claimed. Real-browser/mobile visual QA remains outstanding because the live URL could not be retrieved during the verification session. The older candidate/unmerged status note below is retained as a historical pre-merge snapshot.
+
+
+## Early calendar schedule evidence handoff — 2026-12-02
+
+The early datebook research now records date-specific candidate Social Link references for April 11–30 and May 1–22. These are source candidates, not a new canonical Social Link schedule catalogue, not guaranteed appearances and not rank-up promises. Preserve branch-specific choices (Basketball/Kou versus Soccer/Daisuke; Music/Ayane versus Drama/Yumi), job prerequisites, rank-dependent Adachi day/night changes, weather restrictions, dungeon-clear dependencies and story-occupied dates. Keep rank dialogue, unlock gates and deadlines in the existing Social Link progression owner; do not duplicate them in the calendar. The Golden Calendar is Japanese guidebook-derived and flags possible date inaccuracies; Neoseeker's early monthly pages were indexed-only in this pass.
+
+
+## Late-game Social Link candidate schedule — 2026-12-02
+
+The research-only `data/late-calendar-research.js` now stores date-specific day/night Arcana candidates for December 8–23, January 10–31 and February 1–5, plus separate Ride, Study and Junes markers. These references are derived from the guidebook-based Golden Calendar availability table and are kept separate from the canonical Social Link progression data. They are not guaranteed appearances: route, rank, weather, relationship, job and save-state gates still apply. The date index does not duplicate rank dialogue, unlock requirements or progression logic.
+
+The Golden Calendar source has a research warning and some weekday labels in its Points and Stats section do not agree with the date schedule. The date and answer text are retained; questionable weekday labels are not used. TenSquare3's GameFAQs pages are XBSX-labelled shared Golden references, not direct North American Switch capture. Keep the December route-conditional window and the source conflicts in the main calendar audit visible.
+
+
+## Calendar study-event references — 2026-12-02
+
+The full-game calendar audit now distinguishes special study events from ordinary solo study. August 15–19 summer school is conditional on exam results; August 23–29 homework sessions depend on accepting the August 23 invitation; October 12–13 Social Link Study sessions are cross-checked against the Golden Calendar and TenSquare3 optional-event index. Source-scoped no-special-study entries elsewhere in the August–November batch do not imply ordinary studying is unavailable. These date markers belong to the calendar evidence owner and do not replace or duplicate Social Link rank progression, dialogue, or route prerequisites.
+
+
+## August–November hangout, outing and Adachi date cross-checks — 2026-12-02
+
+Sixteen August–November Adachi availability dates have been cross-checked against the RPG Site Adachi guide and the Megami Tensei Wiki gameplay reference. Preserve the irregular date list, daytime Junes location, nighttime Moel Gas Station rank-up location, rank-specific time windows, one-rank-up-per-day rule and November 1 rank-6 cutoff. August 23, September 1 and October 6 are night-only rank-up candidates because the daytime slot is occupied. This is a targeted Adachi cross-check only; it does not reconcile all daytime/nighttime candidates in the 122 monthly walkthrough records.
+
+The TenSquare3 Social Activities Breakdown contributes 21 August–November evening-hangout date candidates. They remain conditional and non-exhaustive; consult the per-link Optional Events index for previous-hangout, rank and romance conditions. Do not duplicate Social Link rank progression data.
+
+The same activity index contributes four movie dates and five scooter-ride dates. These are outing candidates, not proof of an invitation trigger or accepted state. Seven Day Off Invites index entries are stored separately from phone calls and accepted outings. Preserve scooter unlock/prior-ride gates and all route/save conditions.
+
+The source is XBSX-labelled shared Golden material, not direct Switch-only capture. Do not treat its one-route list as an exhaustive schedule.
