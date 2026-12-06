@@ -262,7 +262,7 @@ function rescueDashboardCard(){
  return card('Rescue progress',summary+meter+'<div class="row"><b>Next deadline</b><b>'+esc(dateLabel(next.date))+'</b></div><div class="row"><span>'+esc(status)+'</span><span>'+esc(left>0?left+' days remaining':left===0?'Due today':'Deadline passed')+'</span></div><p class="small">'+(spoilerFar(next.date)?'Preparation details appear within seven in-game days.':'Open the tracker for your preparation and dungeon checklist.')+'</p><button data-go="Rescue Tracker">Open rescue tracker →</button>');
 }
 
-function shiftDay(offset){const d=new Date(state.date+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+offset);let next=d.toISOString().slice(0,10);if(skippedLateDate(next))next=offset>0?'2012-03-20':'2012-02-14';if(next<'2011-04-11'||next>'2012-03-20')return;change(()=>{state.date=next;viewMonth='';});window.scrollTo(0,0)}
+function shiftDay(offset){const d=new Date(state.date+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+offset);let next=d.toISOString().slice(0,10);if(skippedLateDate(next))next=offset>0?'2012-03-20':'2012-02-14';if(next<'2011-04-11'||next>'2012-03-20')return;change(()=>{state.date=next;viewMonth='';planPreviewDate='';});window.scrollTo(0,0)}
 function shiftPlanPreview(offset){const current=planPreviewDate||state.date,d=new Date(current+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+offset);let next=d.toISOString().slice(0,10);if(skippedLateDate(next))next=offset>0?'2012-03-20':'2012-02-14';if(next<'2011-04-11'||next>'2012-03-20')return;planPreviewDate=next===state.date?'':next;render();window.scrollTo(0,0)}
 function dailyPlanDecemberRecord(d){
  if(!d.startsWith("2011-12-")||typeof decemberMonthClosureAudit==="undefined"||decemberMonthClosureAudit.scope.fixedSkippedDates.includes(d))return null;
