@@ -138,6 +138,7 @@ async function goMobile(page, name) {
     assert.ok(await page.locator('#main .daily-plan-preview-note').isVisible(), 'seven-day outlook date opens an inline Plan preview');
     assert.ok((await page.locator('#main .daily-plan-selected-day').innerText()).includes('Sun, May 29'), 'Plan preview shows the selected outlook date');
     assert.ok((await page.locator('#main .daily-plan-date-nav').innerText()).includes('Thu, May 26'), 'Plan preview keeps the saved date visible separately');
+    assert.equal(await page.locator('.timeline-compact button[data-date="2011-05-29"]').getAttribute('aria-pressed'), 'true', 'the selected preview date is visibly and semantically selected');
     assert.equal(await page.locator('#date').inputValue(), '2011-05-26', 'previewing a date never changes the saved game date');
     await page.locator('[data-act="planCalendar"]').click();
     assert.ok((await page.locator('#main').innerText()).includes('Calendar & timeline'), 'the full Calendar remains reachable from a Plan preview');
