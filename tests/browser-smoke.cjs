@@ -108,7 +108,7 @@ async function goMobile(page, name) {
     await page.screenshot({ path: path.join(output, 'desktop-social-links.png'), fullPage: true });
     await page.setViewportSize({ width: 390, height: 844 });
     assert.equal(await page.locator('.social-directory-head').evaluate(el => getComputedStyle(el).display), 'none', 'mobile Social Links hides the wide table header');
-    assert.ok(await page.locator('.social-directory-cell[data-label="Next-rank answers"]').first().isVisible(), 'mobile Social Links keeps the answers section visible and labelled');
+    assert.ok(await page.locator('.social-directory-cell[data-label="Choices / answers"]').first().isVisible(), 'mobile Social Links keeps the answers section visible and labelled');
     assert.equal(await page.locator('.social-directory-row').first().evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile Social Links stacks the four columns into one readable column');
     await page.screenshot({ path: path.join(output, 'mobile-social-links.png'), fullPage: true });
     await page.setViewportSize({ width: 1440, height: 1000 });
@@ -120,7 +120,9 @@ async function goMobile(page, name) {
     await page.locator('#date').press('Tab');
     await page.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     const planContent = await page.locator('#main').innerText();
-    assert.ok(planContent.includes('What should I do next?') && planContent.indexOf('What should I do next?') < planContent.indexOf('My daily plan'), 'Plan leads with the save-informed next-action briefing');
+    assert.ok(planContent.includes('My daily plan') && planContent.indexOf('My daily plan') < planContent.indexOf('What should I do next?'), 'Plan places the save-informed next-action briefing below the day plan');
+    assert.ok(planContent.includes('Day at a glance') && planContent.includes('Activity checklist'), 'Plan prioritizes the day summary and activity checklist');
+    assert.ok(!planContent.includes('Mark this time slot complete'), 'Plan avoids a redundant time-slot completion control');
     assert.ok(planContent.includes('Upcoming deadlines and one-time events'), 'Plan surfaces near-term deadlines');
     assert.ok((await page.locator('#main').innerText()).includes('May 29'), 'Plan gives the next indexed opportunity a visible date');
     assert.ok(await page.locator('#main .daily-plan-date-nav').count() > 0, 'Daily Plan date navigation renders');
@@ -157,6 +159,7 @@ async function goMobile(page, name) {
     await questPage.locator('#date').press('Tab');
     await questPage.waitForFunction(() => !!document.querySelector('#main .daily-plan-quests'), null, { timeout: 10000 });
     assert.ok(await questPage.locator('#main .daily-plan-quests').isVisible(), 'quest opportunities are visible in the Daily Plan without opening secondary datebook details');
+    await questPage.locator('.daily-plan-quest-summary').evaluateAll(els => els.forEach(el => { el.open = true; }));
     await questPage.locator('.daily-plan-quest-steps').evaluateAll(els => els.forEach(el => { el.open = true; }));
     const juneQuestPlan = await questPage.locator('#main .daily-plan-quests').innerText();
     assert.ok(juneQuestPlan.includes('Not accepted · check availability'), 'upcoming quest cards distinguish availability from acceptance');
@@ -168,7 +171,7 @@ async function goMobile(page, name) {
     assert.equal(await dailyItemRouteJump.count(), 1, 'Daily Plan item summaries link to the existing Inventory route table');
     await dailyItemRouteJump.click();
     assert.ok((await questPage.locator('#main').innerText()).includes('Quest-linked item acquisition routes'), 'Daily Plan item link opens the acquisition table');
-    assert.ok((await questPage.locator('#main').innerText()).includes('Q20'), 'Daily Plan item link preserves the relevant quest in the route table');
+    assert.ok(!(await questPage.locator('#main').innerText()).includes('Q20'), 'future quest acquisition stays hidden before the quest is available and saved');
     await go(questPage, 'Today');
     await questPage.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     await questPage.locator('#date').fill('2011-06-03'); await questPage.locator('#date').press('Tab');
@@ -177,11 +180,14 @@ async function goMobile(page, name) {
     await questPage.locator('.daily-plan-quests [data-quest-id="20"]').click();
     assert.equal(await questPage.locator('#questQuery').inputValue(), 'Q20', 'Daily Plan quest link opens the matching filtered Quest Journal record');
     assert.ok((await questPage.locator('#main').innerText()).includes("Please Feed the Cat"), 'linked Quest Journal record displays the corresponding existing quest');
+    const questStatusControl = questPage.locator('[data-field="quest.20"]');
+    assert.equal(await questStatusControl.count(), 1, 'Quest Journal exposes the existing manual status control');
+    await questStatusControl.selectOption('Accepted');
     const itemRouteJump = questPage.locator('.quest-sheet-row .quest-item-dependencies button[data-go="Inventory"]').first();
     assert.equal(await itemRouteJump.count(), 1, 'Quest Journal item details link to the existing Inventory route table');
     await itemRouteJump.click();
     assert.ok((await questPage.locator('#main').innerText()).includes('Quest-linked item acquisition routes'), 'item-route navigation opens the existing acquisition table');
-    assert.ok((await questPage.locator('#main').innerText()).includes('Q20'), 'the acquisition table retains the linked quest identifier');
+    assert.ok((await questPage.locator('#main').innerText()).includes('Q20'), 'the acquisition table includes the linked quest after its available status is saved');
     await go(questPage, 'Today');
     await questPage.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     await questPage.locator('#date').fill('2011-06-11'); await questPage.locator('#date').press('Tab');
