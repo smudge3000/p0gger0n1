@@ -117,8 +117,11 @@ async function goMobile(page, name) {
     assert.ok(await page.locator('.enemy-reference-card').first().getByText('Weak to').isVisible(), 'enemy cards label weakness information');
     assert.ok(await page.locator('.enemy-reference-card').first().getByText('Encounter & affinity notes').isVisible(), 'enemy cards keep notes separate from weaknesses');
     await page.locator('.dungeon-reference-nav button[data-dungeon="Castle"]').click();
-    assert.ok(await page.locator('.enemy-reference-card').filter({ hasText: 'Trance Twins' }).locator('button[data-quest-id="17"]').isVisible(), 'enemy quest-material reference offers a direct Q17 journal link');
-    await page.locator('.enemy-reference-card').filter({ hasText: 'Trance Twins' }).locator('button[data-quest-id="17"]').click();
+    const q17EnemyCard = page.locator('.enemy-reference-card').filter({ hasText: 'Trance Twins' });
+    assert.ok(await q17EnemyCard.locator('button[data-quest-id="17"]').isVisible(), 'enemy quest-material reference offers a direct Q17 journal link');
+    const q17EnemyRouteText = await q17EnemyCard.innerText();
+    assert.ok(q17EnemyRouteText.includes('Quest material') && q17EnemyRouteText.includes('Evidence: RPG Site / GameRiv') && q17EnemyRouteText.includes('Golden guides; platform unspecified') && q17EnemyRouteText.includes('Floor range differs by source.'), 'enemy quest shortcut preserves role, source, platform and source-conflict caveat');
+    await q17EnemyCard.locator('button[data-quest-id="17"]').click();
     assert.equal(await page.locator('#questQuery').inputValue(), 'Q17', 'enemy material shortcut opens the matching Quest Journal record');
     await go(page, 'Combat');
     await page.locator('.dungeon-reference-nav button[data-dungeon="Castle"]').click();
@@ -568,6 +571,8 @@ async function goMobile(page, name) {
     await mobilePage.locator('#combatFloorQuick').selectOption('8');
     assert.ok((await mobilePage.locator('#main .enemy-reference-list').innerText()).includes('Rainy Sister 3'), 'mobile Marukyu floor selector filters disjoint bands correctly');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-combat.png'), fullPage: true });
+    await mobilePage.evaluate(() => { const key='inaba-log-v01'; const saved=JSON.parse(localStorage.getItem(key)||'{}'); saved.date='2011-05-23'; saved.done={...(saved.done||{}),spoilerThirdDungeonReached:false}; localStorage.setItem(key,JSON.stringify(saved)); });
+    await mobilePage.reload();
     await goMobile(mobilePage, 'Today');
     const mobilePlanShortcut = mobilePage.locator('#bottomnav button[data-act="homeTab"][data-tab="Plan"]');
     assert.ok(await mobilePlanShortcut.isVisible(), 'mobile quick navigation exposes a direct Plan destination');
