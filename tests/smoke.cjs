@@ -1811,7 +1811,7 @@ check('Datebook and deadlines precede generic recommendations and compact jump n
 check('Archived v0.8.36 preview remains distinct from the current root HTML',v0836Preview.includes('v0.8.36')&&html.includes('v0.8.37')&&v0836Preview!==html&&v0836Preview.includes('v0.8.36'));
 check('v0.8.36 preview mirrors the updated Social Link directory module',v0836Expansion===expansion);
 
-check('Dungeon hub groups preparation into party/supplies, Persona/skills and quest-item checks',a.strategistPrep().includes('dungeon-check-groups')&&a.strategistPrep().includes('Party &amp; supplies')&&a.strategistPrep().includes('Personas &amp; skills')&&a.strategistPrep().includes('Quest items'));
+check('Dungeon hub groups preparation into party/supplies, Persona/skills and quest-item checks',a.strategistPrep().includes('dungeon-check-groups')&&a.strategistPrep().includes('Party & supplies')&&a.strategistPrep().includes('Personas & skills')&&a.strategistPrep().includes('Quest items'));
 check('Dungeon hub provides before/during/after navigation without changing save tracking semantics',a.strategistPrep().includes('While you are inside')&&a.strategistPrep().includes('Before you leave')&&a.strategistPrep().includes('Not recorded')&&a.strategistPrep().includes('data-field="prep.'));
 check('Dungeon navigation labels clarify the enemy and preparation destinations',html.includes("Combat:'Enemies & floors',Preparation:'Dungeon hub'")&&html.includes("heading('TV World','Enemies & floors'"));
 
