@@ -64,7 +64,7 @@ const a=run(document,localStorage,window),output=()=>document.querySelector('#ma
 const confirmReferencedIdentities=(app,value)=>{const source=JSON.stringify(value).toLowerCase();app.spoilerIdentityCatalog().filter(entry=>source.includes(entry.name.toLowerCase())).forEach(entry=>app.confirmIdentityByName(entry.name));};
 const tab=(id,action='homeTab')=>handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:action,tab:id}}:null}}});
 const checks=[];const check=(name,v)=>checks.push({name,ok:!!v});
-const bossInitial=a.bosses();
+const bossPreviousDate=a.state.date;a.setDate("2011-06-09");const bossInitial=a.bosses();
 check("Boss Guide hides first encounter tactics before encounter confirmation",bossInitial.includes("I have reached this encounter")&&!bossInitial.includes("Avoid Fire and Wind"));
 check("Boss Guide retains Dungeon Hub, Enemies & floors and Persona preparation navigation",bossInitial.includes('data-go="Preparation"')&&bossInitial.includes('data-go="Combat"')&&bossInitial.includes('data-act="personaCoach"'));
 a.state.done.spoilerEncounter1Reached=true;a.state.done.spoilerEncounter2Reached=true;a.state.done.spoilerOptionalEncounterReached=true;
@@ -73,7 +73,7 @@ check("Boss Guide separates Before, During and After phases",bossConfirmed.inclu
 check("Boss Guide discloses missing per-claim provenance and Switch verification",bossConfirmed.includes("claim-level source, platform or confidence metadata")&&bossConfirmed.includes("not direct North American Switch verification"));
 check("Boss Guide keeps unknown mechanics explicit",bossConfirmed.includes("unlisted weaknesses, resistances, attack cues, ailments, rewards and party roles remain unknown"));
 check("Optional encounter remains individually gated",bossInitial.includes("Optional encounter details stay hidden"));
-a.state.done.spoilerEncounter1Reached=false;a.state.done.spoilerEncounter2Reached=false;a.state.done.spoilerOptionalEncounterReached=false;
+a.state.done.spoilerEncounter1Reached=false;a.state.done.spoilerEncounter2Reached=false;a.state.done.spoilerOptionalEncounterReached=false;a.setDate(bossPreviousDate);
 
 check("November closure audit explicitly classifies all 390 date/category cells",a.novemberMonthClosureAudit.dateCells.length===390&&new Set(a.novemberMonthClosureAudit.dateCells.map(x=>x.date+"|"+x.category)).size===390&&a.novemberMonthClosureAudit.denominator.applicableCells===390);
 check("November classification totals reconcile to 390 with no unresearched cells",Object.values(a.novemberMonthClosureAudit.statusTotals).reduce((n,x)=>n+x,0)===390&&a.novemberMonthClosureAudit.statusTotals.not_researched===0&&a.novemberMonthClosureAudit.categoryOrder.length===13);
