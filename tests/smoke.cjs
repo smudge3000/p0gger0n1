@@ -117,7 +117,7 @@ check('Quest Journal renders separate quest prerequisites, access gates and dead
 check('Quest Journal can render linked item routes with quantity and source provenance',a.questItemDependencyHtml(a.quests.find(q=>q[0]===33)).includes('Silver Lump')&&a.questItemDependencyHtml(a.quests.find(q=>q[0]===33)).includes('×1')&&a.questItemDependencyHtml(a.quests.find(q=>q[0]===33)).includes('platform unspecified'));
 const questJournalMarkup=a.questPage();check('Quest Journal shows visible column fields instead of expandable quest detail sheets',questJournalMarkup.includes('quest-sheet-head')&&['Giver / location','Availability / prerequisites','Accept-by / deadline','Items / acquisition','Objective / next action','Hand-in','Reward','Your progress'].every(x=>questJournalMarkup.includes(x))&&!questJournalMarkup.includes('<details class="quest-practical"'));
 check('Quest Journal includes item-needed and upcoming-deadline filters plus sorting',questJournalMarkup.includes('Items needed')&&questJournalMarkup.includes('Upcoming deadlines')&&questJournalMarkup.includes('questSort'));
-check('Quest Journal manual status controls remain available in each visible row',questJournalMarkup.includes('quest-sheet-cell')&&questJournalMarkup.includes("select('quest.'+q[0]"));
+check('Quest Journal manual status controls remain available in each visible row',questJournalMarkup.includes('quest-sheet-cell')&&/data-field=\"quest\\.\\d+\"/.test(questJournalMarkup));
 check('Inventory route renderer remains safe when no quest has been accepted',typeof a.questInventoryRoutes()==='string'&&typeof a.inv()==='string');
 a.setDate('2011-05-26');
 
