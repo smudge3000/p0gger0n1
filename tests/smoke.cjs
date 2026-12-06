@@ -1800,6 +1800,7 @@ if(routeQuest){
  check("Inventory hides acquisition routes for quests marked completed",false);
 }
 check('Daily Plan activity candidates use one completion checklist action; Social Links retain explicit Add to Plan',!html.slice(html.indexOf('function dailyPlanCandidateRows'),html.indexOf('function dailyPlanJobShiftCandidateRows')).includes('data-act="addplanactivity"')&&html.includes('data-plan-check="true"')&&expansion.includes('data-act="addplanactivity"'));
+check('Daily Plan checklist instructions no longer imply a second Add to Plan action',!html.includes('Choose individual activities with Add to plan')&&html.includes('Use the checklist to track candidate activities'));
 check('Social Link planning shows an already-planned state and the recorded Persona bonus without inferring equipment',expansion.includes('alreadyPlanned')&&expansion.includes('openPlannedSocial')&&expansion.includes('1.51× relationship-point bonus')&&expansion.includes('does not confirm which Persona is currently equipped'));
 check('Add to Plan preserves existing slot notes without auto-completing activities',html.includes("parts.concat(title).join(' · ')")&&html.includes('data-plan-check="true"'));
 check('Persona details collapse the full skill list and link to Social Links by Arcana',html.includes('persona-skill-details')&&html.includes('data-act="personaSocialArcana"')&&html.includes("case'personaSocialArcana'"));
