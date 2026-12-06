@@ -21,6 +21,15 @@ jobs:
           node-version: 22
       - name: Run smoke tests
         run: node tests/smoke.cjs
+  preview-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
       - name: Verify archived v0.8.36 preview assets
         run: node tests/preview-smoke.cjs
   browser-qa:
