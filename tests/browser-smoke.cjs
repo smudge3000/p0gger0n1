@@ -183,6 +183,7 @@ async function goMobile(page, name) {
     const questStatusControl = questPage.locator('[data-field="quest.20"]');
     assert.equal(await questStatusControl.count(), 1, 'Quest Journal exposes the existing manual status control');
     await questStatusControl.selectOption('Accepted');
+    await questPage.locator('.quest-item-dependencies').evaluateAll(els => els.forEach(el => { if (el.tagName === 'DETAILS') el.open = true; }));
     const itemRouteJump = questPage.locator('.quest-sheet-row .quest-item-dependencies button[data-go="Inventory"]').first();
     assert.equal(await itemRouteJump.count(), 1, 'Quest Journal item details link to the existing Inventory route table');
     await itemRouteJump.click();
