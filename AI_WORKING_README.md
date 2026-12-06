@@ -37,6 +37,10 @@ The user has explicitly authorized a source-policy expansion for the **69-quest 
 - No direct North American Switch verification may be claimed without reproducible Switch evidence. Preserve disagreements, uncertainty and the distinction between availability, prerequisite, acceptance, item acquisition, hand-in and reward.
 - This is still research/documentation only. It does not authorize canonical quest-data, UI, test, save-structure, PR, merge or deployment changes.
 
+## Explicit publication authorization — 2026-12-06
+
+The user explicitly authorized merging and publishing the tested Inaba Log candidate to the live GitHub Pages site. The previous v0.8.30 no-publish hold is superseded for this approved candidate. Verify the exact branch head and all required checks before merge/deployment. Never use Netlify. Preserve PR #87. Physical iPhone Safari touch/layout remains NOT RUN until actually performed.
+
 ## 1. Required startup reading
 
 At the start of every new Inaba Log chat, read the latest versions from the active Git branch, in this order:
