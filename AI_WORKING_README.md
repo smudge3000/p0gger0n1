@@ -39,7 +39,7 @@ The user has explicitly authorized a source-policy expansion for the **69-quest 
 
 ## Latest publication checkpoint — 2026-12-06
 
-v0.8.30 was published to main in commit `fc82396122d4e572ec0dad9f5cc6a7237de3be28` through PR #100. Post-merge Actions #2907 (`47600351794`) passed; documentation follow-up #2908 (`47600447276`) passed. GitHub Pages build and deployment #? (`47600446889`) completed successfully. Live URL: https://smudge3000.github.io/p0gger0n1/. Root and preview HTML are identical; manifests are dark. PR #87 remains untouched. Physical iPhone Safari testing remains NOT RUN.
+v0.8.30 was published to main in commit `fc82396122d4e572ec0dad9f5cc6a7237de3be28` through PR #100. Post-merge Actions #2907 (`47600351794`) passed; documentation follow-up #2908 (`47600447276`) passed. GitHub Pages build and deployment #151 (`47600446889`) completed successfully. Live URL: https://smudge3000.github.io/p0gger0n1/. Root and preview HTML are identical; manifests are dark. PR #87 remains untouched. Physical iPhone Safari testing remains NOT RUN.
 
 ## Explicit publication authorization — 2026-12-06
 
