@@ -1123,8 +1123,10 @@ const levelPicks=[["Slime",2,"Defense","Learn Resist Physical and pass it to ano
 let pickBracket=null,showFuturePicks=false;
 function personaLevelGuide(){
  const lv=Math.max(1,Math.min(99,Number(state.level)||1));
- const currentPicks=levelPicks.filter(p=>p[1]<=lv&&p[1]>=Math.max(1,lv-9)).sort((a,b)=>a[1]-b[1]);
- const nearPicks=levelPicks.filter(p=>p[1]>lv&&p[1]<=Math.min(99,lv+10)).sort((a,b)=>a[1]-b[1]);
+ const currentWindow=levelPicks.filter(p=>p[1]<=lv&&p[1]>=Math.max(1,lv-9)).sort((a,b)=>a[1]-b[1]);
+ const nearWindow=levelPicks.filter(p=>p[1]>lv&&p[1]<=Math.min(99,lv+10)).sort((a,b)=>a[1]-b[1]);
+ const currentPicks=currentWindow.length?currentWindow:levelPicks.filter(p=>p[1]<=lv).sort((a,b)=>a[1]-b[1]).slice(-3);
+ const nearPicks=nearWindow.length?nearWindow:levelPicks.filter(p=>p[1]>lv).sort((a,b)=>a[1]-b[1]).slice(0,3);
  const allPicks=levelPicks.slice().sort((a,b)=>a[1]-b[1]);
  const renderPick=p=>{
   const [name,base,role,why,arcana,date]=p;
