@@ -9,7 +9,7 @@ const read = file => fs.readFileSync(path.join(previewRoot, file));
 const html = read('index.html').toString('utf8');
 const sw = read('sw.js').toString('utf8');
 const manifest = JSON.parse(read('manifest.webmanifest').toString('utf8'));
-assert.match(html, /aria-label="App version 0\.8\.33"/, 'candidate HTML has the v0.8.34 version label');
+assert.match(html, /aria-label="App version 0\\.8\\.34"/, 'candidate HTML has the v0.8.34 version label');
 assert.ok(!html.includes('v0.8.29'), 'candidate preview does not retain stale v0.8.29 app labels');
 assert.match(sw, /inaba-web-v0834-gameplay-feedback-1/, 'candidate service-worker cache matches v0.8.34');
 const scripts = [...html.matchAll(/<script\b[^>]*\bsrc=["']([^"']+)["']/g)].map(m => m[1]);
