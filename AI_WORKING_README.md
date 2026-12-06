@@ -3020,3 +3020,28 @@ The user explicitly authorized functional changes to the unpublished research-br
 - Root and `preview/v0.8.30` app assets are synchronized. The service-worker cache was advanced for this candidate.
 - Social Links retains the daily availability panel and existing rank-choice details alongside the new rank/answer columns.
 - The research candidate remains unpublished. No production deployment, PR #87 change, or save-schema change. Physical iPhone Safari testing remains NOT RUN.
+
+
+## Current product direction and approved work sequence — 2026-12-06
+
+This section supersedes older handoffs that would keep the project in documentation-only mode or prioritize speculative feature work. The user's latest explicit direction is:
+
+1. **One bounded Item and Equipment usability audit.** Inspect the existing Item, Equipment, Inventory, Quest Journal, Daily Plan and acquisition relationships. Reuse existing research and data. Identify only practical gaps, duplicated presentation, missing relationships, confusing routes or genuinely useful navigation improvements. Make necessary, proportionate improvements after inspecting the existing implementation. Do not restart completed research or build a second catalogue.
+2. **Finish the existing Persona Database research target.** Continue toward full acceptance of all 226 applicable individual forms within the already approved scope. Reuse the ledger and completed evidence; investigate only specific remaining gaps. Preserve uncertainty, source disagreements, platform labels and provenance.
+3. **Return to actual gameplay feedback.** Once the Persona research target is complete, prioritize the user's playthrough and the concrete information they report missing, confusing or difficult to use. Let real gameplay expose the next improvements. Do not invent features or broaden scope speculatively.
+
+### The guide must not become another job
+
+Inaba Log is a decision-support guide, not a spreadsheet-maintenance task. It should help answer:
+- What matters today?
+- What should I do or prepare next?
+- What is worth obtaining, and where?
+- What can safely wait?
+
+Prefer clear recommendations, deadlines, practical routes and concise visible context. Use manual checklists only where they genuinely help the player. Do not require users to maintain inventory counts, quest lifecycle states or redundant trackers for the app to be useful. Never infer ownership, acceptance or completion from guide data. Avoid duplicate catalogues, excessive status fields, busy dashboards and feature work without a demonstrated gameplay need.
+
+### Current authorization and boundaries
+
+The user has authorized the bounded Item/Equipment usability audit and genuinely necessary improvements, followed by Persona research completion. This authorizes focused implementation, data presentation and regression testing needed for that audit; it is not blanket permission for unrelated redesign, save-schema changes, speculative features, publication or deployment. Keep changes focused and save-compatible. GitHub Pages only; never Netlify. Do not touch PR #87 or merge the research branch wholesale. Use a focused publishing PR for any later live update and obtain explicit publication authorization if it is not already clearly given for that exact candidate. Physical iPhone Safari testing remains NOT RUN until actually performed.
+
+After the Persona research target is complete, the user's actual playthrough feedback becomes the primary product-discovery input. Preserve spoiler boundaries and do not include plot/gameplay spoilers in continuation prompts.
