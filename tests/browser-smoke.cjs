@@ -425,6 +425,8 @@ async function goMobile(page, name) {
     await mobilePage.locator('#date').fill('2011-05-23');
     await mobilePage.locator('#date').press('Tab');
     await mobilePage.waitForTimeout(250);
+    await mobilePage.locator('#plan-outlook > summary').click();
+    assert.equal(await mobilePage.locator('#plan-outlook').evaluate(el => el.open), true, 'mobile outlook summary expands its reference section');
     await mobilePage.locator('.timeline-compact button[data-plan-preview="true"][data-date="2011-05-26"]').click();
     assert.ok(await mobilePage.locator('#main .daily-plan-preview-note').isVisible(), 'mobile seven-day outlook opens an inline Plan preview');
     assert.equal(await mobilePage.locator('#date').inputValue(), '2011-05-23', 'mobile date preview does not change the saved game date');
