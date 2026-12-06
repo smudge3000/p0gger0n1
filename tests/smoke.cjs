@@ -1798,8 +1798,11 @@ if(routeQuest){
  check("Inventory quest acquisition follows an available quest saved as accepted",false);
  check("Inventory hides acquisition routes for quests marked completed",false);
 }
-check('v0.8.36 has individual Add to plan actions and no generic bulk-fill action',html.includes('data-act="addplanactivity"')&&!strategist.includes('Fill empty plan slots'));
-check('Add to plan preserves existing text without auto-completing activities',html.includes("parts.concat(title).join(' · ')")&&html.includes('data-plan-check="true"'));
+check('Daily Plan activity candidates use one completion checklist action; Social Links retain explicit Add to Plan',!html.slice(html.indexOf('function dailyPlanCandidateRows'),html.indexOf('function dailyPlanJobShiftCandidateRows')).includes('data-act="addplanactivity"')&&html.includes('data-plan-check="true"')&&expansion.includes('data-act="addplanactivity"'));
+check('Social Link planning shows an already-planned state and the recorded Persona bonus without inferring equipment',expansion.includes('alreadyPlanned')&&expansion.includes('openPlannedSocial')&&expansion.includes('1.51× relationship-point bonus')&&expansion.includes('does not confirm which Persona is currently equipped'));
+check('Add to Plan preserves existing slot notes without auto-completing activities',html.includes("parts.concat(title).join(' · ')")&&html.includes('data-plan-check="true"'));
+check('Persona details collapse the full skill list and link to Social Links by Arcana',html.includes('persona-skill-details')&&html.includes('data-act="personaSocialArcana"')&&html.includes("case'personaSocialArcana'"));
+check('Fusion recipes identify roster presence and link back to the selected Persona profile',html.includes('Not recorded in roster')&&html.includes('data-act="fusionBackToPersona"')&&html.includes("case'fusionBackToPersona'"));
 check('Afternoon and Evening time costs are explicit',html.includes('Uses your Afternoon slot')&&html.includes('Uses your Evening slot'));
 check('Hide completed activities is reversible and retains completion state',html.includes('Hide completed activities')&&html.includes('dailyPlanHideCompleted&&checked')&&html.includes("case'togglecompleted'"));
 check('Datebook and deadlines precede generic recommendations and compact jump navigation exists',html.indexOf('plan-datebook')<html.indexOf('plan-deadlines')&&html.indexOf('plan-deadlines')<html.indexOf('plan-recommendations')&&html.includes('daily-plan-jump-nav'));
