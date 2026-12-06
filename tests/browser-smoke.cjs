@@ -192,6 +192,7 @@ async function goMobile(page, name) {
     // Final verification pass after the isolated preview and project notes were synchronized.
     await page.locator('#personaIndexSort').selectOption('name');
     assert.equal(await page.locator('#personaIndexSort').inputValue(), 'name', 'Persona sort mode can be changed');
+    await page.locator('#personaIndexQuery').fill('');
     await page.locator('#personaIndexCoverage').selectOption('full');
     const compareButtons = page.locator('.persona-index-list [data-act="personaCompareToggle"]');
     assert.ok(await compareButtons.count() >= 2, 'full Persona profiles expose comparison controls');
