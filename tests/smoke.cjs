@@ -1738,11 +1738,14 @@ check("Answer reference material is collapsed to reduce scrolling",output().incl
 a.setDate("2011-05-23");
 a.go("Inventory");
 check("Inventory exposes the eight researched Daidara unlocks without adding inventory tracking",output().includes("Daidara material-sale unlocks")&&output().includes("Vidar")&&output().includes('data-quest-id="66"')&&output().includes("Silver Lump +1"));
+check("Inventory explains that quest acquisition routes follow saved open / available journal status",output().includes("Only currently open / available quests in your saved Quest Journal are listed"));
 
 a.setDate("2011-05-23");
 const planHtml=a.dailyPlanner();
 check("Daily Plan leads with day type, day-at-a-glance and the interactive activity checklist",planHtml.indexOf("Day type")<planHtml.indexOf("Day at a glance")&&planHtml.indexOf("Day at a glance")<planHtml.indexOf("Activity checklist"));
 check("Daily Plan no longer asks users to mark an entire time slot complete",!planHtml.includes("Mark this time slot complete")&&planHtml.includes("Activity checklist"));
+check("Daily Plan adds date-wide Social Link availability to the matching period",html.includes("const generalCandidates=dayLinkRows(d)")&&html.includes("existingCandidateNames.add(key)"));
+check("Datebook activities use compact columns and expandable details",a.dailyPlanDatebookContent("2011-05-23").includes("daily-plan-event-grid")&&html.includes("Details and conditions"));
 check("Personal notes appear before the datebook source and confidence notes",planHtml.indexOf("Personal notes for")>=0&&planHtml.indexOf("Personal notes for")<planHtml.indexOf("Sources and confidence"));
 tab("Plan");
 const planTabHtml=a.today();
