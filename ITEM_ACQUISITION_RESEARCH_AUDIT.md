@@ -721,3 +721,88 @@ This follow-up re-opened only sources already listed in SOURCES.md. It narrows s
 The requested month-by-month row reconciliation is **not complete**. This pass checked existing source owners and selected positive datebook examples; it did not enumerate every monthly missables, books, one-time trigger, quest deadline, job shift or shop row. The next pass must enumerate those existing rows in place and reconcile each against its current quest/Social Link/item/event owner, recording one of: permanent reward, one-time trigger, limited stock, quest deadline, conservative target, confirmed hard expiry, conditional or unknown. Do not create a second catalogue, reopen closed monthly classifications, or treat missing/blank fields as negative evidence.
 
 No new sources, canonical gameplay data, formal classifications, aggregates, app/UI, tests or save changes were added.
+
+
+## 21. Monthly datebook permanent-opportunity reconciliation — 2026-12-06
+
+This is a row-owner reconciliation of the existing datebook evidence, not a second catalogue. The review covered the central milestone/book owners in `index.html`, the early/May–November monthly calendar files, the late-game research datebook, the quest deadline owner in `data/daily-life.js`, and the existing quest/item crosswalks. It records the rows that actually carry opportunity, book, trigger or deadline meaning; ordinary daily candidate rows and empty fields are not promoted into opportunities.
+
+### Datebook opportunity rows and existing owners
+
+| Date / range | Existing datebook row | Existing owner and disposition |
+|---|---|---|
+| Apr 20 | Yomenaido new-stock update | Shop/book stock owner. A stock-addition date is not an expiry or proof of purchase. |
+| Apr 25 | Temporary White Miso / pre-rescue cooking opportunity | Existing cooking/event and item owner. Rescue timing changes availability; preserve as a temporary item/event, not a permanent reward. |
+| Apr 29 | Yukiko's Castle rescue deadline | Existing rescue milestone owner. This is a hard story deadline in the indexed datebook, not a quest cutoff. |
+| May 23 | Q18 / The Gentle Way book exchange | Q18 quest owner and book reward owner. Availability begins May 23; this is not a book expiry. |
+| May 29 | Witch Detective book and Strength-club outing | Existing `books` record + Strength Social Link/club route + invitation/event owner. Accepted May 28 call and Bathhouse clear are recorded gates. hXcHector's Kanji-rescue book gate conflicts with GameFAQs Vita/XBSX book guides; the separate Golden Calendar special-invite Kanji gate must not be substituted for a book requirement. |
+| May 30–Jun 1 | Expired Milk fridge opportunity | Existing item/event owner. GameFAQs Activities (Vita) says May 30 only; Megami Tensei Wiki gives May 30–June 1. Keep the window disputed and separate from Witch Detective. |
+| Jun 4 | Rescue deadline | Existing rescue milestone owner; not a quest deadline. |
+| Jun 11–12 | Phone invitation trigger / conditional outing | Existing phone-invitation and event owners. Trigger date is disputed; the June 12 outing depends on accepting the call. Do not count trigger and outing as two independent free-time activities. |
+| Jun 17 | Courage-gated one-time interaction | Existing monthly missables/event owner. Preserve the stat condition; the current record does not justify expanding it into an unconditional event. |
+| Jul 9 | Rescue deadline | Existing rescue milestone owner. |
+| Jul 15–17 | Bedroom phone trigger → group study → Poly-land | Existing phone invitation, Strength route and book owner. The July 15 bedroom interaction is the trigger; July 17 is the conditional event/reward. The allergy answer and club-rank gates retain source differences. |
+| Jul 18 | Knowledge Rank 4 exam-preparation target | Existing stat/exam reward owner. It is a preparation target, not a book expiry or a quest deadline. |
+| Aug 10 | O-Cha Way | Existing book owner + conditional sports invitation/club route. One-time reward is tied to the eligible invitation. |
+| Aug 12 | Rescue deadline | Existing rescue milestone owner. |
+| Aug 21 | Divine Way | Existing book owner + conditional festival invitation/relationship route. Do not treat it as a general bookstore stock date. |
+| Aug 29 | Summer homework completion / conditional evening response | Existing homework and event owner. Keep the evening response conditional; it is not a universal extra activity slot. |
+| Sep 17 | Multi-step information sequence | Existing story/progression owner. It unlocks the next dungeon; it is mandatory progression metadata, not an optional missable reward. |
+| Sep 25 | Conditional special invitation | Existing invitation/event owner. Eligibility and actual prompt remain save-dependent. |
+| Sep 27 | Q45 / Who Am I? book reward | Existing Q45 quest and book owner. The request must be accepted before its materials/answers are completed. Quest/datebook date disagreement remains in the quest audit. |
+| Oct 5 | Rescue deadline | Existing rescue milestone owner. |
+| Oct 13 | Q52 completion reminder and Tanaka offer | Q52 belongs to the existing quest dependency chain; the Tanaka bundles belong to the existing TV Shopping/item owner. The Tanaka entry is a one-of-two choice, one order per offer, not proof of acquisition or an exclusive first route. The Q52 reminder points to the Nov 16 conservative target. |
+| Oct 21 | Fortune route/stat unlock reminder | Existing Fortune Social Link activation owner. Knowledge/Courage gates are unlock conditions, not an automatic appointment or deadline. |
+| Oct 31 | Justice progression checkpoint; Q53 after Q52 | Existing Justice Social Link and Q53 quest owners. A progression checkpoint is not a confirmed hard expiry. |
+| Nov 1 | Jester rank-6 checkpoint and final Yomenaido additions | Existing Jester Social Link owner and 32-book catalogue/shop owner. The Final Lesson and World-Class Bugs are the final dated bookstore additions in that source; purchase, ownership and reading remain separate. |
+| Nov 16 | Q30, Q35, Q36, Q43 and Q52 completion target | Existing quest deadline guidance owner. Consulted full guides say complete before Nov 17; Nov 16 is the conservative target, not a proven universal hard expiry. Q53 is not included in the explicit cutoff list. |
+| Nov 20 | Rescue deadline and Tanaka offer | Rescue owner and TV Shopping/item owner remain separate. The offer contains two bundles, only one may be ordered; no ownership is inferred. |
+| Nov 22–23 | Invitation trigger and follow-up | Existing seasonal invitation/event owner. Accept/decline state controls the following day's optional event; keep this separate from an ordinary Social Link rank-up. |
+| Dec 3 / 5 | Separate-save reminders | Existing route/save decision safeguards. These are not ordinary free-time activities or collectible rewards. |
+| Dec 7 | One-time social-progression branch | Existing Social Link/progression owner; exact identity and dialogue remain spoiler-gated. Trigger, eligibility and completion are distinct. |
+| Dec 8 | Dungeon-access / calendar-transition reminder | Existing story progression and rescue planning owner. Clearing immediately advances the calendar; preserve the Dec 22 conservative target and Dec 24 absolute deadline separately. |
+| Dec 22 | Christmas-event conservative clear target | Existing Marie/route planning owner. This is not the absolute rescue deadline. |
+| Dec 23 | Invitation trigger and early-clear destination conflict | Existing seasonal invitation and route owners. Invitation trigger, Marie prerequisite, destination date and Dec 22 conservative target are separate claims. |
+| Dec 24 | Absolute rescue deadline | Existing rescue milestone owner. Do not merge with Dec 22 recommendation or Dec 23 route conflict. |
+| Dec 26 | Story transition before fixed skipped dates | Existing calendar/story owner. Not a separate optional missable. |
+| Jan 2 | Margaret Velvet Room prompt | Existing Aeon/Velvet Room progression owner. Save-dependent trigger, not proof the later route is already unlocked. |
+| Jan 10 | Q60–64 availability and crane-game doll window | Existing quest owners and item acquisition owner. Quest availability and item collection are separate; the doll window is listed through Feb 5. |
+| Jan 23 | Q69 availability | Existing quest owner. Unlock date, not proof of prerequisites or completion. |
+| Feb 5 | Marie/Aeon planning target | Existing Aeon route owner. Source wording differs on the exact deadline; keep it conditional, not a universal hard expiry. |
+| Feb 13 | One-day route access window | Existing story/event owner. Conditional on route prerequisites; do not expand beyond the source-supported date. |
+| Feb 14 | Valentine's event / exam results | Existing event and exam owners. Relationship/choice state remains save-dependent. |
+| Mar 20 | Final playable-day save/route reminder | Existing story/save owner. Keep route details spoiler-gated; do not create a generic collectible missable. |
+
+### Book catalogue reconciliation
+
+The central 32-book list in `index.html` is the acquisition owner; monthly datebook rows are reminders or dated stock/event pointers, not separate book records.
+
+- Quest rewards remain attached to their quest owners: The Gentle Way (Q18), The Punk's Way (Q20), Guide to Pests (Q34), Picross Rules! (Q40), and Who Am I? (Q45). Their datebook entries do not create independent shop expiry dates.
+- Event books remain attached to their invitation/event and Social Link route owners: Witch Detective (May 29), Poly-land (July 17), O-Cha Way (Aug 10), and Divine Way (Aug 21). Their eligibility and trigger stages must remain visible.
+- Dated bookstore stock remains attached to Yomenaido. The registered Golden-specific rule says books remain on sale after later additions; dated rows are stock starts, not expiry dates. The final dated additions in the registered 32-book index are Nov 1. Reading already-owned books remains possible later where time is available.
+- The remaining dated stock/book rows (including the June, July, August, September and October additions) are catalogue additions or quest/event reward pointers. They are not confirmed one-time expiries merely because a date appears in the datebook.
+- Farewell to Man retains the Oct 9 Vita item-list / Oct 10 Golden item-page / Oct 12 XBSX Books-index conflict. Keep the existing platform labels; do not normalize to one Switch date.
+- Q18's May 23 date is availability start, not an expiry. The May 29 Witch Detective Kanji requirement remains disputed as described above.
+
+### Quest deadline owner reconciliation
+
+The only explicit `questDeadlineGuidance` records in `data/daily-life.js` are:
+
+- **Q5:** disputed July 26 acceptance availability versus an Aug 31 completion instruction. These may describe different lifecycle stages; no universal expiry is confirmed.
+- **Q30, Q35, Q36, Q43 and Q52:** Nov 16 conservative completion target, based on “before Nov 17” guide language. The Golden quest page gives later availability for some records; preserve acceptance, completion and recommended target as separate concepts.
+- **Q53:** not included in the explicit before-Nov-17 completion list. Its availability follows Q52; do not transfer Q52's cutoff automatically.
+- **All other quest rows:** the consulted quest guides do not state a cutoff unless separately called out in their individual notes. “No cutoff stated” is not proof that none exists.
+- Rescue deadlines (Jun 4, Jul 9, Aug 12, Oct 5, Nov 20 and Dec 24) belong to the rescue milestone owner, not the numbered quest deadline map.
+
+### Specific unresolved registered-source gaps retained
+
+- **Sayoko:** Steam answer extraction remains single-readable-source evidence; Neoseeker and Zoel Vita pages remain inaccessible. The first- versus second-Hospital-Janitor-shift activation conflict remains unresolved; no CP values or direct North American Switch claim.
+- **Jobs/weather/access:** six job types and selected candidate shifts are already recorded. A candidate is not job application, acceptance or completed work. Full access, schedule exceptions, weather, stat gates and story restrictions are not uniformly reconciled.
+- **Ordinary-shop stock:** selected Yomenaido, Shiroku Store, Croco Fur, Souzai Daigaku and Daidara rows exist. Golden book stock is cumulative; Shiroku's 20% bad-weather discount (including snow) is a price rule, not an access gate. No exhaustive dated ordinary-shop inventory is established.
+- **Shiroku Pub:** reuse the existing 34-output table. Akihiko's repeatable Genji Beetle → Ryugu Stone route proves renewable jewel acquisition, not unlimited repeatability of each Pub equipment exchange. Unknown (?) stock dates remain unknown.
+- **Tanaka:** selected offers document two choices and one order per offer. Omitted Sundays do not prove no broadcast; a listed offer does not prove first acquisition or exclusivity. First-acquisition comparison against shops, drops, fishing, gardening, exchanges and quest rewards remains incomplete.
+- **Q60/Q67 Guardian:** Q60 presents a Guardian to Daidara; Q67 trades a Guardian to the Lady in White for Mondo Stone, then exchanges it plus eight Magatsu Xandrite at the Pub for Animal Paw. The same named fish in separate actions does not prove one catch can be reused or establish a total catch count. Keep the two dependencies separate.
+
+### Disposition
+
+This pass reconciles the explicit reminder and opportunity rows to their existing owners and narrows several interpretations. It does **not** establish an exhaustive all-date permanent-opportunity catalogue, complete shop/broadcast history, or direct North American Switch verification. No monthly closure is reopened; no gameplay data, classifications, aggregates, app/UI, tests or save changes are authorized or made.
