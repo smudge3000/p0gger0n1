@@ -881,6 +881,12 @@ function questInventoryRoutes(){
  return rows.length?card('Quest-linked item acquisition routes','<p class="small">Only currently open / available quests in your saved Quest Journal are listed; locked and completed quests are omitted. Routes stay attached to their existing quest records. Hand-in quantities and optional equipment unlocks remain separate uses. Future details beyond the seven-day boundary remain hidden.</p><div class="table-scroll"><table><thead><tr><th>Quest</th><th>Item / use</th><th>Qty</th><th>Acquisition route and evidence</th></tr></thead><tbody>'+rows.join('')+'</tbody></table></div>','full'):card('Quest-linked item acquisition routes','<p class="small">No currently open / available tracked quest has a visible item-acquisition route. Locked and completed quests are omitted; later details unlock as the game date approaches.</p>','full');
 }
 
+function questLifecycleStageHtml(q,d){
+ const status=questStatus(q[0]),lock=questLock(q),prerequisites=(q[6]||[]).length?(q[6]||[]).map(id=>'Q'+id+' · '+(questComplete(id)?'marked complete in your tracker':'not marked complete in your tracker')).join(' · '):'No explicit quest prerequisite is recorded.';
+ const deadline=questDeadlineInfo(q)?dailyPlanDetailText(questDeadlineLabel(q),d):'No deadline is recorded in the current registered references.';
+ const availability=questVisible(q)?'Available to track for this date; confirm the request in-game.':(lock||'Not currently available from the saved date and prerequisites; verify in-game.');
+ return '<div class="daily-plan-quest-lifecycle"><p><b>Availability:</b> '+dailyPlanDetailText(availability,d)+'</p><p><b>Quest prerequisites:</b> '+dailyPlanDetailText(prerequisites,d)+'</p><p><b>Deadline status:</b> '+dailyPlanDetailText(deadline,d)+'</p><p class="small">Tracker status: '+esc(status)+'. This is your manually saved journal state, not a game-save readout.</p></div>';
+}
 function questCalendarOpportunityHtml(d){
  if(d<state.date)return '';
  const addDays=(date,n)=>{const value=new Date(date+'T12:00:00Z');value.setUTCDate(value.getUTCDate()+n);return value.toISOString().slice(0,10)};
