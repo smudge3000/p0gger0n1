@@ -5,7 +5,7 @@
 - **Plan:** simplified the page to one **Plan** title, separated the selected date into its own card, kept the activity checklist immediately after it, and moved supporting guidance, next steps, deadlines, datebook details, progress and upcoming dates into responsive columned cards below the checklist. Removed the duplicate “Today’s practical plan” subheading.
 - Existing save schema, manual progress, encounter-confirmation safeguards, source/platform caveats and seven-day spoiler boundary are unchanged. No new source discovery or gameplay data changes.
 - **Isolated preview:** `preview/v0.8.33/` is the new candidate snapshot; `preview/v0.8.32/` and earlier release snapshots remain preserved.
-- **Verification:** pending exact-head smoke, preview-integrity and desktop/mobile browser QA. Physical iPhone Safari remains **NOT RUN**.
+- **Verification:** Actions #3050 (run `47613165599`) passed **1,170/1,170 smoke checks**, v0.8.33 preview integrity (**24 scripts, 30 offline assets**), and desktop/mobile Playwright QA. Browser errors: **0**. Date/rescue-checklist persistence and offline reload passed. [Actions run](https://github.com/smudge3000/p0gger0n1/actions/runs/47613165599) · [desktop/mobile screenshots](https://github.com/smudge3000/p0gger0n1/actions/runs/47613165599/artifacts/15971744688). Physical iPhone Safari remains **NOT RUN**.
 
 ## v0.8.32 published release — 2026-12-06
 
