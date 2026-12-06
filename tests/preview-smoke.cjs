@@ -2,6 +2,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const crypto = require('node:crypto');
 
 const root = path.resolve(__dirname, '..');
 const previewRoot = path.join(root, 'preview', 'v0.8.36');
@@ -37,6 +38,7 @@ for (const file of ['index.html', ...new Set([...scripts, ...assets].map(x => x.
   }
   const source = fs.readFileSync(path.join(root, file));
   const copy = fs.readFileSync(path.join(previewRoot, file));
-  assert.deepEqual(copy, source, 'preview copy matches candidate source: ' + file);
+  const digest = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
+  assert.equal(digest(copy), digest(source), 'preview copy matches candidate source: ' + file);
 }
 console.log('v0.8.36 preview integrity checks passed (' + scripts.length + ' scripts, ' + assets.length + ' offline assets).');
