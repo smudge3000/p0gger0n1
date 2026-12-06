@@ -45,7 +45,7 @@ function strategistBriefCard(){
  const visible=ordered.slice(0,2),remaining=ordered.slice(2);
  const main=visible.length?'<div class="brief-compact-list">'+visible.map(row).join('')+'</div>':'<p class="small">No save-based action is currently indexed.</p>';
  const more=remaining.length?'<details class="brief-more"><summary>More suggestions · '+remaining.length+'</summary><div class="brief-compact-list">'+remaining.map(row).join('')+'</div></details>':'';
- return card('What should I do next?', '<p class="small">Your top save-based actions. Open “Why this?” for context.</p>'+main+more+'<button class="primary" data-act="suggestplan">Fill empty plan slots →</button><p class="small">Only empty slots are filled; confirm suggestions in-game.</p>','full');
+ return card('What should I do next?', '<p class="small">Your top save-based actions. Open “Why this?” for context.</p>'+main+more+'<p class="small">Suggestions are reference prompts. Choose individual activities in the checklist above to add them to a time slot.</p>','full');
 }
 function strategistFillPlan(){
  const c=cal[state.date];const active=strategistActive();
