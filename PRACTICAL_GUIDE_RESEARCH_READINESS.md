@@ -296,3 +296,10 @@ The explicit datebook opportunity rows have now been traced to their existing ow
 No new source discovery was performed. The pass does not resolve the inaccessible Neoseeker/Zoel Sayoko pages, full job/weather/access lifecycle, complete ordinary-shop stock chronology, every Shiroku exchange's repeatability, Tanaka's complete first-acquisition routes, or Guardian reuse. Platform labels and source access status remain attached to each claim. Direct North American Switch evidence is still absent.
 
 No canonical gameplay data, formal classifications, central aggregates, app/UI, tests or save structures changed. The permanent-opportunity sweep remains evidence-bounded rather than exhaustive.
+
+
+### Book and trigger enumeration boundary
+
+The existing central `books` owner contains 32 records. Their date/owner crosswalk is in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 21. It distinguishes Yomenaido stock from Q18/Q20/Q34/Q40/Q45 quest rewards, conditional invitation rewards (Witch Detective, Poly-land, O-Cha Way and Divine Way), and The Ramen Way's eight-Aiya-visit unlock. The 32 rows are not 32 missables. Golden bookstore additions remain cumulative; stock dates are not expiry dates.
+
+The existing trigger rows are also reconciled by date: May 28→29; June 11→12 and June 17; July 15→17; August 3/5/8/21/23/26/28; October 2/15→16/23; November 22→23; December 23; January 1; and the February 13/14 Valentine's date disagreement. Keep trigger, acceptance, follow-up event and reward separate. These entries are conditional metadata, not guaranteed appearances or extra free-time slots.
