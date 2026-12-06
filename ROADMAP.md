@@ -1,3 +1,11 @@
+## Quest Journal visible-column implementation — 2026-12-06
+
+- **In progress:** replace expandable, card-heavy quest detail presentation with visible columns on desktop and fully visible stacked rows on mobile.
+- Keep the practical information in the row: giver/location, availability and prerequisites, accept-by/deadline status, items and acquisition routes, objective/next action, hand-in, reward and manual progress.
+- Added filters for item-needed and upcoming-deadline views, plus deadline/availability/name sorting. Reuse existing quest and item data only.
+- Keep all progress manual. Do not infer inventory ownership, acceptance or completion. Preserve source disagreement, platform labels, unknown deadline states, spoiler windows and encounter confirmation.
+- **Publication authorization:** user explicitly approved merging/publishing the tested candidate to GitHub Pages on 2026-12-06. Verify exact-head Actions and publish through the repository's actual Pages route. No Netlify. PR #87 stays untouched. Physical iPhone Safari touch/layout remains NOT RUN.
+
 ## Permanent dark mode — 2026-12-05
 
 - **Completed:** the v0.8.30 research candidate is dark-only, including first load, legacy saves and imported backups. The Settings page no longer offers a light-mode toggle.
