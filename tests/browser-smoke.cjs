@@ -99,6 +99,14 @@ async function goMobile(page, name) {
     assert.ok(await page.locator('#enemyq').isVisible(), 'desktop Combat search remains available');
     assert.ok(await page.locator('#weak').isVisible(), 'desktop Combat weakness selector remains available');
     await page.screenshot({ path: path.join(output, 'desktop-combat.png') });
+    await go(page, 'Preparation');
+    assert.equal((await page.locator('#main h1').innerText()).trim(), 'Dungeon hub', 'Preparation opens the reorganized Dungeon hub');
+    assert.ok(await page.locator('.dungeon-hub-intro').isVisible(), 'Dungeon hub explains the preparation flow and checklist progress');
+    assert.equal(await page.locator('.dungeon-check-groups').count(), 1, 'Dungeon hub groups checks by party, Persona and quest needs');
+    assert.equal(await page.locator('.dungeon-tool-link').count(), 5, 'Dungeon hub provides five direct dungeon reference destinations');
+    assert.ok(await page.locator('button[data-go="Combat"]').isVisible(), 'Dungeon hub links to enemy and floor lookup');
+    assert.ok(await page.locator('button[data-go="Bosses"]').isVisible(), 'Dungeon hub links to the boss guide');
+    await page.screenshot({ path: path.join(output, 'desktop-dungeon-hub.png'), fullPage: true });
     await go(page, 'Social links');
     assert.equal(await page.locator('.social-directory-head [role="columnheader"]').count(), 4, 'Social Links separates identity, rank, schedule and answers into four columns');
     assert.equal(await page.locator('button[data-go="Social Link answers"]').count(), 0, 'Social Link answers no longer has a separate navigation destination');
@@ -481,6 +489,12 @@ async function goMobile(page, name) {
     assert.equal(mobileCalendarDebug.earlier, 0, 'mobile Calendar does not present unsupported earlier-May dates');
     assert.equal(mobileCalendarDebug.gridBeforeTimeline, true, 'mobile Calendar places the supported month grid first');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-calendar.png'), fullPage: true });
+    await goMobile(mobilePage, 'Preparation');
+    assert.equal((await mobilePage.locator('#main h1').innerText()).trim(), 'Dungeon hub', 'mobile Preparation opens the Dungeon hub');
+    assert.equal(await mobilePage.locator('.dungeon-check-groups').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile preparation checklist groups stack in one column');
+    assert.equal(await mobilePage.locator('.dungeon-tool-links').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile dungeon reference links stack in one column');
+    assert.ok(await mobilePage.locator('button[data-go="Inventory"]').isVisible(), 'mobile Dungeon hub keeps inventory navigation available');
+    await mobilePage.screenshot({ path: path.join(output, 'mobile-dungeon-hub.png'), fullPage: true });
     await goMobile(mobilePage, 'Combat');
     assert.equal(await mobilePage.locator('.combat-dock').isVisible(), true, 'mobile Combat dock is visible');
     assert.ok(await mobilePage.locator('#combatDungeonQuick').isVisible(), 'mobile quick dungeon selector is visible');
