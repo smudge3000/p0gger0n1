@@ -617,3 +617,12 @@ The central book owner contains 32 existing records. Their date and owner crossw
 - Q60/Q67: Q60's fish-to-Daidara step and Q67's one-Guardian Shrine trade are documented separately. No source says whether Q60 consumes or returns the fish; same-catch reuse and total catch count remain unknown.
 - The earlier section 18 statement that the datebook owner reconciliation was still pending is superseded by section 21. Do not repeat the monthly datebook or 32-book crosswalk.
 - No new sources, gameplay data, classifications, aggregates, UI, tests, save changes, PR edits, merge or deployment. PR #87 remains untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
+
+
+## 2026-12-06 — enemy reference coverage audit
+
+- Completed `ENEMY_REFERENCE_COVERAGE_AUDIT.md` from the existing candidate data and registered source notes only.
+- Current dataset: 60 enemy records (14 Castle, 21 Bathhouse, 25 Marukyu); 44 have a listed weakness and 16 are blank. This is not a full-game denominator and blank affinity fields are not neutral.
+- Existing quest-item dependencies contain 24 enemy-drop route records. These are source-reported quest routes, not drop-rate/guarantee/repeatability evidence. Only three current enemy notes include numbered quest shortcuts (Q6, Q16, Q17); exact-name cross-linking is a practical integration gap.
+- Bathhouse's ten-floor index covers 21 unique normal/rain-only enemy names. All 25 Marukyu enemy rows already contain floor bands, but the UI does not yet expose a floor filter there. Castle has no complete floor map. No structured enemy skill lists or drop-rate data exist.
+- No new sources, canonical data, UI, tests or save changes. No direct North American Switch verification. Potential next UI work (exact enemy-to-quest links and Marukyu floor filtering) requires separate authorization and must retain source/platform caveats.
