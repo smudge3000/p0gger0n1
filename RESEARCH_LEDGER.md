@@ -604,3 +604,16 @@ Only registered SOURCES.md references were reused. No new sources, gameplay data
 ### Enumeration refinement
 
 The central book owner contains 32 existing records. Their date and owner crosswalk, including the quest rewards, event rewards, cumulative Golden Yomenaido stock, date conflicts and The Ramen Way activity unlock, is now explicit in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 21. The trigger-date register is also enumerated there (May 28–29; June 11–12/17; July 15–17; August 3/5/8/21/23/26/28; October 2/15–16/23; November 22–23; December 23; January 1; February 13/14 conflict). Trigger and follow-up are not separate guaranteed activities.
+
+
+## 2026-12-06 — targeted registered-source gap reinspection
+
+- Verified main at 1f6bf4c97490d511e94c0746a9c0c77851ecd8a3 and exact-head Actions #3347 (run 47698195620) passed. Re-read the governing docs and the latest research sections before continuing.
+- Re-opened only already-registered English sources. The TenSquare3 XBSX rank-up guide provides partial Devil-link CP values and a three separate work occasions activation claim. Steam/Zoel still say two shifts; Neoseeker's indexed excerpt says the first day. The answer evidence is now partial two-source coverage, not a complete cross-source answer table. Steam's current page carries a removal notice, though the guide body remains readable in the capture.
+- Job lifecycle: the RPG Site guide supports board application, May 25 Hospital Janitor opening, Diligence Rank 3, Wednesday–Friday night schedule and bus access. Rainy-day Daycare prohibition is clear; Hospital Janitor job-versus-Social-Link rain restrictions remain distinct and unresolved. The XBSX and Steam post-activation Devil schedules also disagree.
+- Shop evidence: the registered Croco Fur page gives default/dated clothing stock and the Hospital Janitor / max-rank Social Link gates for selected outfits. This supplements, but does not complete, ordinary-shop inventory/access coverage.
+- Shiroku Pub: Akihiko's five-Genji-Beetle renewable Ryugu Stone route is confirmed; this still says nothing about repeatability of each of the 34 equipment exchanges.
+- Tanaka: the offer table's Inaba Trout and Ryugu Stone examples have non-Tanaka routes (fishing and Akihiko). No exhaustive alternative first-acquisition route map exists for all offer items.
+- Q60/Q67: Q60's fish-to-Daidara step and Q67's one-Guardian Shrine trade are documented separately. No source says whether Q60 consumes or returns the fish; same-catch reuse and total catch count remain unknown.
+- The earlier section 18 statement that the datebook owner reconciliation was still pending is superseded by section 21. Do not repeat the monthly datebook or 32-book crosswalk.
+- No new sources, gameplay data, classifications, aggregates, UI, tests, save changes, PR edits, merge or deployment. PR #87 remains untouched; PR #107 remains draft. GitHub Pages only; never Netlify.

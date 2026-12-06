@@ -3171,3 +3171,14 @@ After the Persona research target is complete, the user's actual playthrough fee
 
 
 - Enumeration refinement: the existing 32-book catalogue and all explicitly registered monthly invitation/phone trigger dates are now owner-mapped in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 21. These are existing records, not a new catalogue. Book stock dates are not expiry dates; triggers are not guaranteed events; quest and event rewards remain with their current owners.
+
+
+## 2026-12-06 — targeted registered-source gap reinspection checkpoint
+
+- Verified main at 1f6bf4c97490d511e94c0746a9c0c77851ecd8a3; exact-head Actions #3347 (run 47698195620) passed.
+- Completed the explicit monthly datebook owner reconciliation and 32-book crosswalk in the prior checkpoint. Do not repeat either.
+- Reopened only sources already registered in SOURCES.md. The TenSquare3 XBSX rank-up guide adds partial Devil-link CP values and a third activation claim (three separate work occasions); Steam/Zoel say two shifts and Neoseeker's indexed excerpt says the first day. Preserve all three. Steam page now displays a removal notice although the guide body remains readable in the capture.
+- Rechecked job lifecycle, Croco Fur stock/access, Shiroku Pub exchange mechanics, Tanaka offer examples and Q60/Q67 Guardian dependencies. The new evidence and unresolved boundaries are in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 22 and PRACTICAL_GUIDE_RESEARCH_READINESS.md.
+- Remaining unknowns: exact Hospital Janitor activation count and rainy-day job eligibility; complete ordinary-shop date/access history; repeatability of each Shiroku exchange; Tanaka alternative first-acquisition routes for every offer item; whether the Q60 Guardian fish is consumed/returned and can be reused for Q67. No direct North American Switch evidence.
+- Research/documentation only. No gameplay data, classifications, aggregates, UI, tests, save changes, source discovery, merge or deployment. PR #87 untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
+- Next: continue only a specific unresolved registered-source claim with evidence not yet extracted, or return to gameplay-led work when explicitly authorized. Do not restart the datebook/book crosswalk.

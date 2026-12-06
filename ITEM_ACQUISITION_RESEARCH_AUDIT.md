@@ -634,7 +634,7 @@ This section connects the existing acquisition crosswalk to datebook missables, 
 
 ## 18. Bounded permanent-reward and one-time-opportunity evidence pass — 2026-12-06
 
-This is a source-scoped evidence register assembled from the existing quest audit, item dependency crosswalk, registered datebook/calendar owners and registered written guides. It is intentionally **not exhaustive**: the monthly datebook missables fields, book opportunities, one-time triggers and quest deadlines have not yet been reconciled row-by-row across every datebook. No omitted row or blank deadline is treated as proof that an opportunity is repeatable or has no expiry.
+This is a source-scoped evidence register assembled from the existing quest audit, item dependency crosswalk, registered datebook/calendar owners and registered written guides. The explicit opportunity-bearing rows in the existing monthly datebooks have since been reconciled to their current owners in section 21. This register is still **not exhaustive of every possible permanent or one-time opportunity**; no omitted row or blank deadline is treated as proof that an opportunity is repeatable or has no expiry.
 
 ### Evidence register
 
@@ -646,7 +646,7 @@ This is a source-scoped evidence register assembled from the existing quest audi
 | Q24 → Q51; Q32 → Q38; Q54 → Q61; Q66 → Q67 | Prerequisite / multi-stage acquisition dependencies | Preserve prerequisite order and the intermediate material, fish, shop and exchange steps; do not collapse them into a single reward or assume shared items are reusable | **Supported dependencies with conditional/unknown edges** | Q60/Q67 Guardian consumption and repeatability remain unknown; Q64 and Q67 reward-role conflicts remain open. |
 | Daidara material-sale equipment unlocks (Q31, Q34, Q47, Q66 and other crosswalked routes) | Limited material threshold → shop unlock → purchase | Keep sale quantity, quest-retained quantity, equipment purchase and any later hand-in/exchange separate | **Supported as source-documented unlock chains; stock/repeatability varies or is unknown** | Not automatically a permanent reward or a missable. The registered Daidara table is guide-derived, not Switch capture. |
 | Marie / December route checkpoint | Conditional route milestone and conservative planning target | Preserve the documented Dec 22 conservative Christmas-preservation target, Dec 23 route/transition disagreement and Dec 24 dungeon deadline as three different claims | **Conditional / source-conflicted** | Reuse the existing Marie/story readiness notes; no universal final usable slot or complete trigger/recoverability model is established. |
-| Books and datebook one-time opportunities | Potential permanent reward / one-time trigger | Reconcile each dated book/event trigger with its prerequisite, acquisition and last-safe action before assigning a deadline | **Unknown pending row-level datebook reconciliation** | Existing book and event notes are distributed; no complete cross-datebook book-opportunity inventory has been proven. |
+| Books and datebook one-time opportunities | Potential permanent reward / one-time trigger | Use the completed explicit-row owner crosswalk in section 21; pursue only newly evidenced source-specific gaps | **Explicit existing rows reconciled; global exhaustiveness unknown** | The 32-book owner and registered trigger rows are mapped, but this does not prove every possible one-time opportunity has been identified. |
 | Job unlocks, shop access, Shiroku Pub exchanges and Tanaka offers | Access / stock / exchange opportunities, not automatically permanent rewards | Verify access date, stat gate, weekday/time/weather, offer date, stock quantity, exchange inputs and repeatability separately | **Partial / conditional / unknown by owner** | Selected examples exist; no complete all-date schedule, ordinary-shop stock history, Pub repeatability ledger or Tanaka first-acquisition history is established. |
 
 ### Classification rules retained
@@ -661,7 +661,7 @@ This is a source-scoped evidence register assembled from the existing quest audi
 
 ### Explicit unresolved work
 
-1. Reconcile the missables and book/event opportunity rows in each existing monthly datebook against the existing quest and Social Link deadline owners. This is the missing step before a broader cross-domain list can be called complete.
+1. The explicit monthly datebook missables/books/triggers/deadline rows are reconciled in section 21. Do not repeat that pass; continue only claim-specific gaps where an already-registered source contains evidence not yet extracted.
 2. Reconcile job schedules/weather/access against the six embedded job definitions and existing jobShifts; distinguish application, accepted job, eligible shift, completed shift and link activation.
 3. Reconcile ordinary-shop dated stock/access/price notes without treating selected dates as complete stock history.
 4. Keep the existing 34-output Shiroku Pub transcription as the source owner; resolve only specific access, dated stock and repeatability claims. Do not create a duplicate catalogue.
@@ -851,3 +851,46 @@ The existing monthly `invitationTriggers` and `phoneInvitations` fields include 
 
 These are trigger records, not proof that the user meets the save-specific relationship, rank, route or acceptance conditions. Optional hangouts and event scenes remain metadata-only.
 
+
+
+## 22. Targeted registered-source reinspection — 2026-12-06
+
+This follow-up re-opened only English-language sources already listed in SOURCES.md. It does not restart the monthly datebook reconciliation, the 32-book crosswalk or the 69-quest audit. Findings are attached to existing owners; no second catalogue or global completeness claim is created.
+
+### Sayoko answers and Hospital Janitor activation
+
+- The registered Steam Community Social Links guide remains readable in the current page capture, but the page now displays a notice that the community item was removed. Its body still provides preferred response wording for the Devil link's rank sequence, including the Understanding Rank 5 conditional response; it supplies no numerical CP values. Treat it as a captured user-guide source, not direct game evidence.
+- The already-registered TenSquare3 GameFAQs rank-up guide is explicitly labelled **XBSX**. Its Devil section adds a partial structured response/CP table. Examples include 10 CP for “For the money,” 5 CP for “I do,” and the Understanding Rank 5 “Comfort her” response at 15 CP versus 5 CP for “Cheer her up.” The page omits or leaves blank several rank sections, and its rank-row layout does not provide a complete, safely alignable second copy of the Steam answer list. This is partial corroboration, not a complete 1–10 cross-check. Preserve the XBSX label and do not convert its values into Switch-confirmed data.
+- Activation evidence now contains three distinct source claims: Neoseeker's indexed Sayoko page says the link starts on the first job day; Steam and Zoel's Vita guide say two Hospital Janitor shifts; TenSquare3's XBSX guide says three separate work occasions. The Neoseeker page and Zoel's Vita page remain inaccessible to direct page retrieval in this pass. Do not choose a shift count. Keep job posting, application/acceptance, each completed shift and Social Link activation as separate states.
+- The XBSX availability table also lists Devil Social Link availability on Wednesday, Friday and Sunday, while the Steam guide gives Wednesday, Thursday and Friday. These are post-activation Social Link schedule claims, not the Hospital Janitor job's Wednesday–Friday shift schedule; preserve the separate schedule disagreement.
+
+### Job, weather and access lifecycle
+
+- The registered RPG Site Golden job guide explicitly describes the Town Bulletin Board application step, the April 23 general job opening, and the May 25 Hospital Janitor opening with Diligence Rank 3, Wednesday–Friday nights, bus access to the hospital and Courage gain. Its Daycare Assistant entry specifies Monday/Friday/Saturday afternoons and no rainy-day work; its Hospital Janitor entry does not itself state a rainy-day prohibition.
+- The registered Megami Tensei Wiki job table separately identifies Golden bus-stop access for Hospital Janitor and Tutor, night-job permission to leave home when Dojima is home, and the Pub Dishwasher's Understanding Rank 2 gate / weather-linked bonus. The English guide disagreement over the Pub Dishwasher gate and pay remains unresolved. The XBSX and Steam Devil-link schedule claims above must not be used as a substitute for job-shift rules.
+- Rain restrictions remain distinct by lifecycle: Daycare's rainy-day shift prohibition is repeatedly stated; Steam says the Devil link cannot be started on rainy days, but this does not establish that the Hospital Janitor shift itself is unavailable in rain. No registered English source inspected here resolves that job-versus-link weather question or proves the full application → accepted job → eligible shift → completed shift → link activation state machine for every job.
+
+### Ordinary-shop stock and access
+
+- Reinspection of the registered Croco Fur/Okina page confirms a concrete clothing-stock list: Tsukesage and Agent Set are default; other outfit rows have dated availability (including June 19, July 12, August 22/24, September 12, October 12 and November 7). Cleaning Uniform is gated by starting the Hospital Janitor job; Ceremonial Kimono and Detective Costume have Social Link-rank gates. The page does not provide a full daily opening/access calendar or evidence that every dated item is available on every platform/build.
+- The existing Shiroku Store page gives default and dated consumable stock, plus a 20% bad-weather discount (including snow in Golden). The Central Shopping District page lists daily Souzai Daigaku stock, Monday vending-machine restocks and Aiya's weekday/rainy-afternoon menu. The Daidara page says the shop remains open at night, gives a bad-weather discount and unlocks equipment through cumulative material sales. These are useful shop-specific rules, not a complete date-aware inventory of all shops or a record of player purchases.
+- Keep all such entries as guide-derived English community-wiki evidence with platform/build unspecified or guidebook-derived lineage where already recorded. No direct North American Switch stock snapshot was found.
+
+### Shiroku Pub exchange repeatability
+
+- The registered Shiroku Pub page confirms that Akihiko accepts one insect per day; the first feeding of each new insect type yields a Ryugu Stone, and after the Genji Beetle stage he yields another Ryugu Stone for every five Genji Beetles. This is a renewable Ryugu Stone route only.
+- The same page lists the 34 equipment-exchange outputs and their jewel inputs; many availability dates are shown as unknown (“?”). It does not say whether every individual equipment exchange can be repeated, whether outputs are one-time, or whether a particular output is quantity-limited. Do not generalize the renewable Ryugu Stone route to the 34 equipment exchanges.
+
+### Tanaka first-acquisition routes
+
+- The registered Golden Tanaka table confirms two selectable sets per listed offer, one set purchasable per offer, and the Sunday–Tuesday broadcast window. Its dates and bundles describe offers, not an exhaustive first-acquisition route for every included item.
+- Specific existing crosswalk examples show that a Tanaka offer need not be the only acquisition route: Inaba Trout in the June 5 offer can also be caught; Ryugu Stone appears in Tanaka offers but can also be obtained repeatedly through Akihiko's five-Genji-Beetle reward. These examples do not establish alternative first-acquisition routes for every item in every offer. Keep the full Tanaka first-acquisition/exclusivity question open rather than inferring exclusivity from an offer table.
+
+### Q60 / Q67 Guardian consumption and reuse
+
+- The registered Golden Q60 page says to catch Samegawa's Guardian with Inaba Jewel Beetle bait and show it to Daidara for the Guardian weapon. The Steam All Quests guide specifies a rainy day for Q60. The Q67 entry in that same Steam guide says to trade one Guardian to the Shrine Maiden at night for a Mondo Stone, then exchange the Mondo Stone plus eight Magatsu Xandrite at Shiroku Pub for Animal Paw.
+- These sources establish two separate actions and a one-Guardian input for the Q67 Shrine exchange. They do **not** state whether showing the Q60 fish to Daidara consumes it, returns it, or leaves the same catch available for Q67. They also do not establish whether the fish can be reused for the Cat quest, or the total number of catches needed across all active requests. Keep consumption, retention, reuse and catch-count semantics **unknown**.
+
+### Remaining disposition
+
+The targeted reinspection adds partial Sayoko CP corroboration and a third activation claim, specific Croco Fur stock/access gates, and clearer source-backed examples for renewable Ryugu Stone and the Q60/Q67 item sequence. It does not close the job/weather lifecycle, complete ordinary-shop inventory, per-exchange Pub repeatability, Tanaka first-acquisition coverage or Guardian reuse. No source discovery, gameplay data, classifications, aggregates, UI, tests, save changes, merge or deployment occurred.
