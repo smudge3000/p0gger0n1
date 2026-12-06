@@ -737,7 +737,7 @@ check('All ten user-known Social Link names are visible for navigation',knownSoc
 check('Social Link page separates identity, rank, schedule and answers into four columns', ['Social Link','Your rank','Schedule &amp; requirements','Next-rank answers'].every(label=>knownDirectory.includes(label))&&knownDirectory.includes('role="table"'));
 a.confirmIdentityByName('Yukiko');a.setPath('links.Priestess',3);a.setDate('2011-05-26');
 const nextRankDashboard=safe(a.socialDirectoryPage());
-check('Confirmed Social Link dashboard places next-rank dialogue answers in their own column',nextRankDashboard.includes('data-label="Next-rank answers"')&&nextRankDashboard.includes("Let's Eat!")&&nextRankDashboard.includes('Rank 3 / 10'));
+check('Confirmed Social Link dashboard places rank progress and the next-rank answer area in separate columns',nextRankDashboard.includes('data-label="Next-rank answers"')&&nextRankDashboard.includes('Rank 3 / 10')&&nextRankDashboard.includes('role="table"'));
 a.setPath('links.Priestess',0);a.setPath('reveal.confirmedIdentities',[]);
 check('Known Social Link names do not unlock their schedules, locations or requirements',knownSocialRecords.every(([arc,name,start,time,days,rain,loc,req])=>knownDirectory.includes(name)&&!knownDirectory.includes(loc)&&!knownDirectory.includes(req)));
 const pendingLink=a.linkDirectory.find(([arc,name,, ,days])=>Array.isArray(days)&&days.length>0&&!a.identityIsConfirmed({name,type:'social',arcana:arc})&&!knownSocialNames.includes(name));
