@@ -169,18 +169,18 @@ header .version{display:inline-block;white-space:nowrap;font-size:11px;font-weig
 /* v0.8.36: individual planning actions, clear time costs and compact section jumps */
 .daily-plan-activity-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.daily-plan-activity-actions .daily-plan-activity-check{margin:0}.small-button{font-size:12px;padding:6px 8px;min-height:36px}.daily-plan-filter-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding:8px 0}.daily-plan-jump-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:12px 0;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--paper)}.daily-plan-jump-nav a{display:inline-flex;align-items:center;min-height:36px;padding:5px 9px;border-radius:6px;background:var(--bg);color:var(--ink);text-decoration:none;font-size:12px;font-weight:700}.daily-plan-jump-nav a:focus-visible{outline:3px solid #5185b6;outline-offset:2px}.daily-plan-below-grid>.card{min-width:0;scroll-margin-top:82px}.daily-plan-checklist{scroll-margin-top:82px}@media(max-width:760px){.daily-plan-jump-nav{position:static;gap:4px}.daily-plan-jump-nav a{flex:1;justify-content:center}.daily-plan-activity-actions{justify-content:flex-start}.daily-plan-filter-row{align-items:flex-start;flex-direction:column}}
 
-/* v0.8.36: put save-informed actions before the checklist and tuck long references away */
-.daily-plan-focus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
-.daily-plan-focus-grid>.card{min-width:0;margin:0}
-.daily-plan-focus-grid>.card.full{grid-column:1/-1}
-.daily-plan-focus-grid #plan-deadlines{min-width:0}
+/* v0.8.36: keep the checklist first and group supporting actions and references below */
+.daily-plan-support-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.daily-plan-support-grid>.card{min-width:0;margin:0}
+.daily-plan-support-grid>.card.full{grid-column:1/-1}
+.daily-plan-support-grid #plan-deadlines{min-width:0}
 .daily-plan-reference-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
 .daily-plan-reference{min-width:0;border:1px solid var(--line);border-radius:9px;background:var(--paper);padding:0 12px}
 .daily-plan-reference>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:8px 0}
 .daily-plan-reference>summary .small{font-weight:400;text-align:right}
 .daily-plan-reference>.card{margin:0 0 12px;padding:10px;border:0;border-top:1px solid var(--line);border-radius:0;background:transparent}
 .daily-plan-reference>.card h2{display:none}
-@media(max-width:760px){.daily-plan-focus-grid,.daily-plan-reference-grid{grid-template-columns:1fr}.daily-plan-focus-grid>.card.full{grid-column:auto}.daily-plan-reference>summary{align-items:flex-start;flex-direction:column;justify-content:center;gap:2px}.daily-plan-reference>summary .small{text-align:left}}
+@media(max-width:760px){.daily-plan-support-grid,.daily-plan-reference-grid{grid-template-columns:1fr}.daily-plan-support-grid>.card.full{grid-column:auto}.daily-plan-reference>summary{align-items:flex-start;flex-direction:column;justify-content:center;gap:2px}.daily-plan-reference>summary .small{text-align:left}}
 </style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#181a1c"><link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" href="icon-192.png" type="image/png"><meta name="apple-mobile-web-app-capable" content="yes"></head><body class="not-ready dark"><a class="skip-link" href="#main">Skip to main content</a><div class="backdrop" id="backdrop"></div><header><button id="menuToggle" aria-label="Open navigation" aria-controls="nav" aria-expanded="false">☰</button><div class="head-left"><div class="titlewrap"><strong>INABA / LOG</strong><span class="version" aria-label="App version 0.8.36">v0.8.36</span></div></div><input id="global" type="search" placeholder="Search enemies, quests, skills…  /" aria-label="Global search"><div class="actions"><button id="combat" class="primary">⚔ Combat</button></div><input id="date" type="date" min="2011-04-11" max="2012-03-20" aria-label="In-game date"></header><aside id="nav" role="navigation" aria-label="Primary navigation" inert aria-hidden="true"></aside><main id="main" tabindex="-1"><div id="readable" class="readable"><div class="fallbackintro"><b>INABA / LOG</b><h1>Persona 4 Golden companion</h1><p>App version v0.8.36</p><p>Enable JavaScript to use the interactive guide. Your progress is stored in this browser, not in the public repository.</p><p><a href="./lite.html">Read-only reference and help</a></p></div></div></main><nav class="bottomnav" id="bottomnav" aria-label="Quick navigation"><button data-go="Today"><span class="ico">🏠</span><span>Today</span></button><button data-act="homeTab" data-tab="Plan" aria-pressed="false"><span class="ico">✓</span><span>Plan</span></button><button data-go="Calendar"><span class="ico">🗓</span><span>Calendar</span></button><button data-go="Combat"><span class="ico">⚔</span><span>Combat</span></button><button data-go="My save"><span class="ico">💾</span><span>My save</span></button></nav><div id="appStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div><script src="./data/daily-life.js"></script>
 <script src="./data/late-calendar.js"></script>
 <script src="./data/calendar-date-universe.js"></script>
@@ -463,7 +463,7 @@ function dailyPlanDatebookContent(d){
  const questsHtml=questDeadlines.length?'<div class="daily-plan-subsection"><h4>Accepted / collected quests · timing target within seven days</h4>'+questDeadlines.map(q=>{const date=deadlineDate(q),info=questDeadlineInfo(q),label=info?.kind==='recommended'?'Recommended target':info?.kind==='disputed'?'Disputed timing':'Listed timing';return '<article class="daily-plan-entry"><div class="row"><b>Q'+q[0]+' · '+dailyPlanReferenceText(q[1],d)+'</b><span class="pill">'+(date===d?'Target today':label+' · '+esc(dateLabel(date)))+' · '+esc(questStatus(q[0]))+'</span></div><p><b>Where:</b> '+dailyPlanReferenceText(q[3],d)+'</p><p><b>Do:</b> '+dailyPlanReferenceText(q[4],d)+'</p><p><b>Timing note:</b> '+dailyPlanDetailText(questDeadlineLabel(q),d)+'</p><p><b>Reward:</b> '+dailyPlanReferenceText(q[5],d)+'</p></article>';}).join('')+'<p class="small">Shown only for quests marked Accepted or Collected in your save. A recommended target or disputed date is not treated as a hard expiry.</p><button data-go="Quests">Open quest journal →</button></div>':'';
  const pastDueQuestHtml=pastDueQuests.length?'<div class="daily-plan-subsection"><h4>Past listed deadline · check in-game status</h4>'+pastDueQuests.map(q=>'<article class="daily-plan-entry"><div class="row"><b>Q'+q[0]+' · '+dailyPlanReferenceText(q[1],d)+'</b><span class="pill">Past listed deadline / target · '+esc(questStatus(q[0]))+'</span></div><p><b>Timing note:</b> '+dailyPlanDetailText(questDeadlineLabel(q),d)+'</p><p>'+dailyPlanReferenceText(q[4],d)+'</p></article>').join('')+'<p class="small">This reminder is based on your saved quest state. Check the in-game journal; a past planning target does not prove that an accepted request has expired or is recoverable.</p><button data-go="Quests">Open quest journal →</button></div>':'';
  const milestoneHtml=nearMilestones.length?'<div class="daily-plan-subsection"><h4>Deadlines and one-time milestones · next seven days</h4>'+nearMilestones.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+esc(dateLabel(x[0]))+' · '+dailyPlanReferenceText(x[1],x[0])+'</b><span class="pill">'+(x[0]===d?'Today':days(d,x[0])+'d')+'</span></div><p>'+dailyPlanReferenceText(x[2],x[0])+'</p>'+(x[3]?'<p class="small">'+dailyPlanReferenceText(x[3],x[0])+'</p>':'')+'</article>').join('')+'</div>':'';
- const answerHtml=answers.length?'<div class="daily-plan-subsection"><h4>School and cooking answers</h4>'+answerCards(answers)+'<button data-go="Answers">Open answer finder →</button></div>':'';
+ const answerHtml=answers.length?'<div class="daily-plan-subsection"><h4>School and cooking answers</h4>'+todayAnswers(d)+'</div>':'';
  const socialAnswerRefs=dailyPlanSocialAnswerReferences(d);
  const socialAnswerHtml=socialAnswerRefs.length?'<section class="daily-plan-priority-block"><h4>Social Link answer references</h4><p class="small">These next-rank dialogue records match a character listed as a schedule candidate today. The schedule is conditional: it does not guarantee an appearance or rank-up.</p>'+socialAnswerRefs.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+esc(x.name)+' · '+esc(x.slot)+'</b><span class="pill">Candidate · not guaranteed</span></div>'+(x.place?'<p class="small">Location / timing: '+dailyPlanReferenceText(x.place,d)+'</p>':'')+socialProgressionRecordHtml(x.answer)+'</article>').join('')+'</section>':'';
  const forecastAudit=coverageAudit.categories.find(x=>x.key==='fusionForecast');
@@ -529,19 +529,20 @@ function dailyPlanner(){
  const activityDone=slots.reduce((n,slot)=>n+Object.values(state.dailyActivities?.[d]?.[slot]||{}).filter(Boolean).length,0);
  const selectedDayCard='<section class="card daily-plan-selected-day"><h2>Selected date &amp; priorities</h2>'+dateNav+dateActions+dayTypeHtml+overview+priorityHtml+storyModeNotice+'</section>';
  const checklistCard='<section class="card daily-plan-checklist" id="plan-activities"><h2>Activity checklist</h2><div class="daily-plan-schedule-head"><div><p class="small">Choose individual activities with Add to plan. Tick Done only after completing one in-game.</p><p class="small"><b>Time costs:</b> Afternoon and Evening choices use that time slot. Free errands and other no-slot activities are labelled separately.</p></div><span class="pill">'+activityDone+' checked</span></div><div class="daily-plan-filter-row"><label class="check"><input type="checkbox" data-act="togglecompleted" '+(dailyPlanHideCompleted?'checked':'')+'> Hide completed activities</label><span class="small">'+(dailyPlanHideCompleted?'Completed items hidden · progress retained':'Completed items shown')+'</span></div>'+slotsHtml+'<p class="small">Guide candidates are not guaranteed appearances or rank-ups. Check your actual schedule, rank, route and prerequisites.</p></section>';
+ const datebookCard='<section id="plan-datebook">'+card('Datebook & notes',dailyPlanDatebookContent(d))+'</section>';
  const identifiedCard=(id,markup)=>markup?markup.replace('class="card','id="'+id+'" class="card'):'';
  const focusCards=[
-  identifiedCard('plan-recommendations',strategistBriefCard()),
+  datebookCard,
   identifiedCard('plan-deadlines',deadlineRadarCard()),
+  identifiedCard('plan-recommendations',strategistBriefCard()),
   identifiedCard('plan-rescue',rescueDashboardCard())
  ].filter(Boolean).join('');
- const focusGrid='<section class="daily-plan-focus-grid" id="plan-focus" aria-label="Top actions and reminders">'+focusCards+'</section>';
- const datebookCard='<section id="plan-datebook">'+card('Datebook & notes',dailyPlanDatebookContent(d))+'</section>';
+ const supportGrid='<section class="daily-plan-support-grid" id="plan-focus" aria-label="Supporting plan cards">'+focusCards+'</section>';
  const progressDetails='<details class="daily-plan-reference" id="plan-progress"><summary>Progress &amp; Social Link planning</summary>'+card('Progress & planning',dailyPlanProgressContent(d,day)+socialPlanProgressionPanels())+'</details>';
  const outlookDetails='<details class="daily-plan-reference" id="plan-outlook"><summary>Next 7 days <span class="small">· preview another date without changing your save date</span></summary>'+card('Next 7 days',nearbyTimeline())+'</details>';
  const referenceGrid='<section class="daily-plan-reference-grid" aria-label="Supporting references">'+progressDetails+outlookDetails+'</section>';
  const jumpNav='<nav class="daily-plan-jump-nav" aria-label="Plan sections"><span class="eyebrow">Jump to</span><a href="#plan-focus">Top actions</a><a href="#plan-activities">Activities</a><a href="#plan-deadlines">Deadlines</a><a href="#plan-datebook">Datebook</a><a href="#plan-progress">Progress</a><a href="#plan-outlook">7 days</a></nav>';
- return card('Plan',selectedDayCard+jumpNav+focusGrid+checklistCard+datebookCard+referenceGrid,'full');
+ return card('Plan',selectedDayCard+jumpNav+checklistCard+supportGrid+referenceGrid,'full');
 }
 let answerFilter='All',answerQuery='',answerFuture=false,answerMode='Through today',answerReveal=false;
 let dailyPlanHideCompleted=false;
@@ -1210,7 +1211,7 @@ function personaIndexPage(){
   .map(x=>x.persona);
  const personaSuggestions=all.map(p=>p.canonicalName||p.name).filter(Boolean).sort((a,b)=>a.localeCompare(b));
  const requested=all.find(p=>p.id===personaIndexSelected);
- const selected=requested&&filtered.some(p=>p.id===requested.id)?requested:filtered[0]||fullProfilesAvailable[0]||null;
+ const selected=requested||fullProfilesAvailable[0]||null;
  const selectedConfirmed=!!(selected&&confirmed(selected));
  const selectedHasProfile=!!(selected&&selected.fullProfile);
  const skillById=Object.fromEntries((personaSkillCatalog||[]).map(x=>[x.id,x]));
