@@ -132,6 +132,7 @@ async function goMobile(page, name) {
     assert.ok(planContent.includes('Next 7 days'), 'Plan keeps the seven-day outlook available as a secondary reference');
     assert.equal(await page.locator('#plan-outlook').evaluate(el => el.open), false, 'the seven-day outlook starts collapsed to keep the action view compact');
     await page.locator('#plan-outlook > summary').click();
+    assert.equal(await page.locator('#plan-outlook').evaluate(el => el.open), true, 'tapping the outlook summary expands its reference section');
     assert.equal(await page.locator('#main .timeline-compact .timeline-row').count(), 7, 'Plan displays exactly seven compact upcoming dates when opened');
     assert.ok((await page.locator('#main').innerText()).includes('May 29'), 'Plan gives the next indexed opportunity a visible date');
     assert.ok(await page.locator('#main .daily-plan-date-nav').count() > 0, 'Daily Plan date navigation renders');
