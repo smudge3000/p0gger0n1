@@ -159,6 +159,9 @@ async function goMobile(page, name) {
     assert.ok(levelGuide.includes('Useful at your current level') && levelGuide.includes('Worth planning for next'), 'Persona level guide separates current options from near-term targets');
     assert.ok(await page.locator('#main .fusion-recipe').count() > 0, 'level guide renders curated recommendation cards');
     assert.ok(levelGuide.includes('General role and build guidance is available now') && levelGuide.includes('fusion, acquisition and unlock details remain protected'), 'role guidance is visible while acquisition and fusion details remain gated');
+    const levelHeadingBox = await page.locator('#main h1').filter({ hasText: 'Best Personas for Your Level' }).boundingBox();
+    const levelIntroBox = await page.locator('#main .sub').last().boundingBox();
+    assert.ok(Math.abs(levelHeadingBox.x - levelIntroBox.x) < 3, 'Persona level heading and introduction share the same left alignment on desktop');
     assert.ok(await page.locator('#main .fusion-recipe [data-act="openPersonaProfile"]').count() > 0, 'recommendation cards link directly to the Persona Index');
     await page.screenshot({ path: path.join(output, 'desktop-persona-level-guide.png'), fullPage: true });
     await page.locator('#main .fusion-recipe [data-act="openPersonaProfile"]').first().click();
@@ -169,6 +172,9 @@ async function goMobile(page, name) {
     const expectedRoles = ['Physical damage', 'Elemental & magic coverage', 'Healing & SP sustain', 'Support, defense & utility', 'Flexible / general-purpose'];
     const actualRoles = await page.locator('.tier-persona-group summary b').allInnerTexts();
     assert.deepEqual(actualRoles, expectedRoles, 'Persona role groups use the five documented practical categories');
+    assert.equal(await page.locator('.tier-persona-group').evaluateAll(els => els.every(el => !el.open)), true, 'Persona role groups start collapsed for faster scanning');
+    await page.locator('.tier-persona-group').first().locator('summary').click();
+    assert.equal(await page.locator('.tier-persona-group').first().evaluate(el => el.open), true, 'a Persona role group expands on demand');
     assert.ok(await page.locator('.tier-persona-group [data-act="openPersonaProfile"]').count() > 0, 'role-grouped candidates link to the Persona Index');
     await page.screenshot({ path: path.join(output, 'desktop-persona-tier-roles.png'), fullPage: true });
     await page.locator('.tier-persona-group [data-act="openPersonaProfile"]').first().click();
@@ -523,6 +529,9 @@ async function goMobile(page, name) {
     assert.equal(await mobilePage.locator('.persona-index-layout').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile Persona Index stacks its list and detail panel');
     await goMobile(mobilePage, 'Tier lists');
     assert.equal(await mobilePage.locator('.tier-persona-group').count(), 5, 'mobile Persona Tier Lists retains all five role groups');
+    assert.equal(await mobilePage.locator('.tier-persona-group').evaluateAll(els => els.every(el => !el.open)), true, 'mobile Persona role groups start collapsed');
+    await mobilePage.locator('.tier-persona-group').first().locator('summary').click();
+    assert.equal(await mobilePage.locator('.tier-persona-group').first().evaluate(el => el.open), true, 'mobile Persona role group expands on tap');
     assert.ok(await mobilePage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'mobile Persona Tier Lists has no horizontal overflow');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-persona-tier-roles.png'), fullPage: true });
     await goMobile(mobilePage, 'Inventory');
