@@ -1,3 +1,12 @@
+## Quest Journal visible-column update — 2026-12-06
+
+- Replaced the text-heavy quest cards and expandable practical-detail sheets with a visible-column Quest Journal. Desktop uses a compact multi-column sheet; mobile presents the same fields as stacked rows. The user explicitly prefers seeing useful information immediately without opening each quest.
+- Visible fields reuse the existing 69 quest records and acquisition/practical-guidance data: quest, giver/location, availability and prerequisites, acceptance/deadline evidence, required items and routes, objective/next action, hand-in, reward and manually selected progress.
+- Added Items needed and Upcoming deadlines filters plus sorting by deadline, availability or name. Existing status values and unlock flags remain manual; no inventory, acceptance or completion is inferred.
+- Preserved the seven-day reveal boundary, encounter-confirmation rules, source/platform caveats and deadline uncertainty. Root and preview/v0.8.30/index.html are synchronized.
+- Browser QA and smoke checks must verify the visible desktop/mobile rows and filter controls. Exact candidate checks must pass before merging to main.
+- The user explicitly authorized merging/publishing the tested candidate to GitHub Pages on 2026-12-06. Never use Netlify. PR #87 remains untouched. Physical iPhone Safari testing is still NOT RUN until performed.
+
 ## Permanent dark mode — 2026-12-05
 
 - The research-branch v0.8.30 candidate is dark-only: new saves, existing saves, imported backups and future saves all render dark.
