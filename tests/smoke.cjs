@@ -1815,6 +1815,11 @@ check('v0.8.36 preview mirrors the updated Social Link directory module',v0836Ex
 check('Dungeon hub groups preparation into party/supplies, Persona/skills and quest-item checks',a.strategistPrep().includes('dungeon-check-groups')&&a.strategistPrep().includes('Party & supplies')&&a.strategistPrep().includes('Personas & skills')&&a.strategistPrep().includes('Quest items'));
 check('Dungeon hub provides before/during/after navigation without changing save tracking semantics',a.strategistPrep().includes('While you are inside')&&a.strategistPrep().includes('Before you leave')&&a.strategistPrep().includes('Not recorded')&&a.strategistPrep().includes('data-field="prep.'));
 check('Dungeon navigation labels clarify the enemy and preparation destinations',html.includes("Combat:'Enemies & floors',Preparation:'Dungeon hub'")&&html.includes("heading('TV World','Enemies & floors'"));
+check('Enemy lookup groups by reached Bathhouse floor without inventing other floor placements',html.includes('filters.floor')&&html.includes('bathhouseFloors.find(x=>x[0]===Number(filters.floor))')&&html.includes('Floor-by-floor listings are not currently indexed for this area'));
+check('Enemy lookup connects back to Dungeon hub and Boss guide',html.includes('dungeon-reference-nav')&&html.includes('data-go="Preparation"')&&html.includes('data-go="Bosses"')&&html.includes('data-go="Combat"'));
+check('Dungeon hub prioritizes enemy and boss shortcuts above secondary tools',a.strategistPrep().includes('dungeon-hub-shortcuts')&&a.strategistPrep().includes('data-go="Combat"')&&a.strategistPrep().includes('data-go="Bosses"'));
+check('Bathhouse floor reference clearly reports reached progress and links to My save',bathhouseSource.includes('floor-by-floor reference')&&bathhouseSource.includes('data-go="My save"')&&bathhouseSource.includes('current?current+\' of 10 floors marked reached\''));
+
 
 // Exact-head regression coverage for the plan-first checklist and Persona cross-navigation.
 const failed=checks.filter(x=>!x.ok);
