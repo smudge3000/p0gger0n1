@@ -2580,3 +2580,10 @@ After Persona research is complete, return to the user's actual playthrough. The
 ### Publication note
 
 The v0.8.30 candidate was merged via PR #100 at `fc82396122d4e572ec0dad9f5cc6a7237de3be28`. Main Actions #2914 and GitHub Pages deployment #155 both passed on main HEAD `6b096020a9e9b938bddd4325848cf890c3960251`. However, the user reports still seeing v0.8.29. Repository source and successful deployment are not sufficient to declare the user's live view updated; investigate the actual deployed response/cache before claiming resolution.
+
+
+## 2026-12-06 research checkpoint — permanent-opportunity reconciliation
+
+The latest `main` documentation checkpoint is `396141554a0e5d1e4e235310afcb9a0ce61d0753`, with Actions #3336 (run `47696980272`) passed. The explicit monthly datebook opportunity rows have been reconciled to their existing owners; detailed outcomes are in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 21.
+
+This does not establish exhaustive missable coverage or direct North American Switch verification. Remaining registered-source gaps are Sayoko cross-check/activation, job/weather/access lifecycle, ordinary-shop stock, Shiroku Pub exchange repeatability, Tanaka first-acquisition routes and Q60/Q67 Guardian reuse. Research-only scope remains in force; no gameplay data, classifications, aggregates, UI, tests, save changes, merge or deployment. GitHub Pages only; never Netlify. PR #87 untouched; PR #107 remains draft.
