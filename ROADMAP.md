@@ -1,5 +1,7 @@
 ## v0.8.31 user-feedback usability pass — 2026-12-06
 
+- Branch candidate (not deployed):** v0.8.31 — focused player-informed usability update; pending exact-head verification.
+
 - **In progress, not yet published:** this is a focused update based on direct v0.8.30 playthrough feedback. Preserve the existing dark visual direction; prioritize clearer hierarchy, compactness and practical interactions.
 - Implemented in this candidate: Social Link answers moved inside Social Links; Social Links columns group Persona matches with rank; Quest Journal defaults to Open while retaining All; Combat removes Seen tracking and separates Level/HP; quest-linked item title markup no longer double-escapes formatted text; Missables filters to the selected in-game month; Answers reference material is collapsed; My Save adds a manual-progress overview; Skills is consolidated under Tier Lists.
 - Quest Journal supporting evidence, route steps and caveats are tucked into disclosures while key requirements, routes, deadlines and next actions remain visible.

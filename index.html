@@ -816,11 +816,11 @@ function questVisible(q){return !questLock(q)}
 
 
 function questAccessSummaryHtml(q){
- const prereqs=q[6]?.length?'<p class="small"><b>Prerequisites:</b> '+q[6].map(id=>'Q'+id).join(', ')+'</p>':'<p class="small">No quest-ID prerequisite is recorded; other access conditions may still apply.</p>';
- const gates=q[7]?.length?'<p class="small"><b>Access gates:</b> '+q[7].map(k=>esc(questFlags[k]||k)).join(' · ')+'</p>':'';
- const practical=questPracticalGuidance?.[q[0]],availabilityNote=practical?.availabilityNote||'',info=questDeadlineInfo(q);
- const details='<details class="quest-access-evidence"><summary>Evidence and availability notes</summary><p class="small">Dates are guide-reported opportunities, not guaranteed NPC appearances. Platform caveats are claim-specific; no direct North American Switch capture is implied. <a href="https://github.com/smudge3000/p0gger0n1/blob/research/full-game-database-foundation/SOURCES.md" target="_blank" rel="noopener noreferrer">Source register</a></p>'+(availabilityNote?'<p class="small">'+dailyPlanDetailText(availabilityNote,q[2])+'</p>':'')+(info?.note?'<p class="small">'+esc(info.note)+'</p>':'')+'</details>';
- return '<div class="quest-access-summary"><p><b>First listed:</b> '+esc(dateLabel(q[2]))+'</p>'+prereqs+gates+details+'</div>';
+ const prereqs=q[6]?.length?'<p class="small"><b>Quest prerequisites:</b> '+q[6].map(id=>'Q'+id).join(', ')+'</p>':'<p class="small">No quest-ID prerequisite is recorded; other access conditions may still apply.</p>';
+ const gates=q[7]?.length?'<p class="small"><b>Separate access gates:</b> '+q[7].map(k=>esc(questFlags[k]||k)).join(' · ')+'</p>':'<p class="small"><b>Separate access gates:</b> No structured gate is recorded; other conditions may still apply.</p>';
+ const practical=questPracticalGuidance?.[q[0]],availabilityNote=practical?.availabilityNote||'',deadline=questDeadlineLabel(q);
+ const details='<details class="quest-access-evidence"><summary>Evidence and availability notes</summary><p class="small">Dates are guide-reported opportunities, not guaranteed NPC appearances. Platform caveats remain claim-specific; no direct North American Switch capture is implied.</p>'+(availabilityNote?'<p class="small">'+dailyPlanDetailText(availabilityNote,q[2])+'</p>':'')+'</details>';
+ return '<div class="quest-access-summary">'+prereqs+gates+'<p class="small"><b>Deadline status:</b> '+esc(deadline||'No deadline established in the structured record; unknown does not mean no deadline.')+'</p>'+details+'</div>';
 }
 function questItemDependencySummaryHtml(q){
  const record=questItemDependencies?.[q[0]];
