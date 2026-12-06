@@ -5005,3 +5005,23 @@ The next genuinely useful resolution input is direct, reproducible North America
 The already-registered [MTWildwood Tam Lin page](https://persona.mtwildwood.net/personas/tam-lin/) was directly re-opened during this continuation. Its explicit **Persona 4 Golden** section lists Tam Lin at Sun level 53, repeats the five base stats and seven affinities, and includes the natural progression through **Enduring Soul at level 59**. The same section lists Evade Physical at level 58 and Enduring Soul at level 59. This materially resolves the narrow section-80 concern that the level-59 entry had only one registered profile-page witness: ArcanaFuse and MTWildwood now both display it.
 
 **Updated disposition:** do not describe Tam Lin's level-59 Enduring Soul entry as single-profile-source any longer. Retain the source/platform caveat: MTWildwood identifies its P4G dataset as Steam-based, not direct North American Switch capture. The VelvetCalc Tam Lin profile remains inaccessible in the recorded check. This evidence does not resolve shared inheritance, dungeon acquisition, skill-card first-acquisition, or direct Switch evidence requirements, and does not promote Tam Lin or the all-226 database to full acceptance. The page also states Power Charge doubles the next Physical attack and Evade Physical triples Physical evasion; these are consistent with the MTWildwood side of the already-recorded skill-effect disagreements, not a resolution of those conflicts.
+
+
+## 81. v0.8.31 continuation checkpoint — 2026-12-06
+
+The final shared-gap audit (section 79) and individual-profile acceptance pass (section 80) were re-read rather than repeated. **226/226 individual forms have profile-level research records; 0/226 meet full acceptance.** No new eligible evidence or approved source was introduced in this continuation, so no profile is promoted and no unresolved claim is silently resolved.
+
+The remaining blockers are already dispositioned: no P4G individual-skill inheritance-exception list, incomplete exact-floor/encounter acquisition evidence, incomplete first-acquisition semantics, no direct North American Switch capture, and the named source/platform disagreements retained in sections 79–80. The party-form requirements remain distinct from standalone fusion/inheritance requirements. Do not restart profile extraction or recipe generation. Reopen only a specific claim if new qualifying evidence becomes available under the existing source policy.
+
+
+## 82. v0.8.31 Persona recommendation shortlist review — 2026-12-05
+
+The existing `levelPicks` list in the application contains **31 curated Persona recommendations**, spanning base levels 1–93. This is a selective, role-based shortlist, not a complete roster ranking or an objective tier list.
+
+- Base levels are game facts and should be checked against the existing registered Persona roster/profile evidence. Natural skills, stats, affinities, fusion recipes and access gates are factual only to the extent that their individual records and provenance support them.
+- The displayed role tags and “why consider this pick” notes are **editorial recommendations**. They describe a proposed use or build direction; they are not source-reported performance tiers, guaranteed upgrades or universal best choices.
+- The UI now labels the section **Curated Persona picks by level**, calls the list provisional and incomplete, and explicitly distinguishes editorial role/recommendation text from objective strength tiers.
+- The page's reference links now point only to already-registered English-language sources: the Megami Tensei Wiki Golden roster, ArcanaFuse Persona list, MTWildwood P4G profiles and GameRiv Persona cross-check. The previous Samurai Gamers recommended-build and Bainz build-reference links were not in the registered source list and have been removed from this page. No source was added; `SOURCES.md` remains unchanged.
+- Keep all 31 picks as a practical shortlist unless completed evidence supports a specific correction. Do not invent numerical tiers, imply every Persona has been compared, or call the list a full-game ranking.
+- This recommendation review does not alter the separate database acceptance result: **226/226 individual forms have profile-level research records; 0/226 meet full acceptance**. Sections 79–81 remain authoritative for the evidence blockers and disagreements.
+

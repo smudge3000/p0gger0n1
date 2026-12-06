@@ -1,18 +1,14 @@
-## Live publication checkpoint — 2026-12-06
+## v0.8.31 release candidate — 2026-12-06
 
-**Published to GitHub Pages.**
+- **Publication authorization:** the user explicitly authorized merging focused PR #101 and publishing v0.8.31 to GitHub Pages once the exact-head checks and bounded review are satisfactory. At this checkpoint, PR #101 is still open and unmerged; no v0.8.31 deployment has occurred.
+- **Research verification:** Actions #2959 (run 47606212100) passed on research HEAD `317f3926a00b71568a2809a7b55ae991c998c9d9`: 1,154/1,154 smoke checks; preview integrity 24 scripts / 30 offline assets; desktop and mobile browser QA; date and rescue-checklist persistence; offline reload; 0 browser errors. Screenshots are in artifact 15969421268 from the earlier same-code run; the current exact run also uploaded its own v0.8.31 browser artifact.
+- **Publishing verification:** PR #101 Actions #2960 (run 47606218082) passed 1,154/1,154 smoke checks and preview integrity (24 scripts / 30 offline assets). Its browser job was skipped for the PR event; the matching application candidate passed desktop/mobile browser QA on research Actions #2959.
+- **Release-quality correction:** the visible v0.8.31 header now has the matching accessible app-version label. Smoke and preview-integrity assertions were corrected to enforce v0.8.31. Root `index.html` and `preview/v0.8.31/index.html` remain identical. Save key/schema and manual progress are unchanged.
+- **Bounded Item/Equipment review:** Inventory has a collapsed eight-row Daidara material-sale unlock crosswalk with direct Quest Journal links. The quest-linked Shiroku exchange chain is already rendered through the existing Q67 acquisition route; do not create a second 34-row catalogue. Preserve sale-versus-hand-in quantities, stock, consumption, repeatability, floor and source caveats.
+- **Persona evidence review:** 226/226 individual forms have profile-level records; 0/226 meet full acceptance. Existing blockers remain: no supported P4G individual-skill inheritance-exception list, incomplete exact-floor/encounter and first-acquisition evidence, no direct North American Switch capture, and named source/platform disagreements. The already-registered source pool does not resolve these safely; do not repeat extraction or promote unsupported claims.
+- PR #87 remains open, draft and untouched. Physical iPhone Safari testing remains **NOT RUN**. GitHub Pages only; never Netlify. Do not merge the research branch wholesale.
 
-- **Live site:** https://smudge3000.github.io/p0gger0n1/
-- **Release:** v0.8.30, dark-only.
-- **Published commit:** `fc82396122d4e572ec0dad9f5cc6a7237de3be28`
-- **Publication PR:** [#100](https://github.com/smudge3000/p0gger0n1/pull/100), merged.
-- **Post-merge Actions:** #2907 [run 47600351794](https://github.com/smudge3000/p0gger0n1/actions/runs/47600351794) passed; the documentation follow-up #2908 [run 47600447276](https://github.com/smudge3000/p0gger0n1/actions/runs/47600447276) also passed.
-- **GitHub Pages build and deployment:** [run 47600446889](https://github.com/smudge3000/p0gger0n1/actions/runs/47600446889) completed successfully, including the deploy job.
-- Root `index.html` and `preview/v0.8.30/index.html` are identical. Both manifests use the dark theme.
-- Quest Journal now uses visible desktop columns and fully visible mobile stacked rows, with item-needed / upcoming-deadline filters and sorting. Progress remains manual.
-- The user authorized this publication. PR #87 remains open, draft and untouched. No Netlify.
-- **Physical iPhone Safari touch/layout testing remains NOT RUN.** Automated desktop/mobile browser QA passed; that is not a substitute for the physical-device session.
-
+---
 ## Quest Journal visible-column implementation — 2026-12-06
 
 - **In progress:** replace expandable, card-heavy quest detail presentation with visible columns on desktop and fully visible stacked rows on mobile.
@@ -2464,3 +2460,43 @@ Acceptance: preserve dark-only mode, save compatibility, encounter confirmation,
 - Root and `preview/v0.8.30` app assets are synchronized. The service-worker cache was advanced for this candidate.
 - Social Links retains the daily availability panel and existing rank-choice details alongside the new rank/answer columns.
 - The research candidate remains unpublished. No production deployment, PR #87 change, or save-schema change. Physical iPhone Safari testing remains NOT RUN.
+
+
+## Current agreed roadmap — 2026-12-06
+
+This is the active priority order. It supersedes older handoffs that would continue broad UI/accessibility redesign, repeat completed item research, or add features without gameplay evidence.
+
+### 1. Focused Item and Equipment usability audit
+
+Inspect the existing Item, Equipment, Inventory, Quest Journal, Daily Plan and acquisition-reference experience as one connected workflow. Reuse the existing item/quest records and acquisition chains. Check whether a player can quickly understand:
+- what an item/material is needed for and in what quantity;
+- where and how it is obtained, including dungeon/floor/enemy, shop, exchange and intermediate-item steps;
+- which requirements are quest-related versus equipment materials;
+- Daidara unlock conditions and relevant equipment routes;
+- important deadlines and recommended acquisition timing;
+- how to move directly between related records and the next useful action.
+
+First map what is already present. Separate missing evidence from information that exists but is hard to find or poorly presented. Make only improvements that solve a demonstrated usability problem. Do not rebuild the item database, duplicate quest/item records, infer inventory ownership or quest completion, or add maintenance-heavy tracking. Preserve save compatibility and existing manual progress.
+
+### 2. Complete Persona Database research
+
+Continue the existing research toward full acceptance of all 226 applicable individual forms, within the already approved scope. Read the research ledger and relevant evidence first. Reuse completed research, investigate only concrete remaining gaps, and preserve source provenance, platform limitations, uncertainty and disagreements. Do not expand the target or silently infer missing field meanings.
+
+### 3. Gameplay-led refinement
+
+After Persona research is complete, return to the user's actual playthrough. The user's reports of missing, confusing, hard-to-find or poorly prioritized information should drive the next changes. Do not invent a new feature roadmap or turn the guide into a spreadsheet-maintenance obligation.
+
+### Product principles
+
+- Inaba Log is a decision-support guide, not a second job.
+- Make today's priorities, useful recommendations, deadlines, acquisition routes and next actions easy to see.
+- Favor visible, concise information and direct navigation over extra taps and hidden detail sheets.
+- Use checklists and manual tracking only when they reduce cognitive load.
+- Do not infer inventory ownership, quest acceptance or completion.
+- Preserve the dark-only direction, mobile usability, spoiler boundaries, source provenance, platform labels and save compatibility.
+- GitHub Pages only. Never Netlify. PR #87 remains untouched. Do not merge the research branch wholesale.
+- Physical iPhone Safari testing remains NOT RUN until actually performed.
+
+### Publication note
+
+The v0.8.30 candidate was merged via PR #100 at `fc82396122d4e572ec0dad9f5cc6a7237de3be28`. Main Actions #2914 and GitHub Pages deployment #155 both passed on main HEAD `6b096020a9e9b938bddd4325848cf890c3960251`. However, the user reports still seeing v0.8.29. Repository source and successful deployment are not sufficient to declare the user's live view updated; investigate the actual deployed response/cache before claiming resolution.
