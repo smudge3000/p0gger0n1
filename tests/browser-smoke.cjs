@@ -95,6 +95,9 @@ async function goMobile(page, name) {
     assert.equal(calendarDebug.gridBeforeTimeline, true, 'desktop Calendar places the supported month grid before the daily timeline');
     assert.equal(calendarDebug.hasEarlierMayIndex, false, 'desktop Calendar omits the misleading earlier-May date index');
     await go(page, 'Combat');
+    await page.locator('.combat-bottom-links button[data-act="personaCoach"]').click();
+    assert.ok(await page.locator('.panel-tabs button[data-tab="Build"].selected').isVisible(), 'enemy preparation opens the Persona build and inheritance coach');
+    await go(page, 'Combat');
     assert.equal(await page.locator('.combat-dock').isVisible(), false, 'the mobile Combat dock stays hidden on desktop');
     assert.ok(await page.locator('#enemyq').isVisible(), 'desktop enemy search remains available');
     assert.ok(await page.locator('#weak').isVisible(), 'desktop weakness selector remains available');
