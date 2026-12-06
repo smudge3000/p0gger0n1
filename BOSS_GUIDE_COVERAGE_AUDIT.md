@@ -1,3 +1,14 @@
+## Final v0.8.37 Boss Guide verification — 2026-12-06
+
+- **Exact-head Actions PASS:** run [#3496 / 47717203133](https://github.com/smudge3000/p0gger0n1/actions/runs/47717203133) ran on exact candidate head `9e8797093098ba2f1f528486dc07e4e969145c8b`: smoke **1,214/1,214**, archived preview integrity passed (**24 scripts / 27 offline assets**), desktop/mobile Playwright browser QA passed, offline reload passed, and browser errors **0**. Screenshot artifact: [16015713747](https://github.com/smudge3000/p0gger0n1/actions/runs/47717203133/artifacts/16015713747).
+- Desktop and mobile assertions passed for exactly one reached-gated later-area placeholder, encounter phase visibility after individual confirmation, evidence caveats, and responsive layout. Encounter confirmation and identity/spoiler safeguards remain separate.
+- Screenshot review: desktop shows one placeholder and clean two-column layout. Mobile capture begins at the top and stacks the cards correctly; the fixed bottom navigation is captured at its viewport position across the full-page image, partially overlaying the long screenshot. This is a full-page capture artifact; browser assertions and mobile rendering checks passed.
+- Actions #3483 remains the earlier pre-fix pass on `d249c5c8e2ddf6c932ed03dfe735c52bfc6fcc5`. Actions #3490 remains a separate documentation-scope failure (1,213/1,214; preview integrity passed; browser QA skipped) on `9c247be2e719dc5399a462b23927ef98d81d6a10`; its README wording issue was corrected afterward. The app/test-only run on `1e79a6b535b713b28d61da963d337b2cf50a278e` was cancelled. None of these older outcomes supersedes the exact-head #3496 PASS.
+- Evidence limitations remain unchanged: Encounter 1 and Encounter 2 are unattributed; optional encounter Electric/save-first claims remain unverified; keep the separate later-encounter source cluster separate from the generic placeholder; preserve platform labels and Physical/Almighty disagreement; IGN tie-breaker not applied because no applicable registered boss page was accessible.
+- No new sources, gameplay-data/save-schema changes, merge, or deployment. PR #87 untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
+
+---
+
 # Boss Guide coverage and evidence map — 2026-12-06
 
 ## Scope and current UI
