@@ -2592,3 +2592,17 @@ This does not establish exhaustive missable coverage or direct North American Sw
 ## 2026-12-06 research follow-up checkpoint
 
 A targeted, registered-source-only evidence pass has supplemented the existing item-acquisition and practical-readiness audits. The monthly datebook owner reconciliation and 32-book crosswalk are complete and must not be repeated. Remaining unknowns are explicitly retained: job/link activation and weather distinctions, complete ordinary-shop access/stock history, per-exchange Shiroku Pub repeatability, item-by-item Tanaka first-acquisition alternatives, and Guardian fish consumption/reuse across Q60/Q67. No gameplay data, classifications, aggregates, UI, tests or save changes were made. No source discovery, merge or deployment.
+
+
+## 2026-12-06 — Persona gameplay recommendations raised to high priority
+
+User feedback flags **Persona Tier Lists** and **Best Personas for Your Level** as important gameplay guidance that currently feels empty or incomplete. Treat this as a high-priority follow-up for the next separately authorized gameplay/UI pass, not as permission to alter the current research-only scope.
+
+Repository inspection found:
+- Tier Lists currently has only four Persona examples (Sarasvati, Rakshasa, Jack Frost and Izanagi). The page labels these provisional and subjective; it is not a full-game ranking.
+- Best Personas for Your Level has 31 curated picks across base levels 1–93, but role/build/fusion rationale is hidden until the Persona is encounter-confirmed or owned. This can make the guide feel empty even though a shortlist exists.
+- Existing registered sources support selected profile facts and contextual role recommendations, but not a complete objective tier ranking or direct North American Switch verification.
+
+**Priority outcome:** turn both into useful, spoiler-safe decision tools. Explain why a Persona is worth considering at the player's current level, distinguish usable-now options from near-term targets, connect supported recommendations to skills/profile/fusion details, and avoid treating raw level as a strength score. Keep acquisition, story/route and provenance protections intact. Do not fabricate tiers or expand to a full 226-form ranking without evidence and explicit scope approval.
+
+This item does not authorize UI, gameplay-data, classification, aggregate, test, save, merge or deployment changes in the current research-only pass.
