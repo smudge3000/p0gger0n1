@@ -1,3 +1,9 @@
+## Accessibility manual testing
+
+The mobile navigation acceptance criteria are in `PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md`. Use `ACCESSIBILITY_MANUAL_TEST_RECORD.md` to record actual keyboard-only, screen-reader and physical-device sessions. Current manual status: **NOT RUN / OPEN**. Automated CI success does not count as a manual accessibility pass.
+
+---
+
 ## Accessibility acceptance standard — 2026-12-05
 
 The v0.8.30 mobile navigation drawer's detailed pass/fail criteria and manual test protocol are recorded in `PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md`. Automated checks cover drawer state and focus behavior, but manual keyboard-only, real screen-reader and physical-device/touch sessions remain outstanding. Overall player-facing readiness remains **PARTIAL / NOT PASSED** until those sessions are documented.
