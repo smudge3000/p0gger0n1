@@ -21,7 +21,7 @@ jobs:
           node-version: 22
       - name: Run smoke tests
         run: node tests/smoke.cjs
-      - name: Verify isolated v0.8.36 preview assets
+      - name: Verify archived v0.8.36 preview assets
         run: node tests/preview-smoke.cjs
   browser-qa:
     if: github.event_name == 'push' && (startsWith(github.ref, 'refs/heads/research/') || startsWith(github.ref, 'refs/heads/gameplay-feedback/') || startsWith(github.ref, 'refs/heads/qa/'))
