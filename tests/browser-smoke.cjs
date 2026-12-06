@@ -4,10 +4,10 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { chromium } = require('playwright');
 
-const expectedVersion = process.env.INABA_EXPECTED_VERSION || 'v0.8.30';
-const cacheName = process.env.INABA_CACHE_NAME || 'inaba-web-v0830-social-links-next-action-1';
-const expectedScope = process.env.INABA_SCOPE_SUFFIX || '/preview/v0.8.30/';
-const url = process.env.INABA_PREVIEW_URL || 'https://127.0.0.1:4173/preview/v0.8.30/';
+const expectedVersion = process.env.INABA_EXPECTED_VERSION || 'v0.8.31';
+const cacheName = process.env.INABA_CACHE_NAME || 'inaba-web-v0831-usability-follow-up-1';
+const expectedScope = process.env.INABA_SCOPE_SUFFIX || '/preview/v0.8.31/';
+const url = process.env.INABA_PREVIEW_URL || 'https://127.0.0.1:4173/preview/v0.8.31/';
 const output = path.resolve('artifacts/browser-qa');
 fs.mkdirSync(output, { recursive: true });
 
@@ -101,6 +101,8 @@ async function goMobile(page, name) {
     await page.screenshot({ path: path.join(output, 'desktop-combat.png') });
     await go(page, 'Social links');
     assert.equal(await page.locator('.social-directory-head [role="columnheader"]').count(), 4, 'Social Links separates identity, rank, schedule and answers into four columns');
+    assert.equal(await page.locator('button[data-go="Social Link answers"]').count(), 0, 'Social Link answers no longer has a separate navigation destination');
+    assert.equal(await page.locator('.social-answer-finder').count(), 1, 'full Social Link answer finder is available inside Social Links');
     await page.locator('#socialDirectoryQuery').fill('Yukiko');
     assert.ok((await page.locator('.social-directory-row').first().innerText()).includes('Yukiko'), 'Social Link search filters the directory by character');
     await page.screenshot({ path: path.join(output, 'desktop-social-links.png'), fullPage: true });
@@ -394,6 +396,7 @@ async function goMobile(page, name) {
     assert.ok(reducedMotionDuration <= 0.001, 'reduced-motion preference suppresses drawer transition');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-daily-plan.png'), fullPage: true });
     await goMobile(mobilePage, 'Quests');
+    assert.equal(await mobilePage.locator('.quest-tabs button.active').innerText(), 'Open', 'Quest Journal defaults to Open');
     assert.ok((await mobilePage.locator('#main').innerText()).toLowerCase().includes('quest'), 'mobile Quest Journal renders');
     assert.ok(await mobilePage.locator('.quest-sheet-row').count() > 0, 'mobile Quest Journal keeps all quest fields visible in stacked rows');
     assert.ok(await mobilePage.locator('.quest-sheet-cell[data-label="Your progress"] select').first().isVisible(), 'mobile Quest Journal exposes manual progress without opening a detail sheet');

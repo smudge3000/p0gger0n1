@@ -55,3 +55,21 @@ function socialProgressionPage(){
  card('Next-rank answers',matches.length?matches.map(socialProgressionRecordHtml).join(''):'<p>'+empty+'</p>','full')+
  card('How to read these answers','<ul><li>CP values are source-listed base relationship points; a matching Arcana Persona applies a separate 1.51× multiplier.</li><li>Stat-locked best answers remain visible beside viable alternatives.</li><li>Dialogue answers are distinct from story decisions, quest progression, optional hangouts and non-point choices.</li><li>Best available answers do not guarantee a rank-up. Hidden points and other activities can still affect readiness.</li></ul>');
 }
+
+function socialProgressionFinderHtml(){
+ const visible=socialProgressionAnswers.filter(socialProgressionIdentityVisible),arcanaOptions=['All',...new Set(visible.map(r=>r.arcana))],selected=socialAnswerArcana==='All'?visible:visible.filter(r=>r.arcana===socialAnswerArcana);
+ const rankOptions=['Next rank','All available',...new Set(selected.filter(socialProgressionRankAvailable).map(r=>'Rank '+r.rankTo))];
+ if(!rankOptions.includes(socialAnswerRank))socialAnswerRank='Next rank';
+ const query=socialAnswerQuery.trim().toLowerCase();
+ const matches=selected.filter(r=>{
+  if(!socialProgressionRankAvailable(r))return false;
+  if(socialAnswerRank==='Next rank'&&Number(r.rankTo)!==Number(state.links?.[r.arcana]||0)+1)return false;
+  if(socialAnswerRank.startsWith('Rank ')&&Number(r.rankTo)!==Number(socialAnswerRank.slice(5)))return false;
+  const searchable=[r.character,r.arcana,r.branchLabel||'',r.kind,'rank '+r.rankFrom,'rank '+r.rankTo,...(r.prompts||[]).flatMap(p=>[p.text,...p.choices.map(c=>c.text)])].join(' ').toLowerCase();
+  return !query||searchable.includes(query);
+ });
+ const missingBranch=(Number(state.links?.Strength||0)>0&&state.club==='Unknown')||(Number(state.links?.Sun||0)>0&&state.culture==='Unknown');
+ const empty=missingBranch?'Set your sports and cultural club in My Save to reveal the matching branch answers.':'No matching, encounter-confirmed answer records. Missing records are not evidence that a link or activity is unavailable.';
+ const arcanaSelect='<select id="socialAnswerArcana">'+opt(arcanaOptions,socialAnswerArcana)+'</select>',rankSelect='<select id="socialAnswerRank">'+opt(rankOptions,socialAnswerRank)+'</select>';
+ return '<details class="social-answer-finder"><summary>Full Social Link answer finder · '+matches.length+' matches</summary>'+card('Find a rank-up answer','<label class="small" for="socialAnswerQuery">Search character, Arcana, rank, prompt or answer</label><input id="socialAnswerQuery" type="search" placeholder="Search names, rank or answer…" value="'+esc(socialAnswerQuery)+'"><div class="bar"><label class="small">Arcana '+arcanaSelect+'</label><label class="small">Rank '+rankSelect+'</label></div><div class="bar"><label class="small">Sports club '+select('club',['Unknown','Basketball','Soccer'],state.club)+'</label><label class="small">Cultural club '+select('culture',['Unknown','Drama','Music'],state.culture)+'</label></div><p class="small">'+matches.length+' matching records. The default view follows each tracked link’s next rank. Later rank records appear as you update your tracked progress; no character’s future details are shown beyond the next rank.</p>')+card('Next-rank answers',matches.length?matches.map(socialProgressionRecordHtml).join(''):'<p>'+empty+'</p>','full')+card('How to read these answers','<ul><li>CP values are source-listed base relationship points; a matching Arcana Persona applies a separate 1.51× multiplier.</li><li>Stat-locked best answers remain visible beside viable alternatives.</li><li>Dialogue answers are distinct from story decisions, quest progression, optional hangouts and non-point choices.</li><li>Best available answers do not guarantee a rank-up. Hidden points and other activities can still affect readiness.</li></ul>')+'</details>';
+}

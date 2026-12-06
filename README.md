@@ -1,3 +1,15 @@
+## v0.8.31 user-feedback usability pass — 2026-12-06
+
+- **In progress, not yet published:** this is a focused update based on direct v0.8.30 playthrough feedback. Preserve the existing dark visual direction; prioritize clearer hierarchy, compactness and practical interactions.
+- Implemented in this candidate: Social Link answers moved inside Social Links; Social Links columns group Persona matches with rank; Quest Journal defaults to Open while retaining All; Combat removes Seen tracking and separates Level/HP; quest-linked item title markup no longer double-escapes formatted text; Missables filters to the selected in-game month; Answers reference material is collapsed; My Save adds a manual-progress overview; Skills is consolidated under Tier Lists.
+- Quest Journal supporting evidence, route steps and caveats are tucked into disclosures while key requirements, routes, deadlines and next actions remain visible.
+- Combat coverage is limited to the existing Castle, Bathhouse and third-dungeon structured enemy records. Later-dungeon encounters/floor/chest data are not yet researched in the registered project data; do not invent them.
+- Persona picks remain explicitly provisional and subjective. A full-game Persona ranking requires a separate evidence-led recommendation pass. The connected Item/Equipment usability audit and remaining Persona Database research are not completed by this UI pass.
+- Reuse existing source records only. No source policy or registered source changed, so SOURCES.md is unchanged. Preserve the existing save key/schema and manual progress; no inferred inventory, quest acceptance or completion.
+- Run exact-head smoke, isolated preview integrity and desktop/mobile browser QA before a focused Pages publishing PR. PR #87 remains untouched. Physical iPhone Safari testing remains **NOT RUN**.
+
+---
+
 ## Quest Journal visible-column update — 2026-12-06
 
 - Replaced the text-heavy quest cards and expandable practical-detail sheets with a visible-column Quest Journal. Desktop uses a compact multi-column sheet; mobile presents the same fields as stacked rows. The user explicitly prefers seeing useful information immediately without opening each quest.
