@@ -599,3 +599,8 @@ Key dispositions:
 - Sayoko remains one-readable-source answer evidence with inaccessible cross-checks and unresolved first-/second-shift activation.
 
 Only registered SOURCES.md references were reused. No new sources, gameplay data, formal classifications, aggregates, application/UI, tests, save changes, PR edits, merge or deployment. No closed month was reopened; no exhaustive coverage claim is made.
+
+
+### Enumeration refinement
+
+The central book owner contains 32 existing records. Their date and owner crosswalk, including the quest rewards, event rewards, cumulative Golden Yomenaido stock, date conflicts and The Ramen Way activity unlock, is now explicit in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 21. The trigger-date register is also enumerated there (May 28–29; June 11–12/17; July 15–17; August 3/5/8/21/23/26/28; October 2/15–16/23; November 22–23; December 23; January 1; February 13/14 conflict). Trigger and follow-up are not separate guaranteed activities.
