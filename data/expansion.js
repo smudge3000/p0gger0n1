@@ -98,12 +98,20 @@ function dailyScheduleCard(d){
  const r=scheduleDay(d),slots=r?'<p><b>Free time:</b> Day '+esc(slotLabels[r[2]])+' · Night '+esc(slotLabels[r[3]])+'</p>'+(r[4]?'<p>'+esc(safeIdentityText(r[4]))+'</p>':''):'<p class="small">Exact time-slot restrictions are not indexed for this date.</p>';
  return card('Daily availability · '+dateLabel(d),'<p><b>Weather:</b> '+esc(weatherFor(d).join(' · '))+'</p>'+slots+'<p><b>Encounter-confirmed Social Links:</b> '+(candidates.length?candidates.map(([l,s])=>esc(l[1])+' ('+esc(s)+')').join(' · '):'None to display yet')+'</p><p class="small">Guide-sourced candidates stay hidden until you confirm meeting the corresponding person. A calendar date alone never confirms an encounter.</p>');
 }
-let socialDirectoryQuery='';
+let socialDirectoryQuery='',socialDirectoryFilter='all';
 function socialDirectoryPage(){
  const knownNames=new Set(['Yosuke','Chie','Yukiko','Nanako','Dojima','Marie','Adachi','Margaret','Kanji','Eri'].map(n=>n.toLowerCase()));
  const rows=linkDirectory.filter(([arc,n])=>identityIsConfirmed({name:n,type:'social',arcana:arc})||knownNames.has(String(n).toLowerCase()));
  const query=socialDirectoryQuery.trim().toLowerCase();
- const matches=rows.filter(([arc,n])=>!query||[arc,n].join(' ').toLowerCase().includes(query));
+ const matches=rows.filter(([arc,n])=>{
+  if(query&&![arc,n].join(' ').toLowerCase().includes(query))return false;
+  const rank=Number(state.links?.[arc]||0),status=linkStatus([arc,n,...linkDirectory.find(x=>x[0]===arc&&x[1]===n)?.slice(2)||[]],state.date);
+  if(socialDirectoryFilter==='tracked')return rank>0;
+  if(socialDirectoryFilter==='available')return /Possible today|Check afternoon|Check evening|Check at home|Check daytime|Story progression/.test(status);
+  if(socialDirectoryFilter==='upcoming')return status==='Not yet indexed as unlocked'||status==='Outside usual schedule'||status==='Not scheduled';
+  if(socialDirectoryFilter==='conditional')return /Conditional|Restricted|Unlock requirement unmet|Check unlock|rain|School break|Exam break/.test(status);
+  return true;
+ });
  const confirmedRows=matches.filter(([arc,n])=>identityIsConfirmed({name:n,type:'social',arcana:arc}));
  const knownOnlyRows=matches.filter(([arc,n])=>!identityIsConfirmed({name:n,type:'social',arcana:arc}));
  const dayNames=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
@@ -130,7 +138,7 @@ function socialDirectoryPage(){
  });
  const directory=confirmedCards.concat(knownOnlyRows.map(nameOnly));
  return heading('Daily life','Social Links','A practical dashboard for your tracked ranks, availability and next-rank dialogue. Update ranks after you play; suggestions never change your save automatically.')+
- dailyScheduleCard(state.date)+card('Find a Social Link','<label class="small" for="socialDirectoryQuery">Search by character or Arcana</label><input id="socialDirectoryQuery" type="search" placeholder="Search names or Arcana…" value="'+esc(socialDirectoryQuery)+'"><div class="social-directory-summary"><b>'+confirmedRows.length+' tracked / encounter-confirmed</b><span class="small">'+rows.length+' visible names · rank and schedule details remain encounter-gated</span></div><p class="small">The rank column is your manual progress. The answers column shows only indexed answers for the next rank and the selected club branch. A best answer does not guarantee a rank-up.</p>')+
+ dailyScheduleCard(state.date)+card('Find a Social Link','<div class="bar"><label class="small" for="socialDirectoryQuery">Search by character or Arcana</label><input id="socialDirectoryQuery" type="search" placeholder="Search names or Arcana…" value="'+esc(socialDirectoryQuery)+'"><label class="small" for="socialDirectoryFilter">Show</label><select id="socialDirectoryFilter">'+[['all','All links'],['tracked','Tracked'],['available','Available / check today'],['upcoming','Upcoming / not yet unlocked'],['conditional','Conditional / restricted']].map(([v,l])=>'<option value="'+v+'" '+(socialDirectoryFilter===v?'selected':'')+'>'+l+'</option>').join('')+'</select></div><div class="social-directory-summary"><b>'+confirmedRows.length+' tracked / encounter-confirmed</b><span class="small">'+rows.length+' visible names · rank and schedule details remain encounter-gated</span></div><p class="small">The rank column is your manual progress. The answers column shows only indexed answers for the next rank and the selected club branch. A best answer does not guarantee a rank-up.</p>')+
  card('Social Link dashboard','<div class="social-directory-table" role="table" aria-label="Social Link progress and next-rank answers">'+header+directory.join('')+'</div>','full')+
  socialProgressionFinderHtml()+card('Weekly schedule estimates & schedule notes','<p class="small">Weekly schedules and date-specific candidates are estimates, not guaranteed appearances. Check the actual in-game schedule, story restrictions, weather and prerequisites. Future date details remain hidden beyond the seven-day boundary.</p><button data-go="Calendar">Open calendar →</button>')+
  '<p class="small">Name visibility does not confirm an encounter. Personal ranks and schedules are shown only for confirmed links. No hidden relationship points or rank-up readiness are inferred.</p>';
