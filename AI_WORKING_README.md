@@ -3211,7 +3211,7 @@ The user explicitly authorized a focused UI/content pass for the Persona Tier Li
 - The existing 31-entry `levelPicks` list and existing `skillProfiles` are reused; no new Persona records or source discoveries.
 - The For Level guide now shows current-level options (within the preceding 9 base levels) and near-term targets (up to 10 levels above), with nearest-pick fallback. The full shortlist is expandable.
 - Role, editorial rationale and existing build notes are visible before encounter confirmation. Fusion recipes, external recipe links and acquisition/unlock requirements remain encounter/owned-roster gated.
-- Tier Lists now groups the same shortlist by Physical, Elemental/Magic, Healing/SP and Support/Defense/Utility. Candidates are ordered by base level; no unsupported S/A/B ranking is asserted.
+- Tier Lists now groups the same shortlist by Physical, Elemental/Magic, Healing/SP, Support/Defense/Utility and Flexible/General-purpose. Candidate cards are ordered by base level and stacked for mobile reading; no unsupported S/A/B ranking is asserted.
 - Recommendation cards navigate to the Persona Index without changing roster or encounter-confirmation state.
 - App version label is v0.8.37; service-worker cache key is refreshed.
 - No canonical Persona records, fusion/acquisition facts, save schema, classifications, aggregates or sources changed. No direct North American Switch verification. PR #87 remains untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
