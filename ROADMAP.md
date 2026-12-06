@@ -1,9 +1,10 @@
-## Accessibility follow-up — criteria defined (2026-12-05)
+## Accessibility follow-up — criteria and manual record prepared (2026-12-05)
 
 - The v0.8.30 mobile navigation drawer now has a written, testable acceptance specification in `PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md`: closed-state exclusion, semantic toggle/landmark state, predictable keyboard/focus behavior, real screen-reader announcements, touch targets, zoom/reflow, contrast, reduced motion and a device test matrix.
 - Treat the drawer as a non-modal navigation disclosure unless its interaction is deliberately redesigned as a modal; do not introduce a focus trap for the current non-modal pattern.
 - Automated regressions are not a substitute for manual keyboard-only traversal, real iOS VoiceOver/Safari and Android TalkBack/Chrome sessions, desktop screen-reader coverage, and physical-device/touch review.
-- **Status: OPEN.** Do not mark accessibility or overall player-facing readiness passed until the manual evidence and retests are recorded. This is a documentation-only specification; no application code, UI, tests, save structures or gameplay data changed.
+- An execution-ready session template is available in `ACCESSIBILITY_MANUAL_TEST_RECORD.md`. It records device/browser/assistive-technology metadata, keyboard-only actions, screen-reader announcements, touch/layout checks, defects and retests. It also separates 320 CSS px reflow from 200% text resizing and distinguishes the preferred 44px target from the WCAG 2.2 AA 24px minimum (subject to exceptions).
+- **Status: OPEN / MANUAL TESTS NOT RUN.** No human test session has been evidenced. Do not mark accessibility or overall player-facing readiness passed until the required sessions and retests are recorded. This is documentation-only; no application code, UI, tests, save structures or gameplay data changed.
 
 ---
 
