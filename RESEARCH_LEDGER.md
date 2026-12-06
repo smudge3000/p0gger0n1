@@ -1,3 +1,15 @@
+## v0.8.37 exact-head verification — 2026-12-06
+
+- **Candidate:** `gameplay-feedback/v0.8.37-persona-qa` at `6dfbc528083381f609186e4a225a795c5348c44f`; based on unchanged `main` HEAD `e9ffc645a2354d8e371a97c70135b649068906a5`.
+- **Exact-head Actions PASS:** [#3463 / run 47714464209](https://github.com/smudge3000/p0gger0n1/actions/runs/47714464209) completed successfully on this exact SHA. Smoke tests: **1,208/1,208**; archived preview integrity: **24 scripts / 27 offline assets**; desktop and mobile browser QA passed.
+- Browser coverage includes Marukyu 1F–10F and Any/special filtering, disjoint ranges and rain-only labels on desktop/mobile; exact-name Quest Journal navigation; visible role/source/platform/caveat details for the Q17 route; and the existing Bathhouse reached-floor behavior. Offline reload passed with **30 cached assets** and **0 browser errors**. Screenshots: [artifact 16013889022](https://github.com/smudge3000/p0gger0n1/actions/runs/47714464209/artifacts/16013889022).
+- Two test-harness corrections were needed, with no production safeguard removed: cache assertions now match the refreshed service-worker key; the Marukyu fixture explicitly meets the existing date and reached-area gate; the mobile Plan fixture restores its date after the dungeon check. The browser test now asserts that enemy-route evidence, platform and source-conflict caveat remain visible.
+- Compare from the candidate's starting commit `931e469518fa5538087511399d295f0a93d577a1` to this verified head: **27 commits ahead, 0 behind**. Changed files are app/UI, service worker, tests and documentation only; no canonical data modules changed. No new sources or source-pool expansion; no direct North American Switch verification.
+- **Next gameplay-feedback priority — Boss Guide:** the current section is still sparse: a small set of encounter cards, short tactical paragraphs and one shared preparation checklist. It needs a separate coverage and usability audit before redesign. Reuse only registered sources; do not infer missing mechanics, and preserve per-encounter confirmation and identity/spoiler gates.
+- Daily Plan remains primary. Keep Dungeon Hub, Enemies & floors and Persona preparation connections. PR #87 remains untouched; PR #107 remains draft. No merge or deployment; GitHub Pages only, never Netlify.
+
+---
+
 ## Permanent missables and practical logistics evidence map — 2026-12-06
 
 - Verified starting `main` HEAD `1a54b6a339abe8b999ad169e7fa5ce24ac5d87c3`; matching push-triggered Actions #3321 (run `47693542895`) succeeded on that exact SHA.

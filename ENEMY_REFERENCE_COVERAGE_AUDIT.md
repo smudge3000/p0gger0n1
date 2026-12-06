@@ -6,7 +6,7 @@ The current enemy reference contains **60 indexed enemy records across three are
 
 - **14 Castle** records: level, HP and weakness fields; no structured floor map.
 - **21 Bathhouse area** records: level, HP and weakness fields; the separate floor index independently lists all 21 unique normal/rain-only enemies across ten floors.
-- **25 third-dungeon area** records: level, HP, weakness, floor-band and affinity-note fields. Floor bands are present in data, but the UI currently does not expose a Marukyu floor selector.
+- **25 third-dungeon area** records: level, HP, weakness, floor-band and affinity-note fields. The v0.8.37 candidate now exposes a bounded Marukyu floor selector backed only by these existing floor bands.
 - **24 quest enemy-drop route records** already exist in the quest-item dependency crosswalk. These are guide-reported routes, not guaranteed drops or proof of drop rates/repeatability.
 - **No enemy skill lists** are structured in the current 60-row enemy dataset.
 - Blank weakness fields and missing notes mean **not recorded in this field**, not neutral affinity or proof that no weakness/resistance exists.
@@ -60,7 +60,7 @@ These are not proof that either source is wrong; they describe different evidenc
 
 ### third-dungeon area
 
-All 25 existing `thirdShadows` rows include a floor-band field, alongside level, HP, listed weakness and a short affinity/encounter note. This means useful floor guidance already exists for this area in the current data. The current Combat UI appends the floor band to the note, but does not offer a floor selector comparable to the Bathhouse selector.
+All 25 existing `thirdShadows` rows include a floor-band field, alongside level, HP, listed weakness and a short affinity/encounter note. At the time of the original audit, the Combat UI displayed the band but did not offer a selector. The v0.8.37 candidate now exposes 1F–10F and Any/special filtering using only these existing strings.
 
 A later UI pass may expose a Marukyu floor filter using these existing bands, but must preserve:
 - comma-separated/disjoint bands (for example, an enemy present on 1–2F and 7–10F);
@@ -86,7 +86,7 @@ These routes are useful quest-navigation evidence, but:
 - Q33, Q34, Q46, Q47, Q62, Q63 and Q66 include separate material-sale, purchase, hand-in or exchange steps; do not collapse these into one generic drop route;
 - Q60/Q67 Guardian consumption and reuse remain unresolved.
 
-The current enemy-card shortcuts are narrower than the quest crosswalk: three enemy notes have explicit numbered quest references (Q6, Q16 and Q17). the Bathhouse enemy with the Thick Hide route's Thick Hide note does not itself include a numbered quest link. Most of the 24 route records are discoverable through the Quest Journal/Inventory crosswalk, not directly from their matching enemy card.
+At the original audit baseline, only three enemy notes carried explicit numbered quest references. The v0.8.37 candidate now derives additional direct Quest Journal shortcuts from exact-name matches in the existing route records, including separately labelled equipment-unlock material routes. Routes without a matching indexed enemy record remain available through the existing Quest Journal/Inventory crosswalk.
 
 ### Farming coverage
 
@@ -109,8 +109,8 @@ The correct current presentation is “source-reported quest target / route” w
 
 ## Practical gaps and next evidence actions
 
-1. **Enemy-to-quest linking:** use exact enemy-name matches between the 24 existing quest enemy-drop routes and current enemy records to provide direct Quest Journal shortcuts. Keep route floors, source and caveat visible; do not convert route rows into guaranteed drops.
-2. **Marukyu floor filtering:** assess a floor selector backed only by the existing 25 floor-band strings. Preserve disjoint ranges, rain-only flags and `Any`; no new encounter claims are needed for the initial implementation.
+1. **Enemy-to-quest linking — implemented in v0.8.37:** exact-name matches from existing routes now provide direct Quest Journal shortcuts. Route floors, source, platform and caveat remain visible; links do not imply guaranteed drops.
+2. **Marukyu floor filtering — implemented in v0.8.37:** the selector uses only the existing 25 floor-band strings and preserves disjoint ranges, rain-only flags and `Any`.
 3. **Castle coverage:** keep area-level navigation until a complete, registered floor reference can support a floor selector. Existing quest-specific fragments can remain clearly labelled as quest-route evidence.
 4. **Affinity normalization:** only normalize individual resistance/absorb/reflect/null claims after a source-level comparison. Preserve all current free-text notes until that audit is complete.
 5. **Enemy skills and drop behavior:** remain explicit data gaps. Do not add skill lists, ailment immunities, rates, guarantees or farming rankings from inference.
@@ -139,3 +139,10 @@ The scoped v0.8.37 candidate UI work now uses the existing evidence without chan
 - Daily Plan remains the primary landing experience. Dungeon Hub, Boss Guide, Persona preparation and existing enemy cards remain connected.
 
 No new sources or canonical enemy, quest or Persona records were added or changed. The service-worker cache key was refreshed for the UI update. The audit's data coverage counts and limitations remain unchanged. Implementation is a candidate-branch usability layer, not a new evidence claim or a general farming model.
+
+
+## Exact-head verification — 2026-12-06
+
+The v0.8.37 candidate passed exact-head Actions [#3463](https://github.com/smudge3000/p0gger0n1/actions/runs/47714464209) on `6dfbc528083381f609186e4a225a795c5348c44f`: 1,208/1,208 smoke checks, archived preview integrity (24 scripts / 27 offline assets), desktop/mobile browser QA, Marukyu numbered/Any filtering, disjoint/rain-only behavior, exact-name Quest Journal navigation with source/platform/caveat visibility, and existing Bathhouse reached-floor behavior. Offline reload passed with 30 cached assets and zero browser errors; screenshots are in [artifact 16013889022](https://github.com/smudge3000/p0gger0n1/actions/runs/47714464209/artifacts/16013889022).
+
+No canonical data modules changed relative to the starting candidate checkpoint, no new sources were added, and no direct North American Switch verification is claimed. The Boss Guide remains the next gameplay-feedback priority for a separate evidence and usability audit.

@@ -5064,3 +5064,9 @@ The user explicitly authorized a focused usability implementation following the 
 - The third-area enemy view now has 1F–10F and Any/special filters backed only by the existing 25 floor-band strings. Disjoint ranges are preserved by range-aware matching; rain-only flags and full source-reported bands remain visible. The Vita-labelled source limitation is stated in the UI.
 - The Bathhouse reached-floor filter is unchanged. Castle remains area-level because no complete floor map is indexed. Daily Plan remains primary, and Dungeon Hub, Boss Guide and Persona preparation connections are retained.
 - No new sources, canonical enemy/quest/Persona records, source classifications or save fields changed. No direct North American Switch verification is claimed. The service-worker cache key was refreshed. This remains an unmerged, undeployed candidate.
+
+### Section 85 exact-head verification — 2026-12-06
+
+The enemy-reference usability implementation passed exact-head Actions [#3463](https://github.com/smudge3000/p0gger0n1/actions/runs/47714464209) on candidate `6dfbc528083381f609186e4a225a795c5348c44f`: 1,208/1,208 smoke checks, archived preview integrity, desktop/mobile browser QA, Marukyu floor filtering, exact-name Quest Journal navigation and retained source/platform/caveat display. The same run confirmed existing Bathhouse reached-floor behavior, 30 cached assets after offline reload and zero browser errors. Screenshot artifact: [16013889022](https://github.com/smudge3000/p0gger0n1/actions/runs/47714464209/artifacts/16013889022).
+
+This is UI/test verification only. No Persona profile, skill, fusion, acquisition or canonical gameplay record was changed; no new source was added and no direct North American Switch verification is claimed. The Boss Guide remains a separate next usability priority.
