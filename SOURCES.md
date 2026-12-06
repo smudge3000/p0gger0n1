@@ -4034,3 +4034,8 @@ This narrows the earlier “no overlap” result against the existing `data/late
 ## 2026-12-06 — enemy reference coverage audit
 
 See `ENEMY_REFERENCE_COVERAGE_AUDIT.md` for the current enemy-field and quest-drop coverage audit. No sources were added or newly discovered. Preserve the existing provenance: Marukyu's 25 enemy floor/level/HP/affinity rows use the Vita-labelled GameFAQs Golden Dungeons guide; the ten-floor Bathhouse encounter/chest index uses the already-registered Persona 4 Golden Wiki floor reference; quest enemy-drop routes reuse the registered RPG Site and GameRiv Golden quest guides (platform/build unspecified where not stated). The current 60 enemy records are not a complete-game denominator. Blank weakness fields are not neutral; quest routes do not prove drop rates, guarantees or repeatability; and none of these sources establish direct North American Switch behavior. Castle enemy fields are not fully attributed at individual-field level, so do not invent per-record provenance.
+
+
+## 2026-12-06 — enemy reference UI integration note
+
+The candidate UI now surfaces exact-name Quest Journal links and Marukyu floor-band filters using only evidence already registered in this file. This is a presentation change, not a new source review: no source was added, no source label/platform caveat was changed, and no direct North American Switch verification is claimed. The Marukyu floor data remains Vita-labelled; quest routes remain Golden guides with platform/build unspecified where the source does not state one.
