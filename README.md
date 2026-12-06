@@ -1587,3 +1587,8 @@ This is a bounded owner reconciliation, not an exhaustive permanent-opportunity 
 ## v0.8.37 Persona guide usability update — 2026-12-06
 
 The Persona Tier Lists and Best Personas for Your Level sections were refreshed using the existing 31 curated recommendations. The level guide now shows current-level options and near-term targets, with role/rationale/build guidance visible before encounter confirmation; fusion and acquisition details remain protected. The Tier Lists page groups recommendations by practical role instead of using unsupported universal S/A/B ratings. Persona Index navigation is available from each recommendation. No canonical Persona records, fusion data, save schema or source pool changed. See section 84 of `PERSONA_DATABASE_RESEARCH.md` for scope and evidence limits.
+
+
+## 2026-12-06 — enemy reference coverage audit
+
+The existing enemy dataset and quest-material links have been audited in `ENEMY_REFERENCE_COVERAGE_AUDIT.md`. It currently contains 60 enemy records across Castle, Steamy Bathhouse and Marukyu Striptease, plus 24 quest enemy-drop routes. This is not a complete-game enemy denominator: blank affinity fields are unknown/not recorded, enemy skill lists and drop-rate/repeatability data are absent, Bathhouse has a ten-floor reference, Marukyu has floor bands on its 25 existing records, and Castle has no complete floor map. No canonical records or UI changed and no new sources were added. Guide-reported routes are not guaranteed drops; no direct North American Switch verification is claimed.
