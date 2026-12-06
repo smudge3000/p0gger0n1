@@ -1,3 +1,14 @@
+## v0.8.37 Persona guide usability candidate — 2026-12-06
+
+- **Status:** isolated, unmerged candidate on `gameplay-feedback/v0.8.37-persona-qa`, based on `main` HEAD `e9ffc645a2354d8e371a97c70135b649068906a5`. Candidate head: `41488590f8e22e60ddfb4dc3f317bd408c462085`. No merge or deployment was performed; `main` remains unchanged.
+- **Persona guide:** the level-guide content now occupies a coherent full-width section; current-level and near-term recommendations form two readable columns on desktop and stack on mobile. Role and rationale notes remain visible, while encounter-specific fusion, acquisition and unlock details remain gated. Recommendation cards navigate to the Persona Index.
+- **Tier Lists:** the existing 31 curated picks remain grouped into five practical role categories. Groups are collapsed by default for easier scanning and expand on demand. No full 226-form ranking or canonical Persona record changes.
+- **Exact-head QA PASS:** Actions [#3377](https://github.com/smudge3000/p0gger0n1/actions/runs/47705365736) passed on candidate head `41488590f8e22e60ddfb4dc3f317bd408c462085`: smoke **1,189/1,189**, archived v0.8.36 preview integrity, desktop/mobile Playwright QA, level-30 current window (21–30) and near-term window (31–40), five role groups, navigation, mobile overflow checks, save persistence, offline reload with 30 cached assets, and **0 browser errors**. Screenshots: [artifact 16011265372](https://github.com/smudge3000/p0gger0n1/actions/runs/47705365736/artifacts/16011265372).
+- **Original main run:** Actions #3364 / run `47703093531` on exact main head `e9ffc645a2354d8e371a97c70135b649068906a5` failed 13 stale v0.8.36-era smoke assertions. The test harness was updated on this isolated branch; no test or application changes were pushed to `main`.
+- **Scope preserved:** no new sources, no canonical Persona data edits, no direct North American Switch verification, no physical iPhone Safari testing. Source/provenance and platform limitations, spoiler boundaries and encounter-confirmation gates remain. PR #87 remains untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
+
+---
+
 ## v0.8.36 merged release and verification — 2026-12-06
 
 - **Merged:** PR [#106](https://github.com/smudge3000/p0gger0n1/pull/106) was squash-merged into `main`. Merge commit / release head: `0b96f9add09c26522031cdc40edccaa58116c359`. The branch candidate was `f091b43550154b87a09a315609ef45fb580afed0`.
