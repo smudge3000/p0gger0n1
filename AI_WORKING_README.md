@@ -3136,3 +3136,12 @@ Prefer clear recommendations, deadlines, practical routes and concise visible co
 The user has authorized the bounded Item/Equipment usability audit and genuinely necessary improvements, followed by Persona research completion. This authorizes focused implementation, data presentation and regression testing needed for that audit; it is not blanket permission for unrelated redesign, save-schema changes, speculative features, publication or deployment. Keep changes focused and save-compatible. GitHub Pages only; never Netlify. Do not touch PR #87 or merge the research branch wholesale. Use a focused publishing PR for any later live update and obtain explicit publication authorization if it is not already clearly given for that exact candidate. Physical iPhone Safari testing remains NOT RUN until actually performed.
 
 After the Persona research target is complete, the user's actual playthrough feedback becomes the primary product-discovery input. Preserve spoiler boundaries and do not include plot/gameplay spoilers in continuation prompts.
+
+
+## 2026-12-06 bounded missables and Sayoko answer research checkpoint
+
+- Added a bounded permanent-reward / one-time-opportunity evidence register in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 18. It is explicitly not exhaustive; datebook missables and book/event opportunities still need row-by-row reconciliation. Preserve the distinction between permanent reward, one-time trigger, limited stock, quest deadline, conservative planning target and confirmed hard expiry.
+- Added Sayoko (Devil) preferred responses from the already-registered Steam Community Social Links guide to PRACTICAL_GUIDE_RESEARCH_READINESS.md. Rank 1→2 through 9→10 are summarized; the Understanding 5 conditional response at rank 4→5 is retained. No CP values are supplied by that source. data/social-progression.js remains unchanged and still has no Sayoko structured record.
+- Keep the first- versus second-Hospital-Janitor-shift activation conflict separate from preferred dialogue answers.
+- Next research priorities: row-level datebook/book/one-time-opportunity reconciliation; Sayoko cross-check against existing Neoseeker and Vita-labelled references where accessible; specific job/weather, ordinary-shop stock/access, Shiroku repeatability and Tanaka first-acquisition evidence.
+- No new sources, canonical data, classifications, aggregates, app/UI, tests, save changes, merge or deployment. GitHub Pages only; never Netlify.
