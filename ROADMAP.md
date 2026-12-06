@@ -2606,3 +2606,14 @@ Repository inspection found:
 **Priority outcome:** turn both into useful, spoiler-safe decision tools. Explain why a Persona is worth considering at the player's current level, distinguish usable-now options from near-term targets, connect supported recommendations to skills/profile/fusion details, and avoid treating raw level as a strength score. Keep acquisition, story/route and provenance protections intact. Do not fabricate tiers or expand to a full 226-form ranking without evidence and explicit scope approval.
 
 This item does not authorize UI, gameplay-data, classification, aggregate, test, save, merge or deployment changes in the current research-only pass.
+
+## 2026-12-06 — v0.8.37 Persona recommendation usability
+
+The user explicitly authorized implementation of the high-priority Persona guide improvements. The existing 31 curated picks now drive both sections:
+
+- **Best Personas for Your Level:** shows current-level options and targets within the next 10 levels, with a nearest-pick fallback instead of an empty bracket. The full shortlist can be expanded.
+- Role, editorial rationale and existing build notes are visible before encounter confirmation. Encounter-specific fusion recipes, external recipe links and acquisition/unlock details remain gated.
+- **Tier Lists:** now groups the shortlist by Physical, Elemental/Magic, Healing/SP, and Support/Defense/Utility roles. It avoids unsupported S/A/B power rankings and sorts candidates by base level.
+- Persona Index navigation is available from recommendation cards. No roster or encounter-confirmation state is changed by navigation.
+
+This reuses existing records and registered sources; no new source discovery, canonical Persona records, fusion/acquisition data, classifications or aggregates were added. Level is not treated as power or availability. No direct North American Switch verification is claimed. App label and service-worker cache key advanced to v0.8.37. Next gameplay-led review should use the user's actual play session feedback to refine role groupings and shortlist usefulness; do not expand into a full 226-form ranking without new evidence and explicit scope.
