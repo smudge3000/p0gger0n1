@@ -3182,3 +3182,24 @@ After the Persona research target is complete, the user's actual playthrough fee
 - Remaining unknowns: exact Hospital Janitor activation count and rainy-day job eligibility; complete ordinary-shop date/access history; repeatability of each Shiroku exchange; Tanaka alternative first-acquisition routes for every offer item; whether the Q60 Guardian fish is consumed/returned and can be reused for Q67. No direct North American Switch evidence.
 - Research/documentation only. No gameplay data, classifications, aggregates, UI, tests, save changes, source discovery, merge or deployment. PR #87 untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
 - Next: continue only a specific unresolved registered-source claim with evidence not yet extracted, or return to gameplay-led work when explicitly authorized. Do not restart the datebook/book crosswalk.
+
+
+## 2026-12-06 — Persona recommendation usability priority
+
+User feedback: the Persona Tier Lists and Best Personas for Your Level sections are important to gameplay but currently feel empty/incomplete. Repository inspection clarifies the cause:
+- `tierListsPage()` has four provisional Persona examples only (Sarasvati, Rakshasa, Jack Frost, Izanagi); it is explicitly not a full-game tier ranking.
+- `levelPicks` contains 31 curated picks spanning base levels 1–93. The current-level bracket is selected from saved player level; future brackets are hidden by default. If a Persona is neither encounter-confirmed nor owned, its name/level remain visible but role, build and fusion guidance are withheld. The shortlist exists, but its useful detail is gated.
+- Registered English sources support selected Persona profile facts and contextual editorial recommendations, not a complete objective tier list. Do not claim direct North American Switch verification.
+
+**Next gameplay/UI priority (separately authorized scope):** make these two sections useful for active play. Provide clear contextual roles and reasons, separate current-level options from near-term targets, and connect recommendations to supported profile/skill/fusion information. Consider spoiler-safe display of role and rationale for the existing shortlist while retaining encounter/acquisition/provenance safeguards. Do not fabricate tiers, treat level as power, or silently rank all 226 forms.
+
+This note does not authorize changes to UI, gameplay data, classifications, aggregates, tests, saves, PRs, merges or deployments during the current research/documentation-only pass.
+
+## Latest research checkpoint — 2026-12-06
+
+- `main` HEAD: `0899f8e4c253491371d120d58f366520ea931118` (latest commit in the repository's recent commit search at this check).
+- The documentation-triggered Node smoke workflow #3349 (run `47700444060`) completed successfully. The `smoke` job passed; `browser-qa` was skipped. This is an automatic workflow result, not a manually initiated test or browser QA.
+- Section 22 of `ITEM_ACQUISITION_RESEARCH_AUDIT.md` remains the current six-topic registered-source reinspection. No additional material evidence was found in this continuation, so no source-specific claim was promoted and no unknown was resolved.
+- The existing Persona recommendation audit is section 82 of `PERSONA_DATABASE_RESEARCH.md`; the new section 83 records the user's high-priority gameplay guidance gap without changing the app or canonical data.
+- PR #87 remains open/draft and untouched; PR #107 remains open/draft. No merge or deployment. GitHub Pages only; never Netlify.
+- Current scope boundary: research/documentation only. Do not repeat the datebook reconciliation or 32-book crosswalk. No new sources, gameplay data, classifications, aggregates, UI, tests, save changes, PR edits, merges or deployments without new explicit authorization.
