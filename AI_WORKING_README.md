@@ -3234,3 +3234,8 @@ The user explicitly authorized a focused UI/content pass for the Persona Tier Li
 - App version label is v0.8.37; service-worker cache key is refreshed.
 - No canonical Persona records, fusion/acquisition facts, save schema, classifications, aggregates or sources changed. No direct North American Switch verification. PR #87 remains untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
 - Continue with actual gameplay feedback on whether the recommendations help during play. Do not expand to a complete 226-form ranking without separate evidence and explicit scope.
+
+
+## 2026-12-06 — enemy reference coverage audit
+
+Completed a documentation-only audit in `ENEMY_REFERENCE_COVERAGE_AUDIT.md` using the existing `index.html`, `data/expansion.js`, `data/bathhouse.js`, `data/daily-life.js`, `SOURCES.md` and quest-item audit. Current enemy data has 60 records across Castle (14), Steamy Bathhouse (21) and Marukyu Striptease (25); this is not a full-game denominator. Forty-four records have a listed weakness and 16 have blank weakness fields; blanks are not neutral affinities. No structured enemy skill lists, drop rates, guaranteed-drop flags or repeatability data exist. The existing quest-item crosswalk has 24 enemy-drop routes. Bathhouse has ten floors and 21 unique normal/rain-only encounter names; Marukyu's 25 existing records already carry floor bands, although the UI has no Marukyu floor selector. Castle has no complete floor map. No new sources, canonical data or UI changes. No direct North American Switch verification. Next candidates for separately authorized implementation: exact enemy-to-quest links and a bounded Marukyu floor selector; preserve provenance, rain/disjoint ranges and source-specific caveats.
