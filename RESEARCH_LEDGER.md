@@ -1,3 +1,17 @@
+## Focused practical content and research gap audit — 2026-12-06
+
+- Verified starting `main` HEAD `2233d2440b250afc4295b2161bbc5b78ffa2799d`; matching push-triggered Actions #3319 (run `47692663912`) completed successfully on that exact SHA.
+- Read the four governing documents, the research ledger and task-relevant readiness, Social Link, Persona, quest and item/acquisition owners. Reused only sources already registered in `SOURCES.md`; no source discovery.
+- Added the focused gap disposition to `PRACTICAL_GUIDE_RESEARCH_READINESS.md`. The current `data/social-progression.js` contains 39 mixed records, not complete answer coverage; rank/branch gaps, candidate-only availability and the matching-Persona connection limitations remain explicit.
+- Reconfirmed the Persona acceptance result: 226/226 profile-level records, 0/226 full acceptance. The final shared-gap and individual-profile audits in `PERSONA_DATABASE_RESEARCH.md` sections 79–80 were reused, not repeated. No Persona extraction, pair generation or canonical data changes.
+- Reused the completed 69-quest audit and item crosswalk. Q47-before-Q51 remains the high-impact shared dependency; named quest conflicts, the difference between hard expiry and conservative target, and the incomplete exhaustive missable sweep remain open.
+- Practical logistics remain distributed across existing datebooks, embedded job/book/item structures, Tanaka offers, Shiroku exchanges and Daidara equipment/material references. The audit identifies the missing connected access/stock/input/action/output view without creating a duplicate catalogue or changing canonical owners.
+- Marie's first-entry poem, outdoor availability, Aeon progression, clear-state prerequisite and last-safe opportunity remain distinct trigger/recoverability stages. December 22 conservative target, December 23 route/transition conflict and December 24 absolute dungeon deadline remain separate. Story-choice coverage and encounter preparation remain partial.
+- Research-only boundary preserved: no gameplay data, formal classifications, aggregates, app/UI, tests, save structures, PRs, merge or deployment changed. Closed months remain closed; PR #87 remains untouched; PR #107 remains draft.
+- Documentation commit for the readiness audit: `878af4a478059ad3578a1ff25b8a7527f7c3c173`. Verify the final documentation-inclusive HEAD and its matching Actions run before claiming the documentation update is verified.
+
+---
+
 ## Exact-head Actions #2857 verification — 2026-12-05
 
 - Verified branch `research/full-game-database-foundation` at exact HEAD `aa2462d85d67e4bfd9764b789da4324d0fb76d27`. Actions #2857 [run 47580844080](https://github.com/smudge3000/p0gger0n1/actions/runs/47580844080) completed successfully on that exact commit.
