@@ -514,10 +514,10 @@ function dailyPlanner(){
  const checklistCard='<section class="card daily-plan-checklist"><h2>Activity checklist</h2><div class="daily-plan-schedule-head"><div><p class="small">Tick individual activities as you complete them. This checklist is your completion record.</p></div><span class="pill">'+activityDone+' checked</span></div>'+slotsHtml+'<p class="small">Guide candidates are not guaranteed appearances or rank-ups. Check your actual schedule, rank, route and prerequisites.</p></section>';
  const answerCard=!futureHidden&&(answerRows(d).length||examInfo(d)||examEvents.some(x=>x[2]===d))?todayAnswers(d):'';
  const lowerCards=[
-  answerCard,
   strategistBriefCard(),
   deadlineRadarCard(),
   rescueDashboardCard(),
+  answerCard,
   card('Datebook & notes',dailyPlanDatebookContent(d)),
   card('Progress & planning',dailyPlanProgressContent(d,day)+socialPlanProgressionPanels()),
   card('Next 7 days',nearbyTimeline())
