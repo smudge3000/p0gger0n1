@@ -3168,3 +3168,6 @@ After the Persona research target is complete, the user's actual playthrough fee
 - Golden Yomenaido additions are cumulative stock starts, not expiries. Q18 May 23 is availability, not expiry. Q5 remains disputed. Nov 16 is a conservative completion target for Q30/Q35/Q36/Q43/Q52, not a universal hard deadline or a Q53 cutoff. Dec 22/23/24 remain separate route-planning, trigger/conflict and absolute-deadline claims.
 - No new sources, canonical gameplay data, formal classifications, aggregates, app/UI, tests, save changes or closed-month reopening. No PR changes, merge or deployment. GitHub Pages only; never Netlify. PR #87 untouched; PR #107 remains draft.
 - Next bounded action: if continuing research, inspect only a specific registered-source claim from the unresolved list where an existing source provides evidence not already extracted. Otherwise return to gameplay-led work when explicitly authorized; do not repeat this datebook reconciliation.
+
+
+- Enumeration refinement: the existing 32-book catalogue and all explicitly registered monthly invitation/phone trigger dates are now owner-mapped in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 21. These are existing records, not a new catalogue. Book stock dates are not expiry dates; triggers are not guaranteed events; quest and event rewards remain with their current owners.
