@@ -105,9 +105,9 @@ async function goMobile(page, name) {
     await page.locator('[data-field="done.bathhouseFloorReached"]').selectOption('3');
     await go(page, 'Combat');
     await page.locator('#combatFloor').selectOption('2');
-    assert.ok((await page.locator('#main').innerText()).includes('Daring Gigas'), 'reached-floor filter shows indexed encounters on the selected floor');
+    assert.ok((await page.locator('#main .tablewrap tbody').innerText()).includes('Daring Gigas'), 'reached-floor filter shows indexed encounters on the selected floor');
     await page.locator('#combatFloor').selectOption('1');
-    assert.ok(!(await page.locator('#main').innerText()).includes('Daring Gigas'), 'floor filter does not show an encounter absent from the selected floor list');
+    assert.ok(!(await page.locator('#main .tablewrap tbody').innerText()).includes('Daring Gigas'), 'floor filter does not show an encounter absent from the selected floor list');
     await page.locator('#combatFloor').selectOption('all');
     await page.locator('.dungeon-reference-nav button[data-go="Bosses"]').click();
     assert.ok(await page.locator('#main h1').filter({ hasText: 'Boss guide' }).isVisible(), 'enemy lookup opens the Boss guide');
@@ -526,7 +526,7 @@ async function goMobile(page, name) {
     await mobilePage.locator('[data-field="done.bathhouseFloorReached"]').selectOption('3');
     await goMobile(mobilePage, 'Combat');
     await mobilePage.locator('#combatFloorQuick').selectOption('2');
-    assert.ok((await mobilePage.locator('#main').innerText()).includes('Daring Gigas'), 'mobile floor selector filters the encounter list');
+    assert.ok((await mobilePage.locator('#main .tablewrap tbody').innerText()).includes('Daring Gigas'), 'mobile floor selector filters the encounter list');
     const fire = mobilePage.locator('.combat-dock-weaknesses button[data-weakness="Fire"]');
     await fire.click();
     assert.equal(await fire.getAttribute('aria-pressed'), 'true', 'mobile weakness chip updates the active filter');
