@@ -1759,6 +1759,12 @@ check("Quest Journal progress and unlock conditions share a two-column summary g
 a.confirmIdentityByName("Yosuke");
 const socialDashboardHtml=a.socialDirectoryPage();
 check("Social Link choices are consolidated under the Choices / answers column",socialDashboardHtml.includes("Choices / answers")&&!socialDashboardHtml.includes('class="rank-answer"')&&!socialDashboardHtml.includes("Reveal choices for rank"));
+check("Social Link dashboard offers tracked, available, upcoming and conditional filters",socialDashboardHtml.includes('id="socialDirectoryFilter"')&&socialDashboardHtml.includes('value="tracked"')&&socialDashboardHtml.includes('value="available"')&&socialDashboardHtml.includes('value="upcoming"')&&socialDashboardHtml.includes('value="conditional"'));
+check("Social Link next-rank actions expose an explicit plan-only candidate action and preserve manual confirmation",a.socialDirectoryPage.toString().includes("addplanactivity")&&a.socialDirectoryPage.toString().includes("does not confirm availability or a rank-up")&&a.socialDirectoryPage.toString().includes("Next-rank dialogue target"));
+check("Social Link rows provide direct Arcana-matched Persona navigation",socialDashboardHtml.includes("Browse ")&&socialDashboardHtml.includes('data-act="socialPersona"'));
+check("Persona Index exposes sort and profile-coverage filters",html.includes('id="personaIndexSort"')&&html.includes('id="personaIndexCoverage"')&&html.includes("personaIndexSort==='arcana'"));
+check("Persona Index provides a two-profile comparison across stats, affinities and natural skills",html.includes("personaCompareToggle")&&html.includes("Compare Personas")&&html.includes("Natural skills")&&html.includes("personaCompareClear"));
+check("Persona Index keeps the selected details panel and filter context independent",html.includes("const selected=requested||fullProfilesAvailable[0]||null")&&html.includes("personaIndexCoverage==='all'"));
 const extendedCoachPersona=a.personaIndexData.find(p=>Array.isArray(p.skillProgression)&&p.skillProgression.length&&!Object.hasOwn(a.skillProfiles,p.name)&&!Object.hasOwn(a.skillProfiles,p.canonicalName));
 if(extendedCoachPersona){
  const extendedName=extendedCoachPersona.canonicalName||extendedCoachPersona.name;
