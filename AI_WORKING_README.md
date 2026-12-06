@@ -3006,3 +3006,13 @@ The Neoseeker FAQ's indexed-only December 8 Q56 and December 12 Q60–64 “avai
 ## 2026-12-06 — authorized gameplay usability implementation
 
 The user explicitly authorized functional changes to the unpublished research-branch candidate, with priority on a more useful Daily Plan and a substantially more interactive Social Links page. The Social Links page should separate identity/Arcana, manually tracked rank, schedule/requirements and rank-up answers into distinct columns, with a responsive mobile presentation. Also improve connections between active quest-item routes and dungeon preparation, group datebook errands by location when the data supports it, and reuse existing Persona roster/fusion/Skill Coach features. Preserve all standing spoiler, encounter-confirmation, provenance, save-compatibility and dark-only requirements. Do not publish/deploy, change the production root or touch PR #87.
+
+
+## 2026-12-06 — gameplay usability pass verified
+
+- Latest candidate commit before this documentation checkpoint: `ec9c5dc9647ba061935dc070cf00e4e6009cb43f`.
+- GitHub Actions **#2889** passed on that exact code commit: **1,145/1,145 smoke assertions**, candidate-preview asset integrity, and automated desktop/mobile browser QA.
+- Browser QA now checks the four-column Social Link directory, character search, and the mobile stacked-column layout, in addition to the existing daily planning and gameplay flows.
+- Root and `preview/v0.8.30` app assets are synchronized. The service-worker cache was advanced for this candidate.
+- Social Links retains the daily availability panel and existing rank-choice details alongside the new rank/answer columns.
+- The research candidate remains unpublished. No production deployment, PR #87 change, or save-schema change. Physical iPhone Safari testing remains NOT RUN.

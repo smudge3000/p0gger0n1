@@ -2431,3 +2431,13 @@ The second pass adds a next-seven-in-game-days deadline/reminder sheet to Today 
 - Persona workflow: retain and link the existing roster, Skill Coach and fusion tools rather than creating another data owner.
 
 Acceptance: preserve dark-only mode, save compatibility, encounter confirmation, source provenance and the seven-day spoiler boundary. No deployment, production-root change or PR #87 modification. Exact-head Actions and browser QA are required; physical iPhone Safari remains a separate manual check.
+
+
+## 2026-12-06 — gameplay usability pass verified
+
+- Latest candidate commit before this documentation checkpoint: `ec9c5dc9647ba061935dc070cf00e4e6009cb43f`.
+- GitHub Actions **#2889** passed on that exact code commit: **1,145/1,145 smoke assertions**, candidate-preview asset integrity, and automated desktop/mobile browser QA.
+- Browser QA now checks the four-column Social Link directory, character search, and the mobile stacked-column layout, in addition to the existing daily planning and gameplay flows.
+- Root and `preview/v0.8.30` app assets are synchronized. The service-worker cache was advanced for this candidate.
+- Social Links retains the daily availability panel and existing rank-choice details alongside the new rank/answer columns.
+- The research candidate remains unpublished. No production deployment, PR #87 change, or save-schema change. Physical iPhone Safari testing remains NOT RUN.
