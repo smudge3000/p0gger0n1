@@ -164,6 +164,7 @@ async function goMobile(page, name) {
     // Exercise the new functionality on the isolated preview at the exact candidate head.
     // Confirm responsive comparison content is rendered from the synchronized preview bundle.
     // Recheck the native select controls after normalizing option values.
+    // Final verification pass after the isolated preview and project notes were synchronized.
     await page.locator('#personaIndexSort').selectOption('name');
     assert.equal(await page.locator('#personaIndexSort').inputValue(), 'name', 'Persona sort mode can be changed');
     await page.locator('#personaIndexCoverage').selectOption('full');
