@@ -1780,7 +1780,8 @@ if(summaryOnlyPersona){
  a.setPersonaIndexSelected(summaryOnlyPersona.id);
  check("Persona Index selection opens the chosen summary-only Persona instead of falling back to Izanagi",output().includes("is present in the 205-entry fusion ingredient index as a summary-only record")&&output().includes(summaryOnlyPersona.name));
  check("Persona Index places selected details in a side panel beside the searchable results",output().includes('class="persona-index-layout"')&&output().includes('class="persona-index-list"')&&output().includes('class="persona-index-detail"')&&html.includes(".persona-index-layout{display:grid")&&html.includes(".persona-index-detail>.card{position:sticky"));
- check("Persona Index exposes the selected row state accessibly",html.includes("aria-pressed=\"'+(p.id===selected?.id)+'\""));
+ check("Persona Index offers direct navigation to the build and inheritance coach",html.includes('data-act="personaCoach"')&&html.includes("case'personaCoach'")&&html.includes("Open build &amp; inheritance coach"));
+check("Persona Index exposes the selected row state accessibly",html.includes("aria-pressed=\"'+(p.id===selected?.id)+'\""));
  check("Persona Index click handler accepts all ingredient-index record IDs",html.includes("Object.values(personaFusionIngredientIndex||{}).some(p=>p.id===id)"));
 }else{
  check("Persona Index selection opens the chosen summary-only Persona instead of falling back to Izanagi",false);
