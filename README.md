@@ -1,11 +1,12 @@
 ## v0.8.36 plan-first functionality candidate — 2026-12-06
 
 - **Status:** implementation candidate on `gameplay-feedback/v0.8.36-plan-first-flow`, based on `main` HEAD `377450b2ef56c8c3dd6c4b194de74479b5f50702`. Not merged or published. Do not deploy or merge without explicit authorization in the current conversation.
-- **Daily Plan:** selected date remains first; save-informed next actions, deadline radar and rescue summary now precede the activity checklist. The datebook remains visible below the checklist so date-specific activities, quest opportunities and school/cooking answers are not hidden. Progress / Social Link planning and the seven-day outlook are secondary collapsible references in a two-column grid.
-- **Persona Index:** when filters exclude the currently selected Persona, the detail panel now follows the first matching result; the selected row exposes its pressed state. Search and filter values remain intact when selecting a result.
+- **Daily Plan:** selected date first, then the activity checklist. Beneath it, a two-column support grid orders Datebook, deadline reminders, next-step recommendations and rescue progress. Progress / Social Link planning and the seven-day outlook remain collapsible reference cards. Date-specific activities, quest opportunities and one consolidated Today’s answers panel remain visible in the Datebook.
+- **Persona Index:** adds an accessible pressed state to the selected row; existing selection, search and filter behaviour is preserved. No automatic selection changes.
+- **Social Links:** no code changes in this pass. Next functionality stream should make availability, next-rank requirements and answer references easier to act on, while preserving manual rank tracking and encounter-confirmation safeguards.
 - No canonical gameplay data, source research, save keys, save schema, quest state, inventory state or automatic completion inference changed. Spoiler and optional-hangout boundaries are unchanged.
-- v0.8.36 isolated preview and smoke/browser QA are being prepared; report only checks that complete on the exact candidate HEAD. Physical iPhone Safari remains **NOT RUN**.
-- Next functionality stream after this candidate: improve the Social Links workflow, then add more practical Persona filtering/comparison. Keep the Daily Plan the primary home.
+- **Verification checkpoint:** Actions #3261 passed 1,178/1,178 smoke tests and preview integrity (24 scripts / 27 offline assets) on the preceding code checkpoint. Its browser QA reached the mobile date-preview test but failed because the test attempted to click a date inside the collapsed seven-day drawer without opening it first. The browser test was corrected to open and assert the drawer, and the responsive two-column/one-column layout is now explicitly checked; follow-up Actions #3266 is pending. Treat the current branch as not yet fully browser-verified until that exact-head run completes. Physical iPhone Safari remains **NOT RUN**.
+- v0.8.35 Pages deployment #164 for merge commit `9a6bb72fd20fba7720e28ac22c2726b4e2c3ca97` has not been independently confirmed in this session; do not claim a live deployment from the Actions smoke result alone.
 - GitHub Pages only. Never Netlify. PR #87 remains untouched.
 
 ## v0.8.35 practical Daily Plan actions — 2026-12-06
