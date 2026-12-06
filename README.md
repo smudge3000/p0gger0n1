@@ -5,7 +5,7 @@
 - Datebook and deadline information now precede generic suggestions. Compact in-page jumps link to Activities, Datebook, Deadlines, Suggestions, Progress and the seven-day outlook.
 - Hide completed activities is reversible and filters checked rows without changing saved completion state.
 - No gameplay data or source research changes. Quest acceptance, inventory ownership and activity completion remain manual. Existing save structure, spoiler limits, optional-hangout metadata-only handling and GitHub Pages-only deployment are preserved.
-- Exact-head smoke, preview integrity, desktop/mobile browser QA, persistence and offline checks remain required. Physical iPhone Safari remains NOT RUN.
+- **Exact-head verification PASS:** Actions [#3186](https://github.com/smudge3000/p0gger0n1/actions/runs/47667972306) completed successfully on `dd5932a2b655e7ad59bb99a7a761d15b02a9a00f`. Smoke suite: 1,177/1,177; isolated preview integrity: 24 scripts / 30 offline assets. Desktop and mobile Playwright QA both passed, including Daily Plan rendering, saved date/rescue checklist persistence after reload, offline reload with 30 cached assets, and zero browser errors. Eight screenshots were uploaded in [artifact 15995885150](https://github.com/smudge3000/p0gger0n1/actions/runs/47667972306/artifacts/15995885150). Physical iPhone Safari remains NOT RUN.
 
 ## v0.8.34 Plan-first usability refinement — 2026-12-06
 
