@@ -1,3 +1,13 @@
+## Permanent missables and practical logistics evidence map — 2026-12-06
+
+- Verified starting `main` HEAD `1a54b6a339abe8b999ad169e7fa5ce24ac5d87c3`; matching push-triggered Actions #3321 (run `47693542895`) succeeded on that exact SHA.
+- Reused the existing quest/item audit, datebook missable and shop-stock owners, six-job embedded summary, registered Shiroku 34-output transcription, selected Tanaka offer notes and Daidara equipment/material table. No new sources were discovered.
+- Added a connected access/date-stock/input-or-price/action/output/reward evidence map to `ITEM_ACQUISITION_RESEARCH_AUDIT.md` and a player-readiness disposition to `PRACTICAL_GUIDE_RESEARCH_READINESS.md`.
+- Existing evidence is sufficient for selected practical routes, not exhaustive coverage: six job definitions and selected stat/schedule notes; selected shop/datebook stock and prices; 34 Shiroku Pub outputs with unresolved access/repeatability details; selected Tanaka broadcast offers; datebook missable reminders; and the 69-quest dependency crosswalk.
+- High-impact dependencies retained: Q47 complete before Q51 acceptance (RPG Site-reported drop lock); Q24→Q51; Q32→Q38; Q54→Q61; Q66→Q67; and unresolved Q60/Q67 Samegawa Guardian consumption/reuse. Q64 and Q67 data-field conflicts remain unresolved.
+- The permanent missable/one-time opportunity sweep is not exhaustive. Job unlock/weather/schedule reconciliation, dated ordinary-shop stock/access, full Shiroku repeatability/quantities and Tanaka all-date/first-acquisition coverage remain partial. Blank fields and omitted source entries are not negative evidence.
+- No 69-quest or 226-Persona audit repeated; no closed month reopened; no canonical gameplay data, classifications, aggregates, app/UI, tests, save structures, PR, merge or deployment changed. PR #87 untouched; PR #107 remains draft.
+
 ## Focused practical content and research gap audit — 2026-12-06
 
 - Verified starting `main` HEAD `2233d2440b250afc4295b2161bbc5b78ffa2799d`; matching push-triggered Actions #3319 (run `47692663912`) completed successfully on that exact SHA.
