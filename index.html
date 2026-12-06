@@ -919,7 +919,7 @@ function enemyQuestRoutes(enemyName){
  const matches=[];
  Object.entries(questItemDependencies||{}).forEach(([id,record])=>(record.items||[]).forEach(item=>{
   const routeEnemy=item.role==='enemy drop'?String(item.route||'').match(/^Defeat\s+(.+?)(?:\.|;|$)/i)?.[1]?.trim():'';
-  const equipmentEnemy=item.role==='equipment unlock'&&String(item.location||'').split('·').some(part=>part.trim().toLowerCase()===String(enemyName).toLowerCase());
+  const equipmentEnemy=item.role==='equipment unlock'&&String(item.location||'').split(/[·;,]/).some(part=>part.trim().toLowerCase()===String(enemyName).toLowerCase());
   if(routeEnemy===enemyName||equipmentEnemy){const quest=quests.find(q=>q[0]===Number(id));if(quest)matches.push({id:Number(id),title:quest[1],item:item.name,quantity:item.quantity,role:item.role,route:item.route,location:item.location,source:item.source||'Registered guide evidence',platform:item.platform||'Platform not established',caveat:item.caveat||''})}
  }));
  return matches;
