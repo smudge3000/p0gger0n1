@@ -12,6 +12,7 @@ const octoberOverlaySource=fs.readFileSync('data/october-ordinary-rankup-date-ov
 const augustSocialLinkReadinessAudit=require('../data/august-social-link-readiness-audit.js');
 const html=fs.readFileSync('index.html','utf8');
 const v0834Preview=fs.readFileSync('preview/v0.8.34/index.html','utf8');
+const v0835Preview=fs.readFileSync('preview/v0.8.35/index.html','utf8');
 const lite=fs.readFileSync('lite.html','utf8');
 const personaSpec=fs.readFileSync('PERSONA_RESEARCH_SPEC.md','utf8');
 const data=fs.readFileSync('data/daily-life.js','utf8');
@@ -1791,6 +1792,12 @@ if(routeQuest){
  check("Inventory quest acquisition follows an available quest saved as accepted",false);
  check("Inventory hides acquisition routes for quests marked completed",false);
 }
+check('v0.8.35 has individual Add to plan actions and no generic bulk-fill action',html.includes('data-act="addplanactivity"')&&!strategist.includes('Fill empty plan slots'));
+check('Add to plan preserves existing text without auto-completing activities',html.includes("parts.concat(title).join(' · ')")&&html.includes('data-plan-check="true"'));
+check('Afternoon and Evening time costs are explicit',html.includes('Uses your Afternoon slot')&&html.includes('Uses your Evening slot'));
+check('Hide completed activities is reversible and retains completion state',html.includes('Hide completed activities')&&html.includes('dailyPlanHideCompleted&&checked')&&html.includes("case'togglecompleted'"));
+check('Datebook and deadlines precede generic recommendations and compact jump navigation exists',html.indexOf('plan-datebook')<html.indexOf('plan-deadlines')&&html.indexOf('plan-deadlines')<html.indexOf('plan-recommendations')&&html.includes('daily-plan-jump-nav'));
+check('v0.8.35 preview mirrors root HTML',v0835Preview===html&&v0835Preview.includes('v0.8.35'));
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
