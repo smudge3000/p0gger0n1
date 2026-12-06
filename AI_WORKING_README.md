@@ -1,11 +1,28 @@
-## v0.8.33 gameplay feedback candidate — 2026-12-06
+## v0.8.34 Plan-first usability refinement — 2026-12-06
 
-- **Status:** implementation candidate on `gameplay-feedback/v0.8.33`; not merged or published. GitHub Pages remains the only deployment target.
-- **Persona Index:** selected Persona information now sits in a dedicated side panel beside the searchable index on desktop and above the list on mobile, so selecting a Persona no longer sends its profile to the bottom of the full results table.
-- **Plan:** simplified the page to one **Plan** title, separated the selected date into its own card, kept the activity checklist immediately after it, and moved supporting guidance, next steps, deadlines, datebook details, progress and upcoming dates into responsive columned cards below the checklist. Removed the duplicate “Today’s practical plan” subheading.
-- Existing save schema, manual progress, encounter-confirmation safeguards, source/platform caveats and seven-day spoiler boundary are unchanged. No new source discovery or gameplay data changes.
-- **Isolated preview:** `preview/v0.8.33/` is the new candidate snapshot; `preview/v0.8.32/` and earlier release snapshots remain preserved.
-- **Verification:** Actions #3050 (run `47613165599`) passed **1,170/1,170 smoke checks**, v0.8.33 preview integrity (**24 scripts, 30 offline assets**), and desktop/mobile Playwright QA. Browser errors: **0**. Date/rescue-checklist persistence and offline reload passed. [Actions run](https://github.com/smudge3000/p0gger0n1/actions/runs/47613165599) · [desktop/mobile screenshots](https://github.com/smudge3000/p0gger0n1/actions/runs/47613165599/artifacts/15971744688). Physical iPhone Safari remains **NOT RUN**.
+- **Navigation:** Daily Plan is now the default home and the former Overview tab is retired. It repeated recommendations, rescue progress and deadline reminders already shown in the Plan. Level and rescue progress remain visible in the compact status strip; the Plan keeps the actionable recommendations, rescue card and deadline radar.
+- **Date preview:** tapping a date in the Plan's seven-day outlook previews that date in the Plan itself. The preview remains separate from the saved in-game date and tracked progress. The full Calendar remains available through the Plan's calendar action. Returning to Today always opens Plan and resets the preview to the saved game date.
+- **Plan content:** date-specific classroom, cooking and homework answers remain available in the selected date's Plan; fixed late-game skip dates are explicitly labelled as having no regular playable day. Time-sensitive recommendations, deadlines and rescue reminders appear before answer/reference cards.
+- **Scope:** no save-schema/storage-key changes, gameplay-data edits, research changes, or automatic progress inference. GitHub Pages only. Candidate remains unpublished pending explicit authorization.
+
+## v0.8.34 gameplay feedback candidate — 2026-12-06
+
+- **Status:** verified focused Plan usability candidate on `gameplay-feedback/v0.8.34`, in draft PR [#104](https://github.com/smudge3000/p0gger0n1/pull/104). Not merged or published. GitHub Pages remains the only deployment target.
+- **Plan:** combined the selected date and priorities in one card; shortened “What should I do next?” to two visible actions with expandable reasons and a collapsed remainder; shortened quest/preparation guidance; changed the outlook to seven compact, always-visible dates.
+- **Exact-head verification:** Actions #3064 (run [47616040471](https://github.com/smudge3000/p0gger0n1/actions/runs/47616040471)) passed **1,170/1,170 smoke checks**, preview integrity (**24 scripts / 30 offline assets**), desktop/mobile browser QA, date/rescue-checklist persistence, offline reload and **0 browser errors**. [QA screenshots](https://github.com/smudge3000/p0gger0n1/actions/runs/47616040471/artifacts/15973700841).
+- Existing save schema, manual progress, quest acceptance/completion safeguards, source/platform caveats, dark-only presentation and seven-day spoiler boundary are unchanged. No gameplay data or source research changed. Physical iPhone Safari remains **NOT RUN**.
+
+## v0.8.33 published release — 2026-12-06
+
+- **Published:** PR #103 was squash-merged into `main` at `f7b9592631d35a6b8fb3c34fba99dab8f7c6bc15`. GitHub Pages deployment #162 succeeded for that exact commit.
+- **Post-merge:** Actions #3054 passed post-merge smoke and preview-integrity checks. Exact-candidate desktop/mobile browser QA passed on PR #103; physical iPhone Safari remains **NOT RUN**.
+- PR #87 remains open, draft and untouched. GitHub Pages only; never Netlify.
+
+## v0.8.33 published release — 2026-12-06
+
+- **Published:** PR #103 was squash-merged into `main` at `f7b9592631d35a6b8fb3c34fba99dab8f7c6bc15`. GitHub Pages deployment #162 succeeded for that exact commit.
+- **Post-merge:** Actions #3054 passed post-merge smoke and preview-integrity checks. Exact-candidate desktop/mobile browser QA passed on PR #103; physical iPhone Safari remains **NOT RUN**.
+- PR #87 remains open, draft and untouched. GitHub Pages only; never Netlify.
 
 ## v0.8.32 published release — 2026-12-06
 

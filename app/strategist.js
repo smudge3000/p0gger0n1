@@ -40,8 +40,12 @@ function strategistBrief(){
 
 function strategistBriefCard(){
  const b=strategistBrief();
- const groups=[['Important','important',b.urgent],['Recommended','recommended',b.recommended],['Optional','optional',b.optional]];
- return card('What should I do next?', '<p class="small">A briefing based on your manually tracked save. Suggestions are not a fixed walkthrough.</p>'+groups.map(([label,cls,rows])=>'<div class="brief-group '+cls+'"><h3>'+label+'</h3>'+(rows.length?rows.map(([title,why,p])=>'<div class="brief-item"><div><b>'+esc(title)+'</b><p class="small">'+esc(why)+'</p></div><button data-go="'+esc(p)+'">Open →</button></div>').join(''):'<p class="small">No indexed urgent alerts today.</p>')+'</div>').join('')+'<button class="primary" data-act="suggestplan">Fill empty plan slots →</button><p class="small">Never replaces a filled or completed slot. Suggested activities require in-game confirmation.</p>','full');
+ const ordered=[...b.urgent.map(r=>['Time-sensitive',r]),...b.recommended.map(r=>['Recommended',r]),...b.optional.map(r=>['Optional',r])];
+ const row=([kind,[title,why,page]])=>'<article class="brief-compact-item"><div><span class="eyebrow">'+kind+'</span><b>'+esc(title)+'</b><details><summary>Why this?</summary><p>'+esc(why)+'</p></details></div><button data-go="'+esc(page)+'">Open →</button></article>';
+ const visible=ordered.slice(0,2),remaining=ordered.slice(2);
+ const main=visible.length?'<div class="brief-compact-list">'+visible.map(row).join('')+'</div>':'<p class="small">No save-based action is currently indexed.</p>';
+ const more=remaining.length?'<details class="brief-more"><summary>More suggestions · '+remaining.length+'</summary><div class="brief-compact-list">'+remaining.map(row).join('')+'</div></details>':'';
+ return card('What should I do next?', '<p class="small">Your top save-based actions. Open “Why this?” for context.</p>'+main+more+'<button class="primary" data-act="suggestplan">Fill empty plan slots →</button><p class="small">Only empty slots are filled; confirm suggestions in-game.</p>','full');
 }
 function strategistFillPlan(){
  const c=cal[state.date];const active=strategistActive();
