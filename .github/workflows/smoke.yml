@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main, "feat/**", "research/**"]
+    branches: [main, "feat/**", "research/**", "gameplay-feedback/**"]
 permissions:
   contents: read
 concurrency:
@@ -21,10 +21,10 @@ jobs:
           node-version: 22
       - name: Run smoke tests
         run: node tests/smoke.cjs
-      - name: Verify isolated v0.8.31 preview assets
+      - name: Verify isolated v0.8.32 preview assets
         run: node tests/preview-smoke.cjs
   browser-qa:
-    if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/research/')
+    if: github.event_name == 'push' && (startsWith(github.ref, 'refs/heads/research/') || startsWith(github.ref, 'refs/heads/gameplay-feedback/'))
     needs: smoke
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -45,22 +45,22 @@ jobs:
           python3 -c "import http.server,ssl; server=http.server.ThreadingHTTPServer(('127.0.0.1',4173),http.server.SimpleHTTPRequestHandler); context=ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER); context.load_cert_chain('/tmp/inaba-preview.crt','/tmp/inaba-preview.key'); server.socket=context.wrap_socket(server.socket,server_side=True); server.serve_forever()" > /tmp/inaba-preview-server.log 2>&1 &
           echo $! > /tmp/inaba-preview-server.pid
           for attempt in $(seq 1 30); do
-            if curl -k -fsS https://127.0.0.1:4173/preview/v0.8.31/ > /dev/null; then exit 0; fi
+            if curl -k -fsS https://127.0.0.1:4173/preview/v0.8.32/ > /dev/null; then exit 0; fi
             sleep 1
           done
           cat /tmp/inaba-preview-server.log
           exit 1
-      - name: Verify v0.8.31 candidate on desktop and mobile browsers
+      - name: Verify v0.8.32 candidate on desktop and mobile browsers
         env:
-          INABA_PREVIEW_URL: https://127.0.0.1:4173/preview/v0.8.31/
-          INABA_EXPECTED_VERSION: v0.8.31
-          INABA_CACHE_NAME: inaba-web-v0831-usability-follow-up-1
-          INABA_SCOPE_SUFFIX: /preview/v0.8.31/
+          INABA_PREVIEW_URL: https://127.0.0.1:4173/preview/v0.8.32/
+          INABA_EXPECTED_VERSION: v0.8.32
+          INABA_CACHE_NAME: inaba-web-v0832-gameplay-feedback-1
+          INABA_SCOPE_SUFFIX: /preview/v0.8.32/
         run: node tests/browser-smoke.cjs
-      - name: Upload v0.8.31 browser QA screenshots
+      - name: Upload v0.8.32 browser QA screenshots
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: v0.8.31-browser-qa
+          name: v0.8.32-browser-qa
           path: artifacts/browser-qa/
           if-no-files-found: warn
