@@ -806,3 +806,48 @@ The only explicit `questDeadlineGuidance` records in `data/daily-life.js` are:
 ### Disposition
 
 This pass reconciles the explicit reminder and opportunity rows to their existing owners and narrows several interpretations. It does **not** establish an exhaustive all-date permanent-opportunity catalogue, complete shop/broadcast history, or direct North American Switch verification. No monthly closure is reopened; no gameplay data, classifications, aggregates, app/UI, tests or save changes are authorized or made.
+
+
+### Full existing 32-book owner crosswalk
+
+The existing `index.html` `books` array contains 32 book records. This table names the records without creating a second book catalogue; the existing array remains the source of book metadata.
+
+| Datebook/catalogue date | Existing book record(s) | Owner classification |
+|---|---|---|
+| Apr 20 | The Lovely Man; Expert Study Methods; Beginner Fishing; The Ramen Way* | Yomenaido stock for the first three. The Ramen Way is an Aiya eight-visit unlock with no fixed release date indexed (*Apr 20 is the array's placeholder date, not a sourced expiry*). |
+| May 6 | Off Today; Office Work Manual | Yomenaido stock; Off Today retains the May 5–6 source-date disagreement. |
+| May 23 | The Gentle Way | Q18 quest reward; Peach Seed hand-in. |
+| May 29 | Witch Detective | Conditional Strength-club event reward; May 28 accepted-call and Bathhouse-clear prerequisites; Kanji book-gate conflict retained. |
+| Jun 1 | English Made Easy; Easy Origami | Yomenaido stock; work-efficiency books. |
+| Jun 3 | The Punk's Way | Q20 quest reward, after Q18. |
+| Jun 11 | Forever Macho; 100 Ghost Stories; Catching Bugs | Yomenaido stock; Forever Macho retains the original-P4 June 1 versus Golden June 11 distinction. |
+| Jun 28 | Short on Cash; Expert Fishing | Yomenaido stock. |
+| Jul 3 | Guide to Pests | Q34 quest reward, after Q20. |
+| Jul 15 | Man of History; Home Gardening | Yomenaido stock. |
+| Jul 17 | Poly-land | Conditional Strength invitation/group-study reward; July 15 trigger and route gates apply. |
+| Aug 4 | Changing Careers; Hyperspeed Reading | Yomenaido stock; reading-efficiency unlock. |
+| Aug 10 | The O-Cha Way | Conditional sports invitation reward; club/rank gates differ. |
+| Aug 11 | Picross Rules! | Q40 quest reward, after Q34. |
+| Aug 21 | The Divine Way | Conditional festival invitation reward; relationship/rank gate. |
+| Aug 24 | Man-God; Food Fight! | Yomenaido stock. |
+| Sep 20 | Sensei's Friends | Yomenaido stock. |
+| Sep 26 | Who Am I? | Q45 quest reward; prior book-quest chain applies. |
+| Oct 12 | Farewell to Man | Yomenaido stock date disputed: Oct 9 Vita item list, Oct 10 Golden item page, Oct 12 XBSX Books index. |
+| Nov 1 | The Final Lesson; World-Class Bugs | Final dated Yomenaido additions in the registered 32-book index; additions do not remove earlier Golden stock. |
+
+**Interpretation:** 32 records does not mean 32 independently missable opportunities. Quest rewards, event rewards, dated shop stock, stat/work books and an activity-unlock book have different owners and conditions. Book purchase, ownership and reading are separate states. Do not infer any of them from the datebook reminder alone.
+
+### Explicit one-time trigger rows retained by their existing event owners
+
+The existing monthly `invitationTriggers` and `phoneInvitations` fields include these source-indexed trigger/follow-up pairs:
+
+- **May:** May 28 accepted Strength phone call → May 29 Witch Detective outing/reward.
+- **June:** June 11 invitation trigger (date disputed) → June 12 conditional outing; June 17 Courage-gated one-time interaction.
+- **July:** July 15 bedroom/phone trigger → July 17 group study and Poly-land.
+- **August:** Aug 3 Moon phone invitation; Aug 5 conditional daytime invitation; Aug 8 follow-up to an earlier accepted call; Aug 21 festival invitation; Aug 23 homework decision; Aug 26 Chariot phone invitation; Aug 28 Lovers phone invitation.
+- **October:** Oct 2 conditional special Sunday invitation; Oct 15 phone invitation → Oct 16 group-study follow-up; Oct 23 regular invitation.
+- **November:** Nov 22 room-entry invitation trigger → Nov 23 follow-up.
+- **December–February:** Dec 23 Christmas Eve invitation prompt; Jan 1 New Year date invitations; Feb 13 versus Feb 14 Valentine's invitation trigger conflict. Seasonal invitations are not ordinary phone calls or additional guaranteed free-time slots.
+
+These are trigger records, not proof that the user meets the save-specific relationship, rank, route or acceptance conditions. Optional hangouts and event scenes remain metadata-only.
+
