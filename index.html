@@ -187,6 +187,28 @@ header .version{display:inline-block;white-space:nowrap;font-size:11px;font-weig
 .daily-plan-reference>.card{margin:0 0 12px;padding:10px;border:0;border-top:1px solid var(--line);border-radius:0;background:transparent}
 .daily-plan-reference>.card h2{display:none}
 @media(max-width:760px){.daily-plan-support-grid,.daily-plan-reference-grid{grid-template-columns:1fr}.daily-plan-support-grid>.card.full{grid-column:auto}.daily-plan-reference>summary{align-items:flex-start;flex-direction:column;justify-content:center;gap:2px}.daily-plan-reference>summary .small{text-align:left}}
+
+/* v0.8.38: make the dungeon hub a clear before / during / after workflow */
+.dungeon-hub-intro{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 16px;margin:12px 0;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.dungeon-hub-intro>div{min-width:0}.dungeon-hub-intro progress{width:min(220px,34%);flex:0 0 auto}
+.dungeon-hub-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.dungeon-hub-grid>.card{min-width:0}.dungeon-hub-grid>.card.full{grid-column:1/-1}
+.dungeon-prep-progress{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.dungeon-check-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}
+.dungeon-check-groups>div{min-width:0;padding:10px;border:1px solid var(--line);border-radius:9px;background:var(--bg)}
+.dungeon-check-groups h3{margin:0 0 8px;font-size:14px}
+.dungeon-check-groups .check{align-items:flex-start;margin:9px 0}
+.dungeon-supply-list .row{gap:8px;padding:7px 0;border-bottom:1px solid var(--line)}
+.dungeon-tool-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.dungeon-tool-link,.dungeon-quest-item{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;padding:10px;border:1px solid var(--line);border-radius:9px;background:var(--bg)}
+.dungeon-tool-link>div,.dungeon-quest-item>div{min-width:0}
+.dungeon-tool-link p{margin:3px 0 0}
+.dungeon-tool-link button{flex:0 0 auto}
+.dungeon-quest-item{display:block;margin:8px 0}
+.dungeon-quest-item>.pill{margin-left:7px}
+.dungeon-quest-item .quest-item-summary{margin-top:8px}
+@media(max-width:760px){.dungeon-hub-intro{align-items:flex-start;flex-direction:column}.dungeon-hub-intro progress{width:100%}.dungeon-hub-grid{grid-template-columns:1fr}.dungeon-hub-grid>.card.full{grid-column:auto}.dungeon-check-groups,.dungeon-tool-links{grid-template-columns:1fr}.dungeon-tool-link{align-items:flex-start}.dungeon-tool-link button{min-height:38px}}
+
 </style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#181a1c"><link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" href="icon-192.png" type="image/png"><meta name="apple-mobile-web-app-capable" content="yes"></head><body class="not-ready dark"><a class="skip-link" href="#main">Skip to main content</a><div class="backdrop" id="backdrop"></div><header><button id="menuToggle" aria-label="Open navigation" aria-controls="nav" aria-expanded="false">☰</button><div class="head-left"><div class="titlewrap"><strong>INABA / LOG</strong><span class="version" aria-label="App version 0.8.37">v0.8.37</span></div></div><input id="global" type="search" placeholder="Search enemies, quests, skills…  /" aria-label="Global search"><div class="actions"><button id="combat" class="primary">⚔ Combat</button></div><input id="date" type="date" min="2011-04-11" max="2012-03-20" aria-label="In-game date"></header><aside id="nav" role="navigation" aria-label="Primary navigation" inert aria-hidden="true"></aside><main id="main" tabindex="-1"><div id="readable" class="readable"><div class="fallbackintro"><b>INABA / LOG</b><h1>Persona 4 Golden companion</h1><p>App version v0.8.37</p><p>Enable JavaScript to use the interactive guide. Your progress is stored in this browser, not in the public repository.</p><p><a href="./lite.html">Read-only reference and help</a></p></div></div></main><nav class="bottomnav" id="bottomnav" aria-label="Quick navigation"><button data-go="Today"><span class="ico">🏠</span><span>Today</span></button><button data-act="homeTab" data-tab="Plan" aria-pressed="false"><span class="ico">✓</span><span>Plan</span></button><button data-go="Calendar"><span class="ico">🗓</span><span>Calendar</span></button><button data-go="Combat"><span class="ico">⚔</span><span>Combat</span></button><button data-go="My save"><span class="ico">💾</span><span>My save</span></button></nav><div id="appStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div><script src="./data/daily-life.js"></script>
 <script src="./data/late-calendar.js"></script>
 <script src="./data/calendar-date-universe.js"></script>
