@@ -5038,3 +5038,17 @@ User feedback identifies the Persona Tier Lists and Best Personas for Your Level
 - **Do not** invent S/A/B tiers, treat level as a power ranking, assume every Persona is obtainable at the displayed level, expose future story/acquisition details, or silently expand the 31-pick shortlist into a complete 226-form ranking. Preserve uncertainty and platform labels. This is now a high-priority gameplay usability gap, separate from the still-open all-226 profile acceptance audit.
 
 No gameplay data, classifications, aggregates, source discovery, UI, tests, save changes, PRs, merges or deployments were changed by recording this note.
+
+## 84. v0.8.37 Persona recommendation usability implementation — 2026-12-06
+
+The user explicitly authorized a focused UI and existing-content implementation for the Persona Tier Lists and Best Personas for Your Level sections. The change reuses the existing 31-entry `levelPicks` shortlist and existing `skillProfiles`; it does not add or alter canonical Persona records.
+
+- **Best Personas for Your Level:** renamed the Persona tab to **For Level** and the page heading to **Best Personas for Your Level**. The default view now surfaces options within the player's current 10-level window and near-term targets up to 10 levels above. It falls back to the closest indexed picks rather than presenting an empty bracket. The user can expand the complete 31-pick shortlist.
+- **Useful detail before encounter confirmation:** the existing editorial role, rationale and available build note are now visible for the curated picks without requiring encounter confirmation. This is general gameplay guidance, not acquisition disclosure.
+- **Protected details:** fusion recipes, external recipe/profile links, special fusion requirements and acquisition/unlock status remain behind the existing encounter-confirmation or owned-roster check. The recommendation card links to the Persona Index; it does not automatically confirm an encounter or alter the roster.
+- **Persona Tier Lists:** replaced the four-item S/A example table with role-grouped candidate guides using the same curated list: Physical damage; Elemental & magic coverage; Healing & SP sustain; Support, defense & utility. Candidates are ordered by base level within each role, not ranked against each other. The existing Daily Priorities, Skills and Items guides remain.
+- **Level semantics:** player level is used only to label current-level and near-term candidates. It is not a power score, proof of availability or a guarantee of fusion access. Editorial recommendations remain subjective and contextual.
+- **Evidence and platform limits:** no new sources or Persona records were added. Existing registered roster/profile references and per-profile caveats remain authoritative; no direct North American Switch verification is claimed. MTWildwood P4G data remains Steam-based and GameRiv remains platform-unlabelled as previously recorded.
+- **Release/cache metadata:** app version label advanced to v0.8.37 and the service-worker cache key was advanced so returning clients can fetch the updated page.
+
+This is a focused presentation/content improvement, not a complete tier ranking or completion of the 226-form acceptance audit. No save schema, roster state, fusion data, acquisition facts, classifications, aggregates or source pool changed. Physical-device iPhone Safari QA remains unperformed unless separately recorded.
