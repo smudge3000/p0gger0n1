@@ -114,7 +114,10 @@ async function goMobile(page, name) {
     await page.setViewportSize({ width: 1440, height: 1000 });
     await go(page, 'Today');
     await page.locator('#nav button[data-go="Today"]').click();
-    assert.ok(await page.locator('.next-action-primary').isVisible(), 'Today leads with one save-informed next action');
+    assert.ok(await page.locator('#main .daily-plan-selected-day').isVisible(), 'Today opens directly on the selected-date Daily Plan');
+    assert.ok(await page.locator('#main .daily-plan-checklist').isVisible(), 'Today immediately exposes the activity checklist');
+    assert.equal(await page.locator('[data-act="homeTab"][data-tab="Plan"]').getAttribute('aria-pressed'), 'true', 'Plan is the selected home tab');
+    assert.equal(await page.locator('[data-act="homeTab"][data-tab="Overview"]').count(), 0, 'the duplicate Overview tab is retired');
     assert.ok(await page.locator('[role="progressbar"][aria-label="Confirmed rescue progress"]').count() > 0, 'Today exposes an accessible rescue progress meter');
     await page.locator('#date').fill('2011-05-26');
     await page.locator('#date').press('Tab');
@@ -131,6 +134,15 @@ async function goMobile(page, name) {
     assert.ok((await page.locator('#main').innerText()).includes('May 29'), 'Plan gives the next indexed opportunity a visible date');
     assert.ok(await page.locator('#main .daily-plan-date-nav').count() > 0, 'Daily Plan date navigation renders');
     assert.match(await page.locator('.dash-stats').innerText(), /Rescues\s+0\/6/, 'the mini rescue tracker summarizes all six rescues');
+    await page.locator('.timeline-compact button[data-plan-preview="true"][data-date="2011-05-29"]').click();
+    assert.ok(await page.locator('#main .daily-plan-preview-note').isVisible(), 'seven-day outlook date opens an inline Plan preview');
+    assert.ok((await page.locator('#main .daily-plan-selected-day').innerText()).includes('Sun, May 29'), 'Plan preview shows the selected outlook date');
+    assert.ok((await page.locator('#main .daily-plan-date-nav').innerText()).includes('Thu, May 26'), 'Plan preview keeps the saved date visible separately');
+    assert.equal(await page.locator('#date').inputValue(), '2011-05-26', 'previewing a date never changes the saved game date');
+    await page.locator('[data-act="planCalendar"]').click();
+    assert.ok((await page.locator('#main').innerText()).includes('Calendar & timeline'), 'the full Calendar remains reachable from a Plan preview');
+    await go(page, 'Today');
+    assert.ok((await page.locator('#main .daily-plan-date-nav').innerText()).includes('Thu, May 26'), 'returning to Today resets the preview to the saved game date');
     await go(page, 'Personas');
     await page.locator('[data-act="personaTab"][data-tab="Index"]').click();
     await page.locator('.persona-index-layout').waitFor({ state: 'visible', timeout: 10000 });
