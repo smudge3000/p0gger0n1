@@ -1,6 +1,8 @@
 ## v0.8.31 user-feedback usability pass — 2026-12-06
 
 - Branch candidate (not deployed):** v0.8.31 — focused player-informed usability update; pending exact-head verification.
+- Priority 2 integration: Inventory now exposes a collapsed, eight-row Daidara material-sale unlock crosswalk with direct Quest Journal links. This reuses the existing item audit; it is not a new item catalogue. The 34 Shiroku Pub exchange outputs remain documented but are not yet integrated into the site.
+- Priority 3 checkpoint: Persona research remains 226/226 profile-level records and 0/226 fully accepted. The existing shared-gap and final acceptance audits were reused; no new source discovery or unsupported acceptance promotion occurred.
 
 - **In progress, not yet published:** this is a focused update based on direct v0.8.30 playthrough feedback. Preserve the existing dark visual direction; prioritize clearer hierarchy, compactness and practical interactions.
 - Implemented in this candidate: Social Link answers moved inside Social Links; Social Links columns group Persona matches with rank; Quest Journal defaults to Open while retaining All; Combat removes Seen tracking and separates Level/HP; quest-linked item title markup no longer double-escapes formatted text; Missables filters to the selected in-game month; Answers reference material is collapsed; My Save adds a manual-progress overview; Skills is consolidated under Tier Lists.

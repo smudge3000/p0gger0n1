@@ -1192,7 +1192,20 @@ function personaIndexPage(){
   '<p class="small">'+fullProfilesAvailable.length+' full profiles available. Generic reference fields do not require encounter confirmation; acquisition, route and provenance details remain gated.</p>'+rowContent+detail,'full');
 }
 function personas(){let content;if(personaTab==='Index')content=personaIndexPage();else if(personaTab==='Build')content=skillCoach();else if(personaTab==='Fusion')content=fusionFinder();else if(personaTab==='Levels')content=personaLevelGuide();else content=card('Your roster',tbl(['Persona','Level','Recorded skills (comma-separated)','Favorite'],state.roster.map((x,i)=>[esc(x.name),input('roster.'+i+'.level',x.level,'number'),`<input aria-label="Skills for ${esc(x.name)}" data-field="roster.${i}.skillNotes" placeholder="Zio, Tarunda…" value="${esc(x.skillNotes||'')}">`,`<input type="checkbox" aria-label="Favorite ${esc(x.name)}" data-field="roster.${i}.favorite" ${x.favorite?'checked':''}>`]))+`<div class="bar"><input id="newpersona" placeholder="Add Persona name"><button data-act="addpersona">Add</button></div>`)+strategistCoverageCard();return heading('Velvet Room','Personas','Roster, skills, fusion and level recommendations.')+panelTabs(personaTabs,personaTab,'personaTab')+'<div class="grid dashboard-grid">'+content+'</div>'}
-function inv(){return heading('TV World','Inventory','Track essentials and follow quest-linked acquisition routes.')+`<div class="grid">${card('Quick inventory',tbl(['Item','Have','Aim'],[['Goho-M',3],['Revival Bead',3],['SP items',8],['HP items',10],['Thick Hide',5]].map(x=>[x[0],`<input type="number" min="0" max="999" style="width:75px" data-field="inventory.${x[0]}" value="${state.inventory[x[0]]??''}" placeholder="?">`,x[1]])))}${card('Item tier list',tbl(['Tier','Item','Use'],items.filter(x=>!hasUnconfirmedCharacterReference(x.join(' '))).map(x=>x.map(esc))))}</div>`+questInventoryRoutes()}
+function inv(){
+ const daidaraRows=[
+  ['Golden Cloth ×6','Iai Katana','¥13,600',31],
+  ['Silver Lump ×4','Type-98 Gunto','¥24,000',33],
+  ['Thick Hide ×5','Hard Boots','¥21,200',34],
+  ['Proof of Passion ×6','Divine Blouse','¥35,600',46],
+  ['Power Rock ×8','Invincible Mini','¥40,000',47],
+  ['Orichalcum ×4','Triumph','¥56,000',62],
+  ['Golden Chains ×4','Black Targe','¥58,800',63],
+  ['Bloody Hide ×8','Vidar’s Boots → Animal Slippers exchange','¥45,200',66]
+ ];
+ const daidara=card('Equipment material unlocks','<details><summary>Daidara material-sale unlocks · 8 quest-linked items</summary><p class="small">Sell the listed material quantity to unlock the equipment at Daidara. Base prices are shown before any weather discount. This is a targeted quest-linked crosswalk, not a complete equipment catalogue.</p>'+tbl(['Material to sell','Equipment unlocked','Base price','Quest'],daidaraRows.map(([material,gear,price,q])=>[esc(material),esc(gear),esc(price),'<button data-go="Quests" data-quest-id="'+q+'" aria-label="Open quest '+q+'">Q'+q+' →</button>']))+'<p class="small">Selling materials is separate from quest hand-ins. If pursuing both uses, retain the additional quest quantities: Q33 Silver Lump +1 (5 total), Q46 Proof of Passion +3 (9 total), Q62 Orichalcum +1 (5 total), and Q63 Golden Chains +3 (7 total). Check the Quest Journal for the specific enemy, floor and hand-in route.</p><p class="small">Source: existing registered Daidara Metalworks table and item-chain audit; no direct North American Switch capture is implied.</p></details>');
+ return heading('TV World','Inventory','Track essentials and follow quest-linked acquisition routes.')+`<div class="grid">${card('Quick inventory',tbl(['Item','Have','Aim'],[['Goho-M',3],['Revival Bead',3],['SP items',8],['HP items',10],['Thick Hide',5]].map(x=>[x[0],`<input type="number" min="0" max="999" style="width:75px" data-field="inventory.${x[0]}" value="${state.inventory[x[0]]??''}" placeholder="?">`,x[1]])))}${card('Item tier list',tbl(['Tier','Item','Use'],items.filter(x=>!hasUnconfirmedCharacterReference(x.join(' '))).map(x=>x.map(esc))))}${daidara}</div>`+questInventoryRoutes();
+}
 
 let spoilerIdentityCatalogCache=null;
 function spoilerIdentityCatalog(){

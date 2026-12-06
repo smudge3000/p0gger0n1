@@ -1736,6 +1736,8 @@ check("My Save starts with a manual-progress overview and upcoming reminders",ou
 a.go("Answers");
 check("Answer reference material is collapsed to reduce scrolling",output().includes("<details><summary>Exam preparation</summary>")&&output().includes("<details><summary>Sources and platform notes</summary>"));
 a.setDate("2011-05-23");
+a.go("Inventory");
+check("Inventory exposes the eight researched Daidara unlocks without adding inventory tracking",output().includes("Daidara material-sale unlocks")&&output().includes("Vidar")&&output().includes('data-quest-id="66"')&&output().includes("Silver Lump +1"));
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
