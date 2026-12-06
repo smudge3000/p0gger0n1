@@ -3156,3 +3156,15 @@ After the Persona research target is complete, the user's actual playthrough fee
 - Registered Shiroku Store page lists 20% bad-weather discount (including snow in Golden) and dated stock. Pub has 34 exchange outputs; some dates are unknown. Akihiko's repeatable Ryugu Stone reward does not prove every equipment exchange is repeatable.
 - Registered Tanaka table offers two sets per listed date, one order per offer, with August 21 shifted to Monday August 22 because Sunday TV access is unavailable. Missing table dates are not proof of no broadcast or no other acquisition route.
 - **Still incomplete:** enumerate and reconcile every existing monthly datebook missables, books, one-time trigger and quest-deadline row against its existing owner. No exhaustive claim, new source, second catalogue, canonical data/classification/aggregate, UI, tests or save changes. No merge/deployment. GitHub Pages only; never Netlify. PR #87 untouched; PR #107 remains draft.
+
+
+## 2026-12-06 — main permanent-opportunity reconciliation checkpoint
+
+- Verified `main` at `396141554a0e5d1e4e235310afcb9a0ce61d0753`, the latest repository commit returned by history. Exact-commit GitHub Actions #3336 (run `47696980272`) completed successfully (Node smoke tests).
+- Read the governing README/ROADMAP and the current sections of ITEM_ACQUISITION_RESEARCH_AUDIT.md, PRACTICAL_GUIDE_RESEARCH_READINESS.md, RESEARCH_LEDGER.md and SOURCES.md.
+- Added a row-owner reconciliation in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 21 and summarized the practical implications in PRACTICAL_GUIDE_RESEARCH_READINESS.md and RESEARCH_LEDGER.md.
+- Existing datebook reminders now have explicit owner dispositions: book catalogue versus quest/event rewards, invitation trigger versus follow-up event, rescue deadline versus quest cutoff, and TV/shop stock versus first acquisition.
+- Key unresolved claims remain explicit: Sayoko second-source/activation conflict; full job/weather/access lifecycle; complete ordinary-shop stock; per-exchange Shiroku repeatability; Tanaka all-date/first-acquisition routes; and Q60/Q67 Guardian consumption/reuse.
+- Golden Yomenaido additions are cumulative stock starts, not expiries. Q18 May 23 is availability, not expiry. Q5 remains disputed. Nov 16 is a conservative completion target for Q30/Q35/Q36/Q43/Q52, not a universal hard deadline or a Q53 cutoff. Dec 22/23/24 remain separate route-planning, trigger/conflict and absolute-deadline claims.
+- No new sources, canonical gameplay data, formal classifications, aggregates, app/UI, tests, save changes or closed-month reopening. No PR changes, merge or deployment. GitHub Pages only; never Netlify. PR #87 untouched; PR #107 remains draft.
+- Next bounded action: if continuing research, inspect only a specific registered-source claim from the unresolved list where an existing source provides evidence not already extracted. Otherwise return to gameplay-led work when explicitly authorized; do not repeat this datebook reconciliation.
