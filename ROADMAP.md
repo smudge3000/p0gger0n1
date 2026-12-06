@@ -1,9 +1,15 @@
 ## v0.8.34 gameplay feedback candidate — 2026-12-06
 
-- **Status:** focused Plan usability candidate on `gameplay-feedback/v0.8.34`; not merged or published. GitHub Pages remains the only deployment target.
-- **Plan:** combined the selected date and its priorities in one card; shortened the “What should I do next?” briefing into two compact actions with expandable reasons and a collapsed remainder; shortened quest/preparation guidance; changed the outlook to seven compact, always-visible days.
-- Existing save schema, manual progress, quest acceptance/completion safeguards, source/platform caveats, dark-only presentation and seven-day spoiler boundary are unchanged. No gameplay data or source research changed.
-- **Verification:** pending exact-head smoke, isolated-preview integrity and desktop/mobile browser QA. Physical iPhone Safari remains **NOT RUN**.
+- **Status:** verified focused Plan usability candidate on `gameplay-feedback/v0.8.34`, in draft PR [#104](https://github.com/smudge3000/p0gger0n1/pull/104). Not merged or published. GitHub Pages remains the only deployment target.
+- **Plan:** combined the selected date and priorities in one card; shortened “What should I do next?” to two visible actions with expandable reasons and a collapsed remainder; shortened quest/preparation guidance; changed the outlook to seven compact, always-visible dates.
+- **Exact-head verification:** Actions #3064 (run [47616040471](https://github.com/smudge3000/p0gger0n1/actions/runs/47616040471)) passed **1,170/1,170 smoke checks**, preview integrity (**24 scripts / 30 offline assets**), desktop/mobile browser QA, date/rescue-checklist persistence, offline reload and **0 browser errors**. [QA screenshots](https://github.com/smudge3000/p0gger0n1/actions/runs/47616040471/artifacts/15973700841).
+- Existing save schema, manual progress, quest acceptance/completion safeguards, source/platform caveats, dark-only presentation and seven-day spoiler boundary are unchanged. No gameplay data or source research changed. Physical iPhone Safari remains **NOT RUN**.
+
+## v0.8.33 published release — 2026-12-06
+
+- **Published:** PR #103 was squash-merged into `main` at `f7b9592631d35a6b8fb3c34fba99dab8f7c6bc15`. GitHub Pages deployment #162 succeeded for that exact commit.
+- **Post-merge:** Actions #3054 passed post-merge smoke and preview-integrity checks. Exact-candidate desktop/mobile browser QA passed on PR #103; physical iPhone Safari remains **NOT RUN**.
+- PR #87 remains open, draft and untouched. GitHub Pages only; never Netlify.
 
 ## v0.8.33 published release — 2026-12-06
 
