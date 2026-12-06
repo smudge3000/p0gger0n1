@@ -284,7 +284,7 @@ async function goMobile(page, name) {
     assert.match(await page.locator('#appStatus').innerText(), /^Completed: Mark .+ complete for .+ \(Afternoon\)$/, 'completion is announced through a persistent polite status region');
     await page.locator('[data-plan-check="true"]').first().uncheck();
     assert.equal(await page.evaluate(() => document.activeElement?.dataset?.planCheck), 'true', 'keyboard focus is retained when reopening a completed activity');
-    assert.equal(await page.locator('details.daily-plan-secondary').first().evaluate(el => el.open), false, 'long-term progress/reference material starts collapsed');
+    assert.ok(await page.locator('#main .daily-plan-below-grid>.card').count() >= 4, 'long-term progress and reference material appears in the supporting card grid');
     await page.screenshot({ path: path.join(output, 'desktop-daily-plan.png'), fullPage: true });
     await page.locator('#date').fill('2011-06-01');
     await page.locator('#date').press('Tab');
@@ -398,9 +398,10 @@ async function goMobile(page, name) {
     await mobilePlanShortcut.click();
     assert.equal(await mobilePlanShortcut.getAttribute('aria-pressed'), 'true', 'mobile Plan destination exposes its selected state');
     await mobilePage.locator('#main .daily-plan-date-nav').waitFor({ state: 'visible', timeout: 10000 });
-    assert.ok(await mobilePage.locator('details.daily-plan-secondary').count() > 0, 'mobile Daily Plan keeps secondary planning material available');
+    assert.ok(await mobilePage.locator('#main .daily-plan-below-grid>.card').count() >= 4, 'mobile Daily Plan keeps supporting planning material in cards');
     assert.equal(await mobilePage.locator('#main h3').filter({ hasText: 'What is happening' }).count(), 0, 'mobile Daily Plan does not show an empty datebook placeholder');
-    assert.equal(await mobilePage.locator('details.daily-plan-secondary').first().evaluate(el => el.open), false, 'mobile secondary planning details start collapsed');
+    const mobileSupportingCards = await mobilePage.locator('#main .daily-plan-below-grid>.card').evaluateAll(els => els.slice(0, 2).map(el => { const r = el.getBoundingClientRect(); return { x: r.x, y: r.y }; }));
+    assert.ok(mobileSupportingCards.length === 2 && mobileSupportingCards[1].y > mobileSupportingCards[0].y && Math.abs(mobileSupportingCards[1].x - mobileSupportingCards[0].x) < 2, 'mobile supporting cards stack in a single column');
     assert.equal(await mobilePage.locator('details.daily-plan-candidate-accordion').evaluateAll(els => els.every(el => el.open)), true, 'mobile Afternoon and Evening activity checklists start expanded');
     await mobilePage.locator('#date').fill('2011-05-23');
     await mobilePage.locator('#date').press('Tab');
