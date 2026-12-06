@@ -580,3 +580,9 @@ This final crosswalk batch fills the material gaps left by sections 8–14. It r
 - The item crosswalk is research-complete enough for site relationship design, with the unresolved claims above carried forward as visible evidence limitations. No duplicate item catalogue, canonical data or UI has been created.
 
 Sources reused: the already-registered RPG Site and GameRiv quest guides; registered Daidara and Shiroku Pub tables; existing registered enemy/floor references. No source discovery or source-register addition occurred.
+
+## v0.8.31 integration checkpoint — 2026-12-06
+
+The user authorized a bounded usability integration. The Inventory page now exposes the eight quest-linked Daidara material-sale unlocks already documented in this audit, with base prices and direct Quest Journal links. The table is collapsed by default and does not create an inventory checklist, alter save data or establish a second item catalogue. It distinguishes the sale quantity from the additional retained hand-in quantities for Q33, Q46, Q62 and Q63.
+
+The 34 Shiroku Pub exchange outputs remain documented in this audit and are not yet integrated into the site. The complete equipment catalogue, all shop/exchange routes and direct Switch verification remain out of scope for this small UI crosswalk. No source discovery or SOURCES.md change was made.

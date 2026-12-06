@@ -1,17 +1,18 @@
-## Live publication checkpoint — 2026-12-06
+## v0.8.31 user-feedback usability pass — 2026-12-06
 
-**Published to GitHub Pages.**
+- Branch candidate (not deployed):** v0.8.31 — focused player-informed usability update; pending exact-head verification.
+- Priority 2 integration: Inventory now exposes a collapsed, eight-row Daidara material-sale unlock crosswalk with direct Quest Journal links. This reuses the existing item audit; it is not a new item catalogue. The 34 Shiroku Pub exchange outputs remain documented but are not yet integrated into the site.
+- Priority 3 checkpoint: Persona research remains 226/226 profile-level records and 0/226 fully accepted. The existing shared-gap and final acceptance audits were reused; no new source discovery or unsupported acceptance promotion occurred.
 
-- **Live site:** https://smudge3000.github.io/p0gger0n1/
-- **Release:** v0.8.30, dark-only.
-- **Published commit:** `fc82396122d4e572ec0dad9f5cc6a7237de3be28`
-- **Publication PR:** [#100](https://github.com/smudge3000/p0gger0n1/pull/100), merged.
-- **Post-merge Actions:** #2907 [run 47600351794](https://github.com/smudge3000/p0gger0n1/actions/runs/47600351794) passed; the documentation follow-up #2908 [run 47600447276](https://github.com/smudge3000/p0gger0n1/actions/runs/47600447276) also passed.
-- **GitHub Pages build and deployment:** [run 47600446889](https://github.com/smudge3000/p0gger0n1/actions/runs/47600446889) completed successfully, including the deploy job.
-- Root `index.html` and `preview/v0.8.30/index.html` are identical. Both manifests use the dark theme.
-- Quest Journal now uses visible desktop columns and fully visible mobile stacked rows, with item-needed / upcoming-deadline filters and sorting. Progress remains manual.
-- The user authorized this publication. PR #87 remains open, draft and untouched. No Netlify.
-- **Physical iPhone Safari touch/layout testing remains NOT RUN.** Automated desktop/mobile browser QA passed; that is not a substitute for the physical-device session.
+- **In progress, not yet published:** this is a focused update based on direct v0.8.30 playthrough feedback. Preserve the existing dark visual direction; prioritize clearer hierarchy, compactness and practical interactions.
+- Implemented in this candidate: Social Link answers moved inside Social Links; Social Links columns group Persona matches with rank; Quest Journal defaults to Open while retaining All; Combat removes Seen tracking and separates Level/HP; quest-linked item title markup no longer double-escapes formatted text; Missables filters to the selected in-game month; Answers reference material is collapsed; My Save adds a manual-progress overview; Skills is consolidated under Tier Lists.
+- Quest Journal supporting evidence, route steps and caveats are tucked into disclosures while key requirements, routes, deadlines and next actions remain visible.
+- Combat coverage is limited to the existing Castle, Bathhouse and third-dungeon structured enemy records. Later-dungeon encounters/floor/chest data are not yet researched in the registered project data; do not invent them.
+- Persona picks remain explicitly provisional and subjective. A full-game Persona ranking requires a separate evidence-led recommendation pass. The connected Item/Equipment usability audit and remaining Persona Database research are not completed by this UI pass.
+- Reuse existing source records only. No source policy or registered source changed, so SOURCES.md is unchanged. Preserve the existing save key/schema and manual progress; no inferred inventory, quest acceptance or completion.
+- Run exact-head smoke, isolated preview integrity and desktop/mobile browser QA before a focused Pages publishing PR. PR #87 remains untouched. Physical iPhone Safari testing remains **NOT RUN**.
+
+---
 
 ## Quest Journal visible-column update — 2026-12-06
 
@@ -1449,3 +1450,29 @@ The research branch's `preview/v0.8.30/index.html` is synchronized with the cand
 - Root and `preview/v0.8.30` app assets are synchronized. The service-worker cache was advanced for this candidate.
 - Social Links retains the daily availability panel and existing rank-choice details alongside the new rank/answer columns.
 - The research candidate remains unpublished. No production deployment, PR #87 change, or save-schema change. Physical iPhone Safari testing remains NOT RUN.
+
+
+## Current direction — 2026-12-06 (supersedes older handoffs)
+
+Inaba Log should feel like a guide that helps the player make decisions, not a second job maintaining a spreadsheet.
+
+**Agreed sequence**
+1. Complete one focused Item and Equipment usability audit across the existing Item, Equipment, Inventory, Quest Journal, Daily Plan and acquisition references. Reuse existing data and research. Make only genuinely necessary usability/navigation improvements. Do not create duplicate databases or restart completed acquisition research.
+2. Finish the already-scoped Persona Database research for all 226 applicable individual forms, reusing completed evidence and investigating only genuine remaining gaps.
+3. Shift product discovery back to the user's actual playthrough. The user will report what is missing or awkward; prioritize those concrete needs over speculative feature expansion.
+
+Prioritize immediately useful recommendations, deadlines, acquisition routes and next actions. Keep information visible and easy to scan. Checklists and manual tracking should reduce effort, not create more administration. Never infer inventory ownership, quest acceptance or completion. Preserve existing saves and save compatibility.
+
+### Current repository and publication checkpoint
+
+- Research branch: `research/full-game-database-foundation`
+- Research branch HEAD at this checkpoint: `be41cf0e6337ed0cb2ad4eb022264e9346e49ab8`
+- Main HEAD: `6b096020a9e9b938bddd4325848cf890c3960251`
+- v0.8.30 publication PR #100 merged at `fc82396122d4e572ec0dad9f5cc6a7237de3be28`.
+- Main Actions #2914 passed on `6b096020a9e9b938bddd4325848cf890c3960251`.
+- GitHub Pages deployment #155 passed on that same main HEAD.
+- The main-branch root `index.html` and `preview/v0.8.30/index.html` both contain v0.8.30 source at this checkpoint. The live site may still display v0.8.29 to the user; a successful Pages workflow and repository source do not prove what their browser currently renders. Treat live visibility as **user-reported v0.8.29 / not yet resolved** until the deployed response and browser cache are checked. Do not claim the user's device has v0.8.30.
+- PR #87 remains open, draft and untouched. Never alter it.
+- Physical iPhone Safari testing remains NOT RUN.
+
+Older entries below that describe v0.8.30 as unpublished, prohibit publication despite later authorization, or name older branch heads are historical checkpoints only. Use the exact current refs above and reverify before any subsequent change.

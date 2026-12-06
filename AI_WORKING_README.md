@@ -1,3 +1,19 @@
+## v0.8.31 user-feedback usability pass — 2026-12-06
+
+- Branch candidate (not deployed):** v0.8.31 — focused player-informed usability update; pending exact-head verification.
+- Priority 2 integration: Inventory now exposes a collapsed, eight-row Daidara material-sale unlock crosswalk with direct Quest Journal links. This reuses the existing item audit; it is not a new item catalogue. The 34 Shiroku Pub exchange outputs remain documented but are not yet integrated into the site.
+- Priority 3 checkpoint: Persona research remains 226/226 profile-level records and 0/226 fully accepted. The existing shared-gap and final acceptance audits were reused; no new source discovery or unsupported acceptance promotion occurred.
+
+- **In progress, not yet published:** this is a focused update based on direct v0.8.30 playthrough feedback. Preserve the existing dark visual direction; prioritize clearer hierarchy, compactness and practical interactions.
+- Implemented in this candidate: Social Link answers moved inside Social Links; Social Links columns group Persona matches with rank; Quest Journal defaults to Open while retaining All; Combat removes Seen tracking and separates Level/HP; quest-linked item title markup no longer double-escapes formatted text; Missables filters to the selected in-game month; Answers reference material is collapsed; My Save adds a manual-progress overview; Skills is consolidated under Tier Lists.
+- Quest Journal supporting evidence, route steps and caveats are tucked into disclosures while key requirements, routes, deadlines and next actions remain visible.
+- Combat coverage is limited to the existing Castle, Bathhouse and third-dungeon structured enemy records. Later-dungeon encounters/floor/chest data are not yet researched in the registered project data; do not invent them.
+- Persona picks remain explicitly provisional and subjective. A full-game Persona ranking requires a separate evidence-led recommendation pass. The connected Item/Equipment usability audit and remaining Persona Database research are not completed by this UI pass.
+- Reuse existing source records only. No source policy or registered source changed, so SOURCES.md is unchanged. Preserve the existing save key/schema and manual progress; no inferred inventory, quest acceptance or completion.
+- Run exact-head smoke, isolated preview integrity and desktop/mobile browser QA before a focused Pages publishing PR. PR #87 remains untouched. Physical iPhone Safari testing remains **NOT RUN**.
+
+---
+
 # PERMANENT AI WORKING INSTRUCTIONS — READ THIS FIRST
 
 ## Permanent dark-mode rule — 2026-12-05
@@ -6,7 +22,7 @@
 - On load, legacy `dark: false` values are normalized in memory; every save writes `dark: true`. Imported progress is preserved while its theme flag is normalized. The `inaba-log-v01` storage key and save schema remain unchanged.
 - The Settings page describes dark mode as always on; there is no light-mode toggle. Browser theme-color stays aligned with the dark interface.
 - Keep root `index.html` and `preview/v0.8.30/index.html` identical, and keep both manifests synchronized.
-- The user explicitly authorized publication on 2026-12-06. v0.8.30 is now published to the GitHub Pages main branch at https://smudge3000.github.io/p0gger0n1/. Physical iPhone Safari touch/layout testing remains NOT RUN.
+- Do not publish/deploy v0.8.30 without explicit authorization. The exact-candidate iPhone Safari touch/layout session remains NOT RUN.
 
 ---
 
@@ -36,10 +52,6 @@ The user has explicitly authorized a source-policy expansion for the **69-quest 
 - Keep the existing IGN practical-reference/tie-breaker rule where its relevant page directly addresses the same claim and is accessible. If IGN is silent, inaccessible or not comparable, preserve the conflict.
 - No direct North American Switch verification may be claimed without reproducible Switch evidence. Preserve disagreements, uncertainty and the distinction between availability, prerequisite, acceptance, item acquisition, hand-in and reward.
 - This is still research/documentation only. It does not authorize canonical quest-data, UI, test, save-structure, PR, merge or deployment changes.
-
-## Latest publication checkpoint — 2026-12-06
-
-v0.8.30 was published to main in commit `fc82396122d4e572ec0dad9f5cc6a7237de3be28` through PR #100. Post-merge Actions #2907 (`47600351794`) passed; documentation follow-up #2908 (`47600447276`) passed. GitHub Pages build and deployment #151 (`47600446889`) completed successfully. Live URL: https://smudge3000.github.io/p0gger0n1/. Root and preview HTML are identical; manifests are dark. PR #87 remains untouched. Physical iPhone Safari testing remains NOT RUN.
 
 ## Explicit publication authorization — 2026-12-06
 
@@ -3024,3 +3036,28 @@ The user explicitly authorized functional changes to the unpublished research-br
 - Root and `preview/v0.8.30` app assets are synchronized. The service-worker cache was advanced for this candidate.
 - Social Links retains the daily availability panel and existing rank-choice details alongside the new rank/answer columns.
 - The research candidate remains unpublished. No production deployment, PR #87 change, or save-schema change. Physical iPhone Safari testing remains NOT RUN.
+
+
+## Current product direction and approved work sequence — 2026-12-06
+
+This section supersedes older handoffs that would keep the project in documentation-only mode or prioritize speculative feature work. The user's latest explicit direction is:
+
+1. **One bounded Item and Equipment usability audit.** Inspect the existing Item, Equipment, Inventory, Quest Journal, Daily Plan and acquisition relationships. Reuse existing research and data. Identify only practical gaps, duplicated presentation, missing relationships, confusing routes or genuinely useful navigation improvements. Make necessary, proportionate improvements after inspecting the existing implementation. Do not restart completed research or build a second catalogue.
+2. **Finish the existing Persona Database research target.** Continue toward full acceptance of all 226 applicable individual forms within the already approved scope. Reuse the ledger and completed evidence; investigate only specific remaining gaps. Preserve uncertainty, source disagreements, platform labels and provenance.
+3. **Return to actual gameplay feedback.** Once the Persona research target is complete, prioritize the user's playthrough and the concrete information they report missing, confusing or difficult to use. Let real gameplay expose the next improvements. Do not invent features or broaden scope speculatively.
+
+### The guide must not become another job
+
+Inaba Log is a decision-support guide, not a spreadsheet-maintenance task. It should help answer:
+- What matters today?
+- What should I do or prepare next?
+- What is worth obtaining, and where?
+- What can safely wait?
+
+Prefer clear recommendations, deadlines, practical routes and concise visible context. Use manual checklists only where they genuinely help the player. Do not require users to maintain inventory counts, quest lifecycle states or redundant trackers for the app to be useful. Never infer ownership, acceptance or completion from guide data. Avoid duplicate catalogues, excessive status fields, busy dashboards and feature work without a demonstrated gameplay need.
+
+### Current authorization and boundaries
+
+The user has authorized the bounded Item/Equipment usability audit and genuinely necessary improvements, followed by Persona research completion. This authorizes focused implementation, data presentation and regression testing needed for that audit; it is not blanket permission for unrelated redesign, save-schema changes, speculative features, publication or deployment. Keep changes focused and save-compatible. GitHub Pages only; never Netlify. Do not touch PR #87 or merge the research branch wholesale. Use a focused publishing PR for any later live update and obtain explicit publication authorization if it is not already clearly given for that exact candidate. Physical iPhone Safari testing remains NOT RUN until actually performed.
+
+After the Persona research target is complete, the user's actual playthrough feedback becomes the primary product-discovery input. Preserve spoiler boundaries and do not include plot/gameplay spoilers in continuation prompts.
