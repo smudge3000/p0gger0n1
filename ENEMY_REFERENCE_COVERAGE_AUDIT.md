@@ -5,8 +5,8 @@
 The current enemy reference contains **60 indexed enemy records across three areas**, but that is a working dataset, not a complete-game denominator:
 
 - **14 Castle** records: level, HP and weakness fields; no structured floor map.
-- **21 Steamy Bathhouse** records: level, HP and weakness fields; the separate floor index independently lists all 21 unique normal/rain-only enemies across ten floors.
-- **25 Marukyu Striptease** records: level, HP, weakness, floor-band and affinity-note fields. Floor bands are present in data, but the UI currently does not expose a Marukyu floor selector.
+- **21 Bathhouse area** records: level, HP and weakness fields; the separate floor index independently lists all 21 unique normal/rain-only enemies across ten floors.
+- **25 third-dungeon area** records: level, HP, weakness, floor-band and affinity-note fields. Floor bands are present in data, but the UI currently does not expose a Marukyu floor selector.
 - **24 quest enemy-drop route records** already exist in the quest-item dependency crosswalk. These are guide-reported routes, not guaranteed drops or proof of drop rates/repeatability.
 - **No enemy skill lists** are structured in the current 60-row enemy dataset.
 - Blank weakness fields and missing notes mean **not recorded in this field**, not neutral affinity or proof that no weakness/resistance exists.
@@ -19,7 +19,7 @@ Audited the existing candidate-branch data and its registered evidence notes onl
 
 - `index.html`: `shadows` enemy records and the current Combat/Enemies & Floors renderer.
 - `data/expansion.js`: `thirdShadows` Marukyu records.
-- `data/bathhouse.js`: ten-floor Steamy Bathhouse normal/rain-only encounter and chest index.
+- `data/bathhouse.js`: ten-floor Bathhouse area normal/rain-only encounter and chest index.
 - `data/daily-life.js`: 69 quest records and `questItemDependencies`.
 - `SOURCES.md`: existing enemy/floor provenance and explicit limitations.
 - `ITEM_ACQUISITION_RESEARCH_AUDIT.md`: Q1–69 item-route crosswalk and unresolved dependencies.
@@ -31,8 +31,8 @@ This is a field-coverage audit of the current repository, not a claim that all i
 | Area | Records | Weakness recorded | Weakness blank | Other notes | Floor data in enemy record |
 |---|---:|---:|---:|---:|---|
 | Castle | 14 | 12 | 2 | 4 | No structured floor field; a few source notes mention bands |
-| Steamy Bathhouse | 21 | 17 | 4 | 9 | Separate ten-floor encounter index |
-| Marukyu Striptease | 25 | 15 | 10 | 22 | Floor bands on all 25 records |
+| Bathhouse area | 21 | 17 | 4 | 9 | Separate ten-floor encounter index |
+| third-dungeon area | 25 | 15 | 10 | 22 | Floor bands on all 25 records |
 | **Total** | **60** | **44** | **16** | **35** | Mixed by area |
 
 The 60-row count is the current indexed dataset size, **not** a full-game expected count. No source-supported total enemy denominator has been established here. Do not turn the missing rows or blank fields into negative facts.
@@ -46,19 +46,19 @@ The 60-row count is the current indexed dataset size, **not** a full-game expect
 
 ## Floor and encounter coverage
 
-### Steamy Bathhouse
+### Bathhouse area
 
 The existing `data/bathhouse.js` reference contains ten floors, 95 normal-spawn occurrences representing 18 unique enemies, and 17 rainy-only occurrences representing three unique enemies. Together these are 21 unique names, matching the 21 Bathhouse enemy rows in `index.html`.
 
 This is useful positive encounter-presence evidence, not an item-drop table. It also contains regular and rare chest contents. Keep chest contents distinct from enemy drops. The current UI's reached-floor filter is appropriately based on this floor index and the player's explicit highest-reached setting.
 
 Known encounter-versus-quest-floor differences remain unresolved, including:
-- Dancing Hand: floor index and quest item route do not have identical floor bands.
-- Grave Beetle: floor index and Q29's item-route band differ.
+- the Bathhouse enemy with the Thick Hide route: floor index and quest item route do not have identical floor bands.
+- the Bathhouse enemy tied to Q29: floor index and Q29's item-route band differ.
 
 These are not proof that either source is wrong; they describe different evidence types and should remain source-scoped.
 
-### Marukyu Striptease
+### third-dungeon area
 
 All 25 existing `thirdShadows` rows include a floor-band field, alongside level, HP, listed weakness and a short affinity/encounter note. This means useful floor guidance already exists for this area in the current data. The current Combat UI appends the floor band to the note, but does not offer a floor selector comparable to the Bathhouse selector.
 
@@ -66,7 +66,7 @@ A later UI pass may expose a Marukyu floor filter using these existing bands, bu
 - comma-separated/disjoint bands (for example, an enemy present on 1–2F and 7–10F);
 - rain-only conditions;
 - broad bands such as 3–10F;
-- the special `Any` Treasure Hand value;
+- the special `Any` the special enemy record with an `Any` floor value value;
 - the Vita-labelled provenance in `SOURCES.md`.
 
 Do not silently treat an inclusive band as proof of exact spawn frequency, or infer that an enemy appears on every encounter roll.
@@ -82,11 +82,11 @@ The current `questItemDependencies` crosswalk contains **24 enemy-drop role reco
 These routes are useful quest-navigation evidence, but:
 - they do not establish drop rate, guaranteed drop, repeatability, or exact encounter conditions unless a source explicitly does so;
 - a quest material may be separate from a Daidara sale-to-unlock quantity or an optional equipment goal;
-- Q47 Power Rock and Q51 Fine Coal share a documented Power Castle drop-state dependency; finish Q47 before accepting Q51, following the existing source-scoped warning;
+- Q47 Power Rock and Q51 Fine Coal share a documented the shared Q47/Q51 enemy drop-state dependency; finish Q47 before accepting Q51, following the existing source-scoped warning;
 - Q33, Q34, Q46, Q47, Q62, Q63 and Q66 include separate material-sale, purchase, hand-in or exchange steps; do not collapse these into one generic drop route;
 - Q60/Q67 Guardian consumption and reuse remain unresolved.
 
-The current enemy-card shortcuts are narrower than the quest crosswalk: three enemy notes have explicit numbered quest references (Trance Twins/Q17, Laughing Table/Q16, Heat Balance/Q6). Dancing Hand's Thick Hide note does not itself include a numbered quest link. Most of the 24 route records are discoverable through the Quest Journal/Inventory crosswalk, not directly from their matching enemy card.
+The current enemy-card shortcuts are narrower than the quest crosswalk: three enemy notes have explicit numbered quest references (three enemy rows with numbered quest references (Q6, Q16 and Q17)). the Bathhouse enemy with the Thick Hide route's Thick Hide note does not itself include a numbered quest link. Most of the 24 route records are discoverable through the Quest Journal/Inventory crosswalk, not directly from their matching enemy card.
 
 ### Farming coverage
 
