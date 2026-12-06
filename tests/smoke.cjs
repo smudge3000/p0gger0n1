@@ -1820,12 +1820,12 @@ check('Enemy lookup presents weaknesses and encounter notes separately without i
 check('Blank weakness fields are labelled Unrecorded rather than None',html.includes("filters.weak==='Unrecorded'")&&html.includes("['Unrecorded','Unrecorded']")&&html.includes('No weakness recorded in this index'));
 check('Enemy quest routes match exact indexed enemy names and retain quest/source metadata',a.enemyQuestRoutes('Laughing Table').some(x=>x.id===16&&x.role==='enemy drop'&&x.source.includes('RPG Site'))&&a.enemyQuestRoutes('Trance Twins').some(x=>x.id===17)&&a.enemyQuestRoutes('Sky Balance').some(x=>x.id===40)&&a.enemyQuestRoutes('Table').length===0);
 check('Equipment-unlock material is presented separately from quest-drop routes',a.enemyQuestRoutes('Dancing Hand').some(x=>x.id===34&&x.role==='equipment unlock'&&x.item==='Thick Hide'));
-a.state.done.spoilerThirdDungeonReached=true;a.setCombatDungeon('Marukyu');
+const preMarukyuDate=a.state.date;a.setDate('2011-06-25');a.state.done.spoilerThirdDungeonReached=true;a.setCombatDungeon('Marukyu');
 check('Marukyu floor selector preserves all ten numbered bands and the special Any value',a.combat().includes('value="10"')&&a.combat().includes('value="any"')&&a.combat().includes('Any / special'));
 check('Marukyu disjoint floor bands are parsed without filling the gap',a.marukyuFloorMatches('1-2,7-10','8')&&!a.marukyuFloorMatches('1-2,7-10','5'));
 check('Marukyu Any floor record is kept separate from numbered floors',a.marukyuFloorMatches('Any','any')&&!a.marukyuFloorMatches('Any','10'));
 a.setCombatFloor('8');const marukyuFloorEight=a.combat();check('Marukyu floor 8 shows reported rain-only and disjoint-range records with caveat labels',marukyuFloorEight.includes('Rainy Sister 3')&&marukyuFloorEight.includes('Rain only')&&marukyuFloorEight.includes('Vita-labelled'));
-a.setCombatFloor('any');check('Marukyu Any filter isolates the special floor-band record',a.combat().includes('Treasure Hand')&&!a.combat().includes('Rainy Sister 3'));
+a.setCombatFloor('any');check('Marukyu Any filter isolates the special floor-band record',a.combat().includes('Treasure Hand')&&!a.combat().includes('Rainy Sister 3'));a.setDate(preMarukyuDate);
 check('Enemy lookup keeps quest-material notes distinct from guaranteed drops',html.includes('not a guaranteed-drop table'));
 check('Enemy lookup offers a Persona build and skill navigation path without assigning unsupported Persona counters',html.includes('data-act="personaCoach"')&&html.includes('Build & inheritance coach'));
 check('Enemy lookup connects back to Dungeon hub and Boss guide',html.includes('dungeon-reference-nav')&&html.includes('data-go="Preparation"')&&html.includes('data-go="Bosses"')&&html.includes('data-go="Combat"'));
