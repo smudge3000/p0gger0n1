@@ -274,3 +274,25 @@ The preferred responses above are source-supported and useful for player referen
 - **Shop and exchange notes:** Shiroku Store's registered page gives a 20% bad-weather discount (including snow in Golden) and dated stock additions. Shiroku Pub's 34-output table has both dated and unknown (?) availability rows. Akihiko's five-Genji-Beetle repeat reward documents renewable Ryugu Stone acquisition, but does not establish unlimited repeatability of every equipment exchange.
 - **Tanaka:** the registered Golden table presents two selectable bundles per listed offer and says only one set can be ordered per offer. Preserve the August 21 / Monday August 22 TV exception. Listed offer dates are not a complete no-offer calendar or proof of first acquisition/ownership.
 - The datebook missables/books/one-time-trigger reconciliation remains **incomplete**. No comprehensive or exhaustive permanent-opportunity claim is authorized by this evidence.
+
+
+## 2026-12-06 monthly datebook owner reconciliation
+
+The explicit datebook opportunity rows have now been traced to their existing owners in `index.html`, the monthly calendar files, `data/daily-life.js`, the quest audit and the item-acquisition audit. The detailed row-by-row disposition is in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 21. This is not a new catalogue.
+
+### Practical outcomes
+
+- Keep the 32-book acquisition owner separate from datebook reminders. Quest books remain with Q18/Q20/Q34/Q40/Q45; event books remain with their Strength/sports/festival invitation routes; dated Yomenaido additions are stock starts, not expiry dates. Golden books remain on sale after later additions in the registered Golden-specific reference.
+- Treat May 29 Witch Detective, July 17 Poly-land, August 10 O-Cha Way and August 21 Divine Way as conditional event rewards with their invitation/club/relationship gates. Do not treat an invitation trigger and its follow-up reward as two independent activities.
+- Preserve the May 30 expired-milk window conflict (Vita Activities: May 30 only; Megami Tensei Wiki: May 30–June 1) and the May 29 Witch Detective Kanji-rescue disagreement.
+- Keep rescue deadlines separate from quest cutoffs. Q5 remains a disputed acceptance/completion lifecycle claim. Nov 16 is a conservative completion target for Q30/Q35/Q36/Q43/Q52, not a proven hard expiry; do not transfer it to Q53.
+- Keep Dec 22 conservative route planning, Dec 23 invitation/destination conflict and Dec 24 absolute rescue deadline as three separate facts. Jan 2 Margaret prompt and Feb 13 one-day route window remain conditional progression/event owners.
+- Selected Tanaka offers and Shiroku Pub outputs are not evidence of complete broadcast/stock coverage or universal repeatability. A dated offer is not proof of first acquisition or player ownership.
+- Q60 and Q67 Guardian actions remain separate item dependencies. Consumption/reuse and total required catches are unresolved.
+- Sayoko's answer wording is extracted from one readable registered guide only. The activation shift conflict and cross-source answer corroboration remain unresolved.
+
+### Remaining evidence limits
+
+No new source discovery was performed. The pass does not resolve the inaccessible Neoseeker/Zoel Sayoko pages, full job/weather/access lifecycle, complete ordinary-shop stock chronology, every Shiroku exchange's repeatability, Tanaka's complete first-acquisition routes, or Guardian reuse. Platform labels and source access status remain attached to each claim. Direct North American Switch evidence is still absent.
+
+No canonical gameplay data, formal classifications, central aggregates, app/UI, tests or save structures changed. The permanent-opportunity sweep remains evidence-bounded rather than exhaustive.
