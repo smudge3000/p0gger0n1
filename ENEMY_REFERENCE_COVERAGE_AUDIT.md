@@ -66,7 +66,7 @@ A later UI pass may expose a Marukyu floor filter using these existing bands, bu
 - comma-separated/disjoint bands (for example, an enemy present on 1–2F and 7–10F);
 - rain-only conditions;
 - broad bands such as 3–10F;
-- the special `Any` the special enemy record with an `Any` floor value value;
+- the special `Any` floor value;
 - the Vita-labelled provenance in `SOURCES.md`.
 
 Do not silently treat an inclusive band as proof of exact spawn frequency, or infer that an enemy appears on every encounter roll.
@@ -82,11 +82,11 @@ The current `questItemDependencies` crosswalk contains **24 enemy-drop role reco
 These routes are useful quest-navigation evidence, but:
 - they do not establish drop rate, guaranteed drop, repeatability, or exact encounter conditions unless a source explicitly does so;
 - a quest material may be separate from a Daidara sale-to-unlock quantity or an optional equipment goal;
-- Q47 Power Rock and Q51 Fine Coal share a documented the shared Q47/Q51 enemy drop-state dependency; finish Q47 before accepting Q51, following the existing source-scoped warning;
+- Q47 Power Rock and Q51 Fine Coal share a documented enemy drop-state dependency; finish Q47 before accepting Q51, following the existing source-scoped warning;
 - Q33, Q34, Q46, Q47, Q62, Q63 and Q66 include separate material-sale, purchase, hand-in or exchange steps; do not collapse these into one generic drop route;
 - Q60/Q67 Guardian consumption and reuse remain unresolved.
 
-The current enemy-card shortcuts are narrower than the quest crosswalk: three enemy notes have explicit numbered quest references (three enemy rows with numbered quest references (Q6, Q16 and Q17)). the Bathhouse enemy with the Thick Hide route's Thick Hide note does not itself include a numbered quest link. Most of the 24 route records are discoverable through the Quest Journal/Inventory crosswalk, not directly from their matching enemy card.
+The current enemy-card shortcuts are narrower than the quest crosswalk: three enemy notes have explicit numbered quest references (Q6, Q16 and Q17). the Bathhouse enemy with the Thick Hide route's Thick Hide note does not itself include a numbered quest link. Most of the 24 route records are discoverable through the Quest Journal/Inventory crosswalk, not directly from their matching enemy card.
 
 ### Farming coverage
 
@@ -124,3 +124,18 @@ The correct current presentation is “source-reported quest target / route” w
 - **UI changes:** none in this audit.
 - **North American Switch verification:** not performed.
 - **Next practical candidate:** enemy-to-quest navigation and a bounded Marukyu floor selector, subject to explicit implementation authorization; otherwise retain the current tested UI.
+
+
+## 2026-12-06 — enemy navigation and floor-filter implementation
+
+The scoped v0.8.37 candidate UI work now uses the existing evidence without changing canonical records:
+
+- Enemy cards derive direct Quest Journal shortcuts from exact enemy-name matches in existing item routes whose route text identifies the enemy. Matching quest hand-in routes are included as well as rows labelled enemy drop.
+- Existing equipment-unlock material routes are shown separately when the indexed enemy is explicitly named in the route location. They are labelled **Equipment-unlock material**, not as quest drops.
+- Each route retains its quest ID/title, item and quantity, route/location, source, platform label and existing caveat. A shortcut opens the existing Quest Journal record; it does not change quest status or mark an item collected.
+- Encounter and affinity notes remain a separate card section. Missing weakness fields remain “not recorded”, and the UI does not add drop rates, guarantees, skills, or farming recommendations.
+- The Marukyu view now offers numbered floor filters 1F–10F and a separate **Any / special** option, using only the 25 existing floor-band strings. Comma-separated/disjoint ranges are parsed as written; rain-only conditions and full source-reported floor bands are displayed on the cards.
+- The Marukyu floor note explicitly retains the Vita-labelled source limitation and states that the bands do not establish encounter frequency or direct North American Switch behavior. Castle remains area-level; the Bathhouse reached-floor filter is unchanged.
+- Daily Plan remains the primary landing experience. Dungeon Hub, Boss Guide, Persona preparation and existing enemy cards remain connected.
+
+No new sources or canonical enemy, quest or Persona records were added or changed. The service-worker cache key was refreshed for the UI update. The audit's data coverage counts and limitations remain unchanged. Implementation is a candidate-branch usability layer, not a new evidence claim or a general farming model.
