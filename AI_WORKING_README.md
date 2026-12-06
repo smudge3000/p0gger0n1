@@ -1,3 +1,12 @@
+## v0.8.36 Social Link and Persona functionality pass — 2026-12-06
+
+- **Status:** unmerged candidate on `gameplay-feedback/v0.8.36-plan-first-flow`. Do not merge or publish without explicit authorization. `main` and PR #87 were not modified by this pass.
+- **Social Links:** added All / Tracked / Available-or-check-today / Upcoming-not-yet-unlocked / Conditional-or-restricted filters. Next-rank answer rows surface indexed base-point targets where available. Eligible, date-visible next-rank candidates can be explicitly added to the matching Daily Plan date and Afternoon/Evening slot; this appends a planning note only and does not confirm attendance, availability or rank-up. Matching Arcana now links directly to the Persona Index with that Arcana filter selected.
+- **Persona Index:** added sorting by level, name or Arcana; full-profile / summary-only coverage filters; and temporary side-by-side comparison for up to two full profiles, covering base stats, affinities and natural skills. Summary-only records cannot be added to comparisons. Selected detail panel and search/filter context remain separate.
+- No canonical gameplay data, source research, save keys, save schema, inventory, quest state or automatic completion inference changed. Optional hangouts remain metadata-only; spoiler and encounter-confirmation gates remain in force.
+- **Verification history:** Actions #3269 on prior candidate checkpoint `685c0b11dd3afda57d8220c716ec4469c3553bf6` passed smoke and isolated preview integrity, but desktop/mobile browser QA was cancelled during Playwright installation. Actions #3277 first exposed a missing switch-case separator; fixed. Actions #3278 passed 1,182/1,184 smoke assertions; the two failures were preview parity because the isolated preview had not yet been synchronized with the updated root HTML and Social Link module. Both preview files have now been synchronized. The latest exact-head Actions run after synchronization is the required verification gate; do not claim success until it completes.
+- Physical iPhone Safari remains **NOT RUN**. GitHub Pages only. Never Netlify.
+
 ## v0.8.36 plan-first functionality candidate — 2026-12-06
 
 - **Status:** implementation candidate on `gameplay-feedback/v0.8.36-plan-first-flow`, based on `main` HEAD `377450b2ef56c8c3dd6c4b194de74479b5f50702`. Not merged or published. Do not deploy or merge without explicit authorization in the current conversation.
