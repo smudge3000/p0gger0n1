@@ -5052,3 +5052,15 @@ The user explicitly authorized a focused UI and existing-content implementation 
 - **Release/cache metadata:** app version label advanced to v0.8.37 and the service-worker cache key was advanced so returning clients can fetch the updated page.
 
 This is a focused presentation/content improvement, not a complete tier ranking or completion of the 226-form acceptance audit. No save schema, roster state, fusion data, acquisition facts, classifications, aggregates or source pool changed. Physical-device iPhone Safari QA remains unperformed unless separately recorded.
+
+
+## 85. v0.8.37 enemy reference navigation and floor filtering — 2026-12-06
+
+The user explicitly authorized a focused usability implementation following the completed enemy-reference coverage audit.
+
+- Enemy cards now derive Quest Journal shortcuts from exact enemy-name matches in existing item-route data. The matcher includes route-described enemy quest hand-ins as well as records labelled `enemy drop`; it also recognizes equipment-unlock material records only when the indexed enemy name is explicitly present as a location component.
+- Quest materials and equipment-unlock materials receive distinct labels. Each route retains the quest ID/title, item and quantity, route/location, source, platform and source-scoped caveat. Opening a shortcut navigates to the existing Quest Journal record and does not alter quest status or inventory.
+- Encounter and affinity notes remain separate. The UI does not interpret blank weakness fields as neutral, or add enemy skills, drop rates, guarantees, repeatability or farming recommendations.
+- The third-area enemy view now has 1F–10F and Any/special filters backed only by the existing 25 floor-band strings. Disjoint ranges are preserved by range-aware matching; rain-only flags and full source-reported bands remain visible. The Vita-labelled source limitation is stated in the UI.
+- The Bathhouse reached-floor filter is unchanged. Castle remains area-level because no complete floor map is indexed. Daily Plan remains primary, and Dungeon Hub, Boss Guide and Persona preparation connections are retained.
+- No new sources, canonical enemy/quest/Persona records, source classifications or save fields changed. No direct North American Switch verification is claimed. The service-worker cache key was refreshed. This remains an unmerged, undeployed candidate.
