@@ -569,3 +569,6 @@ A new chat should read the four core governing files and this ledger, then inspe
 - The register is explicitly not exhaustive. It distinguishes permanent reward, one-time trigger, limited stock, quest deadline, conservative planning target and confirmed hard expiry; unknown or absent datebook fields are not evidence of no deadline.
 - Sayoko (Devil) has no structured character record in data/social-progression.js. Registered sources disagree on first- versus second-Hospital-Janitor-shift link activation. This is separate from her preferred dialogue answers, which remain an unfilled rank-by-rank research gap. Next answer pass should extract selectable choices and preferred responses from existing registered sources, retaining CP distinctions and platform labels.
 - No source discovery, canonical data/classification/aggregate, UI, tests, save changes, merge or deployment.
+
+
+- Follow-up extraction found Sayoko's preferred rank responses in the already-registered Steam Community Social Links guide. The source lists rank 1→2 through 9→10, including the Understanding 5 condition at rank 4→5; it provides no numerical CP values. Findings are documented in PRACTICAL_GUIDE_RESEARCH_READINESS.md. This does not change data/social-progression.js or claim direct Switch verification.
