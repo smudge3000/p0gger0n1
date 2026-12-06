@@ -1,5 +1,7 @@
 ## v0.8.35 practical Daily Plan actions — 2026-12-06
 
+- **Merged:** PR [#105](https://github.com/smudge3000/p0gger0n1/pull/105) was squash-merged into `main` at `9a6bb72fd20fba7720e28ac22c2726b4e2c3ca97`. Post-merge Actions [#3197](https://github.com/smudge3000/p0gger0n1/actions/runs/47670265685) passed the smoke suite and isolated v0.8.35 preview integrity check. Physical iPhone Safari remains **NOT RUN**. GitHub Pages is the only deployment target; do not claim live deployment until separately confirmed.
+
 - Individual Add to plan actions append a chosen Afternoon/Evening candidate to the matching date and slot without overwriting existing notes or marking completion. The generic bulk-fill action is removed.
 - Afternoon and Evening time costs are explicit; free errands remain separate no-slot activities.
 - Datebook and deadline information now precede generic suggestions. Compact in-page jumps link to Activities, Datebook, Deadlines, Suggestions, Progress and the seven-day outlook.
