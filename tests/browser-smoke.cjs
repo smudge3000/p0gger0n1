@@ -111,6 +111,10 @@ async function goMobile(page, name) {
     await page.locator('#socialDirectoryFilter').selectOption('all');
     await page.screenshot({ path: path.join(output, 'desktop-social-links.png'), fullPage: true });
     await page.setViewportSize({ width: 390, height: 844 });
+    if (await page.locator('body').evaluate(el => el.classList.contains('navopen'))) {
+      await page.locator('#menuToggle').click();
+    }
+    assert.equal(await page.locator('body').evaluate(el => el.classList.contains('navopen')), false, 'mobile Social Links screenshot is captured with the navigation drawer closed');
     assert.equal(await page.locator('.social-directory-head').evaluate(el => getComputedStyle(el).display), 'none', 'mobile Social Links hides the wide table header');
     assert.ok(await page.locator('.social-directory-cell[data-label="Choices / answers"]').first().isVisible(), 'mobile Social Links keeps the answers section visible and labelled');
     assert.equal(await page.locator('.social-directory-row').first().evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile Social Links stacks the four columns into one readable column');
