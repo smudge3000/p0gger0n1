@@ -1,3 +1,13 @@
+## Current accessibility checkpoint — 2026-12-05
+
+The exact v0.8.30 candidate remains unpublished. Branch HEAD before this documentation update was `b6697bd8e1840a3438bddc69991f4d4a790190ea`; Actions #2866 ([run 47587065552](https://github.com/smudge3000/p0gger0n1/actions/runs/47587065552)) passed on that exact HEAD: **1,142/1,142 smoke checks**, preview integrity **24 scripts / 30 offline assets**, automated desktop/mobile browser QA, offline reload and zero browser errors. These automated checks do not count as manual accessibility acceptance.
+
+The tester currently has **an iPhone only**. The manual record now separates two planned iPhone sessions (VoiceOver + Safari; touch/layout with VoiceOver off) from unavailable desktop/Android environments. No iPhone session has been performed yet. The exact v0.8.30 candidate is not currently accessible from the phone, and published v0.8.29 is not a substitute. iPhone sessions remain **NOT RUN**; Android, desktop keyboard/screen-reader and exact 320 CSS px responsive checks remain **BLOCKED** by unavailable hardware/test environment. Overall manual accessibility gate remains **OPEN / NOT PASSED**.
+
+Do not publish/deploy v0.8.30 without explicit authorization. See `ACCESSIBILITY_MANUAL_TEST_RECORD.md` for session steps, status definitions and evidence fields.
+
+---
+
 ## Accessibility manual testing
 
 The mobile navigation acceptance criteria are in `PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md`. Use `ACCESSIBILITY_MANUAL_TEST_RECORD.md` to record actual keyboard-only, screen-reader and physical-device sessions. Current manual status: **NOT RUN / OPEN**. Automated CI success does not count as a manual accessibility pass.
