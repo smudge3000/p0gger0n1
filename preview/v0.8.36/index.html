@@ -170,6 +170,11 @@ header .version{display:inline-block;white-space:nowrap;font-size:11px;font-weig
 .daily-plan-activity-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.daily-plan-activity-actions .daily-plan-activity-check{margin:0}.small-button{font-size:12px;padding:6px 8px;min-height:36px}.daily-plan-filter-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding:8px 0}.daily-plan-jump-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:12px 0;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--paper)}.daily-plan-jump-nav a{display:inline-flex;align-items:center;min-height:36px;padding:5px 9px;border-radius:6px;background:var(--bg);color:var(--ink);text-decoration:none;font-size:12px;font-weight:700}.daily-plan-jump-nav a:focus-visible{outline:3px solid #5185b6;outline-offset:2px}.daily-plan-below-grid>.card{min-width:0;scroll-margin-top:82px}.daily-plan-checklist{scroll-margin-top:82px}@media(max-width:760px){.daily-plan-jump-nav{position:static;gap:4px}.daily-plan-jump-nav a{flex:1;justify-content:center}.daily-plan-activity-actions{justify-content:flex-start}.daily-plan-filter-row{align-items:flex-start;flex-direction:column}}
 
 /* v0.8.36: keep the checklist first and group supporting actions and references below */
+.daily-plan-jump-nav{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:8px 0 12px}
+.daily-plan-jump-nav a{display:inline-flex;align-items:center;min-height:40px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);text-decoration:none;font-size:12px;font-weight:700}
+.daily-plan-jump-nav a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#plan-focus,#plan-activities,#plan-datebook,#plan-deadlines,#plan-progress,#plan-outlook{scroll-margin-top:82px}
+
 .daily-plan-support-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
 .daily-plan-support-grid>.card{min-width:0;margin:0}
 .daily-plan-support-grid>.card.full{grid-column:1/-1}
@@ -541,7 +546,7 @@ function dailyPlanner(){
  const progressDetails='<details class="daily-plan-reference" id="plan-progress"><summary>Progress &amp; Social Link planning</summary>'+card('Progress & planning',dailyPlanProgressContent(d,day)+socialPlanProgressionPanels())+'</details>';
  const outlookDetails='<details class="daily-plan-reference" id="plan-outlook"><summary>Next 7 days <span class="small">· preview another date without changing your save date</span></summary>'+card('Next 7 days',nearbyTimeline())+'</details>';
  const referenceGrid='<section class="daily-plan-reference-grid" aria-label="Supporting references">'+progressDetails+outlookDetails+'</section>';
- const jumpNav='<nav class="daily-plan-jump-nav" aria-label="Plan sections"><span class="eyebrow">Jump to</span><a href="#plan-focus">Top actions</a><a href="#plan-activities">Activities</a><a href="#plan-deadlines">Deadlines</a><a href="#plan-datebook">Datebook</a><a href="#plan-progress">Progress</a><a href="#plan-outlook">7 days</a></nav>';
+ const jumpNav='<nav class="daily-plan-jump-nav" aria-label="Plan sections"><span class="eyebrow">Jump to</span><a href="#plan-focus">Top actions</a><a href="#plan-activities">Activities</a><a href="#plan-datebook">Datebook</a><a href="#plan-deadlines">Deadlines</a><a href="#plan-progress">Progress</a><a href="#plan-outlook">7 days</a></nav>';
  return card('Plan',selectedDayCard+jumpNav+checklistCard+supportGrid+referenceGrid,'full');
 }
 let answerFilter='All',answerQuery='',answerFuture=false,answerMode='Through today',answerReveal=false;
