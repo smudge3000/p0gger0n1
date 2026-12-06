@@ -539,7 +539,7 @@ function dailyPlanner(){
  const datebookCard='<section id="plan-datebook">'+card('Datebook & notes',dailyPlanDatebookContent(d))+'</section>';
  const progressDetails='<details class="daily-plan-reference" id="plan-progress"><summary>Progress &amp; Social Link planning</summary>'+card('Progress & planning',dailyPlanProgressContent(d,day)+socialPlanProgressionPanels())+'</details>';
  const outlookDetails='<details class="daily-plan-reference" id="plan-outlook"><summary>Next 7 days <span class="small">· preview another date without changing your save date</span></summary>'+card('Next 7 days',nearbyTimeline())+'</details>';
- const referenceGrid='<section class="daily-plan-reference-grid" aria-label="Supporting references">'+answersDetails+progressDetails+outlookDetails+'</section>';
+ const referenceGrid='<section class="daily-plan-reference-grid" aria-label="Supporting references">'+progressDetails+outlookDetails+'</section>';
  const jumpNav='<nav class="daily-plan-jump-nav" aria-label="Plan sections"><span class="eyebrow">Jump to</span><a href="#plan-focus">Top actions</a><a href="#plan-activities">Activities</a><a href="#plan-deadlines">Deadlines</a><a href="#plan-datebook">Datebook</a><a href="#plan-progress">Progress</a><a href="#plan-outlook">7 days</a></nav>';
  return card('Plan',selectedDayCard+jumpNav+focusGrid+checklistCard+datebookCard+referenceGrid,'full');
 }
