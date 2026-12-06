@@ -1,3 +1,13 @@
+## Dark-mode default follow-up — 2026-12-05
+
+- The research-branch v0.8.30 candidate now opens in dark mode by default. The initial body class prevents a light-mode flash while the saved state is loaded.
+- An existing saved theme choice is respected, including an explicit saved light-mode preference. The existing inaba-log-v01 save key and save structure are unchanged.
+- The browser theme-color follows the active theme; the web-app manifest now uses the dark background/theme colors.
+- Root index.html and preview/v0.8.30/index.html are byte-identical. No gameplay data, research classifications, checklist behavior, or save fields changed.
+- The exact-candidate iPhone Safari touch/layout session remains **NOT RUN**. v0.8.30 remains unpublished; no deployment, PR #87 change, or production-root change was made.
+
+---
+
 ## Current personal-use and iPhone usability checkpoint — 2026-12-06
 
 Inaba Log is a personal guide for one user. The practical product priorities are a mobile-friendly HTML site, dark mode by default, strong visual hierarchy for the most important plans/deadlines/actions, and intuitive iPhone touch interaction. Broad public-audience accessibility conformance is not the current acceptance target.
