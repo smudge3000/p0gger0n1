@@ -1,3 +1,34 @@
+## v0.8.36 plan-first Social Link / Persona usability follow-up — 2026-12-06
+
+- **Status:** unmerged candidate on `gameplay-feedback/v0.8.36-plan-first-flow`. Do not merge or publish without explicit authorization. GitHub Pages only; never Netlify. PR #87 remains untouched.
+- **Daily Plan checklist:** datebook/activity candidate rows now have one in-plan action: the existing Done checkbox. The adjacent Add to Plan button was removed because those candidates are already presented inside the Plan. Add to Plan remains on the Social Links dashboard, where it moves a next-rank candidate into the selected date's Afternoon/Evening note. This preserves the distinction between planning and completion.
+- **Social Links:** roster-matched Personas now explain the 1.51× relationship-point bonus while explicitly avoiding any assumption that a recorded Persona is equipped. A candidate already present in its slot note changes to an “Already in Daily Plan” action that opens the relevant date. Existing manual rank updates, answer records, branch gates and encounter-confirmation safeguards remain.
+- **Persona Index:** the full natural-skill progression is collapsed by default to reduce detail-panel scrolling. Persona profiles link to Social Links filtered by the matching Arcana. Fusion ingredient rows distinguish recorded roster members from unrecorded ingredients, and fusion results link back to the selected Persona profile.
+- No canonical gameplay data, research/source pool, save key/schema, inventory, quest state or automatic completion inference changed. Optional hangouts remain metadata-only; spoiler and encounter-confirmation boundaries remain.
+- **Verification:** Actions #3297 (run `47690396616`) passed smoke, isolated preview integrity and desktop/mobile Playwright QA on exact head `62f3b283555dcb76a556dd2e07484a543e848920`. The usability follow-up commits are newer than that tested head; do not claim their verification until the new exact-head Actions run completes. [Earlier QA screenshots](https://github.com/smudge3000/p0gger0n1/actions/runs/47690396616/artifacts/16004847441). Physical iPhone Safari remains **NOT RUN**.
+
+---
+
+## v0.8.36 Social Link and Persona functionality pass — 2026-12-06
+
+- **Status:** unmerged candidate on `gameplay-feedback/v0.8.36-plan-first-flow`. Do not merge or publish without explicit authorization. `main` and PR #87 were not modified by this pass.
+- **Social Links:** added All / Tracked / Available-or-check-today / Upcoming-not-yet-unlocked / Conditional-or-restricted filters. Next-rank answer rows surface indexed base-point targets where available. Eligible, date-visible next-rank candidates can be explicitly added to the matching Daily Plan date and Afternoon/Evening slot; this appends a planning note only and does not confirm attendance, availability or rank-up. Matching Arcana now links directly to the Persona Index with that Arcana filter selected.
+- **Persona Index:** added sorting by level, name or Arcana; full-profile / summary-only coverage filters; and temporary side-by-side comparison for up to two full profiles, covering base stats, affinities and natural skills. Summary-only records cannot be added to comparisons. Selected detail panel and search/filter context remain separate.
+- No canonical gameplay data, source research, save keys, save schema, inventory, quest state or automatic completion inference changed. Optional hangouts remain metadata-only; spoiler and encounter-confirmation gates remain in force.
+- **Verification history:** Actions #3269–#3288 covered earlier fixes. Actions #3297 (run `47690396616`) passed smoke, isolated preview integrity and desktop/mobile Playwright QA on exact head `62f3b283555dcb76a556dd2e07484a543e848920`; browser screenshots are in artifact `16004847441`. The later plan-first usability follow-up commits are newer than that verified checkpoint and require their own exact-head run before being called tested.
+- Physical iPhone Safari remains **NOT RUN**. GitHub Pages only. Never Netlify.
+
+## v0.8.36 plan-first functionality candidate — 2026-12-06
+
+- **Status:** implementation candidate on `gameplay-feedback/v0.8.36-plan-first-flow`, based on `main` HEAD `377450b2ef56c8c3dd6c4b194de74479b5f50702`. Not merged or published. Do not deploy or merge without explicit authorization in the current conversation.
+- **Daily Plan:** selected date first, then the activity checklist. Beneath it, a two-column support grid orders Datebook, deadline reminders, next-step recommendations and rescue progress. Progress / Social Link planning and the seven-day outlook remain collapsible reference cards. Date-specific activities, quest opportunities and one consolidated Today’s answers panel remain visible in the Datebook.
+- **Persona Index:** adds an accessible pressed state to the selected row; existing selection, search and filter behaviour is preserved. No automatic selection changes.
+- **Social Links:** no code changes in this pass. Next functionality stream should make availability, next-rank requirements and answer references easier to act on, while preserving manual rank tracking and encounter-confirmation safeguards.
+- No canonical gameplay data, source research, save keys, save schema, quest state, inventory state or automatic completion inference changed. Spoiler and optional-hangout boundaries are unchanged.
+- **Verification checkpoint:** Actions #3261 passed 1,178/1,178 smoke tests and preview integrity (24 scripts / 27 offline assets) on the preceding code checkpoint. Its browser QA reached the mobile date-preview test but failed because the test attempted to click a date inside the collapsed seven-day drawer without opening it first. The browser test was corrected to open and assert the drawer, and the responsive two-column/one-column layout is now explicitly checked; follow-up Actions #3266 is pending. Treat the current branch as not yet fully browser-verified until that exact-head run completes. Physical iPhone Safari remains **NOT RUN**.
+- v0.8.35 Pages deployment #164 for merge commit `9a6bb72fd20fba7720e28ac22c2726b4e2c3ca97` has not been independently confirmed in this session; do not claim a live deployment from the Actions smoke result alone.
+- GitHub Pages only. Never Netlify. PR #87 remains untouched.
+
 ## v0.8.35 practical Daily Plan actions — 2026-12-06
 
 - **Merged:** PR [#105](https://github.com/smudge3000/p0gger0n1/pull/105) was squash-merged into `main` at `9a6bb72fd20fba7720e28ac22c2726b4e2c3ca97`. Post-merge Actions [#3197](https://github.com/smudge3000/p0gger0n1/actions/runs/47670265685) passed the smoke suite and isolated v0.8.35 preview integrity check. Physical iPhone Safari remains **NOT RUN**. GitHub Pages is the only deployment target; do not claim live deployment until separately confirmed.

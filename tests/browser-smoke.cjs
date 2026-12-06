@@ -4,10 +4,10 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { chromium } = require('playwright');
 
-const expectedVersion = process.env.INABA_EXPECTED_VERSION || 'v0.8.33';
-const cacheName = process.env.INABA_CACHE_NAME || 'inaba-web-v0833-gameplay-feedback-1';
-const expectedScope = process.env.INABA_SCOPE_SUFFIX || '/preview/v0.8.33/';
-const url = process.env.INABA_PREVIEW_URL || 'https://127.0.0.1:4173/preview/v0.8.33/';
+const expectedVersion = process.env.INABA_EXPECTED_VERSION || 'v0.8.36';
+const cacheName = process.env.INABA_CACHE_NAME || 'inaba-web-v0836-plan-first-flow-1';
+const expectedScope = process.env.INABA_SCOPE_SUFFIX || '/preview/v0.8.36/';
+const url = process.env.INABA_PREVIEW_URL || 'https://127.0.0.1:4173/preview/v0.8.36/';
 const output = path.resolve('artifacts/browser-qa');
 fs.mkdirSync(output, { recursive: true });
 
@@ -105,6 +105,10 @@ async function goMobile(page, name) {
     assert.equal(await page.locator('.social-answer-finder').count(), 1, 'full Social Link answer finder is available inside Social Links');
     await page.locator('#socialDirectoryQuery').fill('Yukiko');
     assert.ok((await page.locator('.social-directory-row').first().innerText()).includes('Yukiko'), 'Social Link search filters the directory by character');
+    assert.ok(await page.locator('#socialDirectoryFilter option').count() >= 5, 'Social Links offers all, tracked, available, upcoming and conditional filters');
+    await page.locator('#socialDirectoryFilter').selectOption('conditional');
+    assert.equal(await page.locator('#socialDirectoryFilter').inputValue(), 'conditional', 'Social Link status filter selection is retained');
+    await page.locator('#socialDirectoryFilter').selectOption('all');
     await page.screenshot({ path: path.join(output, 'desktop-social-links.png'), fullPage: true });
     await page.setViewportSize({ width: 390, height: 844 });
     assert.equal(await page.locator('.social-directory-head').evaluate(el => getComputedStyle(el).display), 'none', 'mobile Social Links hides the wide table header');
@@ -124,13 +128,17 @@ async function goMobile(page, name) {
     await page.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     const planContent = await page.locator('#main').innerText();
     assert.ok(planContent.includes('Selected date & priorities') && planContent.indexOf('Selected date & priorities') < planContent.indexOf('Activity checklist'), 'Plan combines the selected date and priorities above the activity checklist');
-    assert.ok(planContent.includes('Activity checklist') && planContent.indexOf('Activity checklist') < planContent.indexOf('What should I do next?'), 'Plan puts next steps directly after the checklist');
+    assert.ok(planContent.includes('Activity checklist') && planContent.indexOf('Activity checklist') < planContent.indexOf('What should I do next?'), 'Plan keeps save-informed next steps below the checklist');
     assert.ok(!planContent.includes('My daily plan') && !planContent.includes('Today’s practical plan'), 'Plan removes duplicate plan headings');
-    assert.ok(await page.locator('#main .daily-plan-below-grid').count() > 0, 'supporting plan content uses a columned card grid');
+    assert.ok(await page.locator('#main .daily-plan-support-grid').count() > 0 && await page.locator('#main .daily-plan-reference-grid').count() > 0, 'Plan separates top actions from the compact reference grid');
+    assert.equal(await page.locator('#main .daily-plan-support-grid').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 2, 'desktop supporting cards use two columns');
     assert.ok(!planContent.includes('Mark this time slot complete'), 'Plan avoids a redundant time-slot completion control');
     assert.ok(planContent.includes('Upcoming deadlines and one-time events'), 'Plan surfaces near-term deadlines');
-    assert.ok(planContent.includes('Next 7 days'), 'Plan shows the seven-day outlook by default');
-    assert.equal(await page.locator('#main .timeline-compact .timeline-row').count(), 7, 'Plan displays exactly seven compact upcoming dates');
+    assert.ok(planContent.includes('Next 7 days'), 'Plan keeps the seven-day outlook available as a secondary reference');
+    assert.equal(await page.locator('#plan-outlook').evaluate(el => el.open), false, 'the seven-day outlook starts collapsed to keep the action view compact');
+    await page.locator('#plan-outlook > summary').click();
+    assert.equal(await page.locator('#plan-outlook').evaluate(el => el.open), true, 'tapping the outlook summary expands its reference section');
+    assert.equal(await page.locator('#main .timeline-compact .timeline-row').count(), 7, 'Plan displays exactly seven compact upcoming dates when opened');
     assert.ok((await page.locator('#main').innerText()).includes('May 29'), 'Plan gives the next indexed opportunity a visible date');
     assert.ok(await page.locator('#main .daily-plan-date-nav').count() > 0, 'Daily Plan date navigation renders');
     assert.match(await page.locator('.dash-stats').innerText(), /Rescues\s+0\/6/, 'the mini rescue tracker summarizes all six rescues');
@@ -152,6 +160,36 @@ async function goMobile(page, name) {
     const personaDetailBox = await page.locator('.persona-index-detail').boundingBox();
     assert.ok(personaDetailBox.x > personaListBox.x, 'selected Persona details sit beside the index list on desktop');
     assert.ok(await page.locator('.persona-index-detail .card h2').count() > 0, 'selected Persona details appear immediately in the side panel');
+    const skillDisclosure = page.locator('.persona-index-detail details.persona-skill-details').first();
+    assert.ok(await skillDisclosure.count() > 0, 'full natural skill progression is available in a disclosure');
+    assert.equal(await skillDisclosure.evaluate(el => el.open), false, 'long natural skill lists start collapsed to keep Persona details scannable');
+    await skillDisclosure.locator('summary').click();
+    assert.equal(await skillDisclosure.evaluate(el => el.open), true, 'natural skill progression expands on demand');
+    await skillDisclosure.locator('summary').click();
+    assert.ok(await page.locator('#personaIndexSort').count()===1 && await page.locator('#personaIndexCoverage').count()===1, 'Persona Index exposes sorting and profile-coverage filters');
+    // Exercise the new functionality on the isolated preview at the exact candidate head.
+    // Confirm responsive comparison content is rendered from the synchronized preview bundle.
+    // Recheck the native select controls after normalizing option values.
+    // Final verification pass after the isolated preview and project notes were synchronized.
+    await page.locator('#personaIndexSort').selectOption('name');
+    assert.equal(await page.locator('#personaIndexSort').inputValue(), 'name', 'Persona sort mode can be changed');
+    await page.locator('#personaIndexCoverage').selectOption('full');
+    const compareButtons = page.locator('.persona-index-list [data-act="personaCompareToggle"]');
+    assert.ok(await compareButtons.count() >= 2, 'full Persona profiles expose comparison controls');
+    await compareButtons.nth(0).click();
+    await compareButtons.nth(1).click();
+    assert.ok(await page.locator('.persona-compare-panel').isVisible(), 'two selected Personas render a comparison panel');
+    assert.ok((await page.locator('.persona-compare-panel').innerText()).includes('Natural skills'), 'Persona comparison includes natural skill progression');
+    await page.locator('.persona-compare-panel [data-act="personaCompareClear"]').click();
+    assert.equal(await page.locator('.persona-compare-panel').count(), 0, 'Persona comparison can be cleared');
+    await page.locator('#personaIndexCoverage').selectOption('all');
+    await page.locator('#personaIndexSort').selectOption('level');
+    const personaSocialButton = page.locator('.persona-index-detail [data-act="personaSocialArcana"]').first();
+    const personaArcana = await personaSocialButton.getAttribute('data-arcana');
+    await personaSocialButton.click();
+    assert.equal(await page.locator('#socialDirectoryQuery').inputValue(), personaArcana, 'Persona details navigate to Social Links filtered by the matching Arcana');
+    await go(page, 'Personas');
+    await page.locator('[data-act="personaTab"][data-tab="Index"]').click();
     await go(page, 'Today');
     await page.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     await page.locator('#date').fill('2011-08-23');
@@ -172,6 +210,8 @@ async function goMobile(page, name) {
     await page.waitForTimeout(250);
     assert.ok(await page.locator('details.daily-plan-candidate-accordion').count() >= 2, 'Afternoon and Evening candidate lists remain available');
     assert.equal(await page.locator('details.daily-plan-candidate-accordion').evaluateAll(els => els.every(el => el.open)), true, 'Afternoon and Evening activity checklists start expanded');
+    assert.equal(await page.locator('.daily-plan-candidate-accordion [data-act="addplanactivity"]').count(), 0, 'Daily Plan candidates do not duplicate the completion checklist with Add to Plan');
+    assert.ok(await page.locator('.daily-plan-candidate-accordion [data-plan-check="true"]').count() > 0, 'Daily Plan candidates retain the single Done checklist action');
     // Run quest-opportunity assertions in a fresh save context so the test never
     // attempts to move the saved date backwards after the June/July date sweep.
     const questContext = await browser.newContext({ viewport: { width: 1440, height: 1000 }, serviceWorkers: 'allow', ignoreHTTPSErrors: true });
@@ -299,7 +339,7 @@ async function goMobile(page, name) {
     assert.match(await page.locator('#appStatus').innerText(), /^Completed: Mark .+ complete for .+ \(Afternoon\)$/, 'completion is announced through a persistent polite status region');
     await page.locator('[data-plan-check="true"]').first().uncheck();
     assert.equal(await page.evaluate(() => document.activeElement?.dataset?.planCheck), 'true', 'keyboard focus is retained when reopening a completed activity');
-    assert.ok(await page.locator('#main .daily-plan-below-grid>.card').count() >= 4, 'long-term progress and reference material appears in the supporting card grid');
+    assert.ok(await page.locator('#main .daily-plan-reference-grid>.daily-plan-reference').count() >= 2, 'long-term progress and reference material appears in the supporting reference grid');
     await page.screenshot({ path: path.join(output, 'desktop-daily-plan.png'), fullPage: true });
     await page.locator('#date').fill('2011-06-01');
     await page.locator('#date').press('Tab');
@@ -414,14 +454,17 @@ async function goMobile(page, name) {
     await mobilePlanShortcut.click();
     assert.equal(await mobilePlanShortcut.getAttribute('aria-pressed'), 'true', 'mobile Plan destination exposes its selected state');
     await mobilePage.locator('#main .daily-plan-date-nav').waitFor({ state: 'visible', timeout: 10000 });
-    assert.ok(await mobilePage.locator('#main .daily-plan-below-grid>.card').count() >= 4, 'mobile Daily Plan keeps supporting planning material in cards');
+    assert.ok(await mobilePage.locator('#main .daily-plan-reference-grid>.daily-plan-reference').count() >= 2, 'mobile Daily Plan keeps supporting planning material in collapsed references');
+    assert.equal(await mobilePage.locator('#main .daily-plan-support-grid').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile supporting cards stack in one column');
     assert.equal(await mobilePage.locator('#main h3').filter({ hasText: 'What is happening' }).count(), 0, 'mobile Daily Plan does not show an empty datebook placeholder');
-    const mobileSupportingCards = await mobilePage.locator('#main .daily-plan-below-grid>.card').evaluateAll(els => els.slice(0, 2).map(el => { const r = el.getBoundingClientRect(); return { x: r.x, y: r.y }; }));
+    const mobileSupportingCards = await mobilePage.locator('#main .daily-plan-reference-grid>.daily-plan-reference').evaluateAll(els => els.slice(0, 2).map(el => { const r = el.getBoundingClientRect(); return { x: r.x, y: r.y }; }));
     assert.ok(mobileSupportingCards.length === 2 && mobileSupportingCards[1].y > mobileSupportingCards[0].y && Math.abs(mobileSupportingCards[1].x - mobileSupportingCards[0].x) < 2, 'mobile supporting cards stack in a single column');
     assert.equal(await mobilePage.locator('details.daily-plan-candidate-accordion').evaluateAll(els => els.every(el => el.open)), true, 'mobile Afternoon and Evening activity checklists start expanded');
     await mobilePage.locator('#date').fill('2011-05-23');
     await mobilePage.locator('#date').press('Tab');
     await mobilePage.waitForTimeout(250);
+    await mobilePage.locator('#plan-outlook > summary').click();
+    assert.equal(await mobilePage.locator('#plan-outlook').evaluate(el => el.open), true, 'mobile outlook summary expands its reference section');
     await mobilePage.locator('.timeline-compact button[data-plan-preview="true"][data-date="2011-05-26"]').click();
     assert.ok(await mobilePage.locator('#main .daily-plan-preview-note').isVisible(), 'mobile seven-day outlook opens an inline Plan preview');
     assert.equal(await mobilePage.locator('#date').inputValue(), '2011-05-23', 'mobile date preview does not change the saved game date');
