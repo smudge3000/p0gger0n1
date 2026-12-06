@@ -1,3 +1,16 @@
+## v0.8.32 gameplay feedback candidate — 2026-12-05
+
+- **Status:** implementation candidate on `gameplay-feedback/v0.8.32`; not merged or published. GitHub Pages remains the only deployment target.
+- **Social Links:** removed the duplicate rank-choice panel from availability; the single Choices / answers column is the home for next-rank choices.
+- **Quest Journal:** Progress and Unlock conditions now share a two-column summary layout.
+- **Daily Plan:** added a day-type cue, moved the interactive activity checklist ahead of recommendations, removed the redundant time-slot completion control, added generally available encounter-confirmed Social Links to the matching period, compacted datebook events into columns with toggleable detail, collapsed quest detail behind quest names, and moved personal notes above source notes. The save-based next action now follows the daily plan.
+- **Personas:** Skill Coach can select the full Persona index rather than only the six curated starter builds or the saved roster. Summary-only entries are labelled as an evidence-coverage limit. Persona Index selection accepts the full ingredient-index IDs instead of silently falling back to the first detailed profile.
+- **Inventory:** quest-linked acquisition rows are limited to visible, currently available, non-completed quests in the existing manual Quest Journal state. No inventory ownership or quest completion is inferred.
+- Existing save schema, manual state, source/platform caveats, seven-day spoiler boundary and encounter-confirmation safeguards are preserved. PR #87 remains open, draft and untouched.
+- **Isolated preview:** `preview/v0.8.32/` is the candidate site; the historical `preview/v0.8.31/` snapshot is restored and unchanged.
+- **Verification:** Actions #3034 on the exact PR head passed **1,169/1,169 smoke checks**, preview integrity (**24 scripts, 30 offline assets**), and desktop/mobile Playwright QA. Browser errors: **0**. Offline reload and saved-date/rescue-checklist persistence passed. [Actions run](https://github.com/smudge3000/p0gger0n1/actions/runs/47610490576) · [desktop/mobile screenshots](https://github.com/smudge3000/p0gger0n1/actions/runs/47610490576/artifacts/15971665078).
+- **Not tested:** physical iPhone Safari. v0.8.31 remains the published GitHub Pages version; v0.8.32 is not merged or deployed.
+
 ## v0.8.31 published release — 2026-12-06
 
 - **Published:** focused PR #101 was squash-merged into `main` at `17083482af39e130f2cd48fef970aa3ce7d5e18e`. GitHub Pages deployment #156 (run `47606640680`) completed successfully for that merge commit. Live site: https://smudge3000.github.io/p0gger0n1/.
@@ -1468,6 +1481,6 @@ Prioritize immediately useful recommendations, deadlines, acquisition routes and
 - GitHub Pages deployment #155 passed on that same main HEAD.
 - The main-branch root `index.html` and `preview/v0.8.30/index.html` both contain v0.8.30 source at this checkpoint. The live site may still display v0.8.29 to the user; a successful Pages workflow and repository source do not prove what their browser currently renders. Treat live visibility as **user-reported v0.8.29 / not yet resolved** until the deployed response and browser cache are checked. Do not claim the user's device has v0.8.30.
 - PR #87 remains open, draft and untouched. Never alter it.
-- Physical iPhone Safari testing remains NOT RUN.
+
 
 Older entries below that describe v0.8.30 as unpublished, prohibit publication despite later authorization, or name older branch heads are historical checkpoints only. Use the exact current refs above and reverify before any subsequent change.
