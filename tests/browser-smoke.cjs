@@ -116,7 +116,7 @@ async function goMobile(page, name) {
     await page.locator('#nav button[data-go="Today"]').click();
     assert.ok(await page.locator('#main .daily-plan-selected-day').isVisible(), 'Today opens directly on the selected-date Daily Plan');
     assert.ok(await page.locator('#main .daily-plan-checklist').isVisible(), 'Today immediately exposes the activity checklist');
-    assert.equal(await page.locator('[data-act="homeTab"][data-tab="Plan"]').getAttribute('aria-pressed'), 'true', 'Plan is the selected home tab');
+    assert.equal(await page.locator('[data-act="homeTab"][data-tab="Plan"]').first().getAttribute('aria-pressed'), 'true', 'Plan is the selected home tab');
     assert.equal(await page.locator('[data-act="homeTab"][data-tab="Overview"]').count(), 0, 'the duplicate Overview tab is retired');
     assert.ok(await page.locator('[role="progressbar"][aria-label="Confirmed rescue progress"]').count() > 0, 'Today exposes an accessible rescue progress meter');
     await page.locator('#date').fill('2011-05-26');
@@ -410,6 +410,7 @@ async function goMobile(page, name) {
     await goMobile(mobilePage, 'Today');
     const mobilePlanShortcut = mobilePage.locator('#bottomnav button[data-act="homeTab"][data-tab="Plan"]');
     assert.ok(await mobilePlanShortcut.isVisible(), 'mobile quick navigation exposes a direct Plan destination');
+    assert.equal(await mobilePlanShortcut.getAttribute('aria-pressed'), 'true', 'Plan is selected by default on mobile');
     await mobilePlanShortcut.click();
     assert.equal(await mobilePlanShortcut.getAttribute('aria-pressed'), 'true', 'mobile Plan destination exposes its selected state');
     await mobilePage.locator('#main .daily-plan-date-nav').waitFor({ state: 'visible', timeout: 10000 });
@@ -421,6 +422,12 @@ async function goMobile(page, name) {
     await mobilePage.locator('#date').fill('2011-05-23');
     await mobilePage.locator('#date').press('Tab');
     await mobilePage.waitForTimeout(250);
+    await mobilePage.locator('.timeline-compact button[data-plan-preview="true"][data-date="2011-05-26"]').click();
+    assert.ok(await mobilePage.locator('#main .daily-plan-preview-note').isVisible(), 'mobile seven-day outlook opens an inline Plan preview');
+    assert.equal(await mobilePage.locator('#date').inputValue(), '2011-05-23', 'mobile date preview does not change the saved game date');
+    assert.equal(await mobilePage.locator('.timeline-compact button[data-date="2011-05-26"]').getAttribute('aria-pressed'), 'true', 'mobile Plan preview marks the selected date');
+    await mobilePage.locator('[data-act="planReturn"]').click();
+    assert.equal(await mobilePage.locator('#main .daily-plan-preview-note').count(), 0, 'mobile Plan can return to the saved date');
     assert.ok(await mobilePage.locator('[role="progressbar"][aria-label$="activity checklist progress"]').count() > 0, 'mobile activity checklists expose accessible progress when candidates are indexed');
     const mobileActivityCheckboxLabel = await mobilePage.locator('[data-plan-check="true"]').first().getAttribute('aria-label');
     assert.match(mobileActivityCheckboxLabel || '', /^Mark .+ complete for .+ \(Afternoon\)$/, 'mobile activity checkboxes have item-specific accessible names');
