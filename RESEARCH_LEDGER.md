@@ -626,3 +626,8 @@ The central book owner contains 32 existing records. Their date and owner crossw
 - Existing quest-item dependencies contain 24 enemy-drop route records. These are source-reported quest routes, not drop-rate/guarantee/repeatability evidence. Only three current enemy notes include numbered quest shortcuts (Q6, Q16, Q17); exact-name cross-linking is a practical integration gap.
 - Bathhouse's ten-floor index covers 21 unique normal/rain-only enemy names. All 25 Marukyu enemy rows already contain floor bands, but the UI does not yet expose a floor filter there. Castle has no complete floor map. No structured enemy skill lists or drop-rate data exist.
 - No new sources, canonical data, UI, tests or save changes. No direct North American Switch verification. Potential next UI work (exact enemy-to-quest links and Marukyu floor filtering) requires separate authorization and must retain source/platform caveats.
+
+
+## 2026-12-06 — enemy reference navigation implementation
+
+Following the completed `ENEMY_REFERENCE_COVERAGE_AUDIT.md`, the gameplay-feedback candidate now links indexed enemy cards to matching existing Quest Journal routes by exact enemy name. Route-described quest hand-ins and equipment-unlock material paths are separated from ordinary encounter/affinity notes; source, platform and caveats remain attached. The third-area enemy list exposes 1F–10F and Any/special filters backed by the existing 25 floor-band values, retaining disjoint ranges and rain-only conditions. No new sources, canonical data, classifications, drop rates, guarantees or repeatability/farming claims were added. Bathhouse and Castle boundaries remain unchanged. No direct North American Switch verification, merge or deployment.
