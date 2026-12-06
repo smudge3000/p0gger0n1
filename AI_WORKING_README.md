@@ -3203,3 +3203,16 @@ This note does not authorize changes to UI, gameplay data, classifications, aggr
 - The existing Persona recommendation audit is section 82 of `PERSONA_DATABASE_RESEARCH.md`; the new section 83 records the user's high-priority gameplay guidance gap without changing the app or canonical data.
 - PR #87 remains open/draft and untouched; PR #107 remains open/draft. No merge or deployment. GitHub Pages only; never Netlify.
 - Current scope boundary: research/documentation only. Do not repeat the datebook reconciliation or 32-book crosswalk. No new sources, gameplay data, classifications, aggregates, UI, tests, save changes, PR edits, merges or deployments without new explicit authorization.
+
+## 2026-12-06 — v0.8.37 Persona guide implementation checkpoint
+
+The user explicitly authorized a focused UI/content pass for the Persona Tier Lists and Best Personas for Your Level sections. Implementation is recorded in `PERSONA_DATABASE_RESEARCH.md` section 84.
+
+- The existing 31-entry `levelPicks` list and existing `skillProfiles` are reused; no new Persona records or source discoveries.
+- The For Level guide now shows current-level options (within the preceding 9 base levels) and near-term targets (up to 10 levels above), with nearest-pick fallback. The full shortlist is expandable.
+- Role, editorial rationale and existing build notes are visible before encounter confirmation. Fusion recipes, external recipe links and acquisition/unlock requirements remain encounter/owned-roster gated.
+- Tier Lists now groups the same shortlist by Physical, Elemental/Magic, Healing/SP and Support/Defense/Utility. Candidates are ordered by base level; no unsupported S/A/B ranking is asserted.
+- Recommendation cards navigate to the Persona Index without changing roster or encounter-confirmation state.
+- App version label is v0.8.37; service-worker cache key is refreshed.
+- No canonical Persona records, fusion/acquisition facts, save schema, classifications, aggregates or sources changed. No direct North American Switch verification. PR #87 remains untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
+- Continue with actual gameplay feedback on whether the recommendations help during play. Do not expand to a complete 226-form ranking without separate evidence and explicit scope.
