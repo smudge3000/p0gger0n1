@@ -163,6 +163,7 @@ async function goMobile(page, name) {
     assert.ok(await page.locator('#personaIndexSort').count()===1 && await page.locator('#personaIndexCoverage').count()===1, 'Persona Index exposes sorting and profile-coverage filters');
     // Exercise the new functionality on the isolated preview at the exact candidate head.
     // Confirm responsive comparison content is rendered from the synchronized preview bundle.
+    // Recheck the native select controls after normalizing option values.
     await page.locator('#personaIndexSort').selectOption('name');
     assert.equal(await page.locator('#personaIndexSort').inputValue(), 'name', 'Persona sort mode can be changed');
     await page.locator('#personaIndexCoverage').selectOption('full');
