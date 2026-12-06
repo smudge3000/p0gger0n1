@@ -1,3 +1,19 @@
+## v0.8.33 gameplay feedback candidate — 2026-12-06
+
+- **Status:** implementation candidate on `gameplay-feedback/v0.8.33`; not merged or published. GitHub Pages remains the only deployment target.
+- **Persona Index:** selected Persona information now sits in a dedicated side panel beside the searchable index on desktop and above the list on mobile, so selecting a Persona no longer sends its profile to the bottom of the full results table.
+- **Plan:** simplified the page to one **Plan** title, separated the selected date into its own card, kept the activity checklist immediately after it, and moved supporting guidance, next steps, deadlines, datebook details, progress and upcoming dates into responsive columned cards below the checklist. Removed the duplicate “Today’s practical plan” subheading.
+- Existing save schema, manual progress, encounter-confirmation safeguards, source/platform caveats and seven-day spoiler boundary are unchanged. No new source discovery or gameplay data changes.
+- **Isolated preview:** `preview/v0.8.33/` is the new candidate snapshot; `preview/v0.8.32/` and earlier release snapshots remain preserved.
+- **Verification:** pending exact-head smoke, preview-integrity and desktop/mobile browser QA. Physical iPhone Safari remains **NOT RUN**.
+
+## v0.8.32 published release — 2026-12-06
+
+- **Published:** PR #102 was squash-merged into `main` at `f9a43fde56d81292110027e9627d3b5253646590`. GitHub Pages deployment #161 (run `47610859975`) completed successfully for that exact merge commit.
+- **Post-merge verification:** Actions #3039 (run `47610860855`) passed smoke and isolated-preview integrity. Browser QA was skipped on the main push; exact-PR-head Actions #3034 passed desktop/mobile browser QA, offline reload, saved-date/rescue-checklist persistence and zero browser errors. [Actions #3039](https://github.com/smudge3000/p0gger0n1/actions/runs/47610860855) · [exact-head browser QA #3034](https://github.com/smudge3000/p0gger0n1/actions/runs/47610490576).
+- PR #102 is merged. PR #87 remains open, draft and untouched. The research branch was not merged wholesale.
+- Physical iPhone Safari testing remains **NOT RUN**. GitHub Pages only; never Netlify.
+
 ## v0.8.31 published release — 2026-12-06
 
 - **Published:** focused PR #101 was squash-merged into `main` at `17083482af39e130f2cd48fef970aa3ce7d5e18e`. GitHub Pages deployment #156 (run `47606640680`) completed successfully for that merge commit. Live site: https://smudge3000.github.io/p0gger0n1/.
