@@ -143,6 +143,15 @@ async function goMobile(page, name) {
     await page.locator('.dungeon-reference-nav button[data-go="Bosses"]').click();
     assert.ok(await page.locator('#main h1').filter({ hasText: 'Boss guide' }).isVisible(), 'enemy lookup opens the Boss guide');
     assert.ok(await page.locator('.dungeon-reference-nav button[data-go="Combat"]').isVisible(), 'Boss guide links back to enemy and floor lookup');
+    assert.ok(await page.locator('.dungeon-reference-nav button[data-act="personaCoach"]').isVisible(), 'Boss guide links to Persona preparation');
+    assert.equal(await page.locator('.boss-guide-grid').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 2, 'desktop Boss Guide uses a two-column encounter layout');
+    assert.ok(await page.locator('.boss-evidence-banner').isVisible(), 'Boss Guide shows the source/platform coverage limitation');
+    await page.locator('[data-check="spoilerEncounter1Reached"]').check();
+    await page.locator('[data-check="spoilerEncounter2Reached"]').check();
+    const bossPhases = await page.locator('.boss-phase h3').allTextContents();
+    assert.ok(['Before','During','After'].every(x => bossPhases.includes(x)), 'confirmed desktop boss cards separate preparation, battle and follow-up');
+    assert.ok(await page.locator('.boss-evidence-note').first().isVisible(), 'confirmed boss notes retain the provenance caveat');
+    await page.screenshot({ path: path.join(output, 'desktop-boss-guide.png'), fullPage: true });
     await page.locator('.dungeon-reference-nav button[data-go="Preparation"]').click();
     assert.equal((await page.locator('#main h1').innerText()).trim(), 'Dungeon hub', 'Boss guide returns to the Dungeon hub');
     await page.screenshot({ path: path.join(output, 'desktop-combat.png') });
@@ -611,6 +620,15 @@ async function goMobile(page, name) {
     const reducedMotionDuration = await mobilePage.locator('#backdrop').evaluate(el => parseFloat(getComputedStyle(el).transitionDuration));
     assert.ok(reducedMotionDuration <= 0.001, 'reduced-motion preference suppresses drawer transition');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-daily-plan.png'), fullPage: true });
+    await goMobile(mobilePage, 'Bosses');
+    assert.ok(await mobilePage.locator('.boss-evidence-banner').isVisible(), 'mobile Boss Guide shows its evidence limitation');
+    assert.equal(await mobilePage.locator('.boss-guide-grid').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile Boss Guide stacks encounter cards in one column');
+    await mobilePage.locator('[data-check="spoilerEncounter1Reached"]').check();
+    await mobilePage.locator('[data-check="spoilerEncounter2Reached"]').check();
+    const mobileBossPhases = await mobilePage.locator('.boss-phase h3').allTextContents();
+    assert.ok(['Before','During','After'].every(x => mobileBossPhases.includes(x)), 'confirmed mobile boss cards show the three practical phases');
+    assert.ok(await mobilePage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'mobile Boss Guide has no horizontal overflow');
+    await mobilePage.screenshot({ path: path.join(output, 'mobile-boss-guide.png'), fullPage: true });
     await goMobile(mobilePage, 'Quests');
     assert.equal(await mobilePage.locator('.quest-tabs button.active').innerText(), 'Open', 'Quest Journal defaults to Open');
     assert.ok((await mobilePage.locator('#main').innerText()).toLowerCase().includes('quest'), 'mobile Quest Journal renders');
@@ -662,8 +680,8 @@ async function goMobile(page, name) {
     console.log(JSON.stringify({
       result: 'passed',
       url,
-      desktop: ['Calendar', 'Combat', 'Daily Plan', 'Quest Journal', 'Inventory', 'Rescue Tracker'],
-      mobile: ['Calendar', 'Combat dock', 'weakness filter', 'quick dungeon selector', 'Daily Plan', 'Quest Journal', 'Inventory', 'Rescue Tracker'],
+      desktop: ['Calendar', 'Combat', 'Boss Guide', 'Daily Plan', 'Quest Journal', 'Inventory', 'Rescue Tracker'],
+      mobile: ['Calendar', 'Combat dock', 'Boss Guide', 'weakness filter', 'quick dungeon selector', 'Daily Plan', 'Quest Journal', 'Inventory', 'Rescue Tracker'],
       savePersistence: 'date and rescue checklist survive reload',
       offline: { scope: swInfo.scope, cachedAssets: swInfo.cached, offlineReload: 'passed' },
       browserErrors: errors.length,
