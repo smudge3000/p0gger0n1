@@ -1,11 +1,15 @@
-## v0.8.33 gameplay feedback candidate — 2026-12-06
+## v0.8.34 gameplay feedback candidate — 2026-12-06
 
-- **Status:** implementation candidate on `gameplay-feedback/v0.8.33`; not merged or published. GitHub Pages remains the only deployment target.
-- **Persona Index:** selected Persona information now sits in a dedicated side panel beside the searchable index on desktop and above the list on mobile, so selecting a Persona no longer sends its profile to the bottom of the full results table.
-- **Plan:** simplified the page to one **Plan** title, separated the selected date into its own card, kept the activity checklist immediately after it, and moved supporting guidance, next steps, deadlines, datebook details, progress and upcoming dates into responsive columned cards below the checklist. Removed the duplicate “Today’s practical plan” subheading.
-- Existing save schema, manual progress, encounter-confirmation safeguards, source/platform caveats and seven-day spoiler boundary are unchanged. No new source discovery or gameplay data changes.
-- **Isolated preview:** `preview/v0.8.33/` is the new candidate snapshot; `preview/v0.8.32/` and earlier release snapshots remain preserved.
-- **Verification:** Actions #3050 (run `47613165599`) passed **1,170/1,170 smoke checks**, v0.8.33 preview integrity (**24 scripts, 30 offline assets**), and desktop/mobile Playwright QA. Browser errors: **0**. Date/rescue-checklist persistence and offline reload passed. [Actions run](https://github.com/smudge3000/p0gger0n1/actions/runs/47613165599) · [desktop/mobile screenshots](https://github.com/smudge3000/p0gger0n1/actions/runs/47613165599/artifacts/15971744688). Physical iPhone Safari remains **NOT RUN**.
+- **Status:** focused Plan usability candidate on `gameplay-feedback/v0.8.34`; not merged or published. GitHub Pages remains the only deployment target.
+- **Plan:** combined the selected date and its priorities in one card; shortened the “What should I do next?” briefing into two compact actions with expandable reasons and a collapsed remainder; shortened quest/preparation guidance; changed the outlook to seven compact, always-visible days.
+- Existing save schema, manual progress, quest acceptance/completion safeguards, source/platform caveats, dark-only presentation and seven-day spoiler boundary are unchanged. No gameplay data or source research changed.
+- **Verification:** pending exact-head smoke, isolated-preview integrity and desktop/mobile browser QA. Physical iPhone Safari remains **NOT RUN**.
+
+## v0.8.33 published release — 2026-12-06
+
+- **Published:** PR #103 was squash-merged into `main` at `f7b9592631d35a6b8fb3c34fba99dab8f7c6bc15`. GitHub Pages deployment #162 succeeded for that exact commit.
+- **Post-merge:** Actions #3054 passed post-merge smoke and preview-integrity checks. Exact-candidate desktop/mobile browser QA passed on PR #103; physical iPhone Safari remains **NOT RUN**.
+- PR #87 remains open, draft and untouched. GitHub Pages only; never Netlify.
 
 ## v0.8.32 published release — 2026-12-06
 
