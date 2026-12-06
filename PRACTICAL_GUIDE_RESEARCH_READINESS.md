@@ -242,3 +242,24 @@ The bounded register is in ITEM_ACQUISITION_RESEARCH_AUDIT.md, section 18. It cu
 5. Later, connect encounter preparation to feasible Persona/skill/item acquisition routes; do not recommend a Persona solely because its affinity matches an enemy weakness.
 
 No gameplay data, classifications, aggregates, app/UI, tests or save structures changed.
+
+
+## Sayoko (Devil) preferred-answer evidence — registered-source extraction — 2026-12-06
+
+A direct read of the already-registered Steam Community guide, “Persona 4 Golden Social Links” (English; posted June 13, 2020, updated June 27, 2020; platform/build not established by the page), provides this rank-by-rank answer summary:
+
+| Transition | Guide-listed preferred response(s) | Conditions / evidence note |
+|---|---|---|
+| Rank 1→2 | “What do you mean?” | One listed answer |
+| Rank 2→3 | “For the money”; “I do”; “Stop it!” | Three listed prompts/responses |
+| Rank 3→4 | “...Okay” | One listed answer |
+| Rank 4→5 | “It's like a soap opera”; “Comfort her” | “Comfort her” is gated by Understanding 5; otherwise the guide says “Cheer her up” |
+| Rank 5→6 | Choices don't matter | Guide explicitly says so |
+| Rank 6→7 | “Hang in there” | One listed answer |
+| Rank 7→8 | Choices don't matter | Guide explicitly says so |
+| Rank 8→9 | Choices don't matter | Guide explicitly says so |
+| Rank 9→10 | Choices don't matter | Guide explicitly says so |
+
+**Limitations:** this guide supplies answer wording, not numerical CP values or a per-prompt point table. Do not assign CP values, infer unlisted secondary answers, or treat “choices don't matter” as a measured zero-point result. The structured owner data/social-progression.js still has no Sayoko record; this extraction is research evidence only, not a canonical data change. Cross-checking against the already-registered Neoseeker Sayoko page and Zoel Vita walkthrough remains limited by access/platform differences. The separate first- versus second-Hospital-Janitor-shift activation disagreement remains unresolved.
+
+The preferred responses above are source-supported and useful for player reference, but do not claim multi-source consensus or direct North American Switch verification.
