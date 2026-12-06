@@ -971,7 +971,7 @@ function bosses(){
   :'<p class="small">Encounter tactics and party guidance stay hidden until you confirm that you have reached this encounter.</p>'));
  const optional=after('2011-06-08')?card('Optional encounter',check('spoilerOptionalEncounterReached','I have reached this encounter')+(reachedOptional?
   bossPhase('Before','<p>Save first.</p>')+
-  bossPhase('During','<p>Electric attacks are recorded as useful.</p>')+
+  bossPhase('During','<p>Electric attacks are useful.</p>')+
   bossPhase('After','<p>Examine the area for the recorded reward.</p>')+bossEvidenceNote()
   :'<p class="small">Optional encounter details stay hidden until you confirm that you have reached it.</p>')):'';
  const shared=card('General supplies checklist','<p class="small">A short reusable check; encounter-specific tactics stay on their own cards.</p>'+check('hp','Party HP restored')+check('sp','Enough SP')+check('cures','Ailment cures and revival items'));
