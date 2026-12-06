@@ -530,10 +530,11 @@ function dailyPlanner(){
  const selectedDayCard='<section class="card daily-plan-selected-day"><h2>Selected date &amp; priorities</h2>'+dateNav+dateActions+dayTypeHtml+overview+priorityHtml+storyModeNotice+'</section>';
  const checklistCard='<section class="card daily-plan-checklist" id="plan-activities"><h2>Activity checklist</h2><div class="daily-plan-schedule-head"><div><p class="small">Choose individual activities with Add to plan. Tick Done only after completing one in-game.</p><p class="small"><b>Time costs:</b> Afternoon and Evening choices use that time slot. Free errands and other no-slot activities are labelled separately.</p></div><span class="pill">'+activityDone+' checked</span></div><div class="daily-plan-filter-row"><label class="check"><input type="checkbox" data-act="togglecompleted" '+(dailyPlanHideCompleted?'checked':'')+'> Hide completed activities</label><span class="small">'+(dailyPlanHideCompleted?'Completed items hidden · progress retained':'Completed items shown')+'</span></div>'+slotsHtml+'<p class="small">Guide candidates are not guaranteed appearances or rank-ups. Check your actual schedule, rank, route and prerequisites.</p></section>';
  const answerCard=!futureHidden&&(answerRows(d).length||examInfo(d)||examEvents.some(x=>x[2]===d))?todayAnswers(d):'';
+ const identifiedCard=(id,markup)=>markup?markup.replace('class="card','id="'+id+'" class="card'):'';
  const focusCards=[
-  strategistBriefCard(),
-  deadlineRadarCard(),
-  rescueDashboardCard()
+  identifiedCard('plan-recommendations',strategistBriefCard()),
+  identifiedCard('plan-deadlines',deadlineRadarCard()),
+  identifiedCard('plan-rescue',rescueDashboardCard())
  ].filter(Boolean).join('');
  const focusGrid='<section class="daily-plan-focus-grid" id="plan-focus" aria-label="Top actions and reminders">'+focusCards+'</section>';
  const datebookDetails='<details class="daily-plan-reference" id="plan-datebook"><summary>Datebook &amp; notes <span class="small">· date-specific events, errands and source notes</span></summary>'+card('Datebook & notes',dailyPlanDatebookContent(d))+'</details>';
