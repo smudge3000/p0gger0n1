@@ -127,6 +127,7 @@ async function goMobile(page, name) {
     assert.ok(planContent.includes('Activity checklist') && planContent.indexOf('Activity checklist') < planContent.indexOf('What should I do next?'), 'Plan keeps save-informed next steps below the checklist');
     assert.ok(!planContent.includes('My daily plan') && !planContent.includes('Today’s practical plan'), 'Plan removes duplicate plan headings');
     assert.ok(await page.locator('#main .daily-plan-support-grid').count() > 0 && await page.locator('#main .daily-plan-reference-grid').count() > 0, 'Plan separates top actions from the compact reference grid');
+    assert.equal(await page.locator('#main .daily-plan-support-grid').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 2, 'desktop supporting cards use two columns');
     assert.ok(!planContent.includes('Mark this time slot complete'), 'Plan avoids a redundant time-slot completion control');
     assert.ok(planContent.includes('Upcoming deadlines and one-time events'), 'Plan surfaces near-term deadlines');
     assert.ok(planContent.includes('Next 7 days'), 'Plan keeps the seven-day outlook available as a secondary reference');
@@ -418,6 +419,7 @@ async function goMobile(page, name) {
     assert.equal(await mobilePlanShortcut.getAttribute('aria-pressed'), 'true', 'mobile Plan destination exposes its selected state');
     await mobilePage.locator('#main .daily-plan-date-nav').waitFor({ state: 'visible', timeout: 10000 });
     assert.ok(await mobilePage.locator('#main .daily-plan-reference-grid>.daily-plan-reference').count() >= 2, 'mobile Daily Plan keeps supporting planning material in collapsed references');
+    assert.equal(await mobilePage.locator('#main .daily-plan-support-grid').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile supporting cards stack in one column');
     assert.equal(await mobilePage.locator('#main h3').filter({ hasText: 'What is happening' }).count(), 0, 'mobile Daily Plan does not show an empty datebook placeholder');
     const mobileSupportingCards = await mobilePage.locator('#main .daily-plan-reference-grid>.daily-plan-reference').evaluateAll(els => els.slice(0, 2).map(el => { const r = el.getBoundingClientRect(); return { x: r.x, y: r.y }; }));
     assert.ok(mobileSupportingCards.length === 2 && mobileSupportingCards[1].y > mobileSupportingCards[0].y && Math.abs(mobileSupportingCards[1].x - mobileSupportingCards[0].x) < 2, 'mobile supporting cards stack in a single column');
