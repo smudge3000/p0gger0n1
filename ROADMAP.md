@@ -6,7 +6,10 @@
 - **Daily Plan:** added a day-type cue, moved the interactive activity checklist ahead of recommendations, removed the redundant time-slot completion control, added generally available encounter-confirmed Social Links to the matching period, compacted datebook events into columns with toggleable detail, collapsed quest detail behind quest names, and moved personal notes above source notes. The save-based next action now follows the daily plan.
 - **Personas:** Skill Coach can select the full Persona index rather than only the six curated starter builds or the saved roster. Summary-only entries are labelled as an evidence-coverage limit. Persona Index selection accepts the full ingredient-index IDs instead of silently falling back to the first detailed profile.
 - **Inventory:** quest-linked acquisition rows are limited to visible, currently available, non-completed quests in the existing manual Quest Journal state. No inventory ownership or quest completion is inferred.
-- Existing save schema, manual state, source/platform caveats, seven-day spoiler boundary and encounter-confirmation safeguards are preserved. PR #87 remains open, draft and untouched. Physical iPhone Safari testing remains NOT RUN.
+- Existing save schema, manual state, source/platform caveats, seven-day spoiler boundary and encounter-confirmation safeguards are preserved. PR #87 remains open, draft and untouched.
+- **Isolated preview:** `preview/v0.8.32/` is the candidate site; the historical `preview/v0.8.31/` snapshot is restored and unchanged.
+- **Verification:** Actions #3024 passed **1,169/1,169 smoke checks**, preview integrity (**24 scripts, 30 offline assets**), and desktop/mobile Playwright QA. Browser errors: **0**. Offline reload and saved-date/rescue-checklist persistence passed. [Actions run and screenshots artifact](https://github.com/smudge3000/p0gger0n1/actions/runs/47610200926).
+- **Not tested:** physical iPhone Safari. v0.8.31 remains the published GitHub Pages version; v0.8.32 is not merged or deployed.
 
 ## v0.8.31 published release — 2026-12-06
 
