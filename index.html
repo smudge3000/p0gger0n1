@@ -1262,7 +1262,7 @@ function personaIndexPage(){
    '<p class="small">Fusion result level gate: protagonist level '+selected.protagonistLevelGate+'.</p>'+
    '<h3>Base stats</h3>'+tbl(['Strength','Magic','Endurance','Agility','Luck'],[[...selected.stats]])+
    '<h3>Affinities</h3>'+tbl(affNames,[[...affNames.map(k=>'<span class="'+(affinities[k]==='weak'?'danger':affinities[k]&&affinities[k]!=='resist'?'weak':'')+'">'+affLabel(affinities[k])+'</span>')]])+
-   '<h3>Natural skill progression</h3><details class="persona-skill-details"><summary>Show all '+(selected.skillProgression||[]).length+' natural skills and mechanics</summary><p class="small">Starting skills and every natural learn level are listed. Effects, targets, costs and inheritance status come from the linked P4G skill records.</p>'+
+   '<h3>Natural skill progression and mechanics</h3><details class="persona-skill-details"><summary>Show all '+(selected.skillProgression||[]).length+' natural skills and mechanics</summary><p class="small">Starting skills and every natural learn level are listed. Effects, targets, costs and inheritance status come from the linked P4G skill records.</p>'+
    (skillCards||'<p>No natural skill records are indexed.</p>')+'</details>'+
    '<h3>Inheritance</h3><p><b>Type:</b> '+esc(selected.inheritanceType||'Not recorded')+'</p><p><b>Eligible skill categories:</b> '+esc((selected.inheritanceEligibleCategories||[]).join(', ')||'Not verified')+'</p>'+inheritanceNotice+
    '<h3>Fusion coverage</h3><p>'+esc(fusionStatus)+' · '+(selected.normalFusionRecipeCount||0)+' valid normal recipes recorded.</p>'+
