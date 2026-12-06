@@ -585,7 +585,7 @@ Sources reused: the already-registered RPG Site and GameRiv quest guides; regist
 
 The user authorized a bounded usability integration. The Inventory page now exposes the eight quest-linked Daidara material-sale unlocks already documented in this audit, with base prices and direct Quest Journal links. The table is collapsed by default and does not create an inventory checklist, alter save data or establish a second item catalogue. It distinguishes the sale quantity from the additional retained hand-in quantities for Q33, Q46, Q62 and Q63.
 
-The 34 Shiroku Pub exchange outputs remain documented in this audit and are not yet integrated into the site. The complete equipment catalogue, all shop/exchange routes and direct Switch verification remain out of scope for this small UI crosswalk. No source discovery or SOURCES.md change was made.
+The 34 Shiroku Pub outputs are not surfaced as a separate catalogue; the quest-linked Q67 exchange chain already appears in the Inventory acquisition routes. The complete equipment catalogue, all shop/exchange routes and direct Switch verification remain out of scope for this small UI crosswalk. No source discovery or SOURCES.md change was made.
 
 
 ## 16. v0.8.31 connected exchange review — 2026-12-05
