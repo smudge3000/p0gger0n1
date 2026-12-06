@@ -623,7 +623,7 @@ function timelineRows(ds,detail=false,compact=false){return '<div class="timelin
   return '<article class="timeline-row '+(current?'timeline-current ':'')+(selected?'timeline-selected':'')+'">'+dateButton+'<div class="timeline-content"><div class="timeline-weather">'+esc(w[0])+' / '+esc(w[1])+'</div>'+timelineNotes(d,detail).map(n=>'<p>'+esc(n)+'</p>').join('')+'<div class="timeline-slots"><span><b>Day:</b> '+esc(timelineSlot(d,'Afternoon',detail))+'</span><span><b>Night:</b> '+esc(timelineSlot(d,'Evening',detail))+'</span></div></div></article>';
   }).join('')+'</div>'}
 function nearbyTimeline(){
-  const ds=[];for(let i=0;i<7;i++){const d=new Date(state.date+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+i);const iso=d.toISOString().slice(0,10);if(iso>='2011-04-11'&&iso<='2012-03-20'&&!skippedLateDate(iso))ds.push(iso)}
+  const ds=[];for(let offset=0;ds.length<7&&offset<14;offset++){const d=new Date(state.date+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+offset);const iso=d.toISOString().slice(0,10);if(iso>='2011-04-11'&&iso<='2012-03-20'&&!skippedLateDate(iso))ds.push(iso)}
   return '<p class="small">Tap a date to preview it; your saved game date will not change.</p>'+timelineRows(ds,false,true)+'<button data-go="Calendar">Browse full calendar →</button>';
 }
 function mayActivityRows(rows,date=state.date){
