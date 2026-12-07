@@ -1,3 +1,13 @@
+## Latest late-rank answer expansion — 2026-12-07
+
+Eighteen source-backed dialogue transitions were added from the already-registered Megami Tensei Wiki P4G Gameplay pages: Hierophant 5→6 through 9→10; Lovers 6→7, 7→8, 8→9 and romance-only 9→10; Chariot, Priestess and Fortune 6→7; and separate friendship/romance Rank 9→10 records for Chie, Yukiko and Naoto.
+
+The ordinary Rank 10 friendship and romance tables are distinct from the separate January post-max Ultimate Persona follow-up. The Gameplay pages flag missing or uncertain dialogue in that follow-up; it remains excluded and no missing content was inferred. Rise's source explicitly says the final friendship transition has no prompts, so only the romance Rank 9→10 answer table is indexed. Conditional prompt dependencies, Base CP, rank thresholds and option-level stat gates remain separate. The dataset now contains 105 records: 99 transition records (95 dialogue and 4 story/quest/locked) plus 6 metadata/progression records. It remains incomplete.
+
+The Dojima and Rise records link their exact registered Gameplay pages. Their guidebook lineage and P4G-only platform scope remain visible; they are not direct North American Switch capture or independent corroboration. Keep the 1.5× versus 1.51× discrepancy. No save-schema change, merge or deployment. See SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md for the updated matrix.
+
+---
+
 ## Full-rank inventory and practical visibility follow-up — 2026-12-06
 
 The current canonical inventory is partial and must not be described as a complete Rank 1–10 answer guide. It now has 87 total records: 81 rank-transition records (77 dialogue, 4 story/quest/locked) and 6 separate progression/metadata records. Late-rank transitions are now indexed across multiple links, including both Strength branches, both Sun branches, both Moon relationship routes and Tower; many links and ranks remain incomplete. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
