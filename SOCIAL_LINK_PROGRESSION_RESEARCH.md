@@ -1,3 +1,9 @@
+## Full-rank inventory and practical visibility follow-up — 2026-12-06
+
+The current canonical inventory is partial and must not be described as a complete Rank 1–10 answer guide. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md` for the per-link transition list and gaps. Existing entries include branch-specific Strength/Basketball and Sun/Music records; the alternate branches remain unresearched in this answer dataset. Story, quest, automatic and locked entries are not dialogue optimization.
+
+Practical Social Link milestones, cutoffs, conservative targets and temporary story lockout/return dates are now intended to remain visible beyond seven days. Encounter identity confirmation still gates character-specific details. Plot/scene details remain protected. The source URL for the registered TenSquare3 rank-answer guide remains inaccessible in the latest browser attempt; no answers have been guessed.
+
 ## Full-progression answer coverage handoff — 2026-12-06
 
 The May 28 save-specific notes in this document are not a complete all-ranks answer database. The canonical `data/social-progression.js` currently has 39 records: 33 rank-transition records plus six story/quest/deadline/lockout metadata records. Transition targets span Rank 2–7 only; no Rank 8–10 transitions are indexed. Rank 5–7 coverage is partial and uneven. Do not infer that a missing rank record means a Social Link has no scene or no answer.
