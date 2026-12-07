@@ -493,7 +493,7 @@ All selectable responses, including zero-CP options, are retained. Basketball an
 
 ### Remaining Devil 3→4 limitation
 
-Devil 3→4 remains deliberately un-ingested as complete. The registered Sayoko Gameplay table has a blank Base CP cell for one selectable response. The already-registered RPG Site Adachi/Sayoko-related answer-guide family does not provide an exhaustive Base CP table; its displayed values are matching-Arcana-scaled and omit zero-bonus choices. The registered TenSquare3 XBSX page and GameFAQs Vita page remain inaccessible on the current re-audit. No registered alternative supplies a trustworthy Base CP for that missing response. Do not infer or reverse-engineer it.
+Devil 3→4 remains deliberately un-ingested as complete. The registered Sayoko Gameplay table has a blank Base CP cell for one selectable response. The other already-registered Social Link answer sources do not provide an exhaustive Base CP table for Sayoko; the registered RPG Site rank-answer pages display matching-Arcana-scaled values and omit zero-bonus choices. The registered TenSquare3 XBSX page and GameFAQs Vita page remain inaccessible on the current re-audit. No registered alternative supplies a trustworthy Base CP for that missing response. Do not infer or reverse-engineer it.
 
 ### Classification and completeness boundary
 
