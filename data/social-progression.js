@@ -1248,7 +1248,515 @@ const socialProgressionAnswers=[
      }
    ]
  }
-
+,
+ {
+   "id": "hierophant-2-3",
+   "arcana": "Hierophant",
+   "character": "Dojima",
+   "rankFrom": 2,
+   "rankTo": 3,
+   "kind": "dialogue",
+   "source": "megatenwikiDojima",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 20,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Ryotaro Dojima. Rank 3 threshold is 20 points. Both listed prompts and all five selectable responses are retained; no option-level stat gate is listed.",
+   "prompts": [
+     {
+       "text": "When is always, huh...?",
+       "choices": [
+         {
+           "text": "Why not play with her?",
+           "points": 0
+         },
+         {
+           "text": "I feel sorry for her.",
+           "points": 0
+         },
+         {
+           "text": "Not good with kids?",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Plus... I'm not fit to be her family...",
+       "choices": [
+         {
+           "text": "Why?",
+           "points": 0
+         },
+         {
+           "text": "Fit or not, you're family.",
+           "points": 10
+         },
+         {
+           "text": "I don't get it.",
+           "points": 10
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "emperor-1-2",
+   "arcana": "Emperor",
+   "character": "Kanji",
+   "rankFrom": 1,
+   "rankTo": 2,
+   "kind": "dialogue",
+   "source": "megatenwikiKanji",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 0,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Kanji Tatsumi. The Rank 1 table lists three prompts and all nine selectable responses; every response is 0 Base Points. The separate Expression/availability requirements for initiating the link are not rank-transition option gates.",
+   "prompts": [
+     {
+       "text": "Oh, you here to tell me off or somethin'?",
+       "choices": [
+         {
+           "text": "Something like that.",
+           "points": 0
+         },
+         {
+           "text": "You're not far off.",
+           "points": 0
+         },
+         {
+           "text": "I'm just here to talk.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Senpai, you suspecting me!?",
+       "choices": [
+         {
+           "text": "That's right.",
+           "points": 0
+         },
+         {
+           "text": "I want to believe in you.",
+           "points": 0
+         },
+         {
+           "text": "You heard me!",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "At this rate, I'll be causing trouble for you guys...",
+       "choices": [
+         {
+           "text": "Everyone's like that.",
+           "points": 0
+         },
+         {
+           "text": "Don't worry about it.",
+           "points": 0
+         },
+         {
+           "text": "It's no trouble.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "emperor-2-3",
+   "arcana": "Emperor",
+   "character": "Kanji",
+   "rankFrom": 2,
+   "rankTo": 3,
+   "kind": "dialogue",
+   "source": "megatenwikiKanji",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 10,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Kanji Tatsumi. Rank 3 threshold is 10 points. The listed lunch-plans bonus is a separate event bonus; all three selectable answers and their Base CP are retained.",
+   "prompts": [
+     {
+       "text": "She's always apologizing for me. She's been sprouting more and more white hairs...",
+       "choices": [
+         {
+           "text": "Apologize to her.",
+           "points": 5
+         },
+         {
+           "text": "You just need to change.",
+           "points": 10
+         },
+         {
+           "text": "That's what kids do.",
+           "points": 5
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "emperor-4-5",
+   "arcana": "Emperor",
+   "character": "Kanji",
+   "rankFrom": 4,
+   "rankTo": 5,
+   "kind": "dialogue",
+   "source": "megatenwikiKanji",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 20,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Kanji Tatsumi. Rank 5 threshold is 20 points. All three listed prompts and all eight selectable responses are retained, including the +5 third-prompt option. The source marks a lunch-plans bonus for this event.",
+   "prompts": [
+     {
+       "text": "Uhh... When you met Ma at the hospital... She say anything about me?",
+       "choices": [
+         {
+           "text": "Plenty.",
+           "points": 10
+         },
+         {
+           "text": "Nothing in particular...",
+           "points": 5
+         },
+         {
+           "text": "I forget.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Oh, uhh... I'm gonna go now.",
+       "choices": [
+         {
+           "text": "Violence isn't the answer.",
+           "points": 5
+         },
+         {
+           "text": "I'll go with you.",
+           "points": 15
+         }
+       ]
+     },
+     {
+       "text": "Oh... Anyways, sorry 'bout dragging you into this...",
+       "choices": [
+         {
+           "text": "Too bad you didn't find it.",
+           "points": 0
+         },
+         {
+           "text": "That was boring.",
+           "points": 0
+         },
+         {
+           "text": "You're giving him a new one?",
+           "points": 5
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "emperor-5-6",
+   "arcana": "Emperor",
+   "character": "Kanji",
+   "rankFrom": 5,
+   "rankTo": 6,
+   "kind": "dialogue",
+   "source": "megatenwikiKanji",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 30,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Kanji Tatsumi. Rank 6 threshold is 30 points. The Rank 6 scene lists one prompt with three selectable responses, all 0 Base Points; the source also marks a lunch-plans bonus.",
+   "prompts": [
+     {
+       "text": "Strange situation I got myself into, ain't it?",
+       "choices": [
+         {
+           "text": "It's good for you.",
+           "points": 0
+         },
+         {
+           "text": "You're not happy?",
+           "points": 0
+         },
+         {
+           "text": "Looks like a pain...",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "chariot-5-6",
+   "arcana": "Chariot",
+   "character": "Chie",
+   "rankFrom": 5,
+   "rankTo": 6,
+   "kind": "dialogue",
+   "source": "megatenwikiChie",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 30,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Chie Satonaka. Rank 6 threshold is 30 points. Both listed prompts and all five selectable responses are retained; no option-level stat gate is listed.",
+   "prompts": [
+     {
+       "text": "What cowards, ganging up on the weak like that!",
+       "choices": [
+         {
+           "text": "Exactly.",
+           "points": 10
+         },
+         {
+           "text": "It's eat or be eaten.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "We'll grab 'em and make them apologize! Right, Leader?",
+       "choices": [
+         {
+           "text": "Of course.",
+           "points": 10
+         },
+         {
+           "text": "Let the police handle it.",
+           "points": 0
+         },
+         {
+           "text": "What a pain...",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "priestess-5-6",
+   "arcana": "Priestess",
+   "character": "Yukiko",
+   "rankFrom": 5,
+   "rankTo": 6,
+   "kind": "dialogue",
+   "source": "megatenwikiYukiko",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 20,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Yukiko Amagi. Rank 6 threshold is 20 points. All three listed prompts and all eight selectable responses are retained; no option-level stat gate is listed.",
+   "prompts": [
+     {
+       "text": "I wrote down everything I need, so this shouldn't take that long.",
+       "choices": [
+         {
+           "text": "What are you making?",
+           "points": 0
+         },
+         {
+           "text": "Gotten any better yet?",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "But it's not turning out quite like it does in the book, even though I'm following the directions.",
+       "choices": [
+         {
+           "text": "Get someone to teach you.",
+           "points": 0
+         },
+         {
+           "text": "Keep practicing.",
+           "points": 5
+         },
+         {
+           "text": "Want me to teach you?",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Are they that worried about my cooking...?",
+       "choices": [
+         {
+           "text": "You're pretty bad.",
+           "points": 0
+         },
+         {
+           "text": "If you started a fire...",
+           "points": 0
+         },
+         {
+           "text": "They care about you.",
+           "points": 10
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "fortune-4-5",
+   "arcana": "Fortune",
+   "character": "Naoto",
+   "rankFrom": 4,
+   "rankTo": 5,
+   "kind": "dialogue",
+   "source": "megatenwikiNaoto",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 25,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Naoto Shirogane. Rank 5 threshold is 25 points. All four listed prompts and all eleven selectable responses are retained. The final prompt's 'You're on your own.' choice reverses the Social Link; it is a relationship decision, not a CP bonus.",
+   "prompts": [
+     {
+       "text": "*sigh* What should I do...?",
+       "choices": [
+         {
+           "text": "Soak it.",
+           "points": 0
+         },
+         {
+           "text": "Burn it.",
+           "points": 5
+         },
+         {
+           "text": "Eat it.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Eating letters with a red face...? This is...",
+       "choices": [
+         {
+           "text": "A riddle.",
+           "points": 0
+         },
+         {
+           "text": "A mailbox.",
+           "points": 5
+         },
+         {
+           "text": "A goat.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Grampa had this? Why did he keep it...?",
+       "choices": [
+         {
+           "text": "What was it?",
+           "points": 0
+         },
+         {
+           "text": "Good, you got it back.",
+           "points": 5,
+           "requires": {
+             "stat": "Understanding",
+             "rank": 5
+           }
+         }
+       ]
+     },
+     {
+       "text": "I, er... I think I'll let this play out... And, umm, if possible...",
+       "choices": [
+         {
+           "text": "I guess I'll help.",
+           "points": 5
+         },
+         {
+           "text": "Let's do it.",
+           "points": 10
+         },
+         {
+           "text": "You're on your own.",
+           "points": 0,
+           "reversesRelationship": true
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "fortune-5-6",
+   "arcana": "Fortune",
+   "character": "Naoto",
+   "rankFrom": 5,
+   "rankTo": 6,
+   "kind": "dialogue",
+   "source": "megatenwikiNaoto",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 30,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Naoto Shirogane. Rank 6 threshold is 30 points. All three prompts and all nine selectable responses are retained. 'I'm glad you're a girl.' sets Romance flag 1 (0 CP); this flag is distinct from Romance flag 2 in the later Rank 8 event and is required for its conditional prompt.",
+   "prompts": [
+     {
+       "text": "Why you, though...?",
+       "choices": [
+         {
+           "text": "Because I look reliable.",
+           "points": 5
+         },
+         {
+           "text": "Because we looked 'close.'",
+           "points": 0
+         },
+         {
+           "text": "Because I looked useless.",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "When the banks close, the fruit tree grows. By the large seven at the third is the spot I chose...",
+       "choices": [
+         {
+           "text": "7 and 3 o'clock, maybe...?",
+           "points": 0
+         },
+         {
+           "text": "The phrasing is suspicious.",
+           "points": 0
+         },
+         {
+           "text": "The numbers are important.",
+           "points": 10
+         }
+       ]
+     },
+     {
+       "text": "......",
+       "choices": [
+         {
+           "text": "I'm glad you're a girl.",
+           "points": 0,
+           "setsRelationshipFlag": "romance-flag-1"
+         },
+         {
+           "text": "Your gender doesn't matter.",
+           "points": 15
+         },
+         {
+           "text": "Nothing you can do.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ }
 ];
 
 const socialProgressionTriggeredAnswers=[
