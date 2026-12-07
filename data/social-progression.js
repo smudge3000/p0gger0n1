@@ -1411,56 +1411,36 @@ const socialProgressionAnswers=[
    "pointUnit": "CP",
    "nextRankPoints": 20,
    "matchingArcanaMultiplier": 1.51,
-   "sourceNote": "P4G Gameplay: Kanji Tatsumi. Rank 5 threshold is 20 points. All three listed prompts and all eight selectable responses are retained, including the +5 third-prompt option. The source marks a lunch-plans bonus for this event.",
+   "sourceNote": "P4G Gameplay: Kanji Tatsumi. Rank 5 threshold is 20 points. The Rank 5 section lists two prompts and all four selectable responses; the highest listed Base CP is +15.",
    "prompts": [
      {
-       "text": "Uhh... When you met Ma at the hospital... She say anything about me?",
+       "text": "Er...",
        "choices": [
          {
-           "text": "Plenty.",
-           "points": 10
+           "text": "Just tell him the truth.",
+           "points": 0
          },
          {
-           "text": "Nothing in particular...",
-           "points": 5
-         },
-         {
-           "text": "I forget.",
+           "text": "This old man here made it.",
            "points": 0
          }
        ]
      },
      {
-       "text": "Oh, uhh... I'm gonna go now.",
+       "text": "Hah, he said I'm cool...",
        "choices": [
          {
-           "text": "Violence isn't the answer.",
-           "points": 5
-         },
-         {
-           "text": "I'll go with you.",
+           "text": "It was pretty amazing.",
            "points": 15
-         }
-       ]
-     },
-     {
-       "text": "Oh... Anyways, sorry 'bout dragging you into this...",
-       "choices": [
-         {
-           "text": "Too bad you didn't find it.",
-           "points": 0
          },
          {
-           "text": "That was boring.",
-           "points": 0
-         },
-         {
-           "text": "You're giving him a new one?",
+           "text": "Don't get cocky.",
            "points": 5
          }
        ]
      }
    ]
+ }
  },
  {
    "id": "emperor-5-6",
