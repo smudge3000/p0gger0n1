@@ -1681,3 +1681,8 @@ Branch `gameplay-feedback/v0.8.37-persona-qa`, documentation head `77127c7c06967
 The registered RPG Site guide family now has accessible point-choice references across additional Arcana, including separate Strength Basketball/Soccer and Sun Music/Drama branches. These references provide selected point-bearing alternatives and some stat gates, but their displayed values include the matching-Arcana Persona bonus; they do not provide source-listed base CP or a literal all-selectable-response matrix. The answer bank remains partial and no missing values were inferred. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
 
 Actions [#3541 / 47725100261](https://github.com/smudge3000/p0gger0n1/actions/runs/47725100261) passed on exact documentation HEAD `e78ed6bec30d29e696cbc5549779f7b2780e1f02`: smoke 1,213/1,213, preview integrity 24 scripts / 27 offline assets, and desktop/mobile browser QA. Offline reload passed, 30 assets cached, browser errors 0; 17 screenshots are in [artifact 16019422667](https://github.com/smudge3000/p0gger0n1/actions/runs/47725100261/artifacts/16019422667). No merge or deployment.
+
+
+## Social Link answer research note — 2026-12-06
+
+The registered English-language reference pool now includes accessible P4G rank-up answer tables that explicitly label base point values and document some rank and stat gates. The source is guidebook-derived secondary evidence, not direct North American Switch capture. The research audit records its coverage limits, source lineage and multiplier disagreement. This does not claim complete all-rank coverage; see [the Social Link answer coverage audit](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md).
