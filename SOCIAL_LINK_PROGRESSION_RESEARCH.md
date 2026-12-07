@@ -1,18 +1,23 @@
-## Rank-one dialogue coverage expansion — 2026-12-07
+## Earlier-rank answer coverage expansion — 2026-12-07
 
-Five additional Rank 1→2 dialogue transitions were transcribed from already-registered P4G Gameplay pages:
+Twelve dialogue transitions were added from already-registered individual P4G Gameplay pages:
 
-| Link / Arcana | Prompts / responses | Evidence retained |
-|---|---:|---|
-| Hanged Man / Naoki | 2 / 6 | All 0 Base CP; Understanding Rank 3 is a separate Social Link start gate |
-| Temperance / Eri | 2 / 5 | All 0 Base CP; daycare-job requirement remains separate |
-| Devil / Sayoko | 1 / 3 | All 0 Base CP; hospital-job requirement remains separate |
-| Tower / Shu | 2 / 6 | Courage Rank 4 option gate and Diligence +3 gain |
-| Moon / Ai | 3 / 6 | Common pre-route Rank 1 event; no relationship route inferred |
+| Link / branch | Added transitions | Evidence retained |
+|---|---|---|
+| Strength / Basketball (Kou) | 1→2, 2→3 | All Rank 1 and Rank 2 prompts and Base CP |
+| Strength / Soccer (Daisuke) | 1→2, 2→3 | All Rank 1 and Rank 2 prompts and Base CP; following 3→4 no-prompt finding separately classified |
+| Sun / Music (Ayane) | 1→2, 2→3 | Courage/Understanding gates and social-stat gains kept separate |
+| Sun / Drama (Yumi) | 1→2, 2→3 | Courage option gate and both answer-dependent Rank 2 prompt paths retained |
+| Jester / Adachi | 1→2 | Source-listed Rank 1 response pair |
+| Aeon / Marie | 1→2 | All seven prompts and twenty responses; identity and deliberate spoiler reveal remain required |
+| Hanged Man / Naoki | 2→3 | Both prompts and all seven responses; Understanding Rank 3 remains a start gate |
+| Tower / Shu | 2→3 | All three prompts; Knowledge Rank 4 and Diligence Rank 5 remain option-level gates |
 
-All five remain single-source, guidebook-derived English secondary evidence, not direct North American Switch capture. These entries preserve the distinction between starting a Social Link and its rank-transition dialogue. The Moon Rank 1 dialogue is common to the later relationship routes; route variants remain separate at later ranks.
+All twelve remain single-source, guidebook-derived English secondary evidence, not direct North American Switch capture. Target-rank thresholds remain distinct from individual response gates. The Basketball/Soccer and Music/Drama branches remain separate.
 
-The current inventory is **126 total records**: 120 transition records (116 dialogue, 4 story/quest/locked) plus 6 progression/metadata records. Target-rank distribution: Rank 2: 11; Rank 3: 9; Rank 4: 13; Rank 5: 12; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18. Coverage remains incomplete.
+The Daisuke page explicitly states that the subsequent Rank 3 event has no prompts; this is represented as a separate source-listed no-prompt transition, not an empty dialogue record. The Sayoko/Devil Rank 2→3 table is incomplete in the registered page because one selectable response has no Base CP value; it is not added as a complete record.
+
+The canonical inventory is now **139 total records**: 133 transition records (128 dialogue, 4 story/quest/locked, 1 no-prompt) plus 6 triggered-story/progression metadata records. Coverage remains incomplete.
 
 ---
 ## Early-rank answer coverage expansion — 2026-12-07
