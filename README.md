@@ -1,3 +1,11 @@
+## Social Link answer expansion — 2026-12-07
+
+The answer bank now contains **105 records**: 99 rank-transition records (95 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. Eighteen additional source-backed transitions cover Hierophant 5→10, Lovers 6→10 (romance-only at the final rank), Chariot/Priestess/Fortune 6→7, and separate Chie/Yukiko/Naoto Rank 10 friendship/romance variants. Ordinary Rank 10 dialogue is distinguished from the separate January post-max event; incomplete post-max source sections remain excluded. The answer bank is still partial; see [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md).
+
+All new CP values are source-listed Base CP. Rank thresholds and option-level gates remain separate; branch/relationship variants, conditional prompts, platform scope and guidebook lineage are preserved. The Dojima and Rise pages were already registered in SOURCES.md; no source family was added. No save-schema change, merge or deployment. Fresh exact-HEAD smoke, preview-integrity and desktop/mobile browser QA are required.
+
+---
+
 ## Research and visibility follow-up — 2026-12-06
 
 Practical Social Link milestones and deadline guidance now remain visible beyond the seven-day horizon, while character-specific detail still respects explicit encounter confirmation. The current answer bank remains partial; late-rank coverage now includes separate club branches, both relationship-route variants where sourced, and Tower. The per-link rank inventory and source limitations are in [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md). Actions #3515 failed on its exact head due to one stale smoke-test label; the assertion and full-month visibility regression coverage have been updated, and a new exact-head run is required. No merge or deployment.
