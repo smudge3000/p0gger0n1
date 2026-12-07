@@ -2,17 +2,17 @@
 
 ## Plain-English status
 
-The current answer finder is not a complete Social Link answer guide. It has **105 records**: 99 records with rank-transition IDs (95 dialogue records and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. These are record counts, not proof of complete prompt or all-link coverage.
+The current answer finder is not a complete Social Link answer guide. It has **114 records**: 108 records with rank-transition IDs (104 dialogue records and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. These are record counts, not proof of complete prompt or all-link coverage.
 
 ## Current canonical data inventory
 
-Source: `data/social-progression.js`, latest data commit `6b73f4405f3a626c49c6514cba7797568ef9eeb6`.
+Source: `data/social-progression.js`, latest answer-data commit `c683fd24c34be30c891d4245c410fb2906133b23`.
 
-- Total records: **105** (99 transition records + 6 separate non-dialogue metadata/progression records).
-- Records with rank-transition IDs: **99** (95 dialogue, 4 story/quest/locked).
+- Total records: **114** (108 transition records + 6 separate non-dialogue metadata/progression records).
+- Records with rank-transition IDs: **108** (104 dialogue, 4 story/quest/locked).
 - Separate non-dialogue metadata/progression records: **6** — a post-quest story progression note, a hard cutoff, a conservative target, two temporary lockouts and a general final-window record.
 - Indexed target ranks span 2–10 across multiple links. Late-rank coverage now also includes all listed Lovers transitions through Rank 10 romance, Hierophant Rank 6–10, and separate Chariot, Priestess and Fortune Rank 10 friendship/romance variants. Both Strength branches, both Sun branches, both Moon relationship routes and Tower remain separately represented. Coverage is still sparse and incomplete.
-- Current target-rank distribution across 99 transition records: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 4; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18. This is a record count, not a count of every individual prompt or selectable response.
+- Current target-rank distribution across 108 transition records: Rank 2: 3; Rank 3: 8; Rank 4: 12; Rank 5: 11; Rank 6: 8; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18. This is a record count, not a count of every individual prompt or selectable response.
 - Dialogue records preserve prompt text, selectable answers, source-listed base CP, and stat gates where encoded. Some records are explicitly single-source; do not upgrade them to cross-checked.
 - Rank 6→7 remains sparse overall, but is now represented for Chariot, Priestess, Fortune and Lovers. The added Rank 7–10 records do not establish complete coverage of every link or rank.
 
@@ -65,6 +65,14 @@ The new source entries link the exact Dojima and Rise Gameplay pages. These page
 
 Updated canonical inventory: **105 total records** (99 rank-transition records: 95 dialogue and 4 story/quest/locked; plus 6 progression/metadata records). Target-rank distribution is Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 4; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18. These counts do not imply complete per-link coverage.
 
+## Earlier-rank transition audit — 2026-12-07
+
+The nine newly indexed transitions are Hierophant 2→3; Emperor 1→2, 2→3, 4→5 and 5→6; Chariot 5→6; Priestess 5→6; and Fortune 4→5 and 5→6. These are sourced from the already-registered individual Gameplay pages, with all listed answers and Base CP retained. The new entries remain single-source, guidebook-derived secondary evidence.
+
+The Fortune 4→5 relationship-reversal choice is retained as a route decision. Fortune 5→6 explicitly sets Romance flag 1; the existing 7→8 choice “Protect Naoto” explicitly sets Romance flag 2. The conditional third prompt requires both flags and is only exposed by the preceding Protect Naoto choice. The answer renderer now displays these distinctions. No save-schema flag or player route inference was added.
+
+The Emperor Gameplay page's ordinary Rank 9→10 section explicitly states “No prompts.” This is a documented no-prompt finding, not an empty answer record. The separate post-max Ultimate Persona event remains excluded.
+
 ## Per-link Rank 1–10 transition inventory — updated 2026-12-07
 
 This is an inventory of what is currently indexed, not a claim that unlisted transitions do not exist. “Not indexed” means this canonical file has no transition record for that link/rank; it does not mean the game has no scene. The current canonical file has 99 rank-transition records, of which 95 are dialogue and 4 are story/quest/locked progression.
@@ -73,15 +81,15 @@ This is an inventory of what is currently indexed, not a claim that unlisted tra
 |---|---|---|
 | Fool | 3→4 | Story progression, not selectable dialogue optimization |
 | Magician | 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Dialogue; no indexed 1→2 or 2→3 transitions |
-| Priestess | 3→4, 4→5, 6→7, 7→8, 8→9, 9→10 | Dialogue; Rank 10 friendship and romance tables are separate; the January post-max event is not included |
+| Priestess | 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Dialogue; Rank 10 friendship and romance tables are separate; the January post-max event is not included |
 | Empress | None | No transition record indexed |
-| Emperor | 3→4, 6→7, 7→8, 8→9 | Dialogue; gaps remain at other ranks |
-| Hierophant | 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Dialogue; later transitions added from the registered Dojima Gameplay page |
+| Emperor | 1→2, 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 8→9 | Dialogue; gaps remain at other ranks |
+| Hierophant | 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Dialogue; later transitions added from the registered Dojima Gameplay page |
 | Lovers | 1→2, 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 (romance only) | Friendship has no prompts at Rank 9→10; route is not inferred |
-| Chariot | 2→3, 6→7, 7→8, 8→9, 9→10 (friendship and romance) | Separate ordinary Rank 10 route tables; post-max January event remains excluded |
+| Chariot | 2→3, 5→6, 6→7, 7→8, 8→9, 9→10 (friendship and romance) | Separate ordinary Rank 10 route tables; post-max January event remains excluded |
 | Justice | 2→3, 3→4, 4→5, 6→7, 7→8, 8→9, 9→10 | Dialogue; 5→6 remains unindexed |
 | Hermit | 2→3 | Quest progression through shrine requests; no dialogue answer list |
-| Fortune | 6→7, 7→8, 8→9, 9→10 (friendship and romance) | Separate ordinary Rank 10 route tables; post-max January event remains excluded |
+| Fortune | 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 (friendship and romance) | Separate ordinary Rank 10 route tables; post-max January event remains excluded |
 | Strength — Basketball / Kou | 3→4, 4→5, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
 | Strength — Soccer / Daisuke | 7→8, 8→9 | Dialogue; source states following rank has no prompts |
 | Hanged Man | 7→8, 8→9, 9→10 | Dialogue; earlier ranks remain unindexed |
