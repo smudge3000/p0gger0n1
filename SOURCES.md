@@ -6,7 +6,7 @@ The current Social Link answer expansion reuses only already-registered English-
 
 The newly transcribed rank-up tables are P4G-labelled and attribute Golden Social Link data to the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff / Kadokawa, 2012). Treat them as guidebook-derived English secondary evidence, not independent corroboration of the guidebook or direct North American Nintendo Switch capture. The pages explicitly label Base Points; keep these separate from the 1.5× versus 1.51× matching-Arcana multiplier discrepancy.
 
-Page completeness matters: the Daisuke page explicitly states a no-prompt Strength transition, which is classified separately. The Sayoko page's Devil Rank 2 table is complete and indexed; the following Devil Rank 3 table contains one selectable response with a blank Base CP cell, so Devil Rank 3→4 is not ingested as complete and the value must not be inferred.
+Page completeness matters: the Daisuke page explicitly states a no-prompt Strength transition, which is classified separately. The Devil Rank 2 table is complete and indexed; the following Devil Rank 3 table contains one selectable response with a blank Base CP cell, so Devil Rank 3→4 is not ingested as complete and the value must not be inferred. Marie Rank 4→5 is source-listed dialogue with a separate July 24 time gate.
 
 ---
 
