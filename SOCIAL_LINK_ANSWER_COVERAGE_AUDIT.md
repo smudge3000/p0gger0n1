@@ -90,7 +90,7 @@ The Emperor Gameplay page's ordinary Rank 9→10 section explicitly states “No
 
 ## Per-link Rank 1–10 transition inventory — updated 2026-12-07
 
-This is an inventory of what is currently indexed, not a claim that unlisted transitions do not exist. “Not indexed” means this canonical file has no transition record for that link/rank; it does not mean the game has no scene. The current canonical file has 99 rank-transition records, of which 95 are dialogue and 4 are story/quest/locked progression.
+This is an inventory of what is currently indexed, not a claim that unlisted transitions do not exist. “Not indexed” means this canonical file has no transition record for that link/rank; it does not mean the game has no scene. The current canonical file has 133 rank-transition records, of which 128 are dialogue, 4 are story/quest/locked and 1 is a source-listed no-prompt transition.
 
 | Link / Arcana | Indexed transitions | Classification / limitations |
 |---|---|---|
@@ -105,19 +105,19 @@ This is an inventory of what is currently indexed, not a claim that unlisted tra
 | Justice | 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Dialogue; the newly indexed 5→6 event has an Expression Rank 5 gate |
 | Hermit | 2→3 | Quest progression through shrine requests; no dialogue answer list |
 | Fortune | 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 (friendship and romance) | Separate ordinary Rank 10 route tables; post-max January event remains excluded |
-| Strength — Basketball / Kou | 3→4, 4→5, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
-| Strength — Soccer / Daisuke | 7→8, 8→9 | Dialogue; source states following rank has no prompts |
-| Hanged Man | 1→2, 7→8, 8→9, 9→10 | Dialogue; 2→3 through 6→7 remain unindexed |
+| Strength — Basketball / Kou | 1→2, 2→3, 3→4, 4→5, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
+| Strength — Soccer / Daisuke | 1→2, 2→3, 3→4 (no prompts), 7→8, 8→9 | Dialogue plus separately classified source-listed no-prompt 3→4; gaps remain |
+| Hanged Man | 1→2, 2→3, 7→8, 8→9, 9→10 | Dialogue; 3→4 through 6→7 remain unindexed |
 | Death | 1→2 | Dialogue; no other ranks indexed |
 | Temperance | 1→2, 2→3, 3→4, 6→7, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
-| Devil | 1→2, 8→9, 9→10 | Dialogue; 2→3 through 7→8 remain unindexed |
-| Tower | 1→2, 7→8, 8→9, 9→10 | Dialogue; separate Rank 8.5 visit scene is story progression, not a rank-up prompt |
+| Devil | 1→2, 8→9, 9→10 | Dialogue; 2→3 through 7→8 remain unindexed; 2→3 source table has a blank Base CP cell for one response and is not ingested as complete |
+| Tower | 1→2, 2→3, 7→8, 8→9, 9→10 | Dialogue; separate Rank 8.5 visit scene is story progression, not a rank-up prompt |
 | Star | 3→4 | Automatic/story progression; not selectable dialogue optimization |
 | Moon | 1→2, 6→7, 7→8, 8→9, 9→10 | Boyfriend and non-boyfriend route answer sets are separately labelled; route is not inferred from save data |
-| Sun — Music / Ayane | 3→4, 4→5, 6→7, 7→8, 8→9 (romance only) | Friendship Rank 8→9 has no prompts; source states no Rank 9→10 prompts |
-| Sun — Drama / Yumi | 6→7, 7→8, 8→9, 9→10 | Rank 9→10 second prompt depends on selecting the preceding romance choice |
-| Aeon | 4→5 | Locked/story-gated record; no dialogue optimization indexed for this transition |
-| Jester | 2→3, 3→4, 4→5, 5→6 | Dialogue; later ranks remain story-driven, not dialogue optimization |
+| Sun — Music / Ayane | 1→2, 2→3, 3→4, 4→5, 6→7, 7→8, 8→9 (romance only) | Friendship Rank 8→9 has no prompts; source states no Rank 9→10 prompts |
+| Sun — Drama / Yumi | 1→2, 2→3, 6→7, 7→8, 8→9, 9→10 | Rank 2→3 prompts branch on the preceding response; Rank 9→10 second prompt depends on selecting the preceding romance choice |
+| Aeon | 1→2, 4→5 | Dialogue at 1→2; the separate 4→5 record remains locked/story-gated |
+| Jester | 1→2, 2→3, 3→4, 4→5, 5→6 | Dialogue; later ranks remain story-driven, not dialogue optimization |
 
 ### What this inventory establishes
 
@@ -391,8 +391,8 @@ New dialogue transitions:
 | Priestess — Yukiko | 7→8, 8→9 |
 | Fortune — Naoto | 7→8, 8→9 |
 | Emperor — Kanji | 6→7, 7→8, 8→9 |
-| Strength — Basketball / Kou | 7→8, 8→9, 9→10 |
-| Strength — Soccer / Daisuke | 7→8, 8→9 |
+| Strength — Basketball / Kou | 1→2, 2→3, 3→4, 4→5, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
+| Strength — Soccer / Daisuke | 1→2, 2→3, 3→4 (no prompts), 7→8, 8→9 | Dialogue plus separately classified source-listed no-prompt 3→4; gaps remain |
 | Temperance — Eri | 7→8, 8→9, 9→10 |
 | Hanged Man — Naoki | 7→8, 8→9, 9→10 |
 | Devil — Sayoko | 8→9, 9→10 |
@@ -422,8 +422,8 @@ Seven source-backed dialogue transitions have been added from the two already-re
 
 | Link / branch | Added transitions | Source coverage note |
 |---|---|---|
-| Sun — Music / Ayane | 6→7, 7→8, 8→9 (romance only) | Friendship 8→9 has no prompts; page states Rank 9→10 has no prompts |
-| Sun — Drama / Yumi | 6→7, 7→8, 8→9, 9→10 | Rank 9→10 second prompt is conditional on selecting “Hug her” first; Courage 5 gate remains option-level |
+| Sun — Music / Ayane | 1→2, 2→3, 3→4, 4→5, 6→7, 7→8, 8→9 (romance only) | Friendship Rank 8→9 has no prompts; source states no Rank 9→10 prompts |
+| Sun — Drama / Yumi | 1→2, 2→3, 6→7, 7→8, 8→9, 9→10 | Rank 2→3 prompts branch on the preceding response; Rank 9→10 second prompt depends on selecting the preceding romance choice |
 
 All listed choices and Base CP are retained. Target-rank thresholds remain separate from individual answer gates. Ayane's relationship choice and Yumi's preceding-answer dependency are preserved. The pages cite the Japanese *Persona 4 The Golden: The Complete Guide* and do not identify a North American Switch build. Optional evening hangouts remain excluded. No no-prompt friendship/story statements were converted into invented dialogue rows. The answer bank remains partial.
 
