@@ -1,8 +1,8 @@
 ## Social Link answer research — 2026-12-07
 
-The answer bank now contains **139 records**: 133 rank-transition records (128 dialogue, 4 story/quest/locked and 1 source-listed no-prompt) plus 6 separate triggered-story/progression metadata records. This batch adds twelve early/middle-rank dialogue sets across the separate Strength Basketball/Soccer and Sun Music/Drama branches, plus Adachi, Marie, Hanged Man and Tower. A source-listed Soccer no-prompt transition is separately classified. The incomplete Devil Rank 2→3 table is not ingested because one listed response has no Base CP value.
+The answer bank now contains **155 records**: 149 rank-transition records (144 dialogue, 4 story/quest/locked and 1 source-listed no-prompt) plus 6 separate triggered-story/progression metadata records. This expansion adds early and middle ranks across the separate Strength Basketball/Soccer and Sun Music/Drama branches, plus Jester, Aeon, Hanged Man, Tower, Temperance and Devil. Hanged Man, Tower and Temperance now have continuous rank-transition dialogue coverage from 1→2 through 9→10.
 
-All new data uses already-registered English-language Gameplay pages, retains source-listed answers and Base CP, and preserves guidebook lineage/platform caveats. The answer finder remains partial, not a complete Social Link answer guide. See [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md). Fresh exact-HEAD verification is required; no merge or deployment.
+A source-listed Soccer no-prompt transition is separately classified. Devil 2→3 is fully indexed; Devil 3→4 remains an evidence gap because one source-listed response has a blank Base CP value. No value has been inferred. The answer finder remains partial, not a complete Social Link answer guide. All additions use already-registered English-language Gameplay pages and preserve source provenance, platform caveats, branch distinctions and option-level gates. See [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md). Fresh exact-HEAD verification is required; no merge or deployment.
 ---
 
 ## Social Link answer research — 2026-12-07
