@@ -110,16 +110,16 @@ This is an inventory of what is currently indexed, not a claim that unlisted tra
 | Fortune | 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 (friendship and romance) | Separate ordinary Rank 10 route tables; post-max January event remains excluded |
 | Strength — Basketball / Kou | 1→2, 2→3, 3→4, 4→5, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
 | Strength — Soccer / Daisuke | 1→2, 2→3, 3→4 (no prompts), 7→8, 8→9 | Dialogue plus separately classified source-listed no-prompt 3→4; gaps remain |
-| Hanged Man | 1→2, 2→3, 7→8, 8→9, 9→10 | Dialogue; 3→4 through 6→7 remain unindexed |
+| Hanged Man | 1→2, 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Continuous dialogue transition coverage; source lineage/platform caveats remain |
 | Death | 1→2 | Dialogue; no other ranks indexed |
-| Temperance | 1→2, 2→3, 3→4, 6→7, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
-| Devil | 1→2, 8→9, 9→10 | Dialogue; 2→3 through 7→8 remain unindexed; 2→3 source table has a blank Base CP cell for one response and is not ingested as complete |
-| Tower | 1→2, 2→3, 7→8, 8→9, 9→10 | Dialogue; separate Rank 8.5 visit scene is story progression, not a rank-up prompt |
+| Temperance | 1→2, 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Continuous dialogue transition coverage; daycare is a separate start requirement |
+| Devil | 1→2, 2→3, 4→5, 5→6, 6→7, 8→9, 9→10 | Devil 3→4 is not ingested as complete because one source-listed response has a blank Base CP cell |
+| Tower | 1→2, 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Continuous dialogue transition coverage; separate Rank 8.5 visit scene remains story progression |
 | Star | 3→4 | Automatic/story progression; not selectable dialogue optimization |
 | Moon | 1→2, 6→7, 7→8, 8→9, 9→10 | Boyfriend and non-boyfriend route answer sets are separately labelled; route is not inferred from save data |
 | Sun — Music / Ayane | 1→2, 2→3, 3→4, 4→5, 6→7, 7→8, 8→9 (romance only) | Friendship Rank 8→9 has no prompts; source states no Rank 9→10 prompts |
 | Sun — Drama / Yumi | 1→2, 2→3, 6→7, 7→8, 8→9, 9→10 | Rank 2→3 prompts branch on the preceding response; Rank 9→10 second prompt depends on selecting the preceding romance choice |
-| Aeon | 1→2, 4→5 | Dialogue at 1→2; the separate 4→5 record remains locked/story-gated |
+| Aeon | 1→2, 2→3, 3→4, 4→5 | Dialogue at 1→2 through 3→4; 4→5 remains separately classified as locked/story-gated |
 | Jester | 1→2, 2→3, 3→4, 4→5, 5→6 | Dialogue; later ranks remain story-driven, not dialogue optimization |
 
 ### What this inventory establishes
