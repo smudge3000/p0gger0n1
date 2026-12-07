@@ -10,13 +10,14 @@ function socialProgressionIdentityVisible(r){
 function socialProgressionRankAvailable(r){return Number(r.rankTo)<=Number(state.links?.[r.arcana]||0)+1}
 function socialProgressionPromptHtml(prompt){
  const choices=prompt.choices||[],available=choices.filter(c=>!c.requires||Number(state.stats?.[c.requires.stat]||0)>=c.requires.rank),maxAvailable=available.length?Math.max(...available.map(c=>Number(c.points)||0)):null,bestCount=maxAvailable===null?0:available.filter(c=>(Number(c.points)||0)===maxAvailable&&maxAvailable>0).length;
- return '<div class="answer-entry"><b>'+esc(prompt.text)+'</b>'+choices.map(c=>{
+ const condition=prompt.condition?.type==='relationship-flags'?'<p class="small"><b>Conditional prompt:</b> Requires '+(prompt.condition.required||[]).map(esc).join(' + ')+'. All listed flags must be set.':prompt.condition?.type==='previous-answer'?'<p class="small"><b>Conditional prompt:</b> Appears only after the specified previous answer.':'';
+ return '<div class="answer-entry"><b>'+esc(prompt.text)+'</b>'+condition+choices.map(c=>{
   const locked=!!c.requires&&Number(state.stats?.[c.requires.stat]||0)<c.requires.rank,points=Number(c.points)||0,best=!locked&&maxAvailable!==null&&points===maxAvailable&&maxAvailable>0;
   const lockedLabel=locked&&maxAvailable!==null&&points>maxAvailable?'Highest-point option · locked':locked&&maxAvailable!==null&&points===maxAvailable&&points>0?'Ties best available · locked':'Locked option';
   const bestLabel=best?(bestCount>1?'Tied best available':'Best available'):'';
-  const requirement=c.requires?' · Requires '+esc(c.requires.stat)+' '+esc(c.requires.rank):'',gain=c.statGains?.length?' · Stat gain: '+esc(c.statGains.join(', ')):'',relationship=c.unlocksRelationship?' · Unlocks '+esc(c.unlocksRelationship):'',conditional=c.unlocksPrompt?' · Shows conditional prompt':c.skipsPrompt?' · Skips conditional prompt':'';
+  const requirement=c.requires?' · Requires '+esc(c.requires.stat)+' '+esc(c.requires.rank):'',gain=c.statGains?.length?' · Stat gain: '+esc(c.statGains.join(', ')):'',relationship=c.unlocksRelationship?' · Unlocks '+esc(c.unlocksRelationship):'',relationshipFlag=c.setsRelationshipFlag?' · Sets '+esc(c.setsRelationshipFlag):'',reversal=c.reversesRelationship?' · Reverses Social Link':'',conditional=c.unlocksPrompt?' · Shows conditional prompt':c.skipsPrompt?' · Skips conditional prompt':'';
   const pointLabel=c.pointStatus==='broken'?'Broken':'+'+esc(c.points)+' CP';
-  return '<div class="row"><span>'+esc(c.text)+(requirement?'<span class="small">'+requirement+'</span>':'')+(gain?'<span class="small">'+gain+'</span>':'')+(relationship?'<span class="small">'+relationship+'</span>':'')+(conditional?'<span class="small">'+conditional+'</span>':'')+'</span><b>'+(locked?lockedLabel:best?bestLabel:'Alternative')+' · '+pointLabel+'</b></div>';
+  return '<div class="row"><span>'+esc(c.text)+(requirement?'<span class="small">'+requirement+'</span>':'')+(gain?'<span class="small">'+gain+'</span>':'')+(relationship?'<span class="small">'+relationship+'</span>':'')+(relationshipFlag?'<span class="small">'+relationshipFlag+'</span>':'')+(reversal?'<span class="small">'+reversal+'</span>':'')+(conditional?'<span class="small">'+conditional+'</span>':'')+'</span><b>'+(locked?lockedLabel:best?bestLabel:'Alternative')+' · '+pointLabel+'</b></div>';
  }).join('')+(prompt.sceneStatGain?'<p class="small">Scene stat gain: '+esc(prompt.sceneStatGain)+'</p>':'')+'</div>';
 }
 function socialProgressionRecordHtml(r){
