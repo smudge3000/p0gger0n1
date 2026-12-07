@@ -1,6 +1,6 @@
 ## Social Link answer research — 2026-12-07
 
-The answer bank now contains **139 records**: 133 rank-transition records (128 dialogue, 4 story/quest/locked and 1 source-listed no-prompt) plus 6 separate triggered-story/progression metadata records. This batch adds twelve early/middle-rank dialogue sets across the separate Strength Basketball/Soccer and Sun Music/Drama branches, plus Adachi, Marie, Hanged Man and Tower. A source-listed Soccer no-prompt transition is separately classified. Sayoko's incomplete Devil Rank 2→3 table is not ingested because one listed response has no Base CP value.
+The answer bank now contains **139 records**: 133 rank-transition records (128 dialogue, 4 story/quest/locked and 1 source-listed no-prompt) plus 6 separate triggered-story/progression metadata records. This batch adds twelve early/middle-rank dialogue sets across the separate Strength Basketball/Soccer and Sun Music/Drama branches, plus Adachi, Marie, Hanged Man and Tower. A source-listed Soccer no-prompt transition is separately classified. The incomplete Devil Rank 2→3 table is not ingested because one listed response has no Base CP value.
 
 All new data uses already-registered English-language Gameplay pages, retains source-listed answers and Base CP, and preserves guidebook lineage/platform caveats. The answer finder remains partial, not a complete Social Link answer guide. See [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md). Fresh exact-HEAD verification is required; no merge or deployment.
 ---
