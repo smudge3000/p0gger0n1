@@ -1,3 +1,12 @@
+## Social Link systematic answer audit — 2026-12-07
+
+- Added two fully transcribed transitions from already-registered Gameplay pages: Hierophant 1→2 and Justice 5→6.
+- Hierophant 1→2 retains two prompts / six selectable responses (all 0 Base CP), the target Rank 2 threshold of 0, the Expression Rank 2 rank gate and a separate Courage Rank 3 option gate.
+- Justice 5→6 retains two prompts / five selectable responses, the target Rank 6 threshold of 60 and the Expression Rank 5 rank gate.
+- Inventory: **116 records** (110 transition records: 106 dialogue and 4 story/quest/locked; plus 6 progression/metadata records). Per-link coverage remains incomplete.
+- Continue the 21-page registered Gameplay comparison. Do not assume a table heading means a point-bearing rank-up; classify automatic, quest/story, no-prompt and non-point progression separately. No new sources or save-schema changes.
+- Actions #3684 / run 47740961515 passed on its exact screenshot-fix HEAD, before these two records and their regression tests. Fresh exact-head smoke, preview integrity and desktop/mobile browser QA are required. No merge/deployment.
+---
 ## Social Link earlier-rank research follow-up — 2026-12-07
 
 - Added nine dialogue records from already-registered Gameplay pages: Hierophant 2→3; Emperor 1→2, 2→3, 4→5 and 5→6; Chariot 5→6; Priestess 5→6; Fortune 4→5 and 5→6.
