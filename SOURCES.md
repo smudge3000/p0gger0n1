@@ -4062,3 +4062,29 @@ Only previously registered references were reopened; no sources were added or di
 - **TenSquare3 — XBSX Rank Up Events** and **GameFAQs — Vita Social Links** remain registered but direct retrieval failed again. Preserve XBSX and Vita labels separately; access failure is not evidence of absence.
 
 No source-pool expansion. No canonical answer record or CP value was added from this pass.
+
+
+## Social Link rank-answer recovery — additional registered RPG Site pages (2026-12-06)
+
+The existing RPG Site source family was followed through its already-registered Persona 4 Golden Social Link index. The following individual English-language pages were directly accessible and reviewed; they are additional pages within the registered RPG Site source family, not new source sites:
+
+| Arcana / route | Registered-source page | Research use and limitation |
+|---|---|---|
+| Chariot | [RPG Site Chariot rank choices](https://www.rpgsite.net/feature/9841-persona-4-golden-chie-chariot-social-link-choices-unlock-guide) | Point-impacting options through Rank 9→10; selected alternatives and Courage gates. Values include matching-Arcana bonus. |
+| Magician | [RPG Site Magician rank choices](https://www.rpgsite.net/feature/9842-persona-4-golden-yosuke-magician-social-link-choices-unlock-guide) | Point-impacting options through Rank 9→10; several late transitions are marked Any Answer / non-impacting. Values include matching-Arcana bonus. |
+| Priestess | [RPG Site Priestess rank choices](https://www.rpgsite.net/feature/9843-persona-4-golden-yukiko-priestess-social-link-choices-unlock-guide) | Point-impacting options through Rank 9→10; includes response alternatives and some Courage gates. Values include matching-Arcana bonus. |
+| Emperor | [RPG Site Emperor rank choices](https://www.rpgsite.net/feature/9844-persona-4-golden-kanji-emperor-social-link-choices-unlock-guide) | Point-impacting options through Rank 8→9; Rank 9→10 described as having no point-impacting choices. Values include matching-Arcana bonus. |
+| Lovers | [RPG Site Lovers rank choices](https://www.rpgsite.net/feature/9845-persona-4-golden-rise-lovers-social-link-choices-unlock-guide) | Point-impacting options through Rank 8→9; includes an Understanding gate and a Courage gate. Values include matching-Arcana bonus. |
+| Fortune | [RPG Site Fortune rank choices](https://www.rpgsite.net/feature/9846-persona-4-golden-naoto-fortune-social-link-choices-unlock-guide) | Point-impacting options through Rank 8→9; includes late-rank stat and relationship-path conditions. Values include matching-Arcana bonus. |
+| Strength — both branches | [RPG Site Strength rank choices](https://www.rpgsite.net/feature/9831-persona-4-golden-athletes-strength-social-link-choices-unlock-guide) | Separate Soccer and Basketball rank tables; preserve distinct answers and rank progression. Values include matching-Arcana bonus. |
+| Sun — both branches | [RPG Site Sun rank choices](https://www.rpgsite.net/feature/9826-persona-4-golden-yumi-ayane-sun-social-link-choices-unlock-guide) | Separate Drama and Music rank tables; preserve distinct answers and automatic/relationship-path progression. Values include matching-Arcana bonus. |
+
+The RPG Site guide family states or demonstrates point-impacting choices and selected alternatives, and some pages explicitly say unlisted choices do not affect rank points. “Any Answer” and “Either Answer” are sometimes used instead of listing each selectable response. The displayed point values assume a matching-Arcana Persona; these are not source-listed base CP. Do not reverse-engineer base CP from scaled values or merge these numbers with the 1.51× multiplier as if they were independent base values.
+
+These are secondary Golden guide pages; platform/build is not specified on the individual pages. They are not direct North American Nintendo Switch observations. Use for best-answer and stat-gate cross-checks with source provenance, not as exhaustive selectable-response/base-CP proof. No new source site was added and no canonical answer record was added.
+
+## Exact-head Actions verification — 2026-12-06
+
+Actions #3541 / run 47725100261 passed on exact branch head `e78ed6bec30d29e696cbc5549779f7b2780e1f02`: smoke **1,213/1,213**, preview integrity **24 scripts / 27 offline assets**, desktop/mobile browser QA passed, offline reload passed with **30 cached assets**, browser errors **0**, and 17 screenshots uploaded as artifact **16019422667**.
+
+Actions #3538 failed 1,212/1,213 because the README research note contained unconfirmed character names. The README wording was corrected to Arcana/link labels in commit `7ec23d2731e0e3e7cb659bb517fea709cb607d5`; the existing public-document spoiler assertion was not weakened. The exact-head #3541 smoke pass confirms the corrected documentation passes the existing suite. No application, test, gameplay-data or save-schema changes; no merge/deployment.
