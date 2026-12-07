@@ -2,7 +2,7 @@
 
 - Implemented the practical Social Link full-horizon change: future milestones, hard cutoffs, conservative targets and temporary lockout/return dates are no longer hidden by the seven-day rule. Encounter identity confirmation still gates character-specific details.
 - Updated the stale Social Link column-label assertion and full-horizon regression expectations. Await fresh Actions verification.
-- Research remains incomplete: late-rank dialogue transitions are now indexed across multiple links, including both Strength branches, but many links and transitions remain unrepresented. Continue source-backed research only from registered English sources, preserving platform caveats and not treating inaccessible pages as evidence of absence.
+- Research remains incomplete: late-rank dialogue transitions are now indexed across multiple links, including both Strength and Sun branches, both Moon relationship routes and Tower, but many links and transitions remain unrepresented. Continue source-backed research only from registered English sources, preserving platform caveats and not treating inaccessible pages as evidence of absence.
 
 ## Priority follow-up — full-month visibility and Social Link answer coverage (2026-12-06)
 
