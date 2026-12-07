@@ -4,7 +4,7 @@
 - Preserved every listed response and Base CP, plus the separate Social Link start conditions, Shu's Courage 4 option gate and Diligence +3 gain. Social Link start prerequisites (Understanding Rank 3, daycare, hospital and tutor jobs) now have their own structured UI labels, separate from rank gates and option gates. Moon Rank 1 remains common before the later relationship routes.
 - Current inventory: **126 records** (120 transition records: 116 dialogue and 4 story/quest/locked; plus 6 progression/metadata records). Per-link coverage remains incomplete.
 - Continue the registered Gameplay comparison, prioritizing fully listed prompts and Base CP. Classify automatic, quest/story, no-prompt and non-point progression separately; do not infer missing scenes. No new sources or save-schema changes.
-- Actions #3729 / run 47778769449 passed on exact candidate HEAD `5bf78839c4e27cfd172db65b501a49bc2491443a`: smoke 1,264/1,264, preview integrity, desktop/mobile browser QA, offline reload and zero browser errors. Artifact `16040943599` was inspected; mobile Social Links has the navigation drawer fully closed. This pass predates this verification-note refresh; verify the final documentation HEAD. No merge/deployment.
+- Actions #3733 / run 47779088073 passed on final exact documentation HEAD `dd474036e58c6ec67b849e2eec505f3fb1a47842`: smoke 1,264/1,264, preview integrity, desktop/mobile browser QA, offline reload and zero browser errors. Artifact `16041961140` was inspected; mobile Social Links has the navigation drawer fully closed. No merge/deployment.
 ---
 ## Social Link systematic answer audit — 2026-12-07
 
