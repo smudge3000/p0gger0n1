@@ -138,6 +138,7 @@ The current canonical inventory is **126 records**: 120 rank-transition records 
 - **Tower 1→2:** two prompts and six responses; the Courage Rank 4 option gate and Diligence +3 stat gain are retained.
 - **Moon 1→2:** three common pre-route prompts and six responses, all 0 Base CP; no relationship route is inferred.
 
+- Social Link start requirements are now structured separately from rank gates: Naoki's Understanding Rank 3, the daycare job, hospital job and tutor job are displayed as start conditions; they are not mislabeled as rank-up or option gates.
 ### Registered Gameplay-page scan disposition
 
 The current matrix is being checked against the 22 individual Gameplay pages already listed in SOURCES.md. This pass confirms two previously unindexed, fully transcribable transitions in the Dojima and Nanako tables. The remaining visible gaps are research leads only: remaining leads include additional gaps in the Kanji, Justice, Strength, Temperance and other non-party tables, plus links whose Gameplay pages have not yet been fully compared. A page's table heading is not enough to assume every rank is a point-bearing dialogue transition; verify rank thresholds, automatic/quest/story sections and no-prompt statements before indexing.
