@@ -154,3 +154,8 @@ Preserve Strength Basketball and Soccer branches separately, and Sun Music and D
 ### Verification and change scope
 
 Documentation branch head `77127c7c069672aaea052c82425063b088c0aea4` passed Actions #3531 / run `47720623960`. The previous full code/test/browser checkpoint remains Actions #3525 / run `47720264673` on `3acabcff38dcd997455126c660496dc2cbf33a6d`. This follow-up changes documentation only: no app, test, canonical gameplay data or save schema changed. No merge or deployment is authorized.
+
+
+## Public-document smoke correction — 2026-12-06
+
+Actions #3538 / run `47725016143` ran on documentation head `da69f944410ca706ea1cf0090ed673bae5c20b42`. Preview integrity passed; smoke failed **1,212/1,213** on the existing public-facing overview spoiler-identity check because the newly appended README research note included an unallowlisted character name. The README note was rewritten to use Arcana/link labels; no test was weakened. Corrected current branch head: `7ec23d2731e0e3e7cb659bb517fea709cb607d5e`. No Actions result has yet been returned for this exact corrected head, and #3538 browser QA was skipped. The previous full browser QA checkpoint remains #3525 on `3acabcff38dcd997455126c660496dc2cbf33a6d`.
