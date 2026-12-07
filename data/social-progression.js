@@ -222,7 +222,7 @@ const socialProgressionAnswers=[
   {text:'Hmph, so you admit it. Not a shred of remorse, either.',choices:[{text:"It's a misunderstanding.",points:0},{text:'He was just being nice.',points:0}]},
   {text:"What a load of... There's no way you're getting me to believe that.",choices:[{text:'Believe it!',points:15,requires:{stat:'Expression',rank:4}},{text:'The truth is the truth.',points:5},{text:'Tell him, Kanji.',points:10}]}
  ]},
- {id:'emperor-8-9',arcana:'Emperor',character:'Kanji',rankFrom:8,rankTo:9,kind:'dialogue',source:'megatenwikiKanji',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Kanji Tatsumi. Rank 9 threshold: 30 points. Both prompts and all five listed responses are retained.',prompts:[
+ {id:'emperor-8-9',arcana:'Emperor',character:'Kanji',rankFrom:8,rankTo:9,kind:'dialogue',source:'megatenwikiKanji',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Kanji Tatsumi. Rank 9 threshold: 30 points. Both prompts and all six listed responses are retained.',prompts:[
   {text:"It's the first time I went on my own... Well, I had a lot to tell him.",choices:[{text:'Tell him?',points:5},{text:"Why didn't you go before?",points:5},{text:'How was it?',points:10}]},
   {text:"As long as there's someone like that snot-nosed kid to accept me, I ain't afraid of nothing!",choices:[{text:'Good for you.',points:15},{text:'Find more of them.',points:5},{text:"Your 'own self'?",points:0}]}
  ]},
