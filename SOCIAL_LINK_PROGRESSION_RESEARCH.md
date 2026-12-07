@@ -1,3 +1,33 @@
+## Earlier-rank answer expansion — 2026-12-07
+
+Nine source-backed dialogue records were added from the already-registered Megami Tensei Wiki Gameplay pages:
+
+| Link / Arcana | Added transitions | Source note |
+|---|---|---|
+| Hierophant | 2→3 | Rank 3 threshold: 20 points; all listed responses retained |
+| Emperor | 1→2, 2→3, 4→5, 5→6 | Target-rank thresholds: 0, 10, 20 and 30 points; all listed zero-point choices retained |
+| Chariot | 5→6 | Rank 6 threshold: 30 points |
+| Priestess | 5→6 | Rank 6 threshold: 20 points |
+| Fortune | 4→5, 5→6 | Rank 5 threshold: 25; Rank 6 threshold: 30 |
+
+All nine records retain the P4G Gameplay table's listed prompts and selectable responses, source-labelled Base CP, rank threshold and any individual option gate. Confidence remains single-source. The source family attributes Golden Social Link material to the Japanese *Persona 4 The Golden: The Complete Guide*; this is guidebook-derived English secondary evidence, not independent guidebook corroboration or direct North American Switch capture.
+
+### Fortune relationship flags and route decision
+
+- The 4→5 record retains the final prompt's “You're on your own.” choice as a Social Link reversal, not a point-bearing bonus.
+- The 5→6 record marks “I'm glad you're a girl.” as Romance flag 1 (0 CP).
+- The existing 7→8 record now marks “Protect Naoto” as Romance flag 2 (0 CP); its other two choices skip the conditional prompt.
+- The conditional third prompt requires both Romance flag 1 and Romance flag 2. It remains conditional and is not flattened into an always-present prompt.
+- The current save schema does not track these relationship flags; the answer guide describes the source conditions without inferring which flags the player has set.
+
+The answer renderer now visibly labels flag-setting choices, the relationship-reversal choice and the conditional prompt's required flags. This is a presentation/data metadata change only; no save-schema change.
+
+### Emperor no-prompt finding
+
+The registered Emperor Gameplay page's ordinary Rank 9→10 section explicitly states “No prompts.” No Rank 9→10 dialogue record was created. The separate post-max Ultimate Persona section is not an ordinary rank-up answer event and remains outside dialogue optimization.
+
+Updated canonical inventory: **114 total records** — 108 rank-transition records (104 dialogue, 4 story/quest/locked) plus 6 separate progression/metadata records. Target-rank distribution: Rank 2: 3; Rank 3: 8; Rank 4: 12; Rank 5: 11; Rank 6: 8; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18. The answer bank remains incomplete.
+
 ## Latest late-rank answer expansion — 2026-12-07
 
 Eighteen source-backed dialogue transitions were added from the already-registered Megami Tensei Wiki P4G Gameplay pages: Hierophant 5→6 through 9→10; Lovers 6→7, 7→8, 8→9 and romance-only 9→10; Chariot, Priestess and Fortune 6→7; and separate friendship/romance Rank 9→10 records for Chie, Yukiko and Naoto.
