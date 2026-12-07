@@ -13,8 +13,8 @@ function socialProgressionPromptHtml(prompt){
   const locked=!!c.requires&&Number(state.stats?.[c.requires.stat]||0)<c.requires.rank,points=Number(c.points)||0,best=!locked&&maxAvailable!==null&&points===maxAvailable&&maxAvailable>0;
   const lockedLabel=locked&&maxAvailable!==null&&points>maxAvailable?'Highest-point option · locked':locked&&maxAvailable!==null&&points===maxAvailable&&points>0?'Ties best available · locked':'Locked option';
   const bestLabel=best?(bestCount>1?'Tied best available':'Best available'):'';
-  const requirement=c.requires?' · Requires '+esc(c.requires.stat)+' '+esc(c.requires.rank):'',gain=c.statGains?.length?' · Stat gain: '+esc(c.statGains.join(', ')):'';
-  return '<div class="row"><span>'+esc(c.text)+(requirement?'<span class="small">'+requirement+'</span>':'')+(gain?'<span class="small">'+gain+'</span>':'')+'</span><b>'+(locked?lockedLabel:best?bestLabel:'Alternative')+' · +'+esc(c.points)+' CP</b></div>';
+  const requirement=c.requires?' · Requires '+esc(c.requires.stat)+' '+esc(c.requires.rank):'',gain=c.statGains?.length?' · Stat gain: '+esc(c.statGains.join(', ')):'',relationship=c.unlocksRelationship?' · Unlocks '+esc(c.unlocksRelationship):'',conditional=c.unlocksPrompt?' · Shows conditional prompt':c.skipsPrompt?' · Skips conditional prompt':'';
+  return '<div class="row"><span>'+esc(c.text)+(requirement?'<span class="small">'+requirement+'</span>':'')+(gain?'<span class="small">'+gain+'</span>':'')+(relationship?'<span class="small">'+relationship+'</span>':'')+(conditional?'<span class="small">'+conditional+'</span>':'')+'</span><b>'+(locked?lockedLabel:best?bestLabel:'Alternative')+' · +'+esc(c.points)+' CP</b></div>';
  }).join('')+(prompt.sceneStatGain?'<p class="small">Scene stat gain: '+esc(prompt.sceneStatGain)+'</p>':'')+'</div>';
 }
 function socialProgressionRecordHtml(r){
