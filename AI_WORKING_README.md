@@ -1,3 +1,10 @@
+## Social Link research continuation — 2026-12-07
+
+- Latest verified prior branch HEAD: `600e1969374e63f30514c18bfb3022cf10f96fd9`; Actions #3786 / run `47782880981` passed on that exact HEAD. Smoke, preview integrity and desktop/mobile browser QA all passed. Screenshot artifact `16044455011` was inspected; the mobile Social Links screenshot shows the navigation drawer closed.
+- A fresh comparison reopened the 22 already-registered individual Gameplay pages. No new source site or source family was discovered. The Dojima Gameplay page was inaccessible on this attempt; preserve existing registered evidence and do not substitute a new source.
+- The 155-record canonical inventory remains unchanged. Newly confirmed complete, not-yet-ingested answer tables: Strength Basketball 5→6 and 6→7; Strength Soccer 4→5, 5→6 and 6→7; Sun Drama 3→4, 4→5 and 5→6. The Sun Music Rank 5 event and Emperor Rank 9 no-prompt finding need classification review. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
+- Research is **not complete**. Do not merge or deploy. Next: transcribe the newly confirmed tables in full, then continue the remaining per-link gap matrix and resolve Devil 3→4 only if an already-registered source supplies its blank Base CP. Keep branch, route, option-gate, threshold, provenance, and spoiler rules intact.
+
 ## Current Social Link answer research checkpoint — 2026-12-07
 
 - Candidate branch: `gameplay-feedback/v0.8.37-persona-qa`. Latest answer-data commit: `9e960cfe82a7a5a3939960cee64d3ff492444099`; latest renderer commit: `f315af5918e0e604a3c806446cf40038b4e2081d`; latest regression-test commit: `15d3bc424b948918aa7fcbf74b37899995abb021`. Marie Rank 4→5 is now included as dialogue behind a separate time gate. The code/data candidate at exact HEAD `ddb011757eab3599d44b2bfdf7f269223fde29a5` passed Actions #3780 / run `47782468579`: smoke 1,277/1,277, preview integrity, desktop/mobile browser QA, offline reload (30 cached assets), zero browser errors. Artifact `16043885340` was inspected; the mobile Social Links drawer is closed. Subsequent changes are documentation-only; run final verification on the resulting branch HEAD.
