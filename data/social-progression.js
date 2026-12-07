@@ -3612,6 +3612,51 @@ const socialProgressionAnswers=[
      }
    ]
  }
+
+ // Newly transcribed complete mid-rank tables — registered P4G Gameplay pages.
+ {id:'strength-5-6-basketball',arcana:'Strength',character:'Kou',branch:'basketball',branchLabel:'Basketball club',rankFrom:5,rankTo:6,kind:'dialogue',source:'megatenwikiKou',confidence:'single_source',pointUnit:'CP',nextRankPoints:20,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Kou Ichijo. Basketball branch; target Rank 6 threshold: 20 points. Both prompts and all six selectable responses are retained, including all zero-point choices. The table explicitly labels Base Points.',prompts:[
+  {text:'Hey. Practice over already?',choices:[{text:"It's been over for hours.",points:0},{text:"You've got some nerve...",points:5},{text:'Something wrong?',points:5}]},
+  {text:"But me, I'm feeling like I've sunk to the bottom of the ocean.",choices:[{text:'Get a grip, man.',points:0},{text:'You just need a rest.',points:5},{text:"Let's go do something fun.",points:5}]}
+ ]},
+ {id:'strength-6-7-basketball',arcana:'Strength',character:'Kou',branch:'basketball',branchLabel:'Basketball club',rankFrom:6,rankTo:7,kind:'dialogue',source:'megatenwikiKou',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Kou Ichijo. Basketball branch; target Rank 7 threshold: 0 points. All three prompts and all eight selectable responses are retained, including zero-point options. The table explicitly labels Base Points.',prompts:[
+  {text:"Hey, Protagonist, what's his problem? Is he sick or something?",choices:[{text:'You could say that...',points:0},{text:"It's something else.",points:0}]},
+  {text:'Right?',choices:[{text:"You're right.",points:10},{text:'A real game? Impossible...',points:5},{text:'We gotta save Kou.',points:5}]},
+  {text:'I got some dirt on a bunch of other guys too, so we should have no problem getting together a full team.',choices:[{text:"You're quite a strategist.",points:5},{text:"Isn't that blackmail...?",points:5},{text:'What about yourself?',points:5}]}
+ ]},
+ {id:'strength-4-5-soccer',arcana:'Strength',character:'Daisuke',branch:'soccer',branchLabel:'Soccer club',rankFrom:4,rankTo:5,kind:'dialogue',source:'megatenwikiDaisuke',confidence:'single_source',pointUnit:'CP',nextRankPoints:15,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Daisuke Nagase. Soccer branch; target Rank 5 threshold: 15 points. The sole prompt and all three selectable responses are retained, including zero-point choices. The table explicitly labels Base Points.',prompts:[
+  {text:'Whatever... Girls are a pain in the ass, right, Protagonist?',choices:[{text:'Right on.',points:5},{text:"That's not true...",points:0},{text:'Quit showing off.',points:0}]}
+ ]},
+ {id:'strength-5-6-soccer',arcana:'Strength',character:'Daisuke',branch:'soccer',branchLabel:'Soccer club',rankFrom:5,rankTo:6,kind:'dialogue',source:'megatenwikiDaisuke',confidence:'single_source',pointUnit:'CP',nextRankPoints:10,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Daisuke Nagase. Soccer branch; target Rank 6 threshold: 10 points. The sole prompt and both selectable responses are retained. The Understanding 4 requirement is an option-level gate, separate from the rank threshold. The table explicitly labels Base Points.',prompts:[
+  {text:'I have to do some family stuff today, though. Would next time be okay?',choices:[{text:'No problem.',points:5},{text:'Anything for you guys.',points:15,requires:{stat:'Understanding',rank:4}},{text:"Long as it's not a hassle...",points:0}]}
+ ]},
+ {id:'strength-6-7-soccer',arcana:'Strength',character:'Daisuke',branch:'soccer',branchLabel:'Soccer club',rankFrom:6,rankTo:7,kind:'dialogue',source:'megatenwikiDaisuke',confidence:'single_source',pointUnit:'CP',nextRankPoints:20,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Daisuke Nagase. Soccer branch; target Rank 7 threshold: 20 points. All five prompts and all eleven selectable responses are retained, including zero-point options and the Expression +3 stat gain. The table explicitly labels Base Points.',prompts:[
+  {text:'I have to do the class record today, so don\'t wait up for me.',choices:[{text:'If you say so.',points:0},{text:"It's okay, I'll wait.",points:0}]},
+  {text:'Tell you what, we\'ll talk over mapo rice. My treat!',choices:[{text:'Sounds good.',points:5},{text:'You treated last time.',points:0,statGains:['Expression +3']}]},
+  {text:'You think it could be related...?',choices:[{text:'Could be...',points:5},{text:'Maybe not...',points:0},{text:'What are we talking about?',points:0}]},
+  {text:'What do you think?',choices:[{text:"We've got a problem.",points:5},{text:"It's Daisuke's problem.",points:0}]},
+  {text:'> Kou is looking at you expectantly...',choices:[{text:'Count me in.',points:0},{text:'Count me out.',points:0}]}
+ ]},
+ {id:'sun-3-4-drama',arcana:'Sun',character:'Yumi',branch:'drama',branchLabel:'Drama club',rankFrom:3,rankTo:4,kind:'dialogue',source:'megatenwikiYumi',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Yumi Ozawa. Drama branch; target Rank 4 threshold: 0 points. All three prompts and all six selectable responses are retained. The table explicitly labels Base Points.',prompts:[
+  {text:'Huh...? Oh, er...what should I do? We\'re still..',choices:[{text:'Hurry, go see her.',points:0},{text:'Want me to come with you?',points:0}]},
+  {text:'Wh-When did you get here!? Were you listening to me?',choices:[{text:'Yeah, I heard.',points:0},{text:'What are you talking about?',points:0}]},
+  {text:'Yumi is trembling with anger...',choices:[{text:'Comfort her.',points:0},{text:'Don\'t say anything.',points:0}]}
+ ]},
+ {id:'sun-4-5-drama',arcana:'Sun',character:'Yumi',branch:'drama',branchLabel:'Drama club',rankFrom:4,rankTo:5,kind:'dialogue',source:'megatenwikiYumi',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Yumi Ozawa. Drama branch; target Rank 5 threshold: 30 points. All three prompts and all eight selectable responses are retained, including zero-point choices. The table explicitly labels Base Points.',prompts:[
+  {text:'...Was I wrong when I said that?',choices:[{text:'Yeah.',points:0},{text:'No.',points:5},{text:'It was how you said it.',points:5}]},
+  {text:'...Anywhere but at home.',choices:[{text:'Is something wrong?',points:5},{text:'Your family will be worried?',points:0},{text:"I'll help.",points:5}]},
+  {text:'Just forget about this, okay?',choices:[{text:'Okay.',points:5},{text:"I can't forget.",points:10}]}
+ ]},
+ {id:'sun-5-6-drama',arcana:'Sun',character:'Yumi',branch:'drama',branchLabel:'Drama club',rankFrom:5,rankTo:6,kind:'dialogue',source:'megatenwikiYumi',confidence:'single_source',pointUnit:'CP',nextRankPoints:40,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Yumi Ozawa. Drama branch; target Rank 6 threshold: 40 points. All four prompts and all nine selectable responses are retained, including zero-point choices. The table explicitly labels Base Points.',prompts:[
+  {text:'Protagonist-kun... Why are you...?',choices:[{text:'I was worried about you.',points:5},{text:'Just passing by.',points:5},{text:'I got hurt.',points:5}]},
+  {text:"She's pushing herself too far. She's so stupid...",choices:[{text:'It must\'ve been tough.',points:0},{text:"She's your parent.",points:0},{text:'You should support her.',points:0}]},
+  {text:"It's all because of my parents. They're both holding me back...",choices:[{text:"It can't be helped.",points:0},{text:'Stop acting like a child.',points:0},{text:'Take care of yourself, too.',points:5}]},
+  {text:"It's not like you have anything to do with what's happening in my life.",choices:[{text:'Yes I do.',points:10},{text:"That's right I don't.",points:5}]}
+ ]},
+ {id:'sun-5-6-music',arcana:'Sun',character:'Ayane',branch:'music',branchLabel:'Music club',rankFrom:5,rankTo:6,kind:'dialogue',source:'megatenwikiAyane',confidence:'single_source',pointUnit:'CP',nextRankPoints:20,matchingArcanaMultiplier:1.51,classificationNote:'The source lists a scene-level “Talk to her” / “Leave her alone” choice before the CP-bearing dialogue. That scene choice is stored separately in sceneChoices and is not counted as a rank-point prompt. The CP-bearing prompt retains its three selectable responses and stat effects.',sceneChoices:[{text:'Talk to her',effect:'Scene progression; no Base CP listed'},{text:'Leave her alone',effect:'Scene progression; no Base CP listed'}],sourceNote:'P4G Gameplay: Ayane Matsunaga. Music branch; target Rank 6 threshold: 20 points. The subsequent CP-bearing prompt lists three responses: +5 with Expression +3, 0 with Courage +3, and +15 requiring Understanding 3. The table explicitly labels Base Points.',prompts:[
+  {text:"I can't... I can't do it...",choices:[{text:"Don't worry, you can do it!",points:5,statGains:['Expression +3']},{text:'But who else is there?',points:0,statGains:['Courage +3']},{text:"It's okay to mess up.",points:15,requires:{stat:'Understanding',rank:3}}]}
+ ]},
+ {id:'emperor-9-10-no-prompt',arcana:'Emperor',character:'Kanji',rankFrom:9,rankTo:10,kind:'no-prompt',source:'megatenwikiKanji',confidence:'single_source',nextRankPoints:0,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Kanji Tatsumi. The page explicitly states “No prompts” after the ordinary Rank 9 event and before the Rank 10 section. Represent this as a source-listed no-prompt transition, not an empty dialogue record. Target Rank 10 threshold is 0 points. The separate post-max event is excluded.'},
+
 ];
 const socialProgressionTriggeredAnswers=[
  {id:'nanako-post-void-quest-omelette',character:'Nanako',arcana:'Justice',kind:'triggered-story',
