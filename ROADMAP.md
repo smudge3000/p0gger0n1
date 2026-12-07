@@ -1,8 +1,8 @@
 ## Social Link systematic answer audit — 2026-12-07
 
-- Expanded early/middle-rank coverage with 28 dialogue transitions from already-registered Gameplay pages: Strength Basketball/Soccer 1→2 and 2→3; Sun Music/Drama 1→2 and 2→3; Jester 1→2; Aeon 1→2, 2→3 and 3→4; Hanged Man 2→3 through 6→7; Tower 2→3 through 6→7; Temperance 4→5 and 5→6; Devil 2→3 and 4→5 through 6→7.
+- Expanded early/middle-rank coverage with 28 dialogue transitions from already-registered Gameplay pages: Strength Basketball/Soccer 1→2 and 2→3; Sun Music/Drama 1→2 and 2→3; Jester 1→2; Aeon 1→2, 2→3, 3→4 and time-gated 4→5; Hanged Man 2→3 through 6→7; Tower 2→3 through 6→7; Temperance 4→5 and 5→6; Devil 2→3 and 4→5 through 6→7.
 - Strength Soccer 3→4 remains a separately classified source-listed no-prompt transition. Devil 3→4 is not marked complete because one source-listed response has a blank Base CP value.
-- Hanged Man, Tower and Temperance now have continuous dialogue transition coverage from 1→2 through 9→10. Yumi's answer-dependent Rank 2→3 prompt paths, Tower's Knowledge/Diligence gates, and Hanged Man's Courage/Expression gates remain explicit and separate from rank thresholds.
+- Hanged Man, Tower and Temperance now have continuous dialogue transition coverage from 1→2 through 9→10. Marie Rank 4→5 is a source-listed dialogue transition behind a distinct July 24 time gate. Yumi's answer-dependent Rank 2→3 prompt paths, Tower's Knowledge/Diligence gates, and Hanged Man's Courage/Expression gates remain explicit and separate from rank thresholds.
 - Current inventory: **155 records** (149 rank-transition records: 145 dialogue, 3 story/quest/locked, 1 no-prompt; plus 6 triggered-story/progression metadata records). Other link/rank gaps remain.
 - Updated transition target-rank distribution: Rank 2: 17; Rank 3: 17; Rank 4: 17; Rank 5: 16; Rank 6: 13; Rank 7: 16; Rank 8: 17; Rank 9: 18; Rank 10: 18.
 - Continue comparing all 22 registered Gameplay pages. Missing transitions are not proof of no scene. No new source discovery or save-schema change. Fresh exact-HEAD smoke, preview-integrity and desktop/mobile browser QA required; no merge/deployment.
