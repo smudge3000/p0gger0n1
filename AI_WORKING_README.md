@@ -1,3 +1,12 @@
+## Full-month practical visibility implementation follow-up — 2026-12-06
+
+- Actions #3515 / 47719804525 failed on `6908ca593392207fd95f2f55b04bfc1bcc0ffec3` with 1,215/1,216 smoke checks. Preview integrity passed; browser QA was skipped. The sole failure was a stale smoke assertion expecting the former “Next-rank answers” column label; the current Social Link directory correctly labels the column “Choices / answers”.
+- Corrected the stale assertion and changed `app/social-plan.js` so future-dated practical stat milestones, Social Link hard cutoffs, conservative targets and temporary lockout/return dates are not suppressed by the seven-day horizon. Encounter identity confirmation remains required before character-specific details are shown. This does not unhide plot/scene content.
+- Updated regression checks to require full-horizon practical dates. The new changes require a fresh exact-HEAD Actions run; do not reuse #3515 as verification.
+- The registered TenSquare3 Social Link rank-answer URL remains inaccessible through the current browser fetch. The existing registered GameFAQs Vita Social Links guide is a separate platform-labelled source and must not be silently substituted as direct Switch proof. No new source discovery or invented answers.
+- Current canonical transition records still cover only a partial set of links/ranks, with Rank 8–10 dialogue transitions absent. See the expanded per-link matrix in `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`. Answer research remains incomplete; do not call the answer bank complete.
+- Candidate branch only. No merge/deployment, no save-schema changes, PR #87 untouched, PR #107 remains draft. GitHub Pages only; never Netlify.
+
 ## Social Link answer coverage + full-month visibility direction — 2026-12-06
 
 - Product direction clarified: show the entire selected calendar month, including practical missables, dungeon deadlines, prerequisites and conditional opportunities. Do not hide practical planning information solely because it is more than seven days away. Keep plot/scene details and answer spoilers behind deliberate reveal controls where appropriate.
