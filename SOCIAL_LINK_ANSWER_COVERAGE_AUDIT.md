@@ -126,3 +126,31 @@ Preserve Basketball and Soccer Strength branches separately; preserve Music and 
 ### Verification and scope
 
 Actions #3525 / run `47720264673` passed on exact head `3acabcff38dcd997455126c660496dc2cbf33a6d`: smoke, preview integrity and desktop/mobile browser QA. Browser QA reports offline reload passed with 30 cached assets, zero browser errors, and 17 screenshots (artifact `16017001854`). No app/test/data/save-schema changes were made in this research-only pass. The full-month Social Link practical milestone/deadline horizon remains in place; this targeted source pass is not a fresh exhaustive audit of every calendar, missable and dungeon-planning surface. No merge or deployment.
+
+
+## Additional registered-source recovery — 2026-12-06
+
+This follow-up expanded the accessible-source comparison, not the canonical answer dataset.
+
+### Newly reopened registered RPG Site pages
+
+- **Shu / Tower:** The registered page is directly accessible and provides rank-specific prompt sections through Rank 9→10. It includes selected answer values and a Diligence gate for one Rank 1→2 response. The page explicitly states that its displayed values include the matching Tower Persona bonus. It also uses “Any Answer” for prompts where the guide says the choice does not affect relationship points, but it does not enumerate every selectable option in the game. It does not provide source-listed base CP. Treat as a rank/prompt/gate and best-answer cross-check, not a canonical all-choice record source.
+- **Adachi / Jester:** The registered page is directly accessible and lists selected point-bearing choices through Rank 5→6. It says Ranks 7–10 progress automatically with story progression and vary by story direction. These later ranks are story/automatic progression and remain outside dialogue optimization. The page does not establish a complete all-selectable-response/base-CP matrix. Its path scope and cutoff note should remain source-specific and spoiler-gated.
+
+### Reconfirmed registered pages
+
+- **Dojima / Hierophant — RPG Site:** accessible through Rank 9→10, with rank-impacting choices and Expression/Courage gates. Displayed +2/+3 values assume a matching Hierophant Persona; the page says unlisted choices award no bonus but does not enumerate every selectable alternative. These values are not base CP.
+- **Nanako / Justice — ArcanaFuse:** best-choice leads for Ranks 2–10, automatic Rank 1, Expression 3 at Rank 4 and Expression 5 at Rank 6. It does not enumerate every selectable response or provide base CP.
+- **TenSquare3 XBSX rank-answer page** and **GameFAQs Vita Social Links page:** direct retrieval failed again. Preserve their platform labels and do not infer source silence or answer absence.
+
+### Coverage disposition
+
+No newly accessible registered source meets the canonical requirement of every selectable response, source-listed base CP, stat gates and best currently selectable alternatives in a rank-complete sequence. No canonical dialogue records were added. No point values were reverse-engineered or inferred. The matching-Arcana 1.51× multiplier remains separate from base CP.
+
+The existing canonical inventory remains **39 total records: 33 transition records and 6 non-dialogue metadata/progression records**. Indexed transition targets remain Ranks 2–7; there are no canonical Rank 8–10 dialogue transitions. Nanako and Dojima now have additional source-supported Rank 5–10 leads, Shu has rank/prompt leads through 9→10, and Adachi has partial point-bearing leads through 5→6 followed by story/automatic progression. These leads are not canonical all-choice answer records.
+
+Preserve Strength Basketball and Soccer branches separately, and Sun Music and Drama branches separately. Story, automatic, quest, non-point and optional-hangout material remains outside dialogue optimization. The seven-day spoiler boundary and deliberate reveal remain. Practical full-month milestones/deadlines remain visible; this was not an exhaustive audit of every calendar, missable or dungeon-planning surface.
+
+### Verification and change scope
+
+Documentation branch head `77127c7c069672aaea052c82425063b088c0aea4` passed Actions #3531 / run `47720623960`. The previous full code/test/browser checkpoint remains Actions #3525 / run `47720264673` on `3acabcff38dcd997455126c660496dc2cbf33a6d`. This follow-up changes documentation only: no app, test, canonical gameplay data or save schema changed. No merge or deployment is authorized.
