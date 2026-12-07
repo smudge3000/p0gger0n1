@@ -4088,3 +4088,42 @@ These are secondary Golden guide pages; platform/build is not specified on the i
 Actions #3541 / run 47725100261 passed on exact branch head `e78ed6bec30d29e696cbc5549779f7b2780e1f02`: smoke **1,213/1,213**, preview integrity **24 scripts / 27 offline assets**, desktop/mobile browser QA passed, offline reload passed with **30 cached assets**, browser errors **0**, and 17 screenshots uploaded as artifact **16019422667**.
 
 Actions #3538 failed 1,212/1,213 because the README research note contained unconfirmed character names. The README wording was corrected to Arcana/link labels in commit `7ec23d2731e0e3e7cb659bb517fea709cb607d5`; the existing public-document spoiler assertion was not weakened. The exact-head #3541 smoke pass confirms the corrected documentation passes the existing suite. No application, test, gameplay-data or save-schema changes; no merge/deployment.
+
+
+## Registered Megami Tensei Wiki P4G rank-up answer pages — 2026-12-06
+
+The Megami Tensei Wiki is an already-registered English-language community reference family. The following accessible individual Gameplay pages were opened through its registered Social Link index and inspected for Persona 4 Golden rank-up dialogue evidence:
+
+- [Gameplay: Yosuke Hanamura](https://megatenwiki.com/wiki/Gameplay:Yosuke_Hanamura)
+- [Gameplay: Chie Satonaka](https://megatenwiki.com/wiki/Gameplay:Chie_Satonaka)
+- [Gameplay: Yukiko Amagi](https://megatenwiki.com/wiki/Gameplay:Yukiko_Amagi)
+- [Gameplay: Kanji Tatsumi](https://megatenwiki.com/wiki/Gameplay:Kanji_Tatsumi)
+- [Gameplay: Ryotaro Dojima](https://megatenwiki.com/wiki/Gameplay:Ryotaro_Dojima)
+- [Gameplay: Rise Kujikawa](https://megatenwiki.com/wiki/Gameplay:Rise_Kujikawa)
+- [Gameplay: Nanako Dojima](https://megatenwiki.com/wiki/Gameplay:Nanako_Dojima)
+- [Gameplay: Naoto Shirogane](https://megatenwiki.com/wiki/Gameplay:Naoto_Shirogan e)
+- [Gameplay: Kou Ichijo — Strength / Basketball](https://megatenwiki.com/wiki/Gameplay:Kou_Ichijo)
+- [Gameplay: Daisuke Nagase — Strength / Soccer](https://megatenwiki.com/wiki/Gameplay:Daisuke_Nagase)
+- [Gameplay: Naoki Konishi](https://megatenwiki.com/wiki/Gameplay:Naoki_Konishi)
+- [Gameplay: Eri Minami](https://megatenwiki.com/wiki/Gameplay:Eri_Minami)
+- [Gameplay: Sayoko Uehara](https://megatenwiki.com/wiki/Gameplay:Sayoko_Uehara)
+- [Gameplay: Shu Nakajima](https://megatenwiki.com/wiki/Gameplay:Shu_Nakajima)
+- [Gameplay: Ai Ebihara](https://megatenwiki.com/wiki/Gameplay:Ai_Ebihara)
+- [Gameplay: Yumi Ozawa — Sun / Drama](https://megatenwiki.com/wiki/Gameplay:Yumi_Ozawa)
+- [Gameplay: Ayane Matsunaga — Sun / Music](https://megatenwiki.com/wiki/Gameplay:Ayane_Matsunaga)
+- [Gameplay: Hisano Kuroda](https://megatenwiki.com/wiki/Gameplay:Hisano_Kuroda)
+- [Gameplay: Tohru Adachi](https://megatenwiki.com/wiki/Gameplay:Tohru_Adachi)
+- [Gameplay: Teddie](https://megatenwiki.com/wiki/Gameplay:Teddie)
+- [Gameplay: Marie](https://megatenwiki.com/wiki/Gameplay:Marie)
+- [Gameplay: Fox](https://megatenwiki.com/wiki/Gameplay:Fox)
+
+The general [Social Link mechanics page](https://megatenwiki.com/wiki/Social_Links) states that the individual Gameplay pages list base points before bonus multipliers. The answer tables inspected explicitly label their point column “Base Points.” The pages identify *Persona 4 The Golden: The Complete Guide* (Dengeki / Kadokawa, 2012, Japanese) as the source for their Golden Social Link information. Treat the English wiki as guidebook-derived secondary evidence, not as a direct Switch observation or independent corroboration of the underlying guidebook.
+
+Scope and limits:
+- Use only the Persona 4 Golden rank-up sections, not Persona 4 tabs or unrelated game data.
+- The pages can provide rank-up answer wording, listed answer alternatives, base CP, rank thresholds, and stat requirements where explicitly recorded. Filter the answer set by the player's actual stat values to derive the best currently selectable choice.
+- Some pages explicitly omit P4G optional evening-hangout dialogue and/or special winter scenes. Other pages have unexplained stubs or placeholders. Check each rank/branch before ingestion; do not treat an omission or blank as a zero-point answer or a no-gate finding.
+- Strength Basketball and Soccer are separate pages; Sun Music and Drama are separate pages. Preserve those branch identities.
+- The wiki's general mechanics page states a 1.5x matching-Arcana multiplier. The registered TenSquare3 source states 1.51x. Keep this as a source discrepancy; do not replace the project's 1.51x value or derive base CP from RPG Site's scaled values.
+- Hisano/Death advances on meeting her regardless of dialogue; Fox/Hermit is quest-driven; Teddie/Star is story-automatic; Fool/Judgement are automatic; Empress progression is request-driven. Keep these outside rank-up dialogue optimization. Adachi's later progression and route decisions are story-dependent; do not turn them into answer optimization.
+- No new source site was added. These are additional pages within the already-registered Megami Tensei Wiki source family.
