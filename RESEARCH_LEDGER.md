@@ -1,3 +1,13 @@
+## Social Link late-rank expansion — 2026-12-07
+
+Added 18 dialogue transitions from already-registered Megami Tensei Wiki P4G Gameplay pages. Hierophant now has 5→6 through 9→10; Lovers has 6→7, 7→8, 8→9 and romance-only 9→10; Chariot, Priestess and Fortune each gain 6→7 and separate friendship/romance 9→10 records. Rise's source explicitly says friendship has no prompts at the final rank; no friendship answer row was invented.
+
+The ordinary Rank 10 friendship/romance tables for Chie, Yukiko and Naoto are now transcribed separately. The source caveats about missing or uncertain winter dialogue refer to the distinct January post-max Ultimate Persona follow-up, which remains excluded; this batch does not fill or infer that follow-up. Chie's conditional fourth romance prompt remains conditional. Source-listed Base CP, rank thresholds, option-level gates and route labels are preserved.
+
+Current canonical inventory: **105 records** — 99 transition records (95 dialogue and 4 story/quest/locked) plus 6 metadata/progression records. Target-rank distribution: 2:2; 3:6; 4:12; 5:9; 6:4; 7:13; 8:17; 9:18; 10:18. No full per-link coverage claim. Dojima and Rise link to their exact already-registered Gameplay pages; guidebook lineage and P4G platform ambiguity remain. No new source family, save-schema change, merge or deployment. Fresh exact-HEAD Actions verification required.
+
+---
+
 ## Social Link answer coverage + full-horizon planning update — 2026-12-06
 
 The canonical Social Link answer bank remains partial. It now contains 87 records: 81 rank-transition records (77 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. Late-rank dialogue transitions now span multiple links, including both Strength and Sun branches, both Moon relationship routes and Tower, but many links and transitions remain incomplete. The registered TenSquare3 page remains inaccessible; the latest data uses already-registered Megami Tensei Wiki Gameplay pages, not a substitute source family. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
