@@ -6,7 +6,7 @@ The current answer finder is not a complete Social Link answer guide. It has **1
 
 ## Current canonical data inventory
 
-Source: `data/social-progression.js`, latest answer-data commit `30c4112c5e64ffd17c1a2ae90afb63fb8f404916`.
+Source: `data/social-progression.js`, latest answer-data commit `9843166870faac65ce76fbc34f025851adfd4b09`.
 
 - Total records: **126** (120 transition records + 6 separate non-dialogue metadata/progression records).
 - Records with rank-transition IDs: **120** (116 dialogue, 4 story/quest/locked).
