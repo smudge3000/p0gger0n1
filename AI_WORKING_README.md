@@ -1,3 +1,12 @@
+## Recovered Social Link tables — exact candidate verification — 2026-12-07
+
+- Exact code/data/test head `d1fef1e64726e868ab005f3002823879c8deb1b6` passed Actions #3803 / run `47787578044`: smoke PASS, preview-integrity PASS, desktop/mobile browser QA PASS. This run checked out the exact SHA.
+- Screenshot artifact `16046290475` (`v0.8.37-browser-qa`) was downloaded and inspected. Desktop Social Links layout is clean. Mobile Social Links screenshot confirms the navigation drawer is closed; the fixed bottom navigation overlays a small part of the full-page capture, but the browser QA assertions passed.
+- The first smoke run after ingestion caught a malformed array boundary; it was corrected before #3803. Do not cite the earlier failed run as verification.
+- Data and regression tests now include nine dialogue transitions: Basketball 5→6 / 6→7; Soccer 4→5 / 5→6 / 6→7; Drama 3→4 / 4→5 / 5→6; Music 5→6. Explicit no-prompt records include Soccer 3→4, Soccer 9→10 and Emperor 9→10.
+- Inventory: 160 rank-transition records (154 dialogue, 3 story/quest/locked, 3 no-prompt) plus 6 separate triggered-story/progression metadata records. Devil 3→4 remains unresolved because one registered Base CP is blank.
+- The full per-link gap audit is still open. No merge or deployment. Next exact-head verification is required after any further documentation update.
+
 ## Social Link mid-rank ingestion checkpoint — 2026-12-07
 
 - Latest code/data/test batch: `19914b43b0b9e9f91babc53a0015d0efdfb75162` (test update; data commits immediately preceding it: `d774ae4700e43d1c39ec9281dc70ea3e8478b1ab`, `ed16e756d8a4afeff91c1d681dabf2a7481f79dd`, `014ad8bf08b795aafc2db407a7b5b71483719575`). Documentation commits follow; verify exact branch head and Actions before further edits.
