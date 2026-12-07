@@ -1,33 +1,14 @@
 ## Current Social Link answer research checkpoint — 2026-12-07
 
-- Candidate branch: `gameplay-feedback/v0.8.37-persona-qa`. Latest data commit: `7f1bcd2f8b45f136b6b7a7bd6a5c9928720cd2de`; latest renderer commit: `0f354d00b7e3ad81df13532db2f2e942da973fa3`; latest regression-test commit: `6e1e299f410cbaa7bb08d1b8b18e2da264bebbf2`. Fresh exact-HEAD Actions verification is pending.
-- Canonical inventory after this batch: **139 total records** — 133 rank-transition records (128 dialogue, 4 story/quest/locked, 1 source-listed no-prompt) plus 6 separate triggered-story/progression metadata records.
-- Twelve new dialogue records cover Strength Basketball 1→2 and 2→3; Strength Soccer 1→2 and 2→3; Sun Music 1→2 and 2→3; Sun Drama 1→2 and 2→3; Adachi/Jester 1→2; Marie/Aeon 1→2; Naoki/Hanged Man 2→3; and Shu/Tower 2→3. A separate Soccer Strength 3→4 no-prompt record captures the source's explicit statement.
-- All source-listed prompts, choices and Base CP are retained. Kou/Daisuke, Ayane/Yumi and all other club branches remain separate. Yumi's Rank 2→3 prompt paths retain their prior-answer conditions. Tower's Knowledge 4 and Diligence 5 requirements remain option-level gates, separate from the Rank 3 threshold. Marie's seven-prompt record remains behind existing identity confirmation and deliberate spoiler reveal.
-- Sayoko/Devil Rank 2→3 was reviewed but not ingested as complete: the registered page leaves one selectable answer's Base CP blank ("Oh, yes."). Do not infer or fill it. The page can be revisited if a registered source supplies the missing value.
-- All new evidence comes from already-registered Megami Tensei Wiki P4G Gameplay pages. It remains guidebook-derived English secondary evidence, not independent guidebook corroboration or direct North American Switch capture. No new source family or save-schema change.
-- Continue the 22-page registered Gameplay comparison. Missing records remain unresearched, not proof of absence. Preserve 1.5× versus 1.51×, Strength/Sun branch distinctions, Moon route distinctions, and story/quest/automatic/no-prompt classification.
-- Previous Actions #3737 / run `47779410248` passed on prior exact HEAD `db60ccea038c64c7adadd91100fa00e59b6ebe05` (smoke 1,264/1,264; preview integrity; desktop/mobile browser QA; offline reload; zero browser errors). That run predates this data/UI/test batch and is not verification of the current candidate.
+- Candidate branch: `gameplay-feedback/v0.8.37-persona-qa`. Latest answer-data commit: `3d1f5cbc0c2009a8f03d9bb75e3c75323bf76394`; latest renderer commit: `0f354d00b7e3ad81df13532db2f2e942da973fa3`; latest regression-test commit: `87844057c2ce0677a960ecff4699f2eff20ea3cb`. Fresh exact-HEAD verification is pending.
+- Canonical inventory: **155 total records** — 149 rank-transition records (144 dialogue, 4 story/quest/locked, 1 source-listed no-prompt) plus 6 separate triggered-story/progression metadata records.
+- Since the 126-record checkpoint, 28 dialogue transitions and one separate no-prompt transition were added. New dialogue coverage includes Strength Basketball/Soccer 1→2 and 2→3; Sun Music/Drama 1→2 and 2→3; Adachi/Jester 1→2; Marie/Aeon 1→2, 2→3 and 3→4; Hanged Man 2→3 through 6→7; Tower 2→3 through 6→7; Temperance 4→5 and 5→6; and Devil 2→3 plus 4→5 through 6→7. Soccer Strength 3→4 remains a separately classified no-prompt transition.
+- Hanged Man, Tower and Temperance now have continuous rank-transition dialogue coverage from 1→2 through 9→10. Devil 2→3 is complete; Devil 3→4 is deliberately not ingested as complete because the registered source leaves one selectable response's Base CP blank. Do not infer that value. The registered Devil page also has later complete 4→5, 5→6 and 6→7 tables.
+- Yumi's Rank 2→3 prior-answer-dependent prompt paths remain separately labelled. Basketball/Soccer and Music/Drama stay distinct. Tower's Knowledge/Diligence and Hanged Man's Courage/Expression requirements remain option-level gates, separate from target-rank thresholds. Marie's early answer records retain identity confirmation and deliberate spoiler reveal.
+- All new evidence reuses already-registered English-language P4G Gameplay pages. It remains guidebook-derived English secondary evidence, not independent guidebook corroboration or direct North American Switch capture. The existing generic multiplier discrepancy (1.5× versus 1.51×) remains visible.
+- Updated target-rank distribution across 149 transition records: Rank 2: 17; Rank 3: 17; Rank 4: 17; Rank 5: 16; Rank 6: 13; Rank 7: 16; Rank 8: 17; Rank 9: 18; Rank 10: 18.
+- Actions #3752 / run `47781208603` passed on prior exact HEAD `c668372cf72e98f0a61368256980d9385d2201e9`: smoke 1,271/1,271, preview integrity, desktop/mobile browser QA, offline reload (30 cached assets), zero browser errors. Artifact `16042254913` was inspected; mobile Social Links captures with the navigation drawer closed. This run predates the 16 additional transitions and latest regression tests; fresh exact-HEAD verification is required.
 - No merge or deployment. PR #87 untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
-
-## Full-month practical visibility implementation follow-up — 2026-12-06
-
-- Actions #3515 / 47719804525 failed on `6908ca593392207fd95f2f55b04bfc1bcc0ffec3` with 1,215/1,216 smoke checks. Preview integrity passed; browser QA was skipped. The sole failure was a stale smoke assertion expecting the former “Next-rank answers” column label; the current Social Link directory correctly labels the column “Choices / answers”.
-- Corrected the stale assertion and changed `app/social-plan.js` so future-dated practical stat milestones, Social Link hard cutoffs, conservative targets and temporary lockout/return dates are not suppressed by the seven-day horizon. Encounter identity confirmation remains required before character-specific details are shown. This does not unhide plot/scene content.
-- Updated regression checks to require full-horizon practical dates. The new changes require a fresh exact-HEAD Actions run; do not reuse #3515 as verification.
-- The registered TenSquare3 Social Link rank-answer URL remains inaccessible through the current browser fetch. The existing registered GameFAQs Vita Social Links guide is a separate platform-labelled source and must not be silently substituted as direct Switch proof. No new source discovery or invented answers.
-- Current canonical transition records still cover only a partial set of links/ranks, with Rank 8–10 dialogue transitions absent. See the expanded per-link matrix in `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`. Answer research remains incomplete; do not call the answer bank complete.
-- Candidate branch only. No merge/deployment, no save-schema changes, PR #87 untouched, PR #107 remains draft. GitHub Pages only; never Netlify.
-
-## Social Link answer coverage + full-month visibility direction — 2026-12-06
-
-- Product direction clarified: show the entire selected calendar month, including practical missables, dungeon deadlines, prerequisites and conditional opportunities. Do not hide practical planning information solely because it is more than seven days away. Keep plot/scene details and answer spoilers behind deliberate reveal controls where appropriate.
-- Social Link answer finder: **Next rank** remains the default, while **All ranks** must browse every researched rank without the current-rank-plus-one filter silently removing future records. Identity confirmation and club-branch safeguards remain.
-- Historical starting data audit: 39 records total; 33 rank-transition records and 6 separate story/quest/deadline/lockout metadata records. That pre-ingestion baseline is superseded by the current 69-record inventory above. See [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md).
-- Candidate UI correction and regression test were added; full answer research is **not complete**. Do not imply otherwise. The registered TenSquare3 answer page was not retrievable in the current browser attempt; no replacement sources or guessed answers were used.
-- Candidate branch only; no merge or deployment. PR #87 untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
-
----
 
 ## Current-HEAD verification follow-up — 2026-12-06
 
