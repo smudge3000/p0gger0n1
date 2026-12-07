@@ -4039,3 +4039,13 @@ See `ENEMY_REFERENCE_COVERAGE_AUDIT.md` for the current enemy-field and quest-dr
 ## 2026-12-06 — enemy reference UI integration note
 
 The candidate UI now surfaces exact-name Quest Journal links and Marukyu floor-band filters using only evidence already registered in this file. This is a presentation change, not a new source review: no source was added, no source label/platform caveat was changed, and no direct North American Switch verification is claimed. The Marukyu floor data remains Vita-labelled; quest routes remain Golden guides with platform/build unspecified where the source does not state one.
+
+## Social Link answer source retry — 2026-12-06
+
+A direct re-open of the already-registered answer references was attempted; no source was added or discovered.
+
+- ArcanaFuse, Nanako / Justice: readable; best-choice leads for Ranks 2–10, automatic Rank 1, Expression 3 start gate for Rank 4 and Expression 5 start gate for Rank 6. It does not provide every selectable answer or base CP. Use as a rank/answer cross-check only.
+- RPG Site, Dojima / Hierophant: readable; rank-impacting options through Rank 9→10 and rank/option stat gates. Its displayed values assume a matching Hierophant Persona and it omits zero-bonus options; do not treat as base CP or an exhaustive selectable-choice list.
+- TenSquare3 GameFAQs XBSX rank-answer page and GameFAQs Vita Social Links page: direct retrieval failed again. Preserve their registered platform labels and do not treat access failure as negative evidence.
+
+No source-pool expansion. No canonical data change.
