@@ -4049,3 +4049,16 @@ A direct re-open of the already-registered answer references was attempted; no s
 - TenSquare3 GameFAQs XBSX rank-answer page and GameFAQs Vita Social Links page: direct retrieval failed again. Preserve their registered platform labels and do not treat access failure as negative evidence.
 
 No source-pool expansion. No canonical data change.
+
+
+## Social Link rank-answer source recovery — 2026-12-06
+
+Only previously registered references were reopened; no sources were added or discovered.
+
+- **RPG Site — Shu Nakajima (Tower) Social Link choices:** https://www.rpgsite.net/feature/9836-persona-4-golden-shu-nakajima-tower-social-link-choices-unlock-guide. Directly accessible. It presents rank prompts through Rank 9→10 and selected answer values. The page explicitly says the displayed bonuses include the matching Tower Persona bonus. It does not enumerate every selectable response or provide source-listed base CP. Use for prompt/gate/best-answer cross-check only, not canonical all-choice/base-CP records.
+- **RPG Site — Adachi (Jester) Social Link choices:** https://www.rpgsite.net/feature/9830-persona-4-golden-adachi-social-link-choices-unlock-guide. Directly accessible. It lists selected point-bearing options for transitions through Rank 5→6. The page says later ranks progress automatically with the story and vary by story direction; those are story progression, not dialogue optimization. It does not establish a complete all-selectable-response/base-CP matrix. Preserve its true-path scope and cutoff note without exposing story details in player-facing copy.
+- **RPG Site — Dojima (Hierophant):** https://www.rpgsite.net/feature/9839-persona-4-golden-dojima-hierophant-social-link-choices-unlock-guide. Reopened and accessible. Its +2/+3 values are explicitly with a matching Hierophant Persona; zero-bonus options are omitted. Keep scaled values separate from base CP.
+- **ArcanaFuse — Nanako / Justice:** https://arcanafuse.com/p4-golden/social-links/nanako-dojima/. Reconfirmed as best-answer-only through Rank 10, with Expression 3 and Expression 5 gates. It does not list every selectable response or base CP.
+- **TenSquare3 — XBSX Rank Up Events** and **GameFAQs — Vita Social Links** remain registered but direct retrieval failed again. Preserve XBSX and Vita labels separately; access failure is not evidence of absence.
+
+No source-pool expansion. No canonical answer record or CP value was added from this pass.
