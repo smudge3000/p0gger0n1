@@ -5,6 +5,16 @@ const socialProgressionSources={
  rpgsite:{label:'RPG Site · Dojima Social Link guide',url:'https://www.rpgsite.net/feature/9839-persona-4-golden-dojima-hierophant-social-link-choices-unlock-guide',pointBasis:'Cross-check for the Expression requirement and dialogue wording.'},
  arcanafuse:{label:'ArcanaFuse · Nanako Social Link guide',url:'https://arcanafuse.com/p4-golden/social-links/nanako-dojima/',pointBasis:'Cross-check for Nanako rank labels, choices and the Expression gate.'},
  megatenwiki:{label:'Megami Tensei Wiki · P4G Gameplay rank-up tables',url:'https://megatenwiki.com/wiki/Social_Links',pointBasis:'Explicit Base Points before bonus multipliers.',platform:'P4G-labelled; individual pages do not identify a North American Switch build.',lineage:'Golden Social Link information is attributed to Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012; Japanese).',multiplierNote:'The generic mechanics page states 1.5x; preserve the separate TenSquare3 1.51x discrepancy.'}
+ ,megatenwikiChie:{label:'Megami Tensei Wiki · Gameplay: Chie Satonaka',url:'https://megatenwiki.com/wiki/Gameplay:Chie_Satonaka',pointBasis:'P4G rank-up table; Base Points before multipliers.'}
+ ,megatenwikiYukiko:{label:'Megami Tensei Wiki · Gameplay: Yukiko Amagi',url:'https://megatenwiki.com/wiki/Gameplay:Yukiko_Amagi',pointBasis:'P4G rank-up table; Base Points before multipliers.'}
+ ,megatenwikiNaoto:{label:'Megami Tensei Wiki · Gameplay: Naoto Shirogane',url:'https://megatenwiki.com/wiki/Gameplay:Naoto_Shirogane',pointBasis:'P4G rank-up table; Base Points before multipliers.'}
+ ,megatenwikiKanji:{label:'Megami Tensei Wiki · Gameplay: Kanji Tatsumi',url:'https://megatenwiki.com/wiki/Gameplay:Kanji_Tatsumi',pointBasis:'P4G rank-up table; Base Points before multipliers.'}
+ ,megatenwikiKou:{label:'Megami Tensei Wiki · Gameplay: Kou Ichijo',url:'https://megatenwiki.com/wiki/Gameplay:Kou_Ichijo',pointBasis:'P4G rank-up table; Base Points before multipliers.'}
+ ,megatenwikiDaisuke:{label:'Megami Tensei Wiki · Gameplay: Daisuke Nagase',url:'https://megatenwiki.com/wiki/Gameplay:Daisuke_Nagase',pointBasis:'P4G rank-up table; Base Points before multipliers.'}
+ ,megatenwikiEri:{label:'Megami Tensei Wiki · Gameplay: Eri Minami',url:'https://megatenwiki.com/wiki/Gameplay:Eri_Minami',pointBasis:'P4G rank-up table; Base Points before multipliers.'}
+ ,megatenwikiNaoki:{label:'Megami Tensei Wiki · Gameplay: Naoki Konishi',url:'https://megatenwiki.com/wiki/Gameplay:Naoki_Konishi',pointBasis:'P4G rank-up table; Base Points before multipliers.'}
+ ,megatenwikiSayoko:{label:'Megami Tensei Wiki · Gameplay: Sayoko Uehara',url:'https://megatenwiki.com/wiki/Gameplay:Sayoko_Uehara',pointBasis:'P4G rank-up table; Base Points before multipliers.'}
+ ,megatenwikiAdachi:{label:'Megami Tensei Wiki · Gameplay: Tohru Adachi',url:'https://megatenwiki.com/wiki/Gameplay:Tohru_Adachi',pointBasis:'P4G rank-up table; Base Points before multipliers.'}
 };
 const socialProgressionAnswers=[
  {id:'priestess-3-4',arcana:'Priestess',character:'Yukiko',rankFrom:3,rankTo:4,kind:'dialogue',source:'gamefaqs',pointUnit:'CP',prompts:[
@@ -177,6 +187,101 @@ const socialProgressionAnswers=[
   {text:'Big bro, can you make a salad?',choices:[{text:'Sure thing.',points:10},{text:'I think...',points:5},{text:'I eat salad for breakfast!',points:0}]},
   {text:"You're my family, too, so... Let's work hard together!",choices:[{text:"Don't strain yourself.",points:5},{text:"Let's do it.",points:15},{text:"But I'm not your Mom...",points:5}]}
  ]},
+
+ {id:'chariot-7-8',arcana:'Chariot',character:'Chie',rankFrom:7,rankTo:8,kind:'dialogue',source:'megatenwikiChie',confidence:'single_source',pointUnit:'CP',nextRankPoints:25,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Chie Satonaka. Rank 8 threshold: 25 points. The source lists one complete prompt and all three selectable responses.',prompts:[
+  {text:'I feel like I missed the point...',choices:[{text:"There's still time.",points:5},{text:"That's the first step.",points:10},{text:"It's hard to face yourself.",points:10}]}
+ ]},
+ {id:'chariot-8-9',arcana:'Chariot',character:'Chie',rankFrom:8,rankTo:9,kind:'dialogue',source:'megatenwikiChie',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,matchingArcanaMultiplier:1.51,classificationNote:'The final prompt is a zero-CP friendship/romance decision. The source reports that the lunch-plan bonus is available only on the romance route. The page separately flags missing P4G winter friendship rank-up dialogue; the Rank 9→10 friendship/romance variants are therefore not ingested here.',sourceNote:'P4G Gameplay: Chie Satonaka. Rank 9 threshold: 30 points. All three prompts and all listed responses are retained.',prompts:[
+  {text:"> Things aren't looking good...",choices:[{text:'Let Chie do her thing',points:0},{text:'Shield Chie',points:0},{text:'Fight with Chie',points:0}]},
+  {text:'...Was that stupid of me?',choices:[{text:'It all turned out okay.',points:5},{text:'You protected that kid.',points:15},{text:'That was reckless.',points:0}]},
+  {text:'> What should you do...?',choices:[{text:'Will you be my girlfriend?',points:0,unlocksRelationship:'romance'},{text:"I'm counting on you.",points:0}]}
+ ]},
+ {id:'priestess-7-8',arcana:'Priestess',character:'Yukiko',rankFrom:7,rankTo:8,kind:'dialogue',source:'megatenwikiYukiko',confidence:'single_source',pointUnit:'CP',nextRankPoints:35,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Yukiko Amagi. Rank 8 threshold: 35 points. All listed responses in both prompts are retained. The page flags separate friendship/romance progression later and incomplete winter/optional-event coverage.',prompts:[
+  {text:"I'm sorry, I have to go.",choices:[{text:'An interview?',points:0},{text:"You're going to be on TV?",points:0}]},
+  {text:'W-Was I scary?',choices:[{text:'Yeah, you were.',points:0},{text:'You were cool.',points:15},{text:"You should've said more.",points:5}]}
+ ]},
+ {id:'priestess-8-9',arcana:'Priestess',character:'Yukiko',rankFrom:8,rankTo:9,kind:'dialogue',source:'megatenwikiYukiko',confidence:'single_source',pointUnit:'CP',nextRankPoints:35,matchingArcanaMultiplier:1.51,classificationNote:'The second prompt includes the relationship decision that can unlock romance. The source states that Rank 10 has separate friendship and romance events; the page also flags uncertainty and omissions around P4G winter rank-up dialogue, so those Rank 9→10 variants are not ingested here.',sourceNote:'P4G Gameplay: Yukiko Amagi. Rank 9 threshold: 35 points. Both prompts and all selectable responses are retained.',prompts:[
+  {text:'Are you going to wish for something too?',choices:[{text:'For everyone...',points:10},{text:'For me...',points:5},{text:'For you...',points:15},{text:"It's a secret.",points:0}]},
+  {text:'I-Is it okay... for me to ask...?',choices:[{text:"You're my classmate.",points:0},{text:"You're my friend.",points:0},{text:'I really like you.',points:0,unlocksRelationship:'romance'}]}
+ ]},
+ {id:'fortune-7-8',arcana:'Fortune',character:'Naoto',rankFrom:7,rankTo:8,kind:'dialogue',source:'megatenwikiNaoto',confidence:'single_source',pointUnit:'CP',nextRankPoints:35,matchingArcanaMultiplier:1.51,classificationNote:'The third prompt is conditional: it appears only when both romance flags are active. Prompt 2 choices that do not select Protect Naoto skip prompt 3. The source flags missing P4G winter friendship rank-up dialogue; Rank 9→10 friendship/romance variants are deferred.',sourceNote:'P4G Gameplay: Naoto Shirogane. Rank 8 threshold: 35 points. The romance-flag dependency and conditional third prompt are preserved explicitly.',prompts:[
+  {text:'We may be able to catch him in the act.',choices:[{text:'You seem happy.',points:5},{text:'Don\'t put yourself at risk.',points:5},{text:'I feel kinda sad.',points:10}]},
+  {text:'> The man brandished a knife!',choices:[{text:'Protect Naoto',points:0,unlocksPrompt:'fortune-7-8-conditional-3'},{text:'Run with Naoto',points:0,skipsPrompt:'fortune-7-8-conditional-3'},{text:'Fight back',points:0,skipsPrompt:'fortune-7-8-conditional-3'}]},
+  {id:'fortune-7-8-conditional-3',text:'Conditional prompt (requires both romance flags): Why...!?',condition:{type:'relationship-flags',required:['romance-flag-1','romance-flag-2']},choices:[{text:'Because I love you.',points:0,unlocksRelationship:'romance'},{text:"Because we're friends.",points:0}]}
+ ]},
+ {id:'fortune-8-9',arcana:'Fortune',character:'Naoto',rankFrom:8,rankTo:9,kind:'dialogue',source:'megatenwikiNaoto',confidence:'single_source',pointUnit:'CP',nextRankPoints:20,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Naoto Shirogane. Rank 9 threshold: 20 points. Both prompts and all listed selectable responses are retained.',prompts:[
+  {text:'A place I\'d be fond of...?',choices:[{text:'Somewhere bright?',points:0},{text:'Somewhere high.',points:10},{text:'Somewhere quiet.',points:0}]},
+  {text:"Next, what I can't stand to do. There are several possibilities, but...",choices:[{text:'Cooking.',points:0},{text:'Exercising.',points:0},{text:'Throwing things away?',points:10}]}
+ ]},
+ {id:'emperor-7-8',arcana:'Emperor',character:'Kanji',rankFrom:7,rankTo:8,kind:'dialogue',source:'megatenwikiKanji',confidence:'single_source',pointUnit:'CP',nextRankPoints:25,matchingArcanaMultiplier:1.51,classificationNote:'Prompt 1 is conditional: it requires Nanako to be available and is unavailable starting in November. It is not an always-selectable prompt. The second prompt is listed separately and remains present.',sourceNote:'P4G Gameplay: Kanji Tatsumi. Rank 8 threshold: 25 points. All source-listed responses are retained, including option-level Courage, Knowledge and Expression gates.',prompts:[
+  {text:'Conditional prompt (requires Nanako available; unavailable starting in November): That okay with you, big bro?',choices:[{text:"Don't call me 'bro.'",points:5},{text:'Yeah, go ahead.',points:10},{text:'I want to learn too.',points:15}]},
+  {text:"There's something else I gotta confront too, ain't there?",choices:[{text:'Your weak heart.',points:0},{text:'Your past.',points:0},{text:"I'm drawing a blank.",points:0}]}
+ ]},
+ {id:'emperor-8-9',arcana:'Emperor',character:'Kanji',rankFrom:8,rankTo:9,kind:'dialogue',source:'megatenwikiKanji',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Kanji Tatsumi. Rank 9 threshold: 30 points. All three prompts and every listed response are retained; option-level stat gates are preserved.',prompts:[
+  {text:'...Come with me.',choices:[{text:'On what charges?',points:0},{text:"Kanji didn't do anything.",points:15,requires:{stat:'Courage',rank:4}},{text:'You got a warrant?',points:15,requires:{stat:'Knowledge',rank:4}}]},
+  {text:'Hmph, so you admit it. Not a shred of remorse, either.',choices:[{text:"It's a misunderstanding.",points:0},{text:'He was just being nice.',points:0}]},
+  {text:"What a load of... There's no way you're getting me to believe that.",choices:[{text:'Believe it!',points:15,requires:{stat:'Expression',rank:4}},{text:'The truth is the truth.',points:5},{text:'Tell him, Kanji.',points:10}]}
+ ]},
+ {id:'strength-7-8-basketball',arcana:'Strength',character:'Kou',branch:'basketball',branchLabel:'Basketball club',rankFrom:7,rankTo:8,kind:'dialogue',source:'megatenwikiKou',confidence:'single_source',pointUnit:'CP',nextRankPoints:25,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Kou Ichijo. Basketball branch; Rank 8 threshold: 25 points. All three prompts and all listed responses are retained.',prompts:[
+  {text:"I'm kinda worried...",choices:[{text:'About what?',points:0},{text:"Let's catch up to him.",points:15}]},
+  {text:'What are you two doing here?',choices:[{text:'You alright?',points:15},{text:'Find anything out?',points:15}]},
+  {text:'I have no one...',choices:[{text:"That's not true.",points:0},{text:'What do you mean?',points:0}]}
+ ]},
+ {id:'strength-8-9-basketball',arcana:'Strength',character:'Kou',branch:'basketball',branchLabel:'Basketball club',rankFrom:8,rankTo:9,kind:'dialogue',source:'megatenwikiKou',confidence:'single_source',pointUnit:'CP',nextRankPoints:35,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Kou Ichijo. Basketball branch; Rank 9 threshold: 35 points. All three prompts and all listed responses are retained.',prompts:[
+  {text:"And now that I don't have to wear that mask anymore... I guess it's time to step off the stage.",choices:[{text:'You going to leave?',points:0},{text:'What do you mean?',points:0},{text:"Don't jump to conclusions.",points:5}]},
+  {text:'...What do you think?',choices:[{text:'It was stored well?',points:0},{text:'The letter was swapped?',points:0},{text:'It Was written recently?',points:5}]},
+  {text:"How 'bout you? Wanna go for a dip?",choices:[{text:'No way.',points:0},{text:'I better get home.',points:0}]}
+ ]},
+ {id:'strength-9-10-basketball',arcana:'Strength',character:'Kou',branch:'basketball',branchLabel:'Basketball club',rankFrom:9,rankTo:10,kind:'dialogue',source:'megatenwikiKou',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Kou Ichijo. Basketball branch; Rank 10 threshold: 30 points. Both prompts and all listed responses are retained.',prompts:[
+  {text:"Studying, lessons, and all that crap... I think I'm gonna keep doing it all.",choices:[{text:"Isn't that a bit much?",points:0},{text:'You can do it man.',points:0}]},
+  {text:"D-Dude... We can't take this...!",choices:[{text:'Return it to Kou.',points:0},{text:'Accept it.',points:0}]}
+ ]},
+ {id:'strength-7-8-soccer',arcana:'Strength',character:'Daisuke',branch:'soccer',branchLabel:'Soccer club',rankFrom:7,rankTo:8,kind:'dialogue',source:'megatenwikiDaisuke',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Daisuke Nagase. Soccer branch; Rank 8 threshold: 0 points. All three prompts and all listed responses are retained.',prompts:[
+  {text:'> Their quarrel starts to escalate...',choices:[{text:'Stop them',points:5},{text:'Stay quiet and watch',points:0},{text:'Provoke them',points:0}]},
+  {text:"You got that!? It's MY life! You guys have nothing to do with it!",choices:[{text:'Yes we do!',points:0},{text:'......',points:0}]},
+  {text:'You can be pretty sincere when you want to, Daisuke.',choices:[{text:"That's his charm.",points:15},{text:'You think?',points:0}]}
+ ]},
+ {id:'strength-8-9-soccer',arcana:'Strength',character:'Daisuke',branch:'soccer',branchLabel:'Soccer club',rankFrom:8,rankTo:9,kind:'dialogue',source:'megatenwikiDaisuke',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Daisuke Nagase. Soccer branch; Rank 9 threshold: 30 points. The source lists one prompt and all three responses; it separately states that the following rank has no prompts, so no Rank 9→10 answer record is inferred.',prompts:[
+  {text:"I wonder if she's as stuck in the past as I am...",choices:[{text:'Could be.',points:10},{text:'Doubt it.',points:0},{text:"I don't know.",points:10}]}
+ ]},
+ {id:'temperance-7-8',arcana:'Temperance',character:'Eri',rankFrom:7,rankTo:8,kind:'dialogue',source:'megatenwikiEri',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Eri Minami. Rank 8 threshold: 30 points. Both prompts and all six source-listed responses are retained.',prompts:[
+  {text:'Oh, who is this? He seems a bit young to be your husband.',choices:[{text:"I'm a day care assistant.",points:0},{text:"I'm Protagonist.",points:0},{text:'Actually, I am her husband.',points:0}]},
+  {text:'If only... If only he was a more studious child...',choices:[{text:"It's not his fault.",points:0},{text:"Grades aren't a factor.",points:0},{text:"It's your own fault.",points:0}]}
+ ]},
+ {id:'temperance-8-9',arcana:'Temperance',character:'Eri',rankFrom:8,rankTo:9,kind:'dialogue',source:'megatenwikiEri',confidence:'single_source',pointUnit:'CP',nextRankPoints:15,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Eri Minami. Rank 9 threshold: 15 points. All four prompts and all nine listed responses are retained.',prompts:[
+  {text:"I'm sorry about the other day. Were you hurt?",choices:[{text:"I'm fine.",points:15},{text:"I'm not that weak.",points:15}]},
+  {text:'...Sor...ry...',choices:[{text:"Don't sweat it.",points:0},{text:"I can't hear you.",points:0},{text:'Hitting is bad, okay?',points:0}]},
+  {text:"He's actually a sweet boy...",choices:[{text:'Yeah, he is.',points:15},{text:"You're a doting parent now.",points:15}]},
+  {text:'...What took me so long, huh?',choices:[{text:'Yeah.',points:15},{text:"It's never too late.",points:15}]}
+ ]},
+ {id:'temperance-9-10',arcana:'Temperance',character:'Eri',rankFrom:9,rankTo:10,kind:'dialogue',source:'megatenwikiEri',confidence:'single_source',pointUnit:'CP',nextRankPoints:65,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Eri Minami. Rank 10 threshold: 65 points. The source lists one prompt and both selectable responses.',prompts:[
+  {text:"So, today's the last day he'll be here. When Yuuta's done with school we'll spend time together at the house.",choices:[{text:"It's for the best.",points:15},{text:"I'll be lonely here.",points:15}]}
+ ]},
+ {id:'hanged-man-7-8',arcana:'Hanged Man',character:'Naoki',rankFrom:7,rankTo:8,kind:'dialogue',source:'megatenwikiNaoki',confidence:'single_source',pointUnit:'CP',nextRankPoints:20,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Naoki Konishi. Rank 8 threshold: 20 points. Both prompts and all four listed responses are retained. Separate optional evening-hangout text omissions are outside this dialogue record.',prompts:[
+  {text:"Ironic, isn't it...?",choices:[{text:"They're trying to be kind.",points:0},{text:"Charge 'em extra.",points:0}]},
+  {text:'Yosuke-san sure is nosy. Oh wait, so are you...',choices:[{text:"Don't lump me in with him.",points:5},{text:"We can't just ignore you.",points:15}]}
+ ]},
+ {id:'hanged-man-8-9',arcana:'Hanged Man',character:'Naoki',rankFrom:8,rankTo:9,kind:'dialogue',source:'megatenwikiNaoki',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Naoki Konishi. Rank 9 threshold: 30 points. All three prompts and all nine listed responses are retained.',prompts:[
+  {text:"Because I wasn't able to cry like the actors on TV, I thought that maybe I didn't actually like Sis...",choices:[{text:"That's not true.",points:5},{text:'People are different.',points:15},{text:"You're just inept.",points:5}]},
+  {text:"She must've wanted to live more, huh?",choices:[{text:"Yeah, I'm sure of it.",points:0},{text:"I don't know.",points:0},{text:'Live for her sake.',points:0}]},
+  {text:'> Naoki is biting his lip...',choices:[{text:'It was out of your hands.',points:0},{text:'She can hear you.',points:5},{text:'Just let it all out, Naoki.',points:15}]}
+ ]},
+ {id:'hanged-man-9-10',arcana:'Hanged Man',character:'Naoki',rankFrom:9,rankTo:10,kind:'dialogue',source:'megatenwikiNaoki',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Naoki Konishi. Rank 10 threshold: 30 points. The source lists one prompt and both selectable responses.',prompts:[
+  {text:"It's all thanks to you.",choices:[{text:"I didn't do anything.",points:15},{text:"That's right. Be grateful.",points:5}]}
+ ]},
+ {id:'devil-8-9',arcana:'Devil',character:'Sayoko',rankFrom:8,rankTo:9,kind:'dialogue',source:'megatenwikiSayoko',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Sayoko Uehara. Rank 9 threshold: 30 points. All four prompts and all twelve listed responses are retained; all are 0 Base Points.',prompts:[
+  {text:"We're going to be needing this room, so can you get all your cleaning suppplies out of here?",choices:[{text:'Is there an emergency?',points:0},{text:'At this time of night?',points:0}]},
+  {text:"I was just a little wobbly...",choices:[{text:'Overworking, I hear?',points:0},{text:"It's important to rest.",points:0}]},
+  {text:'> What should you do...?',choices:[{text:'Physician, heal thyself.',points:0},{text:'Can you help anyone now?',points:0},{text:"Don't do it all yourself.",points:0}]},
+  {text:"Otherwise... I'd never be able to face him again...",choices:[{text:"Would 'he' want that?",points:0},{text:"You're doing it for yourself.",points:0},{text:"You're just running away.",points:0}]}
+ ]},
+ {id:'devil-9-10',arcana:'Devil',character:'Sayoko',rankFrom:9,rankTo:10,kind:'dialogue',source:'megatenwikiSayoko',confidence:'single_source',pointUnit:'CP',nextRankPoints:15,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Sayoko Uehara. Rank 10 threshold: 15 points. The source lists one prompt and both selectable responses, both 0 Base Points.',prompts:[
+  {text:'I wanted to say goodbye.',choices:[{text:'Goodbye?',points:0},{text:'Take care...',points:0}]}
+ ]},
+ {id:'jester-5-6',arcana:'Jester',character:'Adachi',rankFrom:5,rankTo:6,kind:'dialogue',source:'megatenwikiAdachi',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,matchingArcanaMultiplier:1.51,classificationNote:'This is the final player-initiated dialogue rank transition in the source. Ranks 7–10 are listed as story progression and are not dialogue-answer optimization records.',sourceNote:'P4G Gameplay: Tohru Adachi. Rank 6 threshold: 30 points. Both prompts and all five selectable responses are retained; all are 0 Base Points.',prompts:[
+  {text:"But I guess that's what it's like for a high schooler. Enjoy it while you can.",choices:[{text:'You slacking off again?',points:0},{text:"I'm busy enough, thanks.",points:0}]},
+  {text:"But as long as he's here, I don't have to talk to her, so that's a relief.",choices:[{text:'Good for you.',points:0},{text:'Does it make you sad?',points:0},{text:'What a miserable old woman.',points:0}]}
+ ]}
 ];
 
 const socialProgressionTriggeredAnswers=[
