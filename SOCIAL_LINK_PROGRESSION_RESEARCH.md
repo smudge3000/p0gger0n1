@@ -337,3 +337,14 @@ The already-registered RPG Site Shu / Tower and Adachi / Jester guides were dire
 - **Nanako / Justice:** ArcanaFuse lists one recommended response per rank 2–10 and Expression 3/5 gates, but not every selectable response or base CP.
 
 The TenSquare3 XBSX rank-answer page and GameFAQs Vita Social Links page remained inaccessible on direct retry. No new sources were discovered, no canonical answer records were added, and no base CP values were inferred. Keep matching-Arcana 1.51× separate from base CP, retain platform labels, and preserve Strength Basketball/Soccer and Sun Music/Drama as distinct branches. Story, automatic, quest, non-point and optional-hangout content remains outside dialogue optimization.
+
+
+## Additional registered Social Link answer references — 2026-12-06
+
+The already-registered RPG Site guide family was followed from its existing Social Link index to additional accessible rank-choice pages. These cover Chariot, Magician, Priestess, Emperor, Lovers and Fortune, and include separate branch tables for Strength (Basketball/Soccer) and Sun (Music/Drama). Together with the previously reviewed Tower, Jester and Hierophant pages, this materially expands the available best-answer cross-checks.
+
+The RPG Site pages list point-impacting options and selected alternatives, and some list stat requirements for specific answers or rank starts. Their displayed values include the matching-Arcana Persona bonus. They do not provide source-listed base CP, and they are not literal all-selectable-response matrices: some answers are summarized as “Any Answer” / “Either Answer”, and some pages omit non-impacting responses. Do not infer base CP from the scaled values or conflate them with the separate 1.51× multiplier.
+
+The source pages preserve the Strength and Sun route branches separately. Keep those branches separate in any future research or implementation. Keep automatic/story progression and romance/friendship route flags distinct from point-bearing dialogue choices. The guides are P4G-labelled but do not state a specific platform/build; they are not direct North American Switch observations.
+
+No canonical dialogue records or CP values were added. The registered TenSquare3 XBSX and GameFAQs Vita answer references remain inaccessible on direct retry. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md` and `SOURCES.md`.
