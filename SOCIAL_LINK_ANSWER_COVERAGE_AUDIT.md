@@ -6,7 +6,7 @@ The current answer finder is not a complete Social Link answer guide. It now has
 
 ## Current canonical data inventory
 
-Source: `data/social-progression.js`, latest answer-data commit `3d1f5cbc0c2009a8f03d9bb75e3c75323bf76394`.
+Source: `data/social-progression.js`, latest answer-data commit `9e960cfe82a7a5a3939960cee64d3ff492444099`.
 
 - Total records: **155** (149 transition records + 6 separate triggered-story/progression metadata records).
 - Transition records: **149** (145 dialogue, 3 story/quest/locked, 1 no-prompt).
@@ -119,7 +119,7 @@ This is an inventory of what is currently indexed, not a claim that unlisted tra
 | Moon | 1→2, 6→7, 7→8, 8→9, 9→10 | Boyfriend and non-boyfriend route answer sets are separately labelled; route is not inferred from save data |
 | Sun — Music / Ayane | 1→2, 2→3, 3→4, 4→5, 6→7, 7→8, 8→9 (romance only) | Friendship Rank 8→9 has no prompts; source states no Rank 9→10 prompts |
 | Sun — Drama / Yumi | 1→2, 2→3, 6→7, 7→8, 8→9, 9→10 | Rank 2→3 prompts branch on the preceding response; Rank 9→10 second prompt depends on selecting the preceding romance choice |
-| Aeon | 1→2, 2→3, 3→4, 4→5 | Dialogue at 1→2 through 3→4; 4→5 remains separately classified as locked/story-gated |
+| Aeon | 1→2, 2→3, 3→4, 4→5 | Dialogue; 4→5 is hidden behind the source-listed July 24 time gate |
 | Jester | 1→2, 2→3, 3→4, 4→5, 5→6 | Dialogue; later ranks remain story-driven, not dialogue optimization |
 
 ### What this inventory establishes
