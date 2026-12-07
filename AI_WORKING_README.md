@@ -3405,3 +3405,14 @@ See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
 - Source lineage: guidebook-derived English secondary evidence from the registered Megami Tensei Wiki page, citing the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki / Kadokawa, 2012). Not direct North American Switch capture or independent guidebook corroboration.
 - Required next step: finish source-page comparisons and add only complete, fully transcribed transitions. Prioritize remaining late-rank gaps and branch-specific variants, then fill earlier ranks. Preserve all choices, base CP, rank-level versus option-level gates, prior-answer dependencies, friendship/romance splits, Basketball/Soccer and Music/Drama distinctions, and the 1.5× versus 1.51× disagreement.
 - Fresh exact-HEAD Actions verification is required for the new data and documentation commits. No merge/deployment in this batch; PR #87 untouched; PR #107 stays draft; GitHub Pages only, never Netlify.
+
+
+## Social Link transition classification checkpoint — 2026-12-07
+
+- Exact starting branch HEAD verified: `31cd08fa493a03a0b91fb187d30397755667a960`; Actions #3804 / run `47787863738` passed on that exact SHA.
+- Completed a classification pass across all nine transitions (1→2 through 9→10) for the 22 already-registered individual Gameplay pages. The full matrix and per-link caveats are in `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`; the older 133-transition matrix in that file is superseded by the new 2026-12-07 section.
+- Latest canonical inventory: 160 transition records (154 dialogue, 3 story/quest/locked, 3 no-prompt) plus 6 separate triggered-story/progression metadata records = 166 total records.
+- Devil 3→4 remains a dialogue evidence gap because one registered Base CP cell is blank; no registered alternative supplies it. Do not infer it. Other explicit not-yet-researched cells remain listed in the matrix.
+- Preserve all conditional, prior-answer-dependent, route-specific, relationship and option-stat-gate metadata; source lineage; platform caveats; metadata-only optional hangouts; and the 1.5× versus 1.51× discrepancy. No new source discovery, save-schema change, merge or deployment.
+- This closes the transition-classification pass, not answer coverage. Continue only from the explicit remaining cells; do not repeat completed table ingestion or re-audit already classified transitions without new evidence.
+- GitHub Pages only; never Netlify. PR #87 untouched; PR #107 remains draft.
