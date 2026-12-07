@@ -1,3 +1,15 @@
+## Social Link research-first Pass 2 — 2026-12-07
+
+The canonical working file is [Inaba_Log_Social_Link_Research_Working_2026-12-07.md](Inaba_Log_Social_Link_Research_Working_2026-12-07.md) at the repository root. Update this one file in place and commit substantive research updates to the active branch; do not rely on chat attachments or create competing working files. The repository copy is authoritative.
+
+The Pass 2 source review reopened the already-registered RPG Site guide pages for Dojima, Yosuke, Ai, Marie, Naoto, Sayoko, Fox and Teddie. RPG Site supplies selected-answer, route, quest and automatic-progression cross-checks, but its displayed answer values include matching-Arcana bonuses and cannot substitute for source-listed Base CP or complete selectable-response sets. Exact URLs and per-link evidence are in the canonical research file and SOURCES.md.
+
+Dojima / Hierophant 1→2 through 9→10 are already present in canonical data under `megatenwikiDojima`; older Dojima 5→6–9→10 gap claims are superseded. Fox's Quest 7–15 to Hermit Rank 1→2 through 9→10 crosswalk is reconciled against the existing `data/daily-life.js` request records. Teddie's automatic rank map is source-supported, but the six triggered-story/progression metadata records still require exact-ID reconciliation.
+
+Research remains OPEN. Remaining dialogue gaps: Yosuke 1→2 and 2→3; Ai 2→3 through 5→6; Marie 5→6 through 9→10; Naoto 1→2 through 3→4; Sayoko 3→4's blank Base CP and 7→8's unindexed status. No website content, app code, UI, tests or save schema was changed in this pass. No merge or deployment.
+
+---
+
 ## Social Link answer coverage expansion — 2026-12-07
 
 A further 16 dialogue transitions were added from already-registered P4G Gameplay pages: Hanged Man 3→4 through 6→7; Tower 3→4 through 6→7; Temperance 4→5 and 5→6; Devil 2→3 and 4→5 through 6→7; and Aeon 2→3 and 3→4. Together with the preceding twelve-record batch, the expansion now provides 28 additional dialogue transitions and one separately classified Soccer Strength no-prompt transition.
