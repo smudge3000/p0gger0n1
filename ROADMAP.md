@@ -2736,3 +2736,8 @@ See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
 - No canonical records or CP values were added. The answer database remains incomplete; TenSquare3 XBSX and GameFAQs Vita answer references remain inaccessible.
 - Exact candidate HEAD `e78ed6bec30d29e696cbc5549779f7b2780e1f02` passed Actions #3541 / 47725100261: smoke 1,213/1,213; preview integrity 24 scripts / 27 offline assets; desktop/mobile browser QA passed; offline reload passed (30 cached assets); browser errors 0; 17 screenshots artifact 16019422667.
 - The #3538 README spoiler failure was caused by unconfirmed character names in an overview note. The README was corrected to Arcana/link labels; the existing test was not changed or weakened. No merge/deployment.
+
+
+## 2026-12-06 — Social Link answer-source audit
+
+A registered reference family now provides a stronger route for expanding rank-up dialogue records: accessible P4G Gameplay pages with base-point answer tables, rank thresholds and some explicit stat gates. Treat this as guidebook-derived secondary evidence with page-specific omissions and no direct North American Switch verification. Next research work should audit each P4G rank-up section and branch individually, compare against canonical records, and only then add records with complete prompt/choice/gate provenance. Keep Strength Basketball/Soccer and Sun Music/Drama separate. Do not derive base CP from matching-Persona-scaled RPG Site scores. No application changes or canonical data additions were made by the source audit.
