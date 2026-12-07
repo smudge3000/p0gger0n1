@@ -2360,7 +2360,7 @@ const socialProgressionAnswers=[
    "rankFrom": 1,
    "rankTo": 2,
    "kind": "dialogue",
-   "source": "megatenwiki",
+   "source": "megatenwikiMarie",
    "confidence": "single_source",
    "pointUnit": "CP",
    "nextRankPoints": 0,
@@ -3001,7 +3001,7 @@ const socialProgressionAnswers=[
    "pointUnit": "CP",
    "nextRankPoints": 25,
    "matchingArcanaMultiplier": 1.51,
-   "sourceNote": "P4G Gameplay: Shu Nakajima. Rank 7 threshold is 25 points. All three prompts and eight selectable responses are retained.",
+   "sourceNote": "P4G Gameplay: Shu Nakajima. Rank 7 threshold is 25 points. All three prompts and seven selectable responses are retained.",
    "prompts": [
      {
        "text": "*sigh*",
@@ -3060,7 +3060,7 @@ const socialProgressionAnswers=[
    "pointUnit": "CP",
    "nextRankPoints": 20,
    "matchingArcanaMultiplier": 1.51,
-   "sourceNote": "P4G Gameplay: Eri Minami. Rank 5 threshold is 20 points. All four prompts and eleven selectable responses are retained.",
+   "sourceNote": "P4G Gameplay: Eri Minami. Rank 5 threshold is 20 points. All four prompts and ten selectable responses are retained.",
    "prompts": [
      {
        "text": "I should have known better than to try. We're not related, so there's nothing I can do about it...",
@@ -3515,7 +3515,7 @@ const socialProgressionAnswers=[
    "pointUnit": "CP",
    "nextRankPoints": 15,
    "matchingArcanaMultiplier": 1.51,
-   "sourceNote": "P4G Gameplay: Marie. Aeon Rank 4 requires 15 points and the page notes the later Rank 5 event is time-gated until July 24. All four prompts and eleven selectable responses are retained, including the source's summer wording variation.",
+   "sourceNote": "P4G Gameplay: Marie. Aeon Rank 4 requires 15 points and the page notes the later Rank 5 event is time-gated until July 24. All four prompts and ten selectable responses are retained, including the source's summer wording variation.",
    "prompts": [
      {
        "text": "You don't get tired of it?",
