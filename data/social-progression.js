@@ -1440,7 +1440,6 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
  },
  {
    "id": "emperor-5-6",
