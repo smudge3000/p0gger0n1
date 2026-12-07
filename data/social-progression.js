@@ -3,7 +3,8 @@ const socialProgressionSources={
  gamefaqs:{label:'GameFAQs · TenSquare3 · Social Links: Rank Up Events',url:'https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses',pointBasis:'Base CP before the matching-Arcana Persona multiplier.'},
  activityBreakdown:{label:'GameFAQs · TenSquare3 · Social Activities Breakdown',url:'https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown',platform:'XBSX route-specific schedule; candidate dates only.'},
  rpgsite:{label:'RPG Site · Dojima Social Link guide',url:'https://www.rpgsite.net/feature/9839-persona-4-golden-dojima-hierophant-social-link-choices-unlock-guide',pointBasis:'Cross-check for the Expression requirement and dialogue wording.'},
- arcanafuse:{label:'ArcanaFuse · Nanako Social Link guide',url:'https://arcanafuse.com/p4-golden/social-links/nanako-dojima/',pointBasis:'Cross-check for Nanako rank labels, choices and the Expression gate.'}
+ arcanafuse:{label:'ArcanaFuse · Nanako Social Link guide',url:'https://arcanafuse.com/p4-golden/social-links/nanako-dojima/',pointBasis:'Cross-check for Nanako rank labels, choices and the Expression gate.'},
+ megatenwiki:{label:'Megami Tensei Wiki · P4G Gameplay rank-up tables',url:'https://megatenwiki.com/wiki/Social_Links',pointBasis:'Explicit Base Points before bonus multipliers.',platform:'P4G-labelled; individual pages do not identify a North American Switch build.',lineage:'Golden Social Link information is attributed to Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012; Japanese).',multiplierNote:'The generic mechanics page states 1.5x; preserve the separate TenSquare3 1.51x discrepancy.'}
 };
 const socialProgressionAnswers=[
  {id:'priestess-3-4',arcana:'Priestess',character:'Yukiko',rankFrom:3,rankTo:4,kind:'dialogue',source:'gamefaqs',pointUnit:'CP',prompts:[
@@ -37,7 +38,7 @@ const socialProgressionAnswers=[
   {text:'When I was in high school, I never gave cooking a single thought.',choices:[{text:'What did you do instead?',points:0},{text:'What kind of student were you?',points:0},{text:'I was a big...kelp?',points:0}]},
   {text:'But that works out when you\'re a student.',choices:[{text:'Is having a job hard?',points:0},{text:"You don't enjoy yourself now?",points:0}]}
  ]},
- {id:'magician-4-5',arcana:'Magician',character:'Yosuke',rankFrom:4,rankTo:5,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',prompts:[
+ {id:'magician-4-5',arcana:'Magician',character:'Yosuke',rankFrom:4,rankTo:5,kind:'dialogue',source:'gamefaqs',sourceAlso:['megatenwiki'],confidence:'single_source',pointUnit:'CP',prompts:[
   {text:'So...? You keep the goods under your futon?',choices:[{text:'Of Course',points:15},{text:'Huh?',points:10},{text:"What, don't you",points:5}]},
   {text:'So, you ever invited a girl in here?',choices:[{text:'I have',points:5},{text:"I haven't",points:5},{text:'I will soon',points:15}]}
  ]},
@@ -74,7 +75,7 @@ const socialProgressionAnswers=[
   {text:"Wow! you're the best, Adachi-san!",choices:[{text:'That was a surprise',points:15},{text:'You like magic tricks?',points:10}]}
  ]},
 
- {id:'magician-5-6',arcana:'Magician',character:'Yosuke',rankFrom:5,rankTo:6,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',prompts:[
+ {id:'magician-5-6',arcana:'Magician',character:'Yosuke',rankFrom:5,rankTo:6,kind:'dialogue',source:'gamefaqs',sourceAlso:['megatenwiki'],confidence:'single_source',pointUnit:'CP',prompts:[
   {text:"But hey, I'm glad you were there! Thanks.",choices:[{text:'No problem',points:15},{text:'Tell me next time!',points:5},{text:'It was fun',points:10}]},
   {text:"So... there's no need to bother with outsiders.",choices:[{text:"You're right",points:10},{text:"Man, you're mature",points:15},{text:'No need to hold back',points:5}]}
  ]},
@@ -147,6 +148,23 @@ const socialProgressionAnswers=[
  ],note:'Temperance unlock requires accepting the Daycare Job and working three separate occasions. The candidate date comes from the XBSX route schedule.'},
  {id:'star-3-4',arcana:'Star',character:'Teddie',rankFrom:3,rankTo:4,kind:'story',status:'automatic-dungeon-clear',candidateDate:'2011-08-02',trigger:{type:'dungeon-clear',dungeon:'Void Quest'},note:'Automatic story progression on clearing dungeon 4; no selectable CP-answer sequence applies. Do not treat this as optional hangout dialogue.'}
 
+ {id:'magician-6-7',arcana:'Magician',character:'Yosuke',rankFrom:6,rankTo:7,kind:'dialogue',source:'megatenwiki',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,sourceNote:'P4G Gameplay table explicitly labels Base Points. Rank-level threshold is 30 points. The first prompt has option-level Understanding 3 and Expression 3 gates; both gated options are 0 CP. All three second-prompt choices tie at +15 CP.',prompts:[
+  {text:'They started to badmouth Saki-senpai...',choices:[{text:'Shut up!',points:0},{text:'Calm down, man...',points:0,requires:{stat:'Understanding',rank:3}},{text:'I feel bad for Saki-senpai.',points:0,requires:{stat:'Expression',rank:3}}]},
+  {text:"I just blurted out a buncha crap, huh?",choices:[{text:'You were just upset',points:15,unlocksPrompt:'magician-7-8-conditional-3'},{text:'Feel better now?',points:15},{text:'I know how it is.',points:15}]}
+ ]},
+ {id:'magician-7-8',arcana:'Magician',character:'Yosuke',rankFrom:7,rankTo:8,kind:'dialogue',source:'megatenwiki',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,sourceNote:'P4G Gameplay table lists all responses in the main Rank 8 scene. The third prompt appears only if “You were just upset” was selected in the preceding Rank 7 event. All listed choices are 0 CP.',prompts:[
+  {text:'But then...',choices:[{text:'She dumped you?',points:0},{text:'She died?',points:0}]},
+  {text:"I'm sorry... Saki-senpai. I'm sorry... Protagonist.",choices:[{text:'Just take it slow.',points:0},{text:'I understand...',points:0},{text:"Don't apologize.",points:0}]},
+  {id:'magician-7-8-conditional-3',text:'Conditional prompt: appears only after choosing “You were just upset” in the previous Rank 7 event.',condition:{type:'previous-answer',recordId:'magician-6-7',promptIndex:1,choiceText:'You were just upset'},choices:[{text:'Pat his head',points:0},{text:'Hug him',points:0},{text:'Leave him be',points:0}]}
+ ]},
+ {id:'magician-8-9',arcana:'Magician',character:'Yosuke',rankFrom:8,rankTo:9,kind:'dialogue',source:'megatenwiki',confidence:'single_source',pointUnit:'CP',nextRankPoints:20,sourceNote:'P4G Gameplay table explicitly labels Base Points. No option-level stat gate is listed for this transition; do not interpret that as proof that no unlisted gate exists.',prompts:[
+  {text:'Yosuke is smiling sadly...',choices:[{text:'Cheer up.',points:5},{text:'Still sad about Saki-senpai?',points:0},{text:'Be a man. Stand up straight.',points:0}]},
+  {text:"Just being born, living your life... Before you know it, you're already special to someone.",choices:[{text:"You're right.",points:15},{text:"That's not true.",points:10},{text:"I don't get it.",points:10}]}
+ ]},
+ {id:'magician-9-10',arcana:'Magician',character:'Yosuke',rankFrom:9,rankTo:10,kind:'dialogue',source:'megatenwiki',confidence:'single_source',pointUnit:'CP',nextRankPoints:40,sourceNote:'P4G Gameplay Rank 10 rank-up section lists two selectable prompts, all with zero Base Points. The separate post-max-rank January Ultimate Persona event is excluded as non-rank-up progression.',prompts:[
+  {text:"I like you for that, and I'm proud of you... But I guess I was jealous at the same time.",choices:[{text:"I didn't know.",points:0},{text:"It can't be helped.",points:0},{text:"'I guess?'",points:0}]},
+  {text:'Will hitting Yosuke make you and him equal...?',choices:[{text:'All right, but you hit me first.',points:0},{text:"Then let's get equal!",points:0}]}
+ ]},
 ];
 
 const socialProgressionTriggeredAnswers=[

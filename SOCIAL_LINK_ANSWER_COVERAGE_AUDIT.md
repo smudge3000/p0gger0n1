@@ -8,10 +8,10 @@ The current answer finder is not a complete Social Link answer guide. It has 39 
 
 Source: `data/social-progression.js` at the pre-audit candidate checkpoint `56fc5daedf140996f433baa1dfb87a30a6ada5c6`.
 
-- Total records: **39**.
-- Records with rank-transition IDs: **33**.
+- Total records at the original baseline: **39**; after the 2026-12-07 ingestion batch: **43**.
+- Records with rank-transition IDs at baseline: **33**; current: **37**.
 - Separate non-dialogue metadata/progression records: **6** — a post-quest story progression note, a hard cutoff, a conservative target, two temporary lockouts and a general final-window record.
-- The transition inventory includes target ranks 2–7. There are **no indexed rank 8, 9 or 10 transitions** in this file.
+- The transition inventory includes target ranks 2–7. The current file has one indexed transition each to Ranks 8, 9 and 10, all on the Magician link; other links remain incomplete.
 - Target-rank distribution previously measured from the structured records: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 2; Rank 7: 2. This is a record count, not a count of every individual prompt or selectable response.
 - Dialogue records preserve prompt text, selectable answers, source-listed base CP, and stat gates where encoded. Some records are explicitly single-source; do not upgrade them to cross-checked.
 - The two Rank 6→7 records are isolated late-rank entries; their existence does not establish complete coverage of the relevant links or ranks.
@@ -57,7 +57,7 @@ This is an inventory of what is currently indexed, not a claim that unlisted tra
 | Link / Arcana | Indexed transitions | Classification / limitations |
 |---|---|---|
 | Fool | 3→4 | Story progression, not selectable dialogue optimization |
-| Magician | 3→4, 4→5, 5→6 | Dialogue; no indexed 1→2, 2→3 or 6→10 transitions |
+| Magician | 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Dialogue; one contiguous indexed chain from 3→10; no indexed 1→2 or 2→3 transitions |
 | Priestess | 3→4, 4→5 | Dialogue; no other ranks indexed |
 | Empress | None | No transition record indexed |
 | Emperor | 3→4 | Dialogue; no other ranks indexed |
@@ -81,7 +81,7 @@ This is an inventory of what is currently indexed, not a claim that unlisted tra
 
 ### What this inventory establishes
 
-- Rank 8, 9 and 10 dialogue transitions are absent from the canonical answer data for every link. This is a dataset gap, not evidence that those scenes do not exist.
+- Rank 8, 9 and 10 dialogue transitions are currently indexed only for the Magician link. This is a dataset gap for all other links, not evidence that those scenes do not exist.
 - Rank 5–7 coverage is uneven: Lovers has dialogue through 5→6; Justice and Temperance have isolated 6→7 records; Strength and Sun stop at 4→5; other links have earlier or non-dialogue-only coverage.
 - There is no complete per-link Rank 1–10 chain. In particular, absence of a transition between two indexed ranks must not be filled by interpolation.
 - All currently indexed selectable choices remain attached to their individual prompt records. A scene-level gate, automatic point award, story choice, quest completion or optional hangout must not be fabricated as a selectable CP answer.
@@ -262,3 +262,33 @@ Additional pages checked to classify exclusions: Teddie/Star is explicitly autom
 - **Aeon / Marie:** the inspected rank-up answer tables list zero-point choices; no point-bearing answer optimization is established by this page.
 
 These flags refine the audit decision: the wiki family is a strong base-CP source, but every transition still needs its own completeness check. A transition with a missing answer label, conditional prompt, branch split or page-level omission cannot be promoted to complete merely because the rest of the page has a full table.
+
+## Transition-by-transition ingestion batch — 2026-12-07
+
+### Accepted additions and cross-checks
+
+The canonical answer array now contains four additional player-initiated dialogue transitions for the Magician link, plus a second registered source on its existing Rank 4→5 and Rank 5→6 records. The four new records are Rank 6→7, 7→8, 8→9 and 9→10. They were transcribed from the corresponding P4G rank-up sections on the already-registered Megami Tensei Wiki Gameplay page. Each table explicitly labels the values as Base Points.
+
+- **Rank 6→7:** all three first-prompt responses are retained, including the Understanding 3 and Expression 3 option gates; the second prompt has three tied +15 CP answers. The rank-level threshold is 30 points.
+- **Rank 7→8:** all responses are retained. A third prompt appears only if the player chose “You were just upset” in the previous rank event; that dependency is encoded rather than flattened into an always-present prompt. All listed choices are 0 CP. Rank-level threshold: 30 points.
+- **Rank 8→9:** all listed responses are retained; the best listed answer is +15 CP, with two +10 CP alternatives in the second prompt. Rank-level threshold: 20 points.
+- **Rank 9→10:** both listed prompts and every response are retained; all are 0 CP. The separate post-max-rank January Ultimate Persona event is excluded. Rank-level threshold: 40 points.
+
+The source page also independently matches the existing TenSquare3 answer text and base CP for the Magician Rank 4→5 and Rank 5→6 records. This is recorded as an additional source, but the records retain their conservative single-source confidence label because the guidebook-derived wiki is not independent direct gameplay capture.
+
+### Best currently selectable alternatives
+
+The newly ingested Magician Rank 6→7 record has three tied +15 CP choices in its second prompt; these choices have no listed stat gates. Its first-prompt stat-gated choices are all 0 CP. Rank 7→8 and Rank 9→10 contain only 0 CP responses. Rank 8→9 has a +15 CP best answer in the second prompt. The Rank 7→8 conditional third prompt is shown only when its previous-answer condition is met. No player-specific “currently selectable” claim is made from the old May 28 save snapshot; the app must filter option-level gates against the user's live tracked stats.
+
+### Provenance and limitations
+
+Source: [Megaten Wiki Gameplay page](https://megatenwiki.com/wiki/Gameplay:Yosuke_Hanamura), P4G Rank Up Events and Rank Up Effects/Points sections. The page attributes its Golden Social Link data to the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff / Kadokawa, 2012). It is derivative secondary evidence, not independent corroboration of that guidebook and not direct North American Switch capture. The page's generic 1.5x matching-Arcana statement remains in disagreement with the registered TenSquare3 1.51x value; no multiplier was changed and all ingested CP remains base CP.
+
+This batch does not establish coverage for other links or branches. No inference is made about missing choices, gates or scenes on other pages. Strength Basketball/Soccer and Sun Music/Drama remain separate. Story/automatic, quest-driven, non-point and optional-hangout content remains outside dialogue optimization.
+
+### Updated inventory
+
+- Total canonical records: **43** (37 transition records + 6 separate non-dialogue metadata/progression records).
+- The Magician link now has indexed transitions 3→4 through 9→10 in an unbroken sequence, though the source remains guidebook-derived and platform-ambiguous.
+- Rank 8, 9 and 10 transitions are now indexed only for the Magician link; coverage for all other links remains link/rank-specific and incomplete.
+- The full answer bank remains incomplete. No app UI, save schema, player progress or deployment changes were made.

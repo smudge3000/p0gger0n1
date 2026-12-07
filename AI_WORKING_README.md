@@ -3360,3 +3360,12 @@ See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
 - Page-level omissions remain: optional hangout dialogue, certain winter/special scenes, source placeholders, and non-dialogue progression categories. Only ingest a transition after checking its complete P4G rank-up section and all relevant branch/gate notes.
 - Strength Basketball/Soccer and Sun Music/Drama remain separate. Story/automatic, quest-driven, non-point and optional-hangout content remains outside dialogue optimization.
 - No canonical answer records, app code, tests, save data/schema, or player progress were changed in this source audit. No merge or deployment was performed.
+
+## Social Link transition ingestion checkpoint — 2026-12-07
+
+- Exact documentation HEAD cfc84c51a318dea0cb9fafbfb164d967d8fb412e passed Actions #3560 / run 47731973369: smoke 1,213/1,213; preview integrity 24 scripts / 27 offline assets; desktop/mobile browser QA passed; offline reload passed; browser errors 0; 17 screenshots in artifact 16022300968. Checkout logs confirm the exact SHA.
+- Screenshot review: desktop Social Links layout is clean and responsive; mobile layout stacks the filter, dashboard and answer finder correctly. The mobile capture includes the navigation drawer open, which obscures part of the upper page in the screenshot but does not contradict the passing mobile assertions.
+- First transition-by-transition ingestion batch adds four Magician dialogue records for target Ranks 7–10 from the registered Megami Tensei Wiki P4G Gameplay page. The page also cross-checks the existing Magician Rank 4→5 and 5→6 answer text/base CP.
+- Canonical inventory is now 43 records: 37 transition records and 6 non-dialogue metadata/progression records. Rank 8–10 are represented only for the Magician link; all-link coverage remains incomplete.
+- Preserve the conditional third prompt in the Rank 7→8 event, option-level stat gates, base CP, guidebook-derived lineage, platform ambiguity and 1.5x versus 1.51x multiplier disagreement. No live player-stat snapshot is inferred.
+- Data/research-only update; no UI, tests, save schema, player progress, merge or deployment changes. GitHub Pages only; never Netlify.

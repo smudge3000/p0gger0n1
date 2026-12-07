@@ -2741,3 +2741,7 @@ See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
 ## 2026-12-06 — Social Link answer-source audit
 
 A registered reference family now provides a stronger route for expanding rank-up dialogue records: accessible P4G Gameplay pages with base-point answer tables, rank thresholds and some explicit stat gates. Treat this as guidebook-derived secondary evidence with page-specific omissions and no direct North American Switch verification. Next research work should audit each P4G rank-up section and branch individually, compare against canonical records, and only then add records with complete prompt/choice/gate provenance. Keep Strength Basketball/Soccer and Sun Music/Drama separate. Do not derive base CP from matching-Persona-scaled RPG Site scores. No application changes or canonical data additions were made by the source audit.
+
+### Social Link answer research — first ingestion batch (2026-12-07)
+
+Four source-backed late-rank transitions have been added for one Arcana (target Ranks 7–10), and two existing transitions have a second registered source cross-check. This is the start of transition-level ingestion, not completion. Next: compare the remaining canonical gaps against each registered P4G Gameplay page, preserving all listed responses, rank/option gates, branches, conditions and provenance. No new source sites; no multiplier changes; no merge or deployment.

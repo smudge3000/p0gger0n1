@@ -4127,3 +4127,7 @@ Scope and limits:
 - The wiki's general mechanics page states a 1.5x matching-Arcana multiplier. The registered TenSquare3 source states 1.51x. Keep this as a source discrepancy; do not replace the project's 1.51x value or derive base CP from RPG Site's scaled values.
 - Hisano/Death advances on meeting her regardless of dialogue; Fox/Hermit is quest-driven; Teddie/Star is story-automatic; Fool/Judgement are automatic; Empress progression is request-driven. Keep these outside rank-up dialogue optimization. Adachi's later progression and route decisions are story-dependent; do not turn them into answer optimization.
 - No new source site was added. These are additional pages within the already-registered Megami Tensei Wiki source family.
+
+### Transition-level use — Magician page reviewed 2026-12-07
+
+The already-registered [Gameplay: Yosuke Hanamura](https://megatenwiki.com/wiki/Gameplay:Yosuke_Hanamura) page has now been checked transition by transition. Its P4G Rank 6–10 sections explicitly list Base Points and every response shown in those sections. The rank threshold table lists the required points for target Ranks 7–10. Option gates and the conditional Rank 8 third prompt are recorded at the prompt level. The same page cross-checks the existing Rank 4→5 and Rank 5→6 answers. The later January Ultimate Persona event and evening-hangout content are excluded from rank-up dialogue optimization.

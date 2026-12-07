@@ -782,3 +782,7 @@ No canonical dialogue records, CP values, app code, tests, save structures, play
 ### 2026-12-06 — Page-level gaps retained in the recovered base-CP source
 
 A deeper read of the accessible Megami Tensei Wiki P4G rank-up tables identified specific completeness conditions. The Hanged Man Rank 4 page contains two answer labels with empty parentheses, so their exact wording remains unverified even though the listed CP and Courage 4 / Expression 4 gates are present. The Emperor Rank 7 prompt is conditional on another Social Link being available and is marked unavailable starting in November. Later Moon, Chariot, Priestess and Fortune records have separate relationship/friendship branches that must not be merged. Death ranks on each meeting regardless of answers; the automatic, quest-driven and request-driven links remain outside dialogue optimization. Preserve these as record-level coverage flags; do not infer missing wording, gates or branch behavior.
+
+### 2026-12-07 — Magician Rank 6–10 transition ingestion
+
+Added four complete P4G rank-up answer records (6→7, 7→8, 8→9, 9→10) from the registered Megami Tensei Wiki Gameplay page. All listed selectable answers and explicit option gates are preserved; the Rank 7→8 third prompt is conditional on the prior Rank 6→7 answer. Rank thresholds and base CP are source-labelled. The same page cross-checks existing Magician 4→5 and 5→6 answer wording/CP. The source is guidebook-derived secondary evidence, not direct Switch capture; retain conservative confidence and the 1.5x versus 1.51x multiplier discrepancy.

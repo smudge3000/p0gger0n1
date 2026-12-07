@@ -1686,3 +1686,7 @@ Actions [#3541 / 47725100261](https://github.com/smudge3000/p0gger0n1/actions/ru
 ## Social Link answer research note — 2026-12-06
 
 The registered English-language reference pool now includes accessible P4G rank-up answer tables that explicitly label base point values and document some rank and stat gates. The source is guidebook-derived secondary evidence, not direct North American Switch capture. The research audit records its coverage limits, source lineage and multiplier disagreement. This does not claim complete all-rank coverage; see [the Social Link answer coverage audit](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md).
+
+## Social Link answer research update — 2026-12-07
+
+The first transition-by-transition expansion adds four late-rank answer records for one Arcana and cross-checks two existing records against the registered base-point source. The answer bank remains partial: later-rank coverage for one Arcana does not mean all Social Links are complete. Conditional answers, stat gates and source lineage remain recorded separately. See [the Social Link answer coverage audit](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md).

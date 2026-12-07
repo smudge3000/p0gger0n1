@@ -359,3 +359,11 @@ The individual pages were opened through the registered Social Link index. Cover
 This source family is suitable for a transition-by-transition expansion where the P4G rank-up section lists the full prompt/answer set and any gates. It is not blanket proof of complete coverage: individual pages explicitly omit some optional evening-hangout dialogue and special winter scenes, and some pages contain unexplained stubs or placeholders. No missing data should be inferred. Filter explicit stat gates against the player's actual stats before labelling a best currently selectable answer.
 
 Keep Strength Basketball/Soccer and Sun Music/Drama as distinct branches. Keep story/automatic, quest-driven, non-point, relationship/route-only and optional-hangout material outside dialogue optimization. No canonical records or CP values were added in this source-audit pass.
+
+## 2026-12-07 — First transition-by-transition base-CP ingestion batch
+
+Four missing Magician dialogue transitions were added from the already-registered Megami Tensei Wiki P4G Gameplay page: 6→7, 7→8, 8→9 and 9→10. The source tables explicitly label Base Points, and rank-level thresholds are 30, 30, 20 and 40 points respectively. The 6→7 prompt includes Understanding 3 and Expression 3 option gates; the 7→8 event includes a third prompt conditional on a specific prior answer. All listed zero-point options remain indexed where the page lists them. The separate post-max-rank January Ultimate Persona event is excluded.
+
+The same page matches the existing TenSquare3 wording and base CP for Magician 4→5 and 5→6, so it is added as a second source on those records. Confidence remains conservative: this is a guidebook-derived English wiki, not direct Switch capture or independent verification of the Japanese guidebook. Its generic 1.5x multiplier remains discrepant with TenSquare3's 1.51x; no multiplier change or CP derivation was made.
+
+The best listed responses are tied at +15 CP for the second prompt of 6→7, +15 CP for the second prompt of 8→9, and all 0 CP for 7→8 and 9→10. The 7→8 conditional prompt is represented with its prior-answer dependency. The app must use current tracked stats to filter option gates; the old May 28 save snapshot is not treated as current player state. See SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md for the full record-level disposition.
