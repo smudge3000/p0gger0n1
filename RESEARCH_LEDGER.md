@@ -1,3 +1,13 @@
+## Social Link answer coverage baseline and product spoiler clarification — 2026-12-06
+
+The current `data/social-progression.js` contains 39 records: 33 rank-transition records and six separate story/quest/deadline/lockout metadata records. The rank-transition records target ranks 2–7 only; no Rank 8–10 transitions are indexed. Rank 5–7 coverage is partial and uneven. These counts are record counts, not proof of complete prompt/answer coverage. See [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md).
+
+The answer finder now has a candidate **All ranks** browsing mode that does not apply the tracked-rank-plus-one availability filter. **Next rank** remains the default. This is a UI visibility correction only; it adds no answer data. The registered TenSquare3 guide remains XBSX-labelled shared Golden evidence, not direct North American Switch capture. No answers were guessed when the registered page could not be retrieved in the current browser attempt.
+
+Product direction: expose the full selected calendar month of practical missables, dungeon deadlines, prerequisites and conditional opportunities. Do not hide practical planning facts based only on the seven-day horizon. Keep actual plot/scene details and dialogue answers behind deliberate reveal controls.
+
+---
+
 ## Current-HEAD verification follow-up — 2026-12-06
 
 - Actions [#3501 / 47717669549](https://github.com/smudge3000/p0gger0n1/actions/runs/47717669549) ran on exact documentation HEAD `4191281135946cf00265daf1df9edea3db2b68ee`. All three jobs passed: smoke **1,214/1,214**, preview integrity (**24 scripts / 27 offline assets**), and desktop/mobile Playwright browser QA. Offline reload passed, browser errors **0**, and screenshot artifact [16015719799](https://github.com/smudge3000/p0gger0n1/actions/runs/47717669549/artifacts/16015719799) was uploaded.
