@@ -1,3 +1,10 @@
+## Social Link answer research — 2026-12-07
+
+The answer bank now contains **116 records**: 110 rank-transition records (106 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. The latest two additions cover Hierophant 1→2 and Justice 5→6, retaining every source-listed response, Base CP, rank gate and option-level stat gate. The answer finder is still a partial guide, not a complete Social Link answer reference.
+
+All newly added data uses already-registered English-language Gameplay pages and preserves guidebook lineage and platform caveats. No source family or save-schema change was added. See [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md). No merge or deployment; fresh exact-HEAD verification is required.
+---
+
 ## Social Link answer expansion — 2026-12-07
 
 The answer bank now contains **114 records**: 108 rank-transition records (104 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. Nine additional source-backed dialogue transitions fill selected earlier-rank gaps in Hierophant, Emperor, Chariot, Priestess and Fortune. The Fortune records retain the separate relationship-reversal decision and two independently labelled romance flags; the later conditional prompt requires both flags. The Emperor source explicitly lists no ordinary Rank 9→10 prompts, so no dialogue record is invented for that transition.
