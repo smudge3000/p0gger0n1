@@ -180,6 +180,14 @@ async function goMobile(page, name) {
     assert.equal(await page.locator('.social-directory-head').evaluate(el => getComputedStyle(el).display), 'none', 'mobile Social Links hides the wide table header');
     assert.ok(await page.locator('.social-directory-cell[data-label="Choices / answers"]').first().isVisible(), 'mobile Social Links keeps the answers section visible and labelled');
     assert.equal(await page.locator('.social-directory-row').first().evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1, 'mobile Social Links stacks the four columns into one readable column');
+    // Screenshot-only cleanup after responsive assertions: close any retained drawer state without changing browser assertions.
+    const screenshotMenu = page.locator('#menuToggle');
+    if (await screenshotMenu.isVisible() && (await page.locator('body').evaluate(el => el.classList.contains('navopen')) || await screenshotMenu.getAttribute('aria-expanded') === 'true')) {
+      await screenshotMenu.click();
+    }
+    await page.waitForFunction(() => !document.body.classList.contains('navopen'), null, { timeout: 10000 });
+    assert.equal(await page.locator('#nav').getAttribute('aria-hidden'), 'true', 'mobile Social Links screenshot captures the closed navigation drawer');
+    await page.evaluate(() => window.scrollTo(0, 0));
     await page.screenshot({ path: path.join(output, 'mobile-social-links.png'), fullPage: true });
     await page.setViewportSize({ width: 1440, height: 1000 });
     await go(page, 'Today');
