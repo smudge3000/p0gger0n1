@@ -1,3 +1,9 @@
+## Social Link answer coverage + full-horizon planning update — 2026-12-06
+
+The canonical Social Link answer bank remains partial. A per-link inventory is recorded in `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`. Current records include dialogue, story, quest and locked progression; these are not interchangeable. Rank 8–10 dialogue transitions are not indexed. The registered TenSquare3 rank-answer page was inaccessible during the latest attempt, and no new source was added or substituted.
+
+The planning UI no longer suppresses practical Social Link milestones, deadlines and temporary lockout/return dates solely because they are more than seven days away. Encounter confirmation remains a separate identity safeguard. Actions #3515 failed on a stale column-label assertion (1,215/1,216); the assertion and full-horizon tests were updated, pending a new exact-head run.
+
 ## Social Link answer coverage baseline and product spoiler clarification — 2026-12-06
 
 The current `data/social-progression.js` contains 39 records: 33 rank-transition records and six separate story/quest/deadline/lockout metadata records. The rank-transition records target ranks 2–7 only; no Rank 8–10 transitions are indexed. Rank 5–7 coverage is partial and uneven. These counts are record counts, not proof of complete prompt/answer coverage. See [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md).
