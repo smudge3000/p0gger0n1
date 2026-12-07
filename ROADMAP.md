@@ -2719,3 +2719,11 @@ See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
 - Registered-source recheck produced partial Rank 5–10 leads for Nanako (ArcanaFuse best choices, no all-choice/base-CP data) and Dojima (RPG Site rank-impacting choices through 9→10, but matching-Persona-scaled values and omitted zero-bonus options). Registered TenSquare3 XBSX and GameFAQs Vita answer pages remained inaccessible.
 - No canonical records were added; do not convert scaled values or best-choice-only entries into complete answer records. Continue only where every selectable response, source-listed base CP, gates and alternatives can be established. Maintain branch separation and provenance.
 - Full-month practical visibility remains implemented for Social Link milestone/deadline references; do not interpret this targeted pass as a fresh exhaustive audit of every planning surface.
+
+
+## Social Link Rank 5–10 evidence follow-up — 2026-12-06
+
+- Reused accessible registered RPG Site guides for Shu / Tower and Adachi / Jester. Shu's page reaches Rank 9→10 but reports matching-Persona-scaled answer values and does not list every selectable alternative. Adachi's page provides partial Rank 1→6 dialogue options; later ranks are story progression, outside dialogue optimization.
+- Dojima / Hierophant and Nanako / Justice retain their prior evidence limits. No source among the accessible registered pages meets the complete canonical requirement of every selectable response, source-listed base CP, gates and currently selectable alternatives.
+- TenSquare3 XBSX and GameFAQs Vita answer pages remain inaccessible. No source discovery, canonical answer additions or inferred values. Continue to preserve branch/platform distinctions and keep 1.51× separate from base CP.
+- Research remains incomplete; no full answer-bank coverage claim. No application/test/data/save changes, merge or deployment. Documentation head `77127c7c069672aaea052c82425063b088c0aea4` passed Actions #3531; code/test checkpoint #3525 remains the last full browser QA checkpoint.
