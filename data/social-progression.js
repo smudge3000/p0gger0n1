@@ -3612,7 +3612,7 @@ const socialProgressionAnswers=[
      }
    ]
  }
-
+,
  // Newly transcribed complete mid-rank tables — registered P4G Gameplay pages.
  {id:'strength-5-6-basketball',arcana:'Strength',character:'Kou',branch:'basketball',branchLabel:'Basketball club',rankFrom:5,rankTo:6,kind:'dialogue',source:'megatenwikiKou',confidence:'single_source',pointUnit:'CP',nextRankPoints:20,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Kou Ichijo. Basketball branch; target Rank 6 threshold: 20 points. Both prompts and all six selectable responses are retained, including all zero-point choices. The table explicitly labels Base Points.',prompts:[
   {text:'Hey. Practice over already?',choices:[{text:"It's been over for hours.",points:0},{text:"You've got some nerve...",points:5},{text:'Something wrong?',points:5}]},
@@ -3658,7 +3658,8 @@ const socialProgressionAnswers=[
  {id:'emperor-9-10-no-prompt',arcana:'Emperor',character:'Kanji',rankFrom:9,rankTo:10,kind:'no-prompt',source:'megatenwikiKanji',confidence:'single_source',nextRankPoints:0,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Kanji Tatsumi. The page explicitly states “No prompts” after the ordinary Rank 9 event and before the Rank 10 section. Represent this as a source-listed no-prompt transition, not an empty dialogue record. Target Rank 10 threshold is 0 points. The separate post-max event is excluded.'},
 
 ];
-{id:'strength-9-10-soccer-no-prompt',arcana:'Strength',character:'Daisuke',branch:'soccer',branchLabel:'Soccer club',rankFrom:9,rankTo:10,kind:'no-prompt',source:'megatenwikiDaisuke',confidence:'single_source',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Daisuke Nagase. The page explicitly states that the Soccer Rank 9 event has no prompts for the following rank-up. Represent this as a source-listed no-prompt transition, not an empty dialogue record. Target Rank 10 threshold is 30 points.'},
+{id:'strength-9-10-soccer-no-prompt',arcana:'Strength',character:'Daisuke',branch:'soccer',branchLabel:'Soccer club',rankFrom:9,rankTo:10,kind:'no-prompt',source:'megatenwikiDaisuke',confidence:'single_source',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Daisuke Nagase. The page explicitly states that the Soccer Rank 9 event has no prompts for the following rank-up. Represent this as a source-listed no-prompt transition, not an empty dialogue record. Target Rank 10 threshold is 30 points.'}
+];
 const socialProgressionTriggeredAnswers=[
  {id:'nanako-post-void-quest-omelette',character:'Nanako',arcana:'Justice',kind:'triggered-story',
   trigger:{type:'dungeon-clear',dungeon:'Void Quest',windowStart:'2011-08-01',windowEnd:'2011-08-12',description:'Appears after the player clears Void Quest; this is a game-state trigger, not a fixed calendar-date event.'},
