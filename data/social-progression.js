@@ -17,6 +17,7 @@ const socialProgressionSources={
  ,megatenwikiAdachi:{label:'Megami Tensei Wiki · Gameplay: Tohru Adachi',url:'https://megatenwiki.com/wiki/Gameplay:Tohru_Adachi',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'}
  ,megatenwikiAyane:{label:'Megami Tensei Wiki · Gameplay: Ayane Matsunaga',url:'https://megatenwiki.com/wiki/Gameplay:Ayane_Matsunaga',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'}
  ,megatenwikiYumi:{label:'Megami Tensei Wiki · Gameplay: Yumi Ozawa',url:'https://megatenwiki.com/wiki/Gameplay:Yumi_Ozawa',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'}
+ ,megatenwikiMarie:{label:'Megami Tensei Wiki · Gameplay: Marie',url:'https://megatenwiki.com/wiki/Gameplay:Marie',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'}
  ,megatenwikiAi:{label:'Megami Tensei Wiki · Gameplay: Ai Ebihara',url:'https://megatenwiki.com/wiki/Gameplay:Ai_Ebihara',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'}
  ,megatenwikiShu:{label:'Megami Tensei Wiki · Gameplay: Shu Nakajima',url:'https://megatenwiki.com/wiki/Gameplay:Shu_Nakajima',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'},
  megatenwikiNanako:{label:'Megami Tensei Wiki · Gameplay: Nanako Dojima',url:'https://megatenwiki.com/wiki/Gameplay:Nanako_Dojima',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'},
@@ -3386,12 +3387,12 @@ const socialProgressionAnswers=[
    "rankFrom": 2,
    "rankTo": 3,
    "kind": "dialogue",
-   "source": "megatenwiki",
+   "source": "megatenwikiMarie",
    "confidence": "single_source",
    "pointUnit": "CP",
    "nextRankPoints": 10,
    "matchingArcanaMultiplier": 1.51,
-   "sourceNote": "P4G Gameplay: Marie. Aeon Rank 3 requires 10 points and the page notes this event is time-gated until May 1. All seven prompts and all twenty selectable responses are retained. Summer-specific wording alternatives in the source are noted as platform/source variants and are not collapsed into one asserted scene.",
+   "sourceNote": "P4G Gameplay: Marie. Aeon Rank 3 requires 10 points and the page notes this event is time-gated until May 1. All seven prompts and all eighteen selectable responses are retained. Summer-specific wording alternatives in the source are noted as platform/source variants and are not collapsed into one asserted scene.",
    "prompts": [
      {
        "text": "Hey, what do you do in the city?",
@@ -3509,7 +3510,7 @@ const socialProgressionAnswers=[
    "rankFrom": 3,
    "rankTo": 4,
    "kind": "dialogue",
-   "source": "megatenwiki",
+   "source": "megatenwikiMarie",
    "confidence": "single_source",
    "pointUnit": "CP",
    "nextRankPoints": 15,
