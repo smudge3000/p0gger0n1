@@ -4134,7 +4134,7 @@ The already-registered [Gameplay: Yosuke Hanamura](https://megatenwiki.com/wiki/
 
 ## Social Link late-rank answer ingestion — 2026-12-06
 
-The following individual Gameplay pages were already registered under the Megami Tensei Wiki English-language source family and were used for the latest 22-transition answer-data batch. Exact links are stored in data/social-progression.js source metadata for each new record:
+The following individual Gameplay pages were already registered under the Megami Tensei Wiki English-language source family and were used for the latest 23-transition answer-data batch. Exact links are stored in data/social-progression.js source metadata for each new record:
 
 - [Gameplay: Chie Satonaka](https://megatenwiki.com/wiki/Gameplay:Chie_Satonaka)
 - [Gameplay: Yukiko Amagi](https://megatenwiki.com/wiki/Gameplay:Yukiko_Amagi)
