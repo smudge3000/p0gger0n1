@@ -2,6 +2,16 @@
 
 ## Social Link Gameplay-page evidence disposition — 2026-12-07
 
+The current Social Link answer expansion reuses only already-registered English-language Megami Tensei Wiki Gameplay pages. The individual Marie Gameplay page now has its own source key (`megatenwikiMarie`) pointing to the existing registered page; this is a source-key normalization, not source discovery or a new source family.
+
+The newly transcribed rank-up tables are P4G-labelled and attribute Golden Social Link data to the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff / Kadokawa, 2012). Treat them as guidebook-derived English secondary evidence, not independent corroboration of the guidebook or direct North American Nintendo Switch capture. The pages explicitly label Base Points; keep these separate from the 1.5× versus 1.51× matching-Arcana multiplier discrepancy.
+
+Page completeness matters: the Daisuke page explicitly states a no-prompt Strength transition, which is classified separately. The Sayoko page's Devil Rank 2 table is complete and indexed; the following Devil Rank 3 table contains one selectable response with a blank Base CP cell, so Devil Rank 3→4 is not ingested as complete and the value must not be inferred.
+
+---
+
+## Social Link Gameplay-page evidence disposition — 2026-12-07
+
 The current Social Link answer expansion reuses only previously registered English-language Megami Tensei Wiki Gameplay pages for Kou Ichijo, Daisuke Nagase, Ayane Matsunaga, Yumi Ozawa, Tohru Adachi, Marie, Naoki Konishi, Shu Nakajima and Sayoko Uehara. Their source keys and exact page URLs are already present in `data/social-progression.js`; no source family or new source was added.
 
 The newly transcribed rank-up tables are P4G-labelled and attribute Golden Social Link data to the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff / Kadokawa, 2012). Treat them as guidebook-derived English secondary evidence, not independent corroboration of the guidebook or direct North American Nintendo Switch capture. The pages explicitly label Base Points; keep these separate from the 1.5× versus 1.51× matching-Arcana multiplier discrepancy.
