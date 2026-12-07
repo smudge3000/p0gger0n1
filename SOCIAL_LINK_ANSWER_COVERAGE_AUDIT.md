@@ -103,3 +103,26 @@ Two already-registered sources were readable in this pass, but neither supplies 
 - The registered TenSquare3 XBSX rank-answer URL and registered GameFAQs Vita Social Links URL both failed direct retrieval in this pass. The Vita source remains platform-labelled supplementary evidence, not direct North American Switch capture.
 - Consequently, no new dialogue records were added from these pages in this batch. Their supported rank/answer leads are preserved here for a later claim-level cross-check; unsupported base CP values, omitted alternatives and unlisted scene choices remain gaps. No source-pool expansion occurred.
 
+## Registered-source retry and Rank 5–10 findings — 2026-12-06
+
+### Nanako / Justice — ArcanaFuse
+
+The registered ArcanaFuse page is now directly readable. It labels Rank 1 automatic with no point-bearing choices, and supplies one recommended answer for each rank 2–10. It also lists Expression 3 as the start gate for Rank 4 and Expression 5 for Rank 6. Its coverage is useful for checking that later-rank scenes exist and for identifying candidate best responses, but it does not enumerate every selectable response, base CP, or a complete set of alternative choices. Therefore it cannot populate canonical all-choice dialogue records. Keep the Rank 5–10 answers as research leads only.
+
+### Dojima / Hierophant — RPG Site
+
+The registered RPG Site page is directly readable and lists rank-impacting choices for every transition from 1→2 through 9→10. It includes the later Rank 5→6, 6→7, 7→8, 8→9 and 9→10 dialogue prompts, plus an option requiring Courage 5 at 7→8. It states that the displayed values are what the player receives with a Hierophant Persona present, and that unlisted choices award no bonus. Thus its +2/+3 values are matching-Persona-scaled values, not base CP; and its list omits zero-bonus selectable alternatives. It is a strong rank/prompt/best-choice cross-check, but insufficient for canonical records requiring every selectable response and source-listed base CP. Do not reverse-engineer base CP by dividing or rounding the displayed values.
+
+### Registered GameFAQs retry
+
+The registered TenSquare3 XBSX `Social Links - Rank Up Events: Base Values and Responses` URL and the registered GameFAQs Vita Social Links URL both remained inaccessible on direct retry. Keep XBSX and Vita provenance distinct. Access failure is not evidence that a rank, answer, or choice does not exist.
+
+### Canonical disposition
+
+No new dialogue records were added in this pass. The accessible pages do not satisfy the required all-selectable-responses plus base-CP evidence standard. The canonical inventory remains 33 transition records plus six separate non-dialogue metadata records, with target ranks 2–7 represented and no Rank 8–10 dialogue transitions indexed. Rank 5–10 leads now exist for Nanako and Dojima, but they are not canonical answer records. No full Rank 1–10 answer coverage claim is warranted.
+
+Preserve Basketball and Soccer Strength branches separately; preserve Music and Drama Sun branches separately; keep the matching-Arcana 1.51× multiplier separate from base CP. Story, automatic, quest, non-point and optional-hangout records remain outside dialogue optimization.
+
+### Verification and scope
+
+Actions #3525 / run `47720264673` passed on exact head `3acabcff38dcd997455126c660496dc2cbf33a6d`: smoke, preview integrity and desktop/mobile browser QA. Browser QA reports offline reload passed with 30 cached assets, zero browser errors, and 17 screenshots (artifact `16017001854`). No app/test/data/save-schema changes were made in this research-only pass. The full-month Social Link practical milestone/deadline horizon remains in place; this targeted source pass is not a fresh exhaustive audit of every calendar, missable and dungeon-planning surface. No merge or deployment.
