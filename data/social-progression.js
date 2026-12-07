@@ -3579,6 +3579,40 @@ const socialProgressionAnswers=[
      }
    ]
  }
+,
+ {
+   "id": "devil-2-3",
+   "arcana": "Devil",
+   "character": "Sayoko",
+   "rankFrom": 2,
+   "rankTo": 3,
+   "kind": "dialogue",
+   "source": "megatenwikiSayoko",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 0,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Sayoko Uehara. Devil Rank 3 threshold is 0 points. The Rank 2 source table lists one prompt and all three selectable responses with complete Base CP. Do not confuse this with the following Rank 3 table, whose third prompt has one blank Base CP cell and remains un-ingested as a complete transition.",
+   "prompts": [
+     {
+       "text": "Would you like to study with me? Perhaps a subject that they don't teach in school, if you catch my drift...?",
+       "choices": [
+         {
+           "text": "What do you mean?",
+           "points": 5
+         },
+         {
+           "text": "I'm not interested.",
+           "points": 5
+         },
+         {
+           "text": "Please, by all means.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ }
 ];
 const socialProgressionTriggeredAnswers=[
  {id:'nanako-post-void-quest-omelette',character:'Nanako',arcana:'Justice',kind:'triggered-story',
