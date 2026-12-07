@@ -1835,7 +1835,8 @@ const socialProgressionAnswers=[
    {text:'> Ai paid for everything with a gold card...',choices:[{text:'Got money to burn?',points:0},{text:'...Whose card is that?',points:0}]}
   ]
  },
-];
+,
+
 
  {
    "id": "strength-1-2-basketball",
@@ -1901,7 +1902,6 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
  },
  {
    "id": "strength-2-3-basketball",
@@ -1967,7 +1967,6 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
  },
  {
    "id": "strength-1-2-soccer",
@@ -2020,7 +2019,6 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
  },
  {
    "id": "strength-2-3-soccer",
@@ -2068,7 +2066,6 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
  },
  {
    "id": "sun-1-2-music",
@@ -2141,7 +2138,6 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
  },
  {
    "id": "sun-2-3-music",
@@ -2203,7 +2199,6 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
  },
  {
    "id": "sun-1-2-drama",
@@ -2260,7 +2255,6 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
  },
  {
    "id": "sun-2-3-drama",
@@ -2331,7 +2325,6 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
  },
  {
    "id": "jester-1-2",
@@ -2361,7 +2354,6 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
  },
  {
    "id": "aeon-1-2",
@@ -2493,7 +2485,6 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
  },
  {
    "id": "hanged-man-2-3",
@@ -2548,7 +2539,6 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
  },
  {
    "id": "tower-2-3",
@@ -2616,7 +2606,6 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
  },
  {
    "id": "strength-3-4-soccer-no-prompt",
@@ -2633,6 +2622,7 @@ const socialProgressionAnswers=[
    "sourceNote": "P4G Gameplay: Daisuke Nagase. The page explicitly states that this rank has no prompts between the Rank 2 dialogue table and the Rank 4 table. Preserve this as a source-listed no-prompt finding, not an empty dialogue answer set. The target Rank 4 threshold is 10 points."
  }
  },
+]; 
 const socialProgressionTriggeredAnswers=[
  {id:'nanako-post-void-quest-omelette',character:'Nanako',arcana:'Justice',kind:'triggered-story',
   trigger:{type:'dungeon-clear',dungeon:'Void Quest',windowStart:'2011-08-01',windowEnd:'2011-08-12',description:'Appears after the player clears Void Quest; this is a game-state trigger, not a fixed calendar-date event.'},
