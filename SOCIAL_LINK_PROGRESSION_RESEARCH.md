@@ -1,6 +1,6 @@
 ## Full-rank inventory and practical visibility follow-up — 2026-12-06
 
-The current canonical inventory is partial and must not be described as a complete Rank 1–10 answer guide. It now has 76 total records: 70 rank-transition records (66 dialogue, 4 story/quest/locked) and 6 separate progression/metadata records. Late-rank transitions are now indexed across multiple links, including both Strength branches and both Sun branches; many links and ranks remain incomplete. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
+The current canonical inventory is partial and must not be described as a complete Rank 1–10 answer guide. It now has 87 total records: 81 rank-transition records (77 dialogue, 4 story/quest/locked) and 6 separate progression/metadata records. Late-rank transitions are now indexed across multiple links, including both Strength branches and both Sun branches; many links and ranks remain incomplete. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
 
 Practical Social Link milestones, cutoffs, conservative targets and temporary story lockout/return dates remain visible beyond seven days. Encounter identity confirmation still gates character-specific details. Plot/scene details remain protected. The TenSquare3 rank-answer URL remains inaccessible; the already-registered Megami Tensei Wiki Gameplay pages were independently accessible for the specific links listed in the latest audit. No new source family was added and no answers were guessed.
 
@@ -416,3 +416,10 @@ The two existing registered P4G Gameplay pages were inspected independently: [Ay
 Ayane's page says the friendship route has no prompts for Rank 8→9 and the subsequent rank has no prompts; neither absence was turned into invented dialogue. The romance-only Rank 8→9 prompt and its Courage 5 choice gate are retained. Yumi's Rank 9→10 second prompt is explicitly conditional on choosing “Hug her” in the first prompt; its Courage 5 requirement remains attached only to the final option. All listed Base CP values and rank thresholds are stored separately.
 
 Both pages identify the Japanese *Persona 4 The Golden: The Complete Guide* as their Golden information lineage. They are English guidebook-derived secondary evidence and do not identify a North American Switch build. Optional evening hangout tables remain metadata-only and were not ingested as rank-up answers. This is not complete Sun coverage or complete all-link coverage.
+
+
+## Moon route and Tower late-rank answer expansion — 2026-12-07
+
+Added eight Moon dialogue records from the already-registered Ai Ebihara page: Rank 6→7, 7→8, 8→9 and 9→10, separately for the Boyfriend and Non-Boyfriend routes. Both route variants are shown with explicit labels because the existing save schema does not record which Rank 6 route the player selected; no route is inferred. The source-listed repeat-until-selected behaviors are documented. The Boyfriend Rank 8→9 “Broken” outcome is preserved as a non-numeric result and rendered as “Broken,” not converted into a CP number. The Non-Boyfriend Rank 9→10 romance decision remains a zero-CP relationship unlock.
+
+Added three Tower dialogue records from the already-registered Shu Nakajima page: Rank 7→8, 8→9 and 9→10. All prompts and listed choices are retained; the Expression 5 requirement remains attached only to the relevant option. The intervening Rank 8.5 visit scene is a separate story progression requirement, not a rank-up dialogue prompt, and is excluded. Both pages are guidebook-derived English secondary evidence with no North American Switch build identified. This does not establish complete Moon or Tower coverage.
