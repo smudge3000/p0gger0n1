@@ -875,3 +875,21 @@ Added eleven transition-level dialogue records from two already-registered Megam
 Reused the registered Megami Tensei Wiki Gameplay pages to ingest nine complete mid-rank dialogue transitions (Strength Basketball/Soccer and Sun Music/Drama) and two explicit no-prompt transitions (Soccer 9→10; Emperor 9→10). No source discovery or source-family expansion. The current canonical answer collection is 160 rank-transition records: 154 dialogue, 3 story/quest/locked, 3 no-prompt. The separate six triggered-story/progression metadata records remain separate.
 
 The remaining Devil 3→4 Base CP gap is unresolved: the registered Sayoko Gameplay page leaves one response's Base CP blank, and no other registered source provides a complete Base CP value. Full per-link gap classification is ongoing; this batch is not a completion claim. Preserve guidebook lineage, platform caveats, branch/route distinctions, option gates, the 1.5×/1.51× discrepancy, and metadata-only optional hangouts.
+
+
+## Social Link research-first Pass 3 — 2026-12-07
+
+Starting branch HEAD: `5aac255e2d9ca03ff2ce54216a05d882d73b8c21`. Actions #3826 / run `47798151644` succeeded on this exact SHA for Node smoke tests only; this is not a full preview-integrity/browser-QA pass.
+
+
+## Pass 3 — registered-source recovery and runtime inventory correction (2026-12-07)
+
+The already-registered Gameplay pages for Yosuke, Ai, Marie, Naoto, Sayoko and Dojima were successfully reopened. This supersedes the earlier access-failure note for these pages and is not new source discovery. The pages remain guidebook-derived English secondary evidence, not direct North American Switch capture or independent corroboration of the Japanese guidebook. Optional evening-hangout content remains excluded.
+
+Source-level findings are recorded in the consolidated working file. Yosuke's page supplies complete rank-up tables for the two stated gaps, with Base Points (not RPG Site's matching-Persona-scaled values). Ai's page supplies the missing Rank 3–6 tables, including Strength stat effects, a prior-choice-dependent bonus, reversal/repair logic and the Boyfriend/Non-Boyfriend fork. Marie's page supplies the Rank 5–9 tables, mandatory +10 progression bonuses as metadata, and friendship/romance branches. Naoto's page supplies Rank 1–3 tables; Knowledge 5 and Courage 5 are initial access requirements, not early rank-up thresholds.
+
+Marie source conflict: RPG Site says no bonus-point choices are listed for its 6→7 and 7→8 entries, while the Gameplay page lists +15 Base CP choices in its Rank 6 and Rank 7 tables. Preserve both claims and their different point bases. Sayoko's Rank 3 table still has one blank Base CP cell. Its page also shows a Rank 7 table with one +5/+10 prompt followed by “This rank has no prompts” before Rank 9; reconcile the rank-heading convention before assigning the no-prompt statement to a rankFrom/rankTo ID.
+
+**Runtime inventory correction:** the current `data/social-progression.js` blob `7e018189c7192c81f183d5f6247f11a088e3f0ac` contains 104 rank-transition objects in `socialProgressionAnswers`, not 160. It contains one triggered-answer record (Nanako) and five deadline records (Jester, Aeon, Justice, Hierophant and general final window); these are not six Teddie metadata records. Only `star-3-4` is a Teddie transition in that file, and `data/expansion.js` has only the Star/Teddie directory entry. The current answer array also contains only three Hierophant transitions (`hierophant-1-2`, `hierophant-3-4`, `hierophant-4-5`), not all nine Dojima transitions claimed in earlier instructions/docs.
+
+The prior 160/166 totals, six-Teddie-record claim and Dojima-complete claim are not supported by the current runtime files. This blocks research closure. Do not edit application data/UI/tests/save schema during this phase; reconcile the runtime array and all documented counts first. Research remains OPEN. No website population, merge or deployment.

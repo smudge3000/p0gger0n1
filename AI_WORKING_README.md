@@ -3429,3 +3429,13 @@ See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
 ## Social Link remaining-gap retrieval checkpoint — 2026-12-07
 
 The next pass attempted to continue only the explicit gaps in the 22-page transition matrix. The already-registered Gameplay pages needed for those gaps were not retrievable through the current page access path, and the repository's existing source register did not provide complete replacement tables. No answer rows were added and no missing transition was reclassified as no-prompt. Remaining gaps and the access limitation are recorded in [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md). Do not repeat completed ingestion or use new sources; resume only when the existing registered evidence is accessible. No save-schema change, merge or deployment.
+
+
+## Current Social Link continuation — Pass 3 (2026-12-07)
+
+- Branch `gameplay-feedback/v0.8.37-persona-qa`; starting HEAD `5aac255e2d9ca03ff2ce54216a05d882d73b8c21`.
+- Actions #3826 / run `47798151644` succeeded on exact HEAD for Node smoke tests only; not full preview/browser QA.
+- Registered Gameplay pages for Yosuke, Ai, Marie, Naoto, Sayoko and Dojima are accessible again; no new source discovery.
+- Runtime `socialProgressionAnswers` has 104 transition objects, not 160. Only `star-3-4` is a Teddie transition; one triggered-answer record is Nanako and five deadline records are not Teddie metadata. Only three Hierophant records exist, not nine.
+- Marie source disagreement retained; Sayoko blank Base CP unresolved; no-prompt rank mapping requires reconciliation.
+- Research remains open. Do not edit app data/UI/tests/save schema, merge or deploy. Keep the consolidated repository research file canonical.

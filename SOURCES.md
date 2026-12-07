@@ -4228,3 +4228,8 @@ The following individual pages are within the already-registered English-languag
 - Teddie / Star: https://www.rpgsite.net/feature/9840-persona-4-golden-social-link-unlocks-for-fool-star-and-judgement-investigation-team-teddie-igor
 
 Consolidated findings, per-link limitations and remaining gaps are maintained in [Inaba_Log_Social_Link_Research_Working_2026-12-07.md](Inaba_Log_Social_Link_Research_Working_2026-12-07.md) at the repository root.
+
+
+## Social Link Pass 3 — registered-page access recovery (2026-12-07)
+
+Already-registered Gameplay pages for Yosuke, Ai, Marie, Naoto, Sayoko and Dojima were successfully reopened; no new source discovery. These remain guidebook-derived English secondary evidence, not direct North American Switch capture. Optional evening-hangout content remains excluded. Marie's RPG Site no-bonus-choice statements conflict with +15 Base CP choices in the Gameplay page's Rank 6/7 tables. Sayoko's Rank 3 table still has a blank Base CP cell; its Rank 7/8 no-prompt statement needs rank-heading reconciliation. Current runtime inventory is 104 rank-transition objects, not the 160 claimed in older docs; see the Pass 3 coverage audit.

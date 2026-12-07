@@ -240,3 +240,41 @@ Before marking research complete:
 - Only after every gap is complete or explicitly source-limited with a documented reason may a separate implementation phase be considered.
 
 **No website content, app data, UI, tests or save schema was changed in this research pass. No merge or deployment was performed.**
+
+
+## Pass 3 source findings — 2026-12-07
+
+All pages below were already registered; no new source discovery:
+- Yosuke: https://megatenwiki.com/wiki/Gameplay:Yosuke_Hanamura
+- Ai: https://megatenwiki.com/wiki/Gameplay:Ai_Ebihara
+- Marie: https://megatenwiki.com/wiki/Gameplay:Marie
+- Naoto: https://megatenwiki.com/wiki/Gameplay:Naoto_Shirogane
+- Sayoko: https://megatenwiki.com/wiki/Gameplay:Sayoko_Uehara
+- Dojima: https://megatenwiki.com/wiki/Gameplay:Ryotaro_Dojima
+
+**Yosuke:** the Rank 2 table has one prompt/three alternatives (Base CP 15/0/5); Rank 3 has two prompts/six alternatives (0/5/15 and 0/0/0). Thresholds shown are 0 for Rank 2 and 10 for Rank 3. RPG Site is only a selected-answer cross-check and displays matching-Arcana-scaled values.
+
+**Ai:** the Rank 3 table has three prompts/nine alternatives (5/5/0; 5/10; 0/0/0/0). Rank 4 has two prompts; one grants Strength rather than Social Link CP, and the later +15 alternatives depend on the preceding selection. Rank 5 has three prompts/nine alternatives (5/5/5; 0/5/0/5; 0/0), including a reversal option and a prior-answer/follow-up requirement before the next rank. Rank 6 has four prompts/ten alternatives, all 0 CP, and establishes the separate Boyfriend/Non-Boyfriend routes. Preserve repair conditions and route flags.
+
+**Marie:** Rank 5 has four prompts/nine alternatives, all 0 CP, plus a mandatory +10 progression event before Rank 6. Rank 6 has six prompts/fifteen alternatives, including two +15 options. Rank 7 has eight prompts/nineteen alternatives, including two +15 options. Rank 8 has two prompts/five alternatives, all 0. Rank 9 has four prompts/ten alternatives with friendship/romance branching and a mandatory +10 progression event before Rank 10. Keep Rank 10 friendship/romance follow-ups distinct. RPG Site's no-bonus-choice claims for 6→7 and 7→8 conflict with the Gameplay page's +15 Base CP options in its Rank 6/7 tables.
+
+**Naoto:** Rank 1 has two prompts/six alternatives, all 0 CP. Rank 2 has three prompts/nine alternatives (0/0/5; 0/0/0; 5/0/10). Rank 3 has two prompts/six alternatives (10/0/5; 0/0/0). Knowledge 5, Courage 5 and the initial item-retrieval step are initial-access requirements, not rank-up thresholds for these transitions. The page explicitly omits some winter friendship dialogue and optional evening-hangout dialogue; do not treat those as early-rank gaps.
+
+**Sayoko:** the Rank 3 table confirms the blank Base CP cell remains unresolved. The Rank 7 table has one prompt with +5/+10 choices, followed by “This rank has no prompts” before Rank 9. Preserve the source wording and reconcile the rank-heading crosswalk before assigning a no-prompt transition ID.
+
+**Teddie correction:** the six records previously described as Teddie metadata are not Teddie-specific. The runtime file has one Nanako triggered-answer record and five deadline records for other links/general availability. Only `star-3-4` is a Teddie transition; `data/expansion.js` has a Star/Teddie directory entry only.
+
+**Runtime count correction:** `socialProgressionAnswers` has 104 rank-transition objects, not 160. The current array has only three Hierophant transitions, not all nine Dojima transitions. The prior 160/166 totals and Dojima-complete claim must be treated as stale until reconciled against the runtime array. No application data was edited.
+
+
+## Pass 3 — registered-source recovery and runtime inventory correction (2026-12-07)
+
+The already-registered Gameplay pages for Yosuke, Ai, Marie, Naoto, Sayoko and Dojima were successfully reopened. This supersedes the earlier access-failure note for these pages and is not new source discovery. The pages remain guidebook-derived English secondary evidence, not direct North American Switch capture or independent corroboration of the Japanese guidebook. Optional evening-hangout content remains excluded.
+
+Source-level findings are recorded in the consolidated working file. Yosuke's page supplies complete rank-up tables for the two stated gaps, with Base Points (not RPG Site's matching-Persona-scaled values). Ai's page supplies the missing Rank 3–6 tables, including Strength stat effects, a prior-choice-dependent bonus, reversal/repair logic and the Boyfriend/Non-Boyfriend fork. Marie's page supplies the Rank 5–9 tables, mandatory +10 progression bonuses as metadata, and friendship/romance branches. Naoto's page supplies Rank 1–3 tables; Knowledge 5 and Courage 5 are initial access requirements, not early rank-up thresholds.
+
+Marie source conflict: RPG Site says no bonus-point choices are listed for its 6→7 and 7→8 entries, while the Gameplay page lists +15 Base CP choices in its Rank 6 and Rank 7 tables. Preserve both claims and their different point bases. Sayoko's Rank 3 table still has one blank Base CP cell. Its page also shows a Rank 7 table with one +5/+10 prompt followed by “This rank has no prompts” before Rank 9; reconcile the rank-heading convention before assigning the no-prompt statement to a rankFrom/rankTo ID.
+
+**Runtime inventory correction:** the current `data/social-progression.js` blob `7e018189c7192c81f183d5f6247f11a088e3f0ac` contains 104 rank-transition objects in `socialProgressionAnswers`, not 160. It contains one triggered-answer record (Nanako) and five deadline records (Jester, Aeon, Justice, Hierophant and general final window); these are not six Teddie metadata records. Only `star-3-4` is a Teddie transition in that file, and `data/expansion.js` has only the Star/Teddie directory entry. The current answer array also contains only three Hierophant transitions (`hierophant-1-2`, `hierophant-3-4`, `hierophant-4-5`), not all nine Dojima transitions claimed in earlier instructions/docs.
+
+The prior 160/166 totals, six-Teddie-record claim and Dojima-complete claim are not supported by the current runtime files. This blocks research closure. Do not edit application data/UI/tests/save schema during this phase; reconcile the runtime array and all documented counts first. Research remains OPEN. No website population, merge or deployment.
