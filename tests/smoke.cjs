@@ -309,6 +309,7 @@ b.setDate('2012-02-14');b.shiftDay(1);check('jump skipped late dates',b.state.da
 b.setDate('2012-03-01');check('skipped day no plan',b.strategistFillPlan()===0&&output().includes('No regular playable day'));
 for(const arc of ['Magician','Jester','Aeon','Emperor']){const link=b.linkDirectory.find(x=>x[0]===arc);if(link)b.confirmIdentityByName(link[1]);}
 b.setDate('2011-05-23');b.setPath('links.Magician',3);b.go('Social links');check('Social Link choices are consolidated under Choices / answers',output().includes('data-label="Choices / answers"')&&!output().includes('class="rank-answer"')&&b.rankChoiceCard('Magician',3).includes('Choice 2'));
+b.setSocialAnswerArcana('All');b.setSocialAnswerRank('All ranks');const allSocialRanks=b.socialProgressionPage();check('Social Link all-ranks view exposes researched future ranks beyond current progress',allSocialRanks.includes('Rank 5 → 6')&&allSocialRanks.includes('Rank 6 → 7'));b.setSocialAnswerRank('Next rank');const nextSocialRanks=b.socialProgressionPage();check('Social Link next-rank default remains scoped to tracked progress',nextSocialRanks.includes('Rank 3 → 4')&&!nextSocialRanks.includes('Rank 5 → 6'));
 check('maxed link no next answer',b.rankChoiceCard('Magician',10)==='');
 check('friendship and romance distinct',b.rankChoiceCard('Chariot',8).includes('friendship')&&b.rankChoiceCard('Chariot',8).includes('romance'));
 check('late data cached',sw.includes('./data/late-calendar.js'));
