@@ -470,3 +470,31 @@ The source page confirms that Strength Basketball and Soccer use different point
 ### Status and next action
 
 The current 155-record inventory is unchanged by this review. The answer bank is **not complete**. The next implementation batch should transcribe the five newly confirmed dialogue transitions (Basketball 5→6 and 6→7; Soccer 4→5, 5→6 and 6→7), then the Drama 3→4, 4→5 and 5→6 tables, preserving every listed response and option note. Separately assess the Sun Music Rank 5 event and Emperor Rank 9 no-prompt statement against existing record classification and tests. Do not mark the research closed until those records, the remaining page gaps, and the blank Base CP in Devil 3→4 have been resolved or explicitly documented as source-limited.
+
+
+## Recovered mid-rank tables ingested — 2026-12-07
+
+The complete tables confirmed in the registered Gameplay pages are now transcribed into `data/social-progression.js`:
+
+- Strength / Basketball: 5→6 and 6→7.
+- Strength / Soccer: 4→5, 5→6 and 6→7.
+- Sun / Drama: 3→4, 4→5 and 5→6.
+- Sun / Music: 5→6. The scene-level `Talk to her` / `Leave her alone` decision is stored separately in `sceneChoices`; only the following prompt is a CP-bearing dialogue prompt.
+- Strength / Soccer: 9→10 is explicitly classified as no-prompt, not dialogue.
+- Emperor: 9→10 is explicitly classified as no-prompt, not dialogue.
+
+All selectable responses, including zero-CP options, are retained. Basketball and Soccer, Music and Drama remain separate branches. The Soccer 5→6 Understanding 4 requirement remains attached to that option only; the Soccer 6→7 Expression +3 effect is retained. Sun Music's CP-bearing prompt preserves the Expression +3 and Courage +3 stat gains and the Understanding 3 option gate. Rank thresholds remain separate from option gates.
+
+### Canonical inventory after ingestion
+
+- `socialProgressionAnswers`: **160 rank-transition records** — **154 dialogue**, **3 story/quest/locked**, and **3 no-prompt**.
+- The six separate triggered-story/progression metadata records remain in their own collection; they are not rank-transition answer records.
+- The previous 155-record combined inventory therefore becomes **166 records across both collections** (160 rank transitions + 6 separate triggered-story/progression metadata records).
+
+### Remaining Devil 3→4 limitation
+
+Devil 3→4 remains deliberately un-ingested as complete. The registered Sayoko Gameplay table has a blank Base CP cell for one selectable response. The already-registered RPG Site Adachi/Sayoko-related answer-guide family does not provide an exhaustive Base CP table; its displayed values are matching-Arcana-scaled and omit zero-bonus choices. The registered TenSquare3 XBSX page and GameFAQs Vita page remain inaccessible on the current re-audit. No registered alternative supplies a trustworthy Base CP for that missing response. Do not infer or reverse-engineer it.
+
+### Classification and completeness boundary
+
+The 22 registered individual Gameplay pages have been re-opened and reviewed for rank-up evidence, but the per-link full-gap audit is **still in progress**. Existing source coverage is not uniformly exhaustive: several pages have stubs, missing sections, branch-specific omissions or story/quest-driven progression. Classify explicit no-prompt findings only where the page says so; classify automatic, story, quest and non-point progression separately; keep inaccessible or silent source sections as not yet researched rather than “no event.” Optional hangouts remain metadata-only. The current answer bank is **not complete**, and this ingestion does not authorize merge or deployment.
