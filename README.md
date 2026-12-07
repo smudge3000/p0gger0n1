@@ -1,3 +1,7 @@
+## Research and visibility follow-up — 2026-12-06
+
+Practical Social Link milestones and deadline guidance now remain visible beyond the seven-day horizon, while character-specific detail still respects explicit encounter confirmation. The current answer bank remains partial; the per-link rank inventory and source limitations are in [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md). Actions #3515 failed on its exact head due to one stale smoke-test label; the assertion and full-month visibility regression coverage have been updated, and a new exact-head run is required. No merge or deployment.
+
 ## Current product direction — full-month planning and complete Social Link browsing (2026-12-06)
 
 Show the entire selected month of practical planning information, including missables, dungeon deadlines, prerequisites and conditional opportunities regardless of the seven-day horizon. Reserve deliberate spoiler reveals for plot/scene details and dialogue answers rather than hiding useful planning facts. Social Link answers default to **Next rank**, with an explicit **All ranks** view for all researched future answers. The answer dataset remains incomplete; see [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md).
