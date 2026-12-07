@@ -3416,3 +3416,8 @@ See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
 - Preserve all conditional, prior-answer-dependent, route-specific, relationship and option-stat-gate metadata; source lineage; platform caveats; metadata-only optional hangouts; and the 1.5× versus 1.51× discrepancy. No new source discovery, save-schema change, merge or deployment.
 - This closes the transition-classification pass, not answer coverage. Continue only from the explicit remaining cells; do not repeat completed table ingestion or re-audit already classified transitions without new evidence.
 - GitHub Pages only; never Netlify. PR #87 untouched; PR #107 remains draft.
+
+
+## Social Link remaining-gap retrieval checkpoint — 2026-12-07
+
+The next pass attempted to continue only the explicit gaps in the 22-page transition matrix. The already-registered Gameplay pages needed for those gaps were not retrievable through the current page access path, and the repository's existing source register did not provide complete replacement tables. No answer rows were added and no missing transition was reclassified as no-prompt. Remaining gaps and the access limitation are recorded in [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md). Do not repeat completed ingestion or use new sources; resume only when the existing registered evidence is accessible. No save-schema change, merge or deployment.
