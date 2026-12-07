@@ -325,3 +325,15 @@ The source is XBSX-labelled shared Golden material, not direct Switch-only captu
 
 A source-access pass found useful but incomplete evidence in two sources already registered in SOURCES.md. ArcanaFuse's Nanako page lists best answers through Rank 10 but does not provide every selectable response or base CP. RPG Site's Dojima page lists rank-impacting choices through Rank 9→10, but its +2/+3 values assume a matching Persona and are not interchangeable with base CP; unlisted answers are not enumerated. These are research leads, not canonical complete answer records. No values were converted or guessed. The registered TenSquare3 XBSX rank-answer URL and GameFAQs Vita Social Links URL remained inaccessible. Preserve platform labels and do not call this full Rank 1–10 coverage.
 
+
+
+## 2026-12-06 — Rank 5–10 registered-source recovery follow-up
+
+The already-registered RPG Site Shu / Tower and Adachi / Jester guides were directly reopened.
+
+- **Shu / Tower:** the page supplies rank-specific prompt sections through 9→10, lists selected answer outcomes and includes a Diligence gate for one Rank 1→2 response. Its intro explicitly says the displayed +2/+3 bonuses include the matching Tower Persona bonus. It uses “Any Answer” for some prompts but does not enumerate the complete selectable answer set, and it does not publish base CP. This is useful for rank/prompt/gate and best-answer comparison only.
+- **Adachi / Jester:** the page supplies selected point-bearing choices through 5→6. It states that the remaining ranks advance automatically with story progression and vary with the story path. Keep those later ranks classified as story/automatic, not dialogue answer rows. The page is a partial answer lead, not a complete selectable-choice/base-CP source.
+- **Dojima / Hierophant:** the accessible RPG Site page covers rank-impacting choices through 9→10, including Expression gates and a Courage gate. Its values include the matching Hierophant Persona bonus and unlisted choices are described as no-bonus; it does not enumerate those alternatives. Do not reverse-engineer base CP.
+- **Nanako / Justice:** ArcanaFuse lists one recommended response per rank 2–10 and Expression 3/5 gates, but not every selectable response or base CP.
+
+The TenSquare3 XBSX rank-answer page and GameFAQs Vita Social Links page remained inaccessible on direct retry. No new sources were discovered, no canonical answer records were added, and no base CP values were inferred. Keep matching-Arcana 1.51× separate from base CP, retain platform labels, and preserve Strength Basketball/Soccer and Sun Music/Drama as distinct branches. Story, automatic, quest, non-point and optional-hangout content remains outside dialogue optimization.
