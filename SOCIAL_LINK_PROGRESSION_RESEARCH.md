@@ -1,3 +1,20 @@
+## Rank-one dialogue coverage expansion — 2026-12-07
+
+Five additional Rank 1→2 dialogue transitions were transcribed from already-registered P4G Gameplay pages:
+
+| Link / Arcana | Prompts / responses | Evidence retained |
+|---|---:|---|
+| Hanged Man / Naoki | 2 / 6 | All 0 Base CP; Understanding Rank 3 is a separate Social Link start gate |
+| Temperance / Eri | 2 / 5 | All 0 Base CP; daycare-job requirement remains separate |
+| Devil / Sayoko | 1 / 3 | All 0 Base CP; hospital-job requirement remains separate |
+| Tower / Shu | 2 / 6 | Courage Rank 4 option gate and Diligence +3 gain |
+| Moon / Ai | 3 / 6 | Common pre-route Rank 1 event; no relationship route inferred |
+
+All five remain single-source, guidebook-derived English secondary evidence, not direct North American Switch capture. These entries preserve the distinction between starting a Social Link and its rank-transition dialogue. The Moon Rank 1 dialogue is common to the later relationship routes; route variants remain separate at later ranks.
+
+The current inventory is **126 total records**: 120 transition records (116 dialogue, 4 story/quest/locked) plus 6 progression/metadata records. Target-rank distribution: Rank 2: 11; Rank 3: 9; Rank 4: 13; Rank 5: 12; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18. Coverage remains incomplete.
+
+---
 ## Early-rank answer coverage expansion — 2026-12-07
 
 Five additional dialogue transitions were transcribed from already-registered P4G Gameplay pages:
