@@ -49,3 +49,48 @@ Planning information should show the full selected calendar month. Practical mis
 ## Verification status
 
 This audit describes the starting data and the bounded UI correction. It does **not** claim that the full answer bank has been researched or completed. The candidate implementation and tests require a new exact-HEAD Actions run before they can be called verified. No merge or deployment is authorized.
+
+## Per-link Rank 1–10 transition inventory — 2026-12-06
+
+This is an inventory of what is currently indexed, not a claim that unlisted transitions do not exist. “Not indexed” means this canonical file has no transition record for that link/rank; it does not mean the game has no scene. The dataset has 33 transition records, of which some are story/quest/locked progression rather than dialogue answer sets.
+
+| Link / Arcana | Indexed transitions | Classification / limitations |
+|---|---|---|
+| Fool | 3→4 | Story progression, not selectable dialogue optimization |
+| Magician | 3→4, 4→5, 5→6 | Dialogue; no indexed 1→2, 2→3 or 6→10 transitions |
+| Priestess | 3→4, 4→5 | Dialogue; no other ranks indexed |
+| Empress | None | No transition record indexed |
+| Emperor | 3→4 | Dialogue; no other ranks indexed |
+| Hierophant | 3→4, 4→5 | Dialogue; no other ranks indexed |
+| Lovers | 1→2, 2→3, 3→4, 4→5, 5→6 | Dialogue; no 6→10 transitions indexed |
+| Chariot | 2→3 | Dialogue; no other ranks indexed |
+| Justice | 2→3, 3→4, 4→5, 6→7 | Dialogue; 5→6 and 7→10 not indexed |
+| Hermit | 2→3 | Quest progression through shrine requests; no dialogue answer list |
+| Fortune | None | No transition record indexed |
+| Strength | 3→4, 4→5 | Basketball branch only; Soccer branch not indexed |
+| Hanged Man | None | No transition record indexed |
+| Death | 1→2 | Dialogue; no other ranks indexed |
+| Temperance | 2→3, 3→4, 6→7 | Dialogue; 4→5 and 5→6 not indexed |
+| Devil | None | No transition record indexed |
+| Tower | None | No transition record indexed |
+| Star | 3→4 | Automatic/story progression; not selectable dialogue optimization |
+| Moon | None | No transition record indexed |
+| Sun | 3→4, 4→5 | Music branch only; Drama branch not indexed |
+| Aeon | 4→5 | Locked/story-gated record; no dialogue optimization indexed for this transition |
+| Jester | 2→3, 3→4, 4→5 | Dialogue; separate hard Rank 6 cutoff metadata exists, but no 5→6 dialogue answer record |
+
+### What this inventory establishes
+
+- Rank 8, 9 and 10 dialogue transitions are absent from the canonical answer data for every link. This is a dataset gap, not evidence that those scenes do not exist.
+- Rank 5–7 coverage is uneven: Lovers has dialogue through 5→6; Justice and Temperance have isolated 6→7 records; Strength and Sun stop at 4→5; other links have earlier or non-dialogue-only coverage.
+- There is no complete per-link Rank 1–10 chain. In particular, absence of a transition between two indexed ranks must not be filled by interpolation.
+- All currently indexed selectable choices remain attached to their individual prompt records. A scene-level gate, automatic point award, story choice, quest completion or optional hangout must not be fabricated as a selectable CP answer.
+- Current branch-specific answer coverage is Basketball for Strength and Music for Sun. The Soccer and Drama alternatives are not represented by the current records.
+
+## Latest UI and test follow-up — 2026-12-06
+
+Actions #3515 / run 47719804525 completed with failure on exact head 6908ca593392207fd95f2f55b04bfc1bcc0ffec3: smoke 1,215/1,216; preview integrity passed; browser QA was skipped. The sole failing assertion expected the old “Next-rank answers” column label; the rendered Social Link table now uses “Choices / answers”. The assertion has been updated.
+
+The Social Link planning reference was also changed so practical future milestones, hard cutoffs, conservative targets, and temporary lockout/return dates are not suppressed solely by the seven-day horizon. Encounter confirmation still gates character-specific deadline details. The new exact-head Actions run is required before verification can be claimed.
+
+The registered TenSquare3 rank-answer URL remains inaccessible in the latest browser fetch. The registered Vita GameFAQs Social Links guide remains a separate platform-labelled source and is not silently promoted to direct North American Switch evidence. No new sources or guessed answers were added.
