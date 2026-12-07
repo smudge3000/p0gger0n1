@@ -4101,7 +4101,7 @@ The Megami Tensei Wiki is an already-registered English-language community refer
 - [Gameplay: Ryotaro Dojima](https://megatenwiki.com/wiki/Gameplay:Ryotaro_Dojima)
 - [Gameplay: Rise Kujikawa](https://megatenwiki.com/wiki/Gameplay:Rise_Kujikawa)
 - [Gameplay: Nanako Dojima](https://megatenwiki.com/wiki/Gameplay:Nanako_Dojima)
-- [Gameplay: Naoto Shirogane](https://megatenwiki.com/wiki/Gameplay:Naoto_Shirogan e)
+- [Gameplay: Naoto Shirogane](https://megatenwiki.com/wiki/Gameplay:Naoto_Shirogane)
 - [Gameplay: Kou Ichijo — Strength / Basketball](https://megatenwiki.com/wiki/Gameplay:Kou_Ichijo)
 - [Gameplay: Daisuke Nagase — Strength / Soccer](https://megatenwiki.com/wiki/Gameplay:Daisuke_Nagase)
 - [Gameplay: Naoki Konishi](https://megatenwiki.com/wiki/Gameplay:Naoki_Konishi)
@@ -4117,7 +4117,7 @@ The Megami Tensei Wiki is an already-registered English-language community refer
 - [Gameplay: Marie](https://megatenwiki.com/wiki/Gameplay:Marie)
 - [Gameplay: Fox](https://megatenwiki.com/wiki/Gameplay:Fox)
 
-The general [Social Link mechanics page](https://megatenwiki.com/wiki/Social_Links) states that the individual Gameplay pages list base points before bonus multipliers. The answer tables inspected explicitly label their point column “Base Points.” The pages identify *Persona 4 The Golden: The Complete Guide* (Dengeki / Kadokawa, 2012, Japanese) as the source for their Golden Social Link information. Treat the English wiki as guidebook-derived secondary evidence, not as a direct Switch observation or independent corroboration of the underlying guidebook.
+The general [Social Link mechanics page](https://megatenwiki.com/wiki/Social_Links) states that the individual Gameplay pages list base points before bonus multipliers. This mechanics page is part of the same already-registered Megami Tensei Wiki source family. The answer tables inspected explicitly label their point column “Base Points.” The pages identify *Persona 4 The Golden: The Complete Guide* (Dengeki / Kadokawa, 2012, Japanese) as the source for their Golden Social Link information. Treat the English wiki as guidebook-derived secondary evidence, not as a direct Switch observation or independent corroboration of the underlying guidebook.
 
 Scope and limits:
 - Use only the Persona 4 Golden rank-up sections, not Persona 4 tabs or unrelated game data.
