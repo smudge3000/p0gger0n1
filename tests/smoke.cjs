@@ -942,6 +942,13 @@ check('Chie and Yukiko relationship choices are retained without inventing incom
 check('The source-listed soccer Rank 9→10 no-prompt statement is not converted into invented dialogue',!a.socialProgressionAnswers.some(r=>r.id==='strength-9-10-soccer'));
 a.confirmIdentityByName('Naoki');a.setSocialAnswerArcana('Hanged Man');a.setSocialAnswerRank('Rank 10');
 check('Late-rank UI displays source-specific provenance, source-neutral confidence and the 1.5×/1.51× discrepancy',progressionPage().includes('Gameplay: Naoki Konishi')&&progressionPage().includes('Single-source CP evidence')&&progressionPage().includes('1.5×')&&progressionPage().includes('1.51×')&&progressionPage().includes('Rank 10 threshold: 30 points'));
+
+a.confirmIdentityByName('Chie');a.setSocialAnswerArcana('Chariot');a.setSocialAnswerRank('Rank 9');
+check('Chie relationship choice is visibly labelled as a romance unlock without changing its zero Base CP',progressionPage().includes('Will you be my girlfriend?')&&progressionPage().includes('Unlocks romance')&&progressionPage().includes('+0 CP'));
+a.confirmIdentityByName('Naoto');a.setSocialAnswerArcana('Fortune');a.setSocialAnswerRank('Rank 8');
+check('Naoto conditional romance prompt and expose/skip dependencies are visible in the answer UI',progressionPage().includes('Conditional prompt (requires both romance flags)')&&progressionPage().includes('Shows conditional prompt')&&progressionPage().includes('Skips conditional prompt'));
+a.confirmIdentityByName('Kanji');a.setSocialAnswerArcana('Emperor');a.setSocialAnswerRank('Rank 8');
+check('Kanji Nanako-availability condition and individual option gates remain visible',progressionPage().includes('unavailable starting in November')&&progressionPage().includes('Requires Courage 4')&&progressionPage().includes('Requires Knowledge 4')&&progressionPage().includes('Requires Expression 4'));
 a.setSocialAnswerArcana('All');a.setSocialAnswerRank('Next rank');
 
 
