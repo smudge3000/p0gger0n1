@@ -2748,3 +2748,9 @@ Four source-backed late-rank transitions have been added for one Arcana (target 
 ### Exact-head validation — 2026-12-07
 
 The first Magician Rank 6–10 answer-data batch passed Actions #3562 on exact SHA 6c40f1fb0e28fcf1652d5244ba098f064bdb1e5e. Smoke: 1,213/1,213; preview integrity: 24 scripts / 27 offline assets; desktop/mobile browser QA passed; offline reload passed; browser errors 0. The answer bank remains partial.
+
+## Social Link answer research — current follow-up (2026-12-07)
+
+Three late Justice dialogue transitions (7→8, 8→9, 9→10) have been added from the already-registered Megami Tensei Wiki P4G Gameplay page. Base CP and rank thresholds are retained; the Hierophant side effect is kept separate. This is a narrow evidence-backed expansion, not completion of the Social Link answer bank.
+
+Continue the transition-by-transition source audit, preserving all selectable answers, rank-level and option-level gates, conditional prompts, route splits and source disagreements. Do not promote RPG Site's matching-Persona-scaled values to base CP, infer missing options, or merge Basketball/Soccer or Music/Drama branches. Keep Next rank as default and All ranks unrestricted. Fresh exact-HEAD tests and browser QA are required before release; no merge/deployment is authorized by this research update.
