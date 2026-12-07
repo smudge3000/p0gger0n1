@@ -1820,10 +1820,10 @@ const socialProgressionAnswers=[
  },
  {
   id:'tower-1-2',arcana:'Tower',character:'Shu',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiShu',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,
-  sourceNote:'P4G Gameplay: Shu Nakajima. Rank 2 threshold is 0 points after the separate tutor-job start requirement. The Rank 1 event lists two prompts and all six selectable responses; the Courage Rank 4 option gate and Diligence stat gain are retained.',
+  sourceNote:'P4G Gameplay: Shu Nakajima. Rank 2 threshold is 0 points after the separate tutor-job start requirement. The Rank 1 event lists two prompts and all six selectable responses; the Courage Rank 4 option gate and Diligence +3 stat gain are retained.',
   prompts:[
    {text:'If I think you\'re inadequate, I\'ll have you replaced immediately. Remember that.',choices:[{text:'Nice to meet you.',points:0},{text:"Don't worry about me.",points:0},{text:"Wow, you're a little prick.",points:0,requires:{stat:'Courage',rank:4}}]},
-   {text:'> You feel confident that you should teach him:',choices:[{text:'Math',points:0},{text:'English',points:0},{text:'PE',points:0,statGains:['Diligence']} ]}
+   {text:'> You feel confident that you should teach him:',choices:[{text:'Math',points:0},{text:'English',points:0},{text:'PE',points:0,statGains:['Diligence +3']} ]}
   ]
  },
  {
