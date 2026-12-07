@@ -2,17 +2,17 @@
 
 ## Plain-English status
 
-The current answer finder is not a complete Social Link answer guide. It has **68 records**: 62 records with rank-transition IDs (58 dialogue records and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. These counts are record counts, not proof of complete prompt or all-link coverage.
+The current answer finder is not a complete Social Link answer guide. It has **69 records**: 63 records with rank-transition IDs (59 dialogue records and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. These counts are record counts, not proof of complete prompt or all-link coverage.
 
 ## Current canonical data inventory
 
 Source: `data/social-progression.js`, latest data commit `3dee6e41c7771824a69d131e5be5ca34871dec07`.
 
-- Total records: **68** (62 transition records + 6 separate non-dialogue metadata/progression records).
-- Records with rank-transition IDs: **62** (58 dialogue, 4 story/quest/locked).
+- Total records: **69** (63 transition records + 6 separate non-dialogue metadata/progression records).
+- Records with rank-transition IDs: **63** (59 dialogue, 4 story/quest/locked).
 - Separate non-dialogue metadata/progression records: **6** — a post-quest story progression note, a hard cutoff, a conservative target, two temporary lockouts and a general final-window record.
 - Indexed target ranks span 2–10 across multiple links. Late-rank coverage now includes Chariot, Priestess, Fortune, Emperor, both Strength branches, Temperance, Hanged Man, Devil and Jester, but remains sparse and incomplete.
-- Current target-rank distribution: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 3; Rank 7: 3; Rank 8: 10; Rank 9: 11; Rank 10: 6. This is a record count, not a count of every individual prompt or selectable response.
+- Current target-rank distribution: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 3; Rank 7: 4; Rank 8: 10; Rank 9: 11; Rank 10: 6. This is a record count, not a count of every individual prompt or selectable response.
 - Dialogue records preserve prompt text, selectable answers, source-listed base CP, and stat gates where encoded. Some records are explicitly single-source; do not upgrade them to cross-checked.
 - Rank 6→7 remains sparse across links. The new Rank 8–10 records do not establish complete coverage of any link or rank.
 
@@ -306,9 +306,9 @@ Actions #3563 / run 47733433417 passed on the prior documentation HEAD ce7fbdae9
 
 ## Late-rank transition expansion — 2026-12-06
 
-Twenty-two additional dialogue transitions have been added from ten already-registered individual Megami Tensei Wiki P4G Gameplay pages. This is a transition-by-transition expansion, not a claim of complete coverage.
+Twenty-three additional dialogue transitions have been added from ten already-registered individual Megami Tensei Wiki P4G Gameplay pages. This is a transition-by-transition expansion, not a claim of complete coverage.
 
-**Current inventory:** 68 total records — 62 records with rank-transition IDs (58 dialogue records and 4 separately classified story/quest/locked records), plus 6 separate progression/metadata records. The 22 new records are all dialogue records. Target-rank distribution across the 62 transition records: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 3; Rank 7: 3; Rank 8: 10; Rank 9: 11; Rank 10: 6.
+**Current inventory:** 68 total records — 62 records with rank-transition IDs (58 dialogue records and 4 separately classified story/quest/locked records), plus 6 separate progression/metadata records. The 23 new records are all dialogue records. Target-rank distribution across the 63 transition records: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 3; Rank 7: 3; Rank 8: 10; Rank 9: 11; Rank 10: 6.
 
 New dialogue transitions:
 
@@ -317,7 +317,7 @@ New dialogue transitions:
 | Chariot — Chie | 7→8, 8→9 |
 | Priestess — Yukiko | 7→8, 8→9 |
 | Fortune — Naoto | 7→8, 8→9 |
-| Emperor — Kanji | 7→8, 8→9 |
+| Emperor — Kanji | 6→7, 7→8, 8→9 |
 | Strength — Basketball / Kou | 7→8, 8→9, 9→10 |
 | Strength — Soccer / Daisuke | 7→8, 8→9 |
 | Temperance — Eri | 7→8, 8→9, 9→10 |
