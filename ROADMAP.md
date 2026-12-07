@@ -1,10 +1,11 @@
-## Social Link research follow-up — 2026-12-07
+## Social Link earlier-rank research follow-up — 2026-12-07
 
-- Added 18 registered-source dialogue transitions: Hierophant 5→10; Lovers 6→10 romance/friendship scope; Chariot, Priestess and Fortune 6→7; and separate Chie, Yukiko and Naoto Rank 10 friendship/romance records.
-- Clarified that the source-page winter caveats concern the separate January post-max Ultimate Persona follow-up, not the ordinary Rank 9→10 answer tables. Keep the post-max scene out of dialogue optimization where its source text is incomplete or uncertain.
-- Current inventory: 105 total records (99 transition records: 95 dialogue, 4 story/quest/locked; plus 6 metadata records). Coverage remains incomplete; continue transition-by-transition through the registered pages and preserve no-prompt, route, platform and source limitations.
-- Fresh exact-HEAD smoke, preview integrity and desktop/mobile browser QA are required. No merge/deployment until coverage is materially complete. No save-schema changes.
-
+- Added nine dialogue records from already-registered Gameplay pages: Hierophant 2→3; Emperor 1→2, 2→3, 4→5 and 5→6; Chariot 5→6; Priestess 5→6; Fortune 4→5 and 5→6.
+- The Emperor Rank 9→10 source section explicitly says “No prompts”; preserve as a no-prompt finding, not an empty answer record. Keep post-max Ultimate Persona material outside dialogue optimization.
+- Fortune's 4→5 relationship-reversal choice, 5→6 Romance flag 1, and 7→8 Romance flag 2 are represented independently. The conditional third prompt remains gated on both flags; the existing save schema does not infer either flag.
+- The answer renderer now shows relationship-flag metadata, relationship reversals and relationship-flag conditional requirements. No save-schema change.
+- Inventory is now 114 records: 108 transition records (104 dialogue, 4 story/quest/locked) plus 6 separate progression/metadata records. Per-link coverage remains incomplete.
+- Actions #3663 passed on the previous screenshot-fix HEAD and the corrected mobile capture was inspected. It does not verify these newer data/UI/test commits; run fresh exact-head smoke, preview integrity and desktop/mobile browser QA. No merge/deployment until research is materially complete.
 ---
 
 ## Follow-up implementation status — 2026-12-06
