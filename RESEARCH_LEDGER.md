@@ -726,3 +726,11 @@ Following the completed `ENEMY_REFERENCE_COVERAGE_AUDIT.md`, the gameplay-feedba
 - No new sources, canonical gameplay data, boss mechanics, save fields, PR changes, merges or deployments. No direct North American Switch verification. Manual physical-device/accessibility QA remains outstanding.
 
 See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
+
+## Social Link answer coverage — registered-source retry (2026-12-06)
+
+The already-registered ArcanaFuse Nanako / Justice page was reopened. It labels Rank 1 automatic with no point-bearing choices, and supplies one recommended answer for each rank 2–10. It also lists Expression 3 as the start gate for Rank 4 and Expression 5 for Rank 6. It does not list every selectable response or source-listed base CP. This is a rank-completeness cross-check and answer lead only, not canonical dialogue optimization evidence.
+
+The already-registered RPG Site Dojima / Hierophant page was reopened. It enumerates rank-impacting choices from 1→2 through 9→10 and identifies Expression gates (2, 3, 4) and a Courage 5 option gate at 7→8. Its displayed +2/+3 values explicitly assume a matching Hierophant Persona; it says unlisted choices offer no bonus but does not enumerate every selectable response. Preserve these as matching-Persona-scaled values; they cannot be converted to base CP without a documented formula/source basis.
+
+Direct retries of the registered TenSquare3 XBSX rank-answer page and GameFAQs Vita Social Links page again returned inaccessible. This is an access limitation, not evidence of source silence or absence. No new sources were discovered or added, and no canonical dialogue records were added. The source/platform/confidence limits and remaining rank gaps are detailed in `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
