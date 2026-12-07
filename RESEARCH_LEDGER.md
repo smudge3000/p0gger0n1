@@ -743,3 +743,22 @@ A registered-source-only retry recovered two additional accessible RPG Site page
 Previously reviewed evidence remains bounded: RPG Site Dojima reports matching-Hierophant-Persona-scaled values and omits zero-bonus options; ArcanaFuse Nanako provides one recommended answer per rank 2–10 and Expression gates at Ranks 4 and 6, but not every choice or base CP. Registered TenSquare3 XBSX and GameFAQs Vita rank-answer pages remained inaccessible on retry. No new source discovery, no canonical answer data changes, and no inferred conversion from matching-Arcana values to base CP. Keep the 1.51× multiplier separate.
 
 The candidate documentation head `77127c7c069672aaea052c82425063b088c0aea4` passed Actions #3531. The previous exact code/test/browser checkpoint remains #3525 on `3acabcff38dcd997455126c660496dc2cbf33a6d`. No merge/deployment; no exhaustive calendar, missable or dungeon audit was performed.
+
+
+## Social Link registered-source expansion + exact-head verification — 2026-12-06
+
+### Additional accessible RPG Site guide pages
+
+The already-registered RPG Site source family was followed from its existing Persona 4 Golden Social Link index to additional individual rank-choice pages. Accessible references now include Chariot, Magician, Priestess, Emperor, Lovers and Fortune, plus separate Strength and Sun pages that each preserve both route branches. The previously reviewed Tower, Jester and Hierophant pages remain part of this source set; ArcanaFuse's Justice page remains a separate best-answer-only reference.
+
+These pages give useful point-impacting response alternatives, some rank/response stat gates, and late-rank recommendations. Their +2/+3-style values include the matching-Arcana Persona bonus. They do not provide source-listed base CP. Several use “Any Answer” / “Either Answer” or state that unlisted choices do not affect rank points; they are not literal enumerations of every selectable response. Use them as best-answer/gate cross-checks, not as complete canonical all-choice/base-CP datasets. Do not reverse-engineer base CP from the matching-Arcana multiplier.
+
+Strength's Basketball and Soccer branches remain separate in the source; Sun's Music and Drama branches remain separate. Automatic/story progression and relationship-path choices must remain classified separately from point optimization. The pages do not state a specific Switch build or establish direct North American Switch capture.
+
+No new source site was added. No canonical dialogue record or CP value was added. TenSquare3's XBSX rank-answer page and GameFAQs' Vita Social Links page remain inaccessible on direct retry; preserve their platform labels and access caveat.
+
+### Exact documentation-head verification
+
+Actions #3541 / run 47725100261 ran on exact branch head `e78ed6bec30d29e696cbc5549779f7b2780e1f02`. Smoke passed **1,213/1,213**; preview integrity passed (**24 scripts / 27 offline assets**); desktop/mobile browser QA passed; offline reload passed with **30 cached assets**; browser errors **0**; 17 screenshots uploaded as artifact **16019422667**.
+
+Actions #3538 / run 47725016143 failed smoke 1,212/1,213 on the previous documentation head because a README note contained unconfirmed character names. The README wording was corrected in `7ec23d2731e0e3e7cb659bb517fea709cb607d5` to use Arcana/link labels. The spoiler-safety assertion in `tests/smoke.cjs` was retained; no test was weakened. Exact-head #3541 passed all smoke checks. Documentation-only scope; no app, test, gameplay-data or save-schema changes. No merge or deployment.
