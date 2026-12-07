@@ -1,12 +1,12 @@
-Implementation clarification: the Naoki Understanding Rank 3 gate and Eri/Sayoko/Shu job prerequisites are modeled as Social Link start requirements, not rank gates or answer-level stat gates. The UI labels them separately; no save-schema change.
-
-Final verification checkpoint: Actions #3733 / run `47779088073` passed on exact documentation HEAD `dd474036e58c6ec67b849e2eec505f3fb1a47842` with smoke **1,264/1,264**, preview integrity, desktop/mobile browser QA, offline reload and zero browser errors. Artifact `16041961140` confirms the mobile Social Links navigation drawer is fully closed. The pass includes the separately rendered Social Link start requirements.
-
 ## Social Link answer coverage expansion — 2026-12-07
 
-Five more Rank 1→2 dialogue records were added from already-registered Gameplay pages: Hanged Man, Temperance, Devil, Tower and Moon. All source-listed responses and Base CP are retained. The separate start requirements are not conflated with option gates: Naoki's Understanding Rank 3, the daycare job and hospital job remain start conditions; Shu's Courage Rank 4 requirement applies only to one response, and the Diligence +3 gain is retained. Ai's Rank 1 event is common before later relationship-route distinctions and does not infer the player's route.
+Twelve early/middle-rank dialogue records were added from already-registered P4G Gameplay pages: Strength Basketball 1→2 and 2→3; Strength Soccer 1→2 and 2→3; Sun Music 1→2 and 2→3; Sun Drama 1→2 and 2→3; Adachi/Jester 1→2; Marie/Aeon 1→2; Naoki/Hanged Man 2→3; and Shu/Tower 2→3. A separate source-listed Strength Soccer 3→4 no-prompt record was added rather than fabricating an empty answer set.
 
-Current inventory: **126 records** — 120 transition records (116 dialogue, 4 story/quest/locked) plus 6 separate progression/metadata records. Target-rank distribution: 2:11; 3:9; 4:13; 5:12; 6:9; 7:13; 8:17; 9:18; 10:18. These remain guidebook-derived English secondary evidence, not direct North American Switch capture. No source family or save-schema change, merge or deployment.
+All source-listed selectable responses and Base CP are retained. The Sun Drama Rank 2→3 table has answer-dependent prompt paths; both are labelled with their preceding-choice conditions. Basketball/Soccer and Music/Drama remain independent. Tower's Knowledge Rank 4 and Diligence Rank 5 gates are option-level requirements, separate from the target Rank 3 threshold. Marie's full seven-prompt Rank 1 event remains behind existing identity confirmation and spoiler reveal.
+
+Sayoko/Devil Rank 2→3 was inspected but not ingested as complete: the registered page has one selectable response ("Oh, yes.") with a blank Base CP cell. Do not infer the missing number or omit the choice while calling the transition complete.
+
+Current inventory: **139 total records** — 133 transition records (128 dialogue, 4 story/quest/locked and 1 no-prompt) plus 6 separate triggered-story/progression metadata records. All new records remain single-source, guidebook-derived English secondary evidence, not independent guidebook corroboration or direct North American Switch capture. No new source family or save-schema change. No merge/deployment; fresh exact-head Actions verification is required.
 
 ---
 ## Social Link answer coverage expansion — 2026-12-07
