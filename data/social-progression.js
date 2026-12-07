@@ -2619,7 +2619,6 @@ const socialProgressionAnswers=[
    "nextRankPoints": 10,
    "sourceNote": "P4G Gameplay: Daisuke Nagase. The page explicitly states that this rank has no prompts between the Rank 2 dialogue table and the Rank 4 table. Preserve this as a source-listed no-prompt finding, not an empty dialogue answer set. The target Rank 4 threshold is 10 points."
  },
-,
  {
    "id": "hanged-man-3-4",
    "arcana": "Hanged Man",
