@@ -440,3 +440,33 @@ All listed choices and Base CP are retained. Target-rank thresholds remain separ
 Eleven additional dialogue records were added from the already-registered [Gameplay: Ai Ebihara](https://megatenwiki.com/wiki/Gameplay:Ai_Ebihara) and [Gameplay: Shu Nakajima](https://megatenwiki.com/wiki/Gameplay:Shu_Nakajima) pages. Moon adds 6→7, 7→8, 8→9 and 9→10 separately for the Boyfriend and Non-Boyfriend routes. Both route alternatives remain visible and explicitly labelled; the player's route is not inferred because the existing save schema does not track that route flag. Tower adds 7→8, 8→9 and 9→10. The separate Tower Rank 8.5 visit scene is not a rank-up dialogue prompt and remains outside the answer set.
 
 All source-listed selectable responses, Base CP and rank thresholds are retained. The Moon Rank 8→9 Boyfriend-route response labelled “Broken” is not assigned a numeric CP value in the UI. Source-listed repeat-until-selected behavior is documented rather than treated as player progress. Tower's Expression 5 option gate remains attached only to its individual response. Both pages cite the Japanese *Persona 4 The Golden: The Complete Guide* and do not identify a North American Switch build. The answer bank remains partial.
+
+
+## Registered-page re-audit — 2026-12-07
+
+The 22 individual Gameplay pages already listed in the registered Megami Tensei Wiki source family were reopened. This was a page-comparison pass only: no new source family or site was discovered. It confirms that the existing transition inventory is still not complete and identifies several source tables that should be transcribed before this audit can close.
+
+### Newly confirmed, complete rank-up tables to ingest
+
+These rank headings are the event at the current rank and therefore map to the following transition:
+
+- **Strength / Basketball:** source tables for current Rank 5 and Rank 6 are present and enumerate their selectable responses and Base Points (transitions 5→6 and 6→7). These are missing from the current canonical inventory.
+- **Strength / Soccer:** source tables for current Ranks 4, 5 and 6 are present and enumerate their selectable responses and Base Points (transitions 4→5, 5→6 and 6→7). The source separately states that the current Rank 3 event has no prompts (already represented as a no-prompt finding for 3→4).
+- **Sun / Drama:** source tables for current Ranks 3, 4 and 5 are present and enumerate their selectable responses and Base Points (transitions 3→4, 4→5 and 5→6). Preserve all prompt order and the existing branch dependency at 2→3.
+- **Sun / Music:** the page contains a current Rank 5 event table with the CP-bearing prompt and a preceding scene-level choice. Keep that scene-level choice separate from the point-bearing prompt; do not flatten it into an ordinary CP answer.
+- **Emperor:** the ordinary Rank 9 section explicitly says there are no prompts. This should be recorded as a separate no-prompt transition only after the canonical no-prompt schema/test path is checked; it is not an answer table.
+
+The source page confirms that Strength Basketball and Soccer use different point thresholds and different answer tables. Do not reuse one branch's values for the other. The source tables explicitly label their point values as Base Points; preserve all zero-point alternatives and any listed social-stat gains.
+
+### Other page-level findings reaffirmed
+
+- The Adachi/Jester Gameplay page provides player-initiated rank-up answer tables through Rank 6; later ranks are story-driven and remain outside dialogue optimization.
+- The Death link advances on meeting rather than by reaching a dialogue-point threshold; its answer text is not a conventional rank-up optimization target.
+- The Fox/Hermit link is request/quest progression, and Teddie/Star is automatic story progression; neither belongs in the dialogue answer bank.
+- The Marie/Aeon page separates rank-up events from intermediate story visits and records explicit time gates. Do not convert intermediate story visits into rank transitions or point prompts.
+- Some individual Gameplay pages have incomplete sections or missing P4G-specific optional material. Optional evening hangouts remain metadata-only. A stub, missing subsection, or inaccessible page is not proof that a scene or response does not exist.
+- The registered Ryotaro Dojima Gameplay page remained inaccessible in this re-open attempt; existing registered alternate sources and already-ingested records remain the only evidence for that link. No substitute source was sought.
+
+### Status and next action
+
+The current 155-record inventory is unchanged by this review. The answer bank is **not complete**. The next implementation batch should transcribe the five newly confirmed dialogue transitions (Basketball 5→6 and 6→7; Soccer 4→5, 5→6 and 6→7), then the Drama 3→4, 4→5 and 5→6 tables, preserving every listed response and option note. Separately assess the Sun Music Rank 5 event and Emperor Rank 9 no-prompt statement against existing record classification and tests. Do not mark the research closed until those records, the remaining page gaps, and the blank Base CP in Devil 3→4 have been resolved or explicitly documented as source-limited.
