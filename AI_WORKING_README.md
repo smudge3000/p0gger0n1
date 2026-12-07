@@ -1,3 +1,13 @@
+## Social Link answer coverage + full-month visibility direction — 2026-12-06
+
+- Product direction clarified: show the entire selected calendar month, including practical missables, dungeon deadlines, prerequisites and conditional opportunities. Do not hide practical planning information solely because it is more than seven days away. Keep plot/scene details and answer spoilers behind deliberate reveal controls where appropriate.
+- Social Link answer finder: **Next rank** remains the default, while **All ranks** must browse every researched rank without the current-rank-plus-one filter silently removing future records. Identity confirmation and club-branch safeguards remain.
+- Starting data audit: 39 records total; 33 rank-transition records and 6 separate story/quest/deadline/lockout metadata records. Current transition target ranks span 2–7; no Rank 8–10 transitions are indexed. Rank 5–7 coverage is incomplete and uneven. See [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md).
+- Candidate UI correction and regression test were added; full answer research is **not complete**. Do not imply otherwise. The registered TenSquare3 answer page was not retrievable in the current browser attempt; no replacement sources or guessed answers were used.
+- Candidate branch only; no merge or deployment. PR #87 untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
+
+---
+
 ## Current-HEAD verification follow-up — 2026-12-06
 
 - Actions [#3501 / 47717669549](https://github.com/smudge3000/p0gger0n1/actions/runs/47717669549) ran on exact documentation HEAD `4191281135946cf00265daf1df9edea3db2b68ee`. All three jobs passed: smoke **1,214/1,214**, preview integrity (**24 scripts / 27 offline assets**), and desktop/mobile Playwright browser QA. Offline reload passed, browser errors **0**, and screenshot artifact [16015719799](https://github.com/smudge3000/p0gger0n1/actions/runs/47717669549/artifacts/16015719799) was uploaded.
