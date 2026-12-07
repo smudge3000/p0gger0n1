@@ -1753,6 +1753,48 @@ const socialProgressionAnswers=[
    {text:"He can't come, huh?",choices:[{text:"He'll come.",points:10},{text:"I don't know.",points:0},{text:"I'll ask him with you.",points:15}]}
   ]
  },
+ {
+  id:'chariot-1-2',arcana:'Chariot',character:'Chie',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiChie',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,
+  sourceNote:'P4G Gameplay: Chie Satonaka. Rank 2 threshold is 0 points. The Rank 1 event lists three prompts and all eight selectable responses; every listed Base CP value is 0.',
+  prompts:[
+   {text:"Oh, mornin'.",choices:[{text:"Morning.",points:0},{text:"You okay?",points:0},{text:"Did you sleep well?",points:0}]},
+   {text:"I dunno, I guess that's what draws people to you, or something like that.",choices:[{text:"Was that a compliment?",points:0},{text:"Want me to bare it all?",points:0},{text:"Falling for me, huh?",points:0}]},
+   {text:"You haven't yet asked Chie for her contact information.",choices:[{text:"Ask her straight out",points:0},{text:"Say it's for the investigation",points:0}]}
+  ]
+ },
+ {
+  id:'chariot-3-4',arcana:'Chariot',character:'Chie',rankFrom:3,rankTo:4,kind:'dialogue',source:'megatenwikiChie',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,
+  sourceNote:'P4G Gameplay: Chie Satonaka. Rank 4 threshold is 0 points. The Rank 3 event lists the conditional post-November 7 prompt and the regular prompt; all four listed responses are retained with their source-listed stat gains and Base CP.',
+  prompts:[
+   {text:'Prompt',conditionNote:'Only appears if Rank 3 is completed after November 7th.',choices:[{text:'Option 1',points:0,statGains:['Understanding']},{text:'Option 2',points:0,statGains:['Courage']}]},
+   {text:'But me, I totally lose it... Kinda funny, huh?',choices:[{text:"It's cute.",points:15,requires:{stat:'Courage',rank:3}},{text:"It's very feminine.",points:10},{text:"It's hilarious.",points:5}]}
+  ]
+ },
+ {
+  id:'chariot-4-5',arcana:'Chariot',character:'Chie',rankFrom:4,rankTo:5,kind:'dialogue',source:'megatenwikiChie',confidence:'single_source',pointUnit:'CP',nextRankPoints:20,matchingArcanaMultiplier:1.51,
+  sourceNote:'P4G Gameplay: Chie Satonaka. Rank 5 threshold is 20 points. Both listed prompts and all six selectable responses are retained; no option-level stat gate is listed.',
+  prompts:[
+   {text:'Mmmm... The meat and rice just flow through my veins...',choices:[{text:'Wolfing it down, huh?',points:5},{text:'Looks delicious.',points:10},{text:'You look so happy.',points:15}]},
+   {text:"I hope she's not straining herself. Makes you worry, huh?",choices:[{text:"I'll look out for her.",points:15},{text:"Yukiko isn't that weak.",points:5},{text:'I worry more for you.',points:10,statGains:['Understanding']} ]}
+  ]
+ },
+ {
+  id:'priestess-1-2',arcana:'Priestess',character:'Yukiko',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiYukiko',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,
+  sourceNote:'P4G Gameplay: Yukiko Amagi. Rank 2 threshold is 0 points. The Rank 1 event lists two prompts and all five selectable responses; every listed Base CP value is 0.',
+  prompts:[
+   {text:'Do you think the culprit will come...?',choices:[{text:"I'm sure of it.",points:0},{text:'I doubt it.',points:0},{text:"No worries, I'll protect you.",points:0}]},
+   {text:"You haven't yet asked Yukiko for her contact information.",choices:[{text:'Ask her straight out',points:0},{text:'Say it\'s for the investigation',points:0}]}
+  ]
+ },
+ {
+  id:'priestess-2-3',arcana:'Priestess',character:'Yukiko',rankFrom:2,rankTo:3,kind:'dialogue',source:'megatenwikiYukiko',confidence:'single_source',pointUnit:'CP',nextRankPoints:10,matchingArcanaMultiplier:1.51,
+  sourceNote:'P4G Gameplay: Yukiko Amagi. Rank 3 threshold is 10 points. All three listed prompts and all eight selectable responses are retained; the first response in prompt 3 separately requires Courage Rank 4.',
+  prompts:[
+   {text:'Sensei recommended this book to me because it has details on a bunch of different job licenses...',choices:[{text:'Going to apply for one?',points:5},{text:'Sensei?',points:5}]},
+   {text:'I was thinking something along the lines of an interior decorator... What do you think?',choices:[{text:'Sounds good.',points:10},{text:"What's that?",points:5},{text:'You decide.',points:0}]},
+   {text:'W-Will you...?',choices:[{text:'Count me in!',points:15,requires:{stat:'Courage',rank:4}},{text:"I don't mind.",points:5},{text:"I dunno...",points:0}]}
+  ]
+ },
 ];
 
 const socialProgressionTriggeredAnswers=[
