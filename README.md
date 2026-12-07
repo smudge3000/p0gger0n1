@@ -1691,3 +1691,9 @@ The registered English-language reference pool now includes accessible P4G rank-
 
 The first transition-by-transition expansion adds four late-rank answer records for one Arcana and cross-checks two existing records against the registered base-point source. The answer bank remains partial: later-rank coverage for one Arcana does not mean all Social Links are complete. Conditional answers, stat gates and source lineage remain recorded separately. See [the Social Link answer coverage audit](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md).
 Actions [#3562 / 47733185887](https://github.com/smudge3000/p0gger0n1/actions/runs/47733185887) passed on exact data HEAD `6c40f1fb0e28fcf1652d5244ba098f064bdb1e5e`: smoke 1,213/1,213, preview integrity 24 scripts / 27 offline assets, desktop/mobile browser QA, offline reload, and zero browser errors. Seventeen screenshots were uploaded; the mobile Social Links capture includes the navigation drawer open.
+
+## Social Link answer coverage update — 2026-12-07
+
+The answer dataset now includes three additional Justice transitions (Rank 7→8, 8→9 and 9→10), transcribed from the already-registered Megami Tensei Wiki P4G Gameplay page. Source-listed Base Points, target-rank thresholds and the separate Hierophant side effect are preserved. The English page is guidebook-derived secondary evidence citing the Japanese *Persona 4 The Golden: The Complete Guide*; it is not direct North American Switch capture.
+
+The current inventory is 46 records (40 rank-transition records, including separately classified story/automatic progression, plus 6 progression/metadata records). This is still a partial answer index, not a complete Social Link answer guide. See SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md. The latest exact-head Actions run must cover the new commits before any release decision. No merge or deployment in this batch.
