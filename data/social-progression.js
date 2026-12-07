@@ -2618,6 +2618,966 @@ const socialProgressionAnswers=[
    "nextRankPoints": 10,
    "sourceNote": "P4G Gameplay: Daisuke Nagase. The page explicitly states that this rank has no prompts between the Rank 2 dialogue table and the Rank 4 table. Preserve this as a source-listed no-prompt finding, not an empty dialogue answer set. The target Rank 4 threshold is 10 points."
  },
+,
+ {
+   "id": "hanged-man-3-4",
+   "arcana": "Hanged Man",
+   "character": "Naoki",
+   "rankFrom": 3,
+   "rankTo": 4,
+   "kind": "dialogue",
+   "source": "megatenwikiNaoki",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 20,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Naoki Konishi. Rank 4 threshold is 20 points. All two prompts and six responses are transcribed; the source's lunch-plan bonus is separate from dialogue Base CP.",
+   "prompts": [
+     {
+       "text": "> Naoki is laughing like he's having a good time...",
+       "choices": [
+         {
+           "text": "Ask him to tell another story",
+           "points": 5
+         },
+         {
+           "text": "Tell your own tale of failure",
+           "points": 15
+         },
+         {
+           "text": "Tell an American joke",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "> Naoki is biting his lip...",
+       "choices": [
+         {
+           "text": "I'll go tell them off.",
+           "points": 15
+         },
+         {
+           "text": "You're not saying anything?",
+           "points": 5
+         },
+         {
+           "text": "Let the gossipers gossip.",
+           "points": 15
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "hanged-man-4-5",
+   "arcana": "Hanged Man",
+   "character": "Naoki",
+   "rankFrom": 4,
+   "rankTo": 5,
+   "kind": "dialogue",
+   "source": "megatenwikiNaoki",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 20,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Naoki Konishi. Rank 5 threshold is 20 points. The two source-listed prompts, all five choices and the Courage/Expression Rank 4 option-level requirements are preserved.",
+   "prompts": [
+     {
+       "text": "> Naoki looks distressed...",
+       "choices": [
+         {
+           "text": "Talk back to the lady ()",
+           "points": 15,
+           "requires": {
+             "stat": "Courage",
+             "rank": 4
+           }
+         },
+         {
+           "text": "Flatter the lady ()",
+           "points": 15,
+           "requires": {
+             "stat": "Expression",
+             "rank": 4
+           }
+         },
+         {
+           "text": "Keep quiet",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "I'm sorry... It's a little awkward to be around me, huh?",
+       "choices": [
+         {
+           "text": "It's not your fault.",
+           "points": 10
+         },
+         {
+           "text": "Let's forget about it.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "hanged-man-5-6",
+   "arcana": "Hanged Man",
+   "character": "Naoki",
+   "rankFrom": 5,
+   "rankTo": 6,
+   "kind": "dialogue",
+   "source": "megatenwikiNaoki",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 20,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Naoki Konishi. Rank 6 threshold is 20 points. Both prompts and all five selectable responses are retained.",
+   "prompts": [
+     {
+       "text": "......",
+       "choices": [
+         {
+           "text": "That's a good idea.",
+           "points": 15
+         },
+         {
+           "text": "I don't know about that...",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "...I have to do it.",
+       "choices": [
+         {
+           "text": "Good luck, Naoki.",
+           "points": 0
+         },
+         {
+           "text": "You've got other choices.",
+           "points": 0
+         },
+         {
+           "text": "You should think it over.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "hanged-man-6-7",
+   "arcana": "Hanged Man",
+   "character": "Naoki",
+   "rankFrom": 6,
+   "rankTo": 7,
+   "kind": "dialogue",
+   "source": "megatenwikiNaoki",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 20,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Naoki Konishi. Rank 7 threshold is 20 points. Both prompts and all six selectable responses are retained; the source's lunch-plan bonus is separate from dialogue Base CP.",
+   "prompts": [
+     {
+       "text": "They got all suspicious of me suddenly. I wasn't expecting that at all.",
+       "choices": [
+         {
+           "text": "I wouldn't have, either.",
+           "points": 0
+         },
+         {
+           "text": "Just forget about them.",
+           "points": 0
+         },
+         {
+           "text": "Don't worry them too much.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Am I really that pitiable...?",
+       "choices": [
+         {
+           "text": "Yeah, you are.",
+           "points": 0
+         },
+         {
+           "text": "You're not the only one.",
+           "points": 15
+         },
+         {
+           "text": "I know what they mean.",
+           "points": 5
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "tower-3-4",
+   "arcana": "Tower",
+   "character": "Shu",
+   "rankFrom": 3,
+   "rankTo": 4,
+   "kind": "dialogue",
+   "source": "megatenwikiShu",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 30,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Shu Nakajima. Rank 4 threshold is 30 points. Both prompts and all six selectable responses are retained.",
+   "prompts": [
+     {
+       "text": "What do you think of your school?",
+       "choices": [
+         {
+           "text": "It's fun.",
+           "points": 0
+         },
+         {
+           "text": "It's strict.",
+           "points": 5
+         },
+         {
+           "text": "It's boring.",
+           "points": 10
+         }
+       ]
+     },
+     {
+       "text": "......",
+       "choices": [
+         {
+           "text": "I'm a transfer student, too.",
+           "points": 0
+         },
+         {
+           "text": "Well, it is the countryside.",
+           "points": 10
+         },
+         {
+           "text": "Make friends with him.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "tower-4-5",
+   "arcana": "Tower",
+   "character": "Shu",
+   "rankFrom": 4,
+   "rankTo": 5,
+   "kind": "dialogue",
+   "source": "megatenwikiShu",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 15,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Shu Nakajima. Rank 5 threshold is 15 points. The two prompts and all five selectable responses are retained; Courage Rank 4 is an option-level gate and the source-listed Courage +3 gain is preserved.",
+   "prompts": [
+     {
+       "text": "...They don't get what it means to learn at all.",
+       "choices": [
+         {
+           "text": "That's just how it is.",
+           "points": 5
+         },
+         {
+           "text": "That's not true.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "That place...",
+       "choices": [
+         {
+           "text": "It's the law.",
+           "points": 0
+         },
+         {
+           "text": "You don't have to go.",
+           "points": 0
+         },
+         {
+           "text": "You're not the only one!",
+           "points": 10,
+           "requires": {
+             "stat": "Courage",
+             "rank": 4
+           },
+           "statGains": [
+             "Courage +3"
+           ]
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "tower-5-6",
+   "arcana": "Tower",
+   "character": "Shu",
+   "rankFrom": 5,
+   "rankTo": 6,
+   "kind": "dialogue",
+   "source": "megatenwikiShu",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 25,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Shu Nakajima. Rank 6 threshold is 25 points. All three prompts and eight selectable responses are retained, including the Understanding +3 stat gain.",
+   "prompts": [
+     {
+       "text": "Is there any bullying at your school?",
+       "choices": [
+         {
+           "text": "Yes, there is.",
+           "points": 0
+         },
+         {
+           "text": "No, there isn't.",
+           "points": 5
+         },
+         {
+           "text": "Not that I know of...",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Maybe that's not the same thing as bullying.",
+       "choices": [
+         {
+           "text": "Just ignore them.",
+           "points": 0
+         },
+         {
+           "text": "Put some effort into it.",
+           "points": 0
+         },
+         {
+           "text": "Leave it to me.",
+           "points": 10
+         }
+       ]
+     },
+     {
+       "text": "It seems that I've been talking to you about things that really aren't relevant to my studies...",
+       "choices": [
+         {
+           "text": "It's not like you.",
+           "points": 5
+         },
+         {
+           "text": "I don't mind.",
+           "points": 5,
+           "statGains": [
+             "Understanding +3"
+           ]
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "tower-6-7",
+   "arcana": "Tower",
+   "character": "Shu",
+   "rankFrom": 6,
+   "rankTo": 7,
+   "kind": "dialogue",
+   "source": "megatenwikiShu",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 25,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Shu Nakajima. Rank 7 threshold is 25 points. All three prompts and eight selectable responses are retained.",
+   "prompts": [
+     {
+       "text": "*sigh*",
+       "choices": [
+         {
+           "text": "Were they a pain in the ass?",
+           "points": 0
+         },
+         {
+           "text": "Didn't you join in?",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "...They're all stupid.",
+       "choices": [
+         {
+           "text": "You're just at that age.",
+           "points": 0
+         },
+         {
+           "text": "That's not true.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Um... You only come here because you're being paid to, right?",
+       "choices": [
+         {
+           "text": "Of course.",
+           "points": 0
+         },
+         {
+           "text": "That's just one reason.",
+           "points": 5
+         },
+         {
+           "text": "That's not it.",
+           "points": 15
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "temperance-4-5",
+   "arcana": "Temperance",
+   "character": "Eri",
+   "rankFrom": 4,
+   "rankTo": 5,
+   "kind": "dialogue",
+   "source": "megatenwikiEri",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 20,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Eri Minami. Rank 5 threshold is 20 points. All four prompts and eleven selectable responses are retained.",
+   "prompts": [
+     {
+       "text": "I should have known better than to try. We're not related, so there's nothing I can do about it...",
+       "choices": [
+         {
+           "text": "So, Yuuta can't love you?",
+           "points": 0
+         },
+         {
+           "text": "So, you can't love Yuuta?",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Doesn't that make you feel better? Isn't that a wonderful idea?",
+       "choices": [
+         {
+           "text": "You're right...",
+           "points": 15
+         },
+         {
+           "text": "It's a boring idea.",
+           "points": 0
+         },
+         {
+           "text": "It's not a good idea.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Honestly, though... I just want to go back to the city.",
+       "choices": [
+         {
+           "text": "Why don't you go back?",
+           "points": 0
+         },
+         {
+           "text": "Why don't you take Yuuta?",
+           "points": 0
+         },
+         {
+           "text": "Just let it go.",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "Please, don't tell Yuu-kun... Or the other mothers.",
+       "choices": [
+         {
+           "text": "I won't.",
+           "points": 0
+         },
+         {
+           "text": "Why would I?",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "temperance-5-6",
+   "arcana": "Temperance",
+   "character": "Eri",
+   "rankFrom": 5,
+   "rankTo": 6,
+   "kind": "dialogue",
+   "source": "megatenwikiEri",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 15,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Eri Minami. Rank 6 threshold is 15 points. Both prompts and all six selectable responses are retained; all listed Base CP values are zero.",
+   "prompts": [
+     {
+       "text": "...Is she mad at me?",
+       "choices": [
+         {
+           "text": "She's angry.",
+           "points": 0
+         },
+         {
+           "text": "She's not angry.",
+           "points": 0
+         },
+         {
+           "text": "Just apologize, Yuuta.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "......",
+       "choices": [
+         {
+           "text": "She doesn't hate you.",
+           "points": 0
+         },
+         {
+           "text": "Just give it time.",
+           "points": 0
+         },
+         {
+           "text": "Be a better kid, then.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "devil-4-5",
+   "arcana": "Devil",
+   "character": "Sayoko",
+   "rankFrom": 4,
+   "rankTo": 5,
+   "kind": "dialogue",
+   "source": "megatenwikiSayoko",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 15,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Sayoko Uehara. Rank 5 threshold is 15 points. All four prompts and eleven selectable responses are retained.",
+   "prompts": [
+     {
+       "text": "Do you work here?",
+       "choices": [
+         {
+           "text": "Only part-time...",
+           "points": 0
+         },
+         {
+           "text": "I'm a high school student.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "But I won't be coming back here anymore...",
+       "choices": [
+         {
+           "text": "What were you here for?",
+           "points": 0
+         },
+         {
+           "text": "Why are you wearing black?",
+           "points": 0
+         },
+         {
+           "text": "We should meet again.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "...Don't ask what happened here.",
+       "choices": [
+         {
+           "text": "...Okay.",
+           "points": 5
+         },
+         {
+           "text": "I'd rather not know.",
+           "points": 5
+         },
+         {
+           "text": "...I can't stay in here.",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "They only need me when they're my patients... In the end, they all leave me.",
+       "choices": [
+         {
+           "text": "That's just how it is.",
+           "points": 0
+         },
+         {
+           "text": "It's good they get better.",
+           "points": 0
+         },
+         {
+           "text": "Why don't you switch jobs?",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "devil-5-6",
+   "arcana": "Devil",
+   "character": "Sayoko",
+   "rankFrom": 5,
+   "rankTo": 6,
+   "kind": "dialogue",
+   "source": "megatenwikiSayoko",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 20,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Sayoko Uehara. Rank 6 threshold is 20 points. All three prompts and seven selectable responses are retained; Understanding Rank 5 is an option-level requirement for one response.",
+   "prompts": [
+     {
+       "text": "That was the first time anyone ever called me a slutty bitch to my face...",
+       "choices": [
+         {
+           "text": "What happened?",
+           "points": 0
+         },
+         {
+           "text": "It's like a soap opera.",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "*sigh* The other nurses were just watching, with these stupid smirks on their faces.",
+       "choices": [
+         {
+           "text": "That can't be helped.",
+           "points": 0
+         },
+         {
+           "text": "I wish I'd seen it.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "What am I living for...?",
+       "choices": [
+         {
+           "text": "Comfort her",
+           "points": 15,
+           "requires": {
+             "stat": "Understanding",
+             "rank": 5
+           }
+         },
+         {
+           "text": "Cheer her up",
+           "points": 5
+         },
+         {
+           "text": "Ignore her",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "devil-6-7",
+   "arcana": "Devil",
+   "character": "Sayoko",
+   "rankFrom": 6,
+   "rankTo": 7,
+   "kind": "dialogue",
+   "source": "megatenwikiSayoko",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 10,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Sayoko Uehara. Rank 7 threshold is 10 points. All three prompts and eight selectable responses are retained; the registered page lists the full Rank 6 event.",
+   "prompts": [
+     {
+       "text": "> Sayoko isn't saying anything...",
+       "choices": [
+         {
+           "text": "Did something happen?",
+           "points": 0
+         },
+         {
+           "text": "Are you not feeling well?",
+           "points": 0
+         },
+         {
+           "text": "Are we done here?",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "What am I doing...?",
+       "choices": [
+         {
+           "text": "Don't blame yourself.",
+           "points": 0
+         },
+         {
+           "text": "It couldn't be helped.",
+           "points": 0
+         },
+         {
+           "text": "Think about what you did.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "> Sayoko seems to be tormenting herself.",
+       "choices": [
+         {
+           "text": "Watch her silently",
+           "points": 0
+         },
+         {
+           "text": "Say something to her",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "aeon-2-3",
+   "arcana": "Aeon",
+   "character": "Marie",
+   "rankFrom": 2,
+   "rankTo": 3,
+   "kind": "dialogue",
+   "source": "megatenwiki",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 10,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Marie. Aeon Rank 3 requires 10 points and the page notes this event is time-gated until May 1. All seven prompts and all twenty selectable responses are retained. Summer-specific wording alternatives in the source are noted as platform/source variants and are not collapsed into one asserted scene.",
+   "prompts": [
+     {
+       "text": "Hey, what do you do in the city?",
+       "choices": [
+         {
+           "text": "Play around.",
+           "points": 10
+         },
+         {
+           "text": "Peoplewatch.",
+           "points": 5
+         },
+         {
+           "text": "There's nothing to do.",
+           "points": 10
+         }
+       ]
+     },
+     {
+       "text": "Chie, they might already have plans of their own. Don't just assume they can come along at a moment's notice.",
+       "choices": [
+         {
+           "text": "I don't mind.",
+           "points": 0
+         },
+         {
+           "text": "If you want to.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "> Chie is holding a green shirt...",
+       "choices": [
+         {
+           "text": "I don't know.",
+           "points": 0
+         },
+         {
+           "text": "I think it's good.",
+           "points": 0
+         },
+         {
+           "text": "That's green, you know.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "> Yukiko has a crimson skirt in her hands... (during summer, the source says a black skirt instead)",
+       "choices": [
+         {
+           "text": "I don't know.",
+           "points": 0
+         },
+         {
+           "text": "I think it's good.",
+           "points": 0
+         },
+         {
+           "text": "That's an eye-catching color.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Why don't we all go together, then? The four of us!",
+       "choices": [
+         {
+           "text": "Of course.",
+           "points": 0
+         },
+         {
+           "text": "If you want to.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Well... I don't really know. The meaning of friendship...? Hmmm...",
+       "choices": [
+         {
+           "text": "There's meaning.",
+           "points": 0
+         },
+         {
+           "text": "You'll know once you have one.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Huh...? Me too?",
+       "choices": [
+         {
+           "text": "Let's hurry.",
+           "points": 10
+         },
+         {
+           "text": "You're not going?",
+           "points": 5
+         },
+         {
+           "text": "It'll sell out.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "aeon-3-4",
+   "arcana": "Aeon",
+   "character": "Marie",
+   "rankFrom": 3,
+   "rankTo": 4,
+   "kind": "dialogue",
+   "source": "megatenwiki",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 15,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Marie. Aeon Rank 4 requires 15 points and the page notes the later Rank 5 event is time-gated until July 24. All four prompts and eleven selectable responses are retained, including the source's summer wording variation.",
+   "prompts": [
+     {
+       "text": "You don't get tired of it?",
+       "choices": [
+         {
+           "text": "It's fun.",
+           "points": 10
+         },
+         {
+           "text": "It's pretty much my duty.",
+           "points": 5
+         },
+         {
+           "text": "I skip it sometimes.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "What are you guys doing? Out on a stroll?",
+       "choices": [
+         {
+           "text": "I'm showing her the school.",
+           "points": 0
+         },
+         {
+           "text": "Come with us.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "...I don't get it. Do Green and Red do that, too? (during summer, the source says green and black)",
+       "choices": [
+         {
+           "text": "Of course.",
+           "points": 0
+         },
+         {
+           "text": "You spend youth with everyone.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Face yourself...",
+       "choices": [
+         {
+           "text": "Let it go.",
+           "points": 0
+         },
+         {
+           "text": "Let's spend our youths.",
+           "points": 0
+         },
+         {
+           "text": "Wondering about your 'true self'?",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ }
 ];
 const socialProgressionTriggeredAnswers=[
  {id:'nanako-post-void-quest-omelette',character:'Nanako',arcana:'Justice',kind:'triggered-story',
