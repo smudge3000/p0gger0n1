@@ -1,3 +1,17 @@
+## Additional early/middle-rank answer expansion — 2026-12-07
+
+Two dialogue transitions were added from already-registered Megami Tensei Wiki Gameplay pages:
+
+| Link / Arcana | Added transition | Evidence retained |
+|---|---|---|
+| Hierophant / Dojima | 1→2 | Two prompts, six responses, all 0 Base CP; target Rank 2 requires 0 points and Expression Rank 2; one individual response separately requires Courage Rank 3 |
+| Justice / Nanako | 5→6 | Two prompts, five responses; target Rank 6 requires 60 points and Expression Rank 5 |
+
+These remain single-source, guidebook-derived English secondary evidence, not direct North American Switch capture. The source tables explicitly label Base Points. The separate rank gate and option-level gate remain distinct. The Nanako Gameplay page is already registered in SOURCES.md; no source family was added.
+
+The canonical inventory is now **116 records**: 110 rank-transition records (106 dialogue, 4 story/quest/locked) plus 6 progression/metadata records. Target-rank distribution: Rank 2: 4; Rank 3: 8; Rank 4: 12; Rank 5: 11; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18. Coverage remains incomplete.
+
+---
 ## Earlier-rank answer expansion — 2026-12-07
 
 Nine source-backed dialogue records were added from the already-registered Megami Tensei Wiki Gameplay pages:
