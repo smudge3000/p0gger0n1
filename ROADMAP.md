@@ -1,3 +1,9 @@
+## Follow-up implementation status — 2026-12-06
+
+- Implemented the practical Social Link full-horizon change: future milestones, hard cutoffs, conservative targets and temporary lockout/return dates are no longer hidden by the seven-day rule. Encounter identity confirmation still gates character-specific details.
+- Updated the stale Social Link column-label assertion and full-horizon regression expectations. Await fresh Actions verification.
+- Research remains incomplete: current transition records cover only a subset of links and ranks, and no Rank 8–10 dialogue transitions are indexed. Continue source-backed research only from registered English sources, preserving platform caveats and not treating inaccessible pages as evidence of absence.
+
 ## Priority follow-up — full-month visibility and Social Link answer coverage (2026-12-06)
 
 1. Full-month planning visibility: show practical missables, dungeon deadlines, prerequisites and conditional activities across the selected month; the seven-day window must not suppress practical information. Keep plot/scene details behind deliberate spoiler reveal.
