@@ -6,13 +6,13 @@ The current answer finder is not a complete Social Link answer guide. It has **1
 
 ## Current canonical data inventory
 
-Source: `data/social-progression.js`, latest answer-data commit `14e85606f0894a3316ff2d74d45b7b4641d90240`.
+Source: `data/social-progression.js`, latest answer-data commit `30295f8b83ae2a21d37cc2cb685be6b3f7145057`.
 
-- Total records: **121** (115 transition records + 6 separate non-dialogue metadata/progression records).
-- Records with rank-transition IDs: **115** (111 dialogue, 4 story/quest/locked).
+- Total records: **126** (120 transition records + 6 separate non-dialogue metadata/progression records).
+- Records with rank-transition IDs: **120** (116 dialogue, 4 story/quest/locked).
 - Separate non-dialogue metadata/progression records: **6** — a post-quest story progression note, a hard cutoff, a conservative target, two temporary lockouts and a general final-window record.
 - Indexed target ranks span 2–10 across multiple links. Late-rank coverage now also includes all listed Lovers transitions through Rank 10 romance, Hierophant Rank 6–10, and separate Chariot, Priestess and Fortune Rank 10 friendship/romance variants. Both Strength branches, both Sun branches, both Moon relationship routes and Tower remain separately represented. Coverage is still sparse and incomplete.
-- Current target-rank distribution across 115 transition records: Rank 2: 6; Rank 3: 9; Rank 4: 13; Rank 5: 12; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18. This is a record count, not a count of every individual prompt or selectable response.
+- Current target-rank distribution across 120 transition records: Rank 2: 11; Rank 3: 9; Rank 4: 13; Rank 5: 12; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18. This is a record count, not a count of every individual prompt or selectable response.
 - Dialogue records preserve prompt text, selectable answers, source-listed base CP, and stat gates where encoded. Some records are explicitly single-source; do not upgrade them to cross-checked.
 - Rank 6→7 remains sparse overall, but is now represented for Chariot, Priestess, Fortune and Lovers. The added Rank 7–10 records do not establish complete coverage of every link or rank.
 
@@ -92,13 +92,13 @@ This is an inventory of what is currently indexed, not a claim that unlisted tra
 | Fortune | 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 (friendship and romance) | Separate ordinary Rank 10 route tables; post-max January event remains excluded |
 | Strength — Basketball / Kou | 3→4, 4→5, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
 | Strength — Soccer / Daisuke | 7→8, 8→9 | Dialogue; source states following rank has no prompts |
-| Hanged Man | 7→8, 8→9, 9→10 | Dialogue; earlier ranks remain unindexed |
+| Hanged Man | 1→2, 7→8, 8→9, 9→10 | Dialogue; earlier ranks remain unindexed |
 | Death | 1→2 | Dialogue; no other ranks indexed |
-| Temperance | 2→3, 3→4, 6→7, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
-| Devil | 8→9, 9→10 | Dialogue; earlier ranks remain unindexed |
-| Tower | 7→8, 8→9, 9→10 | Dialogue; separate Rank 8.5 visit scene is story progression, not a rank-up prompt |
+| Temperance | 1→2, 2→3, 3→4, 6→7, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
+| Devil | 1→2, 8→9, 9→10 | Dialogue; earlier ranks remain unindexed |
+| Tower | 1→2, 7→8, 8→9, 9→10 | Dialogue; separate Rank 8.5 visit scene is story progression, not a rank-up prompt |
 | Star | 3→4 | Automatic/story progression; not selectable dialogue optimization |
-| Moon | 6→7, 7→8, 8→9, 9→10 | Boyfriend and non-boyfriend route answer sets are separately labelled; route is not inferred from save data |
+| Moon | 1→2, 6→7, 7→8, 8→9, 9→10 | Boyfriend and non-boyfriend route answer sets are separately labelled; route is not inferred from save data |
 | Sun — Music / Ayane | 3→4, 4→5, 6→7, 7→8, 8→9 (romance only) | Friendship Rank 8→9 has no prompts; source states no Rank 9→10 prompts |
 | Sun — Drama / Yumi | 6→7, 7→8, 8→9, 9→10 | Rank 9→10 second prompt depends on selecting the preceding romance choice |
 | Aeon | 4→5 | Locked/story-gated record; no dialogue optimization indexed for this transition |
@@ -126,11 +126,17 @@ Seven additional dialogue transitions have now been transcribed in this follow-u
 
 Both remain single-source, guidebook-derived English secondary evidence. The source tables explicitly label Base Points. The newly added source key for Nanako points to the already-registered Gameplay: Nanako Dojima page; no source family or source discovery was added.
 
-The current canonical inventory is **121 records**: 115 rank-transition records (111 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. Target-rank distribution across transition records: Rank 2: 6; Rank 3: 9; Rank 4: 13; Rank 5: 12; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18.
+The current canonical inventory is **126 records**: 120 rank-transition records (116 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. Target-rank distribution across transition records: Rank 2: 11; Rank 3: 9; Rank 4: 13; Rank 5: 12; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18.
+
+- **Hanged Man 1→2:** two prompts and six responses, all 0 Base CP; Understanding Rank 3 is the separate Social Link start gate.
+- **Temperance 1→2:** two prompts and five responses, all 0 Base CP; the daycare job is a separate start requirement.
+- **Devil 1→2:** one prompt and three responses, all 0 Base CP; the hospital job is a separate start requirement.
+- **Tower 1→2:** two prompts and six responses; the Courage Rank 4 option gate and Diligence +3 stat gain are retained.
+- **Moon 1→2:** three common pre-route prompts and six responses, all 0 Base CP; no relationship route is inferred.
 
 ### Registered Gameplay-page scan disposition
 
-The current matrix is being checked against the 21 individual Gameplay pages already listed in SOURCES.md. This pass confirms two previously unindexed, fully transcribable transitions in the Dojima and Nanako tables. The remaining visible gaps are research leads only: remaining leads include Nanako 1→2, selected gaps in the Kanji, Justice, Strength, Temperance and other non-party tables, plus links whose Gameplay pages have not yet been fully compared. A page's table heading is not enough to assume every rank is a point-bearing dialogue transition; verify rank thresholds, automatic/quest/story sections and no-prompt statements before indexing.
+The current matrix is being checked against the 21 individual Gameplay pages already listed in SOURCES.md. This pass confirms two previously unindexed, fully transcribable transitions in the Dojima and Nanako tables. The remaining visible gaps are research leads only: remaining leads include additional gaps in the Kanji, Justice, Strength, Temperance and other non-party tables, plus links whose Gameplay pages have not yet been fully compared. A page's table heading is not enough to assume every rank is a point-bearing dialogue transition; verify rank thresholds, automatic/quest/story sections and no-prompt statements before indexing.
 
 No missing scene is inferred from an absent record. No save-schema changes, merge or deployment.
 
