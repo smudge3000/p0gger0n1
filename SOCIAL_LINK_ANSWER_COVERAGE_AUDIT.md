@@ -554,3 +554,12 @@ This section supersedes the earlier 133-transition snapshot above. The audit cov
 - Devil 3→4 remains an unresolved evidence gap, not a completed answer record. The remaining Not yet researched cells in the matrix are explicit follow-up work, not negative findings.
 - The transition classification pass is complete across the 22 registered pages; exhaustive answer-table coverage is not complete. No merge or deployment is authorized.
 - No save-schema, player-save, or optional-hangout-content changes were made.
+
+
+## Follow-up evidence retrieval checkpoint — 2026-12-07
+
+The next-pass priorities were checked against the current canonical inventory and the already-registered source records. No new source family or website was sought. Direct retrieval of the registered Megami Tensei Wiki Gameplay pages for Sayoko, Dojima, Ai, Marie, Yosuke, Naoto, Teddie and Fox failed during this pass; the accessible repository source register and existing data do not contain the missing complete tables/request map. No new answer rows or no-prompt findings are justified by that failure.
+
+Keep the following open: Devil 3→4's blank source-listed Base CP; Devil 7→8; Dojima 5→6 through 9→10; Ai 2→3 through 5→6; Marie 5→6 through 9→10; Yosuke 1→2 and 2→3; Naoto 1→2 through 3→4; Teddie's rank-specific story-transition mapping beyond the indexed automatic 3→4; and Fox's exact request-to-rank mapping. Existing indexed records remain unchanged. In particular, the current Fox quest record is a broad quest-progression classification, not an exhaustive request/rank crosswalk.
+
+This is an access-limited checkpoint, not a research completion. Do not infer missing CP, answers, events, quest mappings or no-prompt transitions. Do not use matching-Arcana-scaled values as Base CP. Preserve guidebook lineage, platform labels, relationship/prior-answer/conditional branches, separate Basketball/Soccer and Music/Drama tables, rank thresholds versus option-level gates, and the 1.5×/1.51× discrepancy. Optional hangouts remain metadata-only. No app data, save schema, merge or deployment changed.
