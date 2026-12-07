@@ -1,7 +1,7 @@
 ## Social Link systematic answer audit — 2026-12-07
 
 - Added five further Rank 1→2 dialogue records from already-registered Gameplay pages: Hanged Man, Temperance, Devil, Tower and Moon.
-- Preserved every listed response and Base CP, plus the separate Social Link start conditions, Shu's Courage 4 option gate and Diligence +3 gain. Moon Rank 1 remains common before the later relationship routes.
+- Preserved every listed response and Base CP, plus the separate Social Link start conditions, Shu's Courage 4 option gate and Diligence +3 gain. Social Link start prerequisites (Understanding Rank 3, daycare, hospital and tutor jobs) now have their own structured UI labels, separate from rank gates and option gates. Moon Rank 1 remains common before the later relationship routes.
 - Current inventory: **126 records** (120 transition records: 116 dialogue and 4 story/quest/locked; plus 6 progression/metadata records). Per-link coverage remains incomplete.
 - Continue the registered Gameplay comparison, prioritizing fully listed prompts and Base CP. Classify automatic, quest/story, no-prompt and non-point progression separately; do not infer missing scenes. No new sources or save-schema changes.
 - Actions #3718 / run 47778279354 passed on exact candidate HEAD `6edcff76ec3e6d512c619ac741942f041b4e2839`: smoke 1,263/1,263, preview integrity, desktop/mobile browser QA, offline reload and zero browser errors. Artifact `16040634056` was inspected; mobile Social Links has the navigation drawer fully closed. This pass predates this documentation refresh; verify its final exact HEAD. No merge/deployment.
