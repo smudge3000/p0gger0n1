@@ -321,3 +321,7 @@ The TenSquare3 Social Activities Breakdown contributes 21 August–November even
 The same activity index contributes four movie dates and five scooter-ride dates. These are outing candidates, not proof of an invitation trigger or accepted state. Seven Day Off Invites index entries are stored separately from phone calls and accepted outings. Preserve scooter unlock/prior-ride gates and all route/save conditions.
 
 The source is XBSX-labelled shared Golden material, not direct Switch-only capture. Do not treat its one-route list as an exhaustive schedule.
+## Registered-source rank 5–10 leads — 2026-12-06
+
+A source-access pass found useful but incomplete evidence in two sources already registered in SOURCES.md. ArcanaFuse's Nanako page lists best answers through Rank 10 but does not provide every selectable response or base CP. RPG Site's Dojima page lists rank-impacting choices through Rank 9→10, but its +2/+3 values assume a matching Persona and are not interchangeable with base CP; unlisted answers are not enumerated. These are research leads, not canonical complete answer records. No values were converted or guessed. The registered TenSquare3 XBSX rank-answer URL and GameFAQs Vita Social Links URL remained inaccessible. Preserve platform labels and do not call this full Rank 1–10 coverage.
+
