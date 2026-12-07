@@ -1,5 +1,12 @@
 ## Social Link answer research — 2026-12-07
 
+The answer bank now contains **121 records**: 115 rank-transition records (111 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. The latest additions cover Hierophant 1→2, Justice 5→6, Chariot 1→2 / 3→4 / 4→5 and Priestess 1→2 / 2→3, retaining source-listed responses, Base CP, rank gates, option-level stat gates and the conditional Chariot prompt. This remains a partial guide, not a complete Social Link answer reference.
+
+All new data uses already-registered English-language Gameplay pages and preserves guidebook lineage and platform caveats. No source family or save-schema change was added. See [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md). No merge or deployment; fresh exact-HEAD verification is required.
+---
+
+## Social Link answer research — 2026-12-07
+
 The answer bank now contains **116 records**: 110 rank-transition records (106 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. The latest two additions cover Hierophant 1→2 and Justice 5→6, retaining every source-listed response, Base CP, rank gate and option-level stat gate. The answer finder is still a partial guide, not a complete Social Link answer reference.
 
 All newly added data uses already-registered English-language Gameplay pages and preserves guidebook lineage and platform caveats. No source family or save-schema change was added. See [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md). No merge or deployment; fresh exact-HEAD verification is required.
