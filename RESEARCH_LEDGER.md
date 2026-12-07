@@ -1,3 +1,10 @@
+## Social Link answer coverage expansion — 2026-12-07
+
+Seven additional dialogue records are now included from already-registered Gameplay pages: Hierophant 1→2, Justice 5→6, Chariot 1→2, 3→4 and 4→5, and Priestess 1→2 and 2→3. Every source-listed prompt, selectable response and Base CP is retained. Hierophant's Expression Rank 2 rank gate is distinct from its Courage Rank 3 option gate; Justice 5→6 retains the Expression Rank 5 rank gate; Priestess 2→3 retains the Courage Rank 4 option gate. Chariot 3→4 preserves the prompt that appears only when Rank 3 is completed after November 7, including the listed stat-gain alternatives. The renderer displays that condition note.
+
+Current inventory: **121 records** — 115 transition records (111 dialogue, 4 story/quest/locked) plus 6 separate progression/metadata records. Target-rank distribution: 2:6; 3:9; 4:13; 5:12; 6:9; 7:13; 8:17; 9:18; 10:18. These remain guidebook-derived English secondary evidence, not direct North American Switch capture. No source family or save-schema change, merge or deployment.
+
+---
 ## Social Link answer coverage follow-up — 2026-12-07
 
 Two further source-backed dialogue records were added from already-registered Gameplay pages: Hierophant 1→2 and Justice 5→6. Dojima's first-rank table contains two prompts and six selectable responses, all 0 Base CP; Rank 2 has a 0-point threshold plus an Expression Rank 2 gate, while one individual answer separately requires Courage Rank 3. Nanako's Rank 5 table contains two prompts and five responses; Rank 6 requires 60 points and Expression Rank 5. All listed Base CP values and rank/option gates are retained.
