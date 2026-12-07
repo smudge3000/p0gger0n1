@@ -1,3 +1,5 @@
+Verification checkpoint: Actions #3718 / run `47778279354` passed on exact candidate HEAD `6edcff76ec3e6d512c619ac741942f041b4e2839` with smoke **1,263/1,263**, preview integrity, desktop/mobile browser QA, offline reload and zero browser errors. Artifact `16040634056` confirms the mobile Social Links navigation drawer is fully closed. A documentation-only refresh follows; reverify its exact HEAD.
+
 ## Social Link answer coverage expansion — 2026-12-07
 
 Five more Rank 1→2 dialogue records were added from already-registered Gameplay pages: Hanged Man, Temperance, Devil, Tower and Moon. All source-listed responses and Base CP are retained. The separate start requirements are not conflated with option gates: Naoki's Understanding Rank 3, the daycare job and hospital job remain start conditions; Shu's Courage Rank 4 requirement applies only to one response, and the Diligence +3 gain is retained. Ai's Rank 1 event is common before later relationship-route distinctions and does not infer the player's route.
