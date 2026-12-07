@@ -2712,3 +2712,10 @@ Implemented on the gameplay-feedback candidate after the evidence audit: exact-n
 - No new sources, canonical gameplay data, boss mechanics, save fields, PR changes, merges or deployments. No direct North American Switch verification. Manual physical-device/accessibility QA remains outstanding.
 
 See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
+
+## Social Link answer research checkpoint — 2026-12-06
+
+- Exact candidate head `3acabcff38dcd997455126c660496dc2cbf33a6d` passed Actions #3525 / `47720264673` across smoke, preview integrity, and desktop/mobile browser QA. Offline reload passed (30 cached assets), browser errors 0; 17 screenshots uploaded (artifact `16017001854`).
+- Registered-source recheck produced partial Rank 5–10 leads for Nanako (ArcanaFuse best choices, no all-choice/base-CP data) and Dojima (RPG Site rank-impacting choices through 9→10, but matching-Persona-scaled values and omitted zero-bonus options). Registered TenSquare3 XBSX and GameFAQs Vita answer pages remained inaccessible.
+- No canonical records were added; do not convert scaled values or best-choice-only entries into complete answer records. Continue only where every selectable response, source-listed base CP, gates and alternatives can be established. Maintain branch separation and provenance.
+- Full-month practical visibility remains implemented for Social Link milestone/deadline references; do not interpret this targeted pass as a fresh exhaustive audit of every planning surface.
