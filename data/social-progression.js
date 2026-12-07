@@ -2618,6 +2618,21 @@ const socialProgressionAnswers=[
    ]
  }
  },
+ {
+   "id": "strength-3-4-soccer-no-prompt",
+   "arcana": "Strength",
+   "character": "Daisuke",
+   "branch": "soccer",
+   "branchLabel": "Soccer club",
+   "rankFrom": 3,
+   "rankTo": 4,
+   "kind": "no-prompt",
+   "source": "megatenwikiDaisuke",
+   "confidence": "single_source",
+   "nextRankPoints": 10,
+   "sourceNote": "P4G Gameplay: Daisuke Nagase. The page explicitly states that this rank has no prompts between the Rank 2 dialogue table and the Rank 4 table. Preserve this as a source-listed no-prompt finding, not an empty dialogue answer set. The target Rank 4 threshold is 10 points."
+ }
+ },
 const socialProgressionTriggeredAnswers=[
  {id:'nanako-post-void-quest-omelette',character:'Nanako',arcana:'Justice',kind:'triggered-story',
   trigger:{type:'dungeon-clear',dungeon:'Void Quest',windowStart:'2011-08-01',windowEnd:'2011-08-12',description:'Appears after the player clears Void Quest; this is a game-state trigger, not a fixed calendar-date event.'},
