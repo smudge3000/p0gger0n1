@@ -1736,7 +1736,7 @@ const socialProgressionAnswers=[
        ]
      }
    ]
- }
+ },
  {
   id:'hierophant-1-2',arcana:'Hierophant',character:'Dojima',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiDojima',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,gate:{stat:'Expression',rank:2},
   sourceNote:'P4G Gameplay: Ryotaro Dojima. Rank 2 threshold is 0 points with an Expression Rank 2 gate. The Rank 1 event lists two prompts and all six selectable responses; all listed Base CP values are 0. The third choice in prompt 2 separately requires Courage Rank 3.',
