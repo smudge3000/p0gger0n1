@@ -1,5 +1,15 @@
 # Game data provenance
 
+## Social Link Gameplay-page evidence disposition — 2026-12-07
+
+The current Social Link answer expansion reuses only previously registered English-language Megami Tensei Wiki Gameplay pages for Kou Ichijo, Daisuke Nagase, Ayane Matsunaga, Yumi Ozawa, Tohru Adachi, Marie, Naoki Konishi, Shu Nakajima and Sayoko Uehara. Their source keys and exact page URLs are already present in `data/social-progression.js`; no source family or new source was added.
+
+The newly transcribed rank-up tables are P4G-labelled and attribute Golden Social Link data to the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff / Kadokawa, 2012). Treat them as guidebook-derived English secondary evidence, not independent corroboration of the guidebook or direct North American Nintendo Switch capture. The pages explicitly label Base Points; keep these separate from the 1.5× versus 1.51× matching-Arcana multiplier discrepancy.
+
+Page completeness matters: the Daisuke page explicitly states a no-prompt Strength transition, which is classified separately. The Sayoko page's Devil Rank 3 table contains one selectable response with a blank Base CP cell; that transition is not ingested as complete and the value must not be inferred.
+
+---
+
 ## Quest availability evidence handling — current user-directed pass (2026-12-05)
 
 For the current availability/dependency audit, use only the English-language sources already registered in this file; do not discover or add sources. The 2026-12-05 source-policy expansion remains historical context, but this task's narrower instruction governs the present pass.
