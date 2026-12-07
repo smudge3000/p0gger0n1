@@ -4212,3 +4212,19 @@ No new source family, source-pool expansion, or platform claim was added.
 The existing registered Gameplay sources for Kou Ichijo, Daisuke Nagase, Yumi Ozawa, Ayane Matsunaga and Kanji Tatsumi were reused to ingest the newly confirmed middle-rank tables. No new source family or website was added. Newly represented transitions: Basketball 5→6 and 6→7; Soccer 4→5, 5→6 and 6→7; Drama 3→4, 4→5 and 5→6; Music 5→6. The Music scene-level choice is recorded separately from the CP-bearing prompt. The same pages explicitly support no-prompt classifications for Soccer 9→10 and Emperor 9→10.
 
 All newly ingested Base CP values remain attributed to the guidebook-derived English Gameplay pages. These are not independent corroboration of the Japanese guidebook or direct North American Switch captures. The matching-Arcana multiplier discrepancy (1.5× in the generic wiki mechanics text versus 1.51× in the registered TenSquare3 guide) remains visible. Devil 3→4 remains unresolved because the registered Sayoko table has one blank Base CP cell; other registered sources do not supply a complete Base CP replacement. Do not infer it.
+
+
+## Social Link Pass 2 — already-registered RPG Site guide pages (2026-12-07)
+
+The following individual pages are within the already-registered English-language RPG Site guide family. This is page-level registration for the existing source family, not new source-family discovery. RPG Site pages are platform-unspecified Golden guides, not direct North American Switch observations. Their displayed answer values include the matching-Arcana Persona bonus; they do not provide source-listed Base CP or exhaustive selectable-response tables.
+
+- Dojima / Hierophant: https://www.rpgsite.net/feature/9839-persona-4-golden-dojima-hierophant-social-link-choices-unlock-guide
+- Yosuke / Magician: https://www.rpgsite.net/feature/9842-persona-4-golden-yosuke-magician-social-link-choices-unlock-guide
+- Ai / Moon: https://www.rpgsite.net/feature/9834-persona-4-golden-ai-ebihara-moon-social-link-choices-unlock-guide
+- Marie / Aeon: https://www.rpgsite.net/feature/9849-persona-4-golden-marie-aeon-social-link-choices-unlock-guide
+- Naoto / Fortune: https://www.rpgsite.net/feature/9846-persona-4-golden-naoto-fortune-social-link-choices-unlock-guide
+- Sayoko / Devil: https://www.rpgsite.net/feature/9828-persona-4-golden-sayoko-uehara-devil-social-link-choices-unlock-guide
+- Fox / Hermit: https://www.rpgsite.net/feature/9832-persona-4-golden-fox-hermit-social-link-quest-guide
+- Teddie / Star: https://www.rpgsite.net/feature/9840-persona-4-golden-social-link-unlocks-for-fool-star-and-judgement-investigation-team-teddie-igor
+
+Consolidated findings, per-link limitations and remaining gaps are maintained in [Inaba_Log_Social_Link_Research_Working_2026-12-07.md](Inaba_Log_Social_Link_Research_Working_2026-12-07.md) at the repository root.
