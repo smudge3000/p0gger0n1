@@ -50,43 +50,44 @@ Planning information should show the full selected calendar month. Practical mis
 
 This audit describes the starting data and the bounded UI correction. It does **not** claim that the full answer bank has been researched or completed. The candidate implementation and tests require a new exact-HEAD Actions run before they can be called verified. No merge or deployment is authorized.
 
-## Per-link Rank 1–10 transition inventory — 2026-12-06
+## Per-link Rank 1–10 transition inventory — updated 2026-12-07
 
-This is an inventory of what is currently indexed, not a claim that unlisted transitions do not exist. “Not indexed” means this canonical file has no transition record for that link/rank; it does not mean the game has no scene. The dataset has 33 transition records, of which some are story/quest/locked progression rather than dialogue answer sets.
+This is an inventory of what is currently indexed, not a claim that unlisted transitions do not exist. “Not indexed” means this canonical file has no transition record for that link/rank; it does not mean the game has no scene. The current canonical file has 70 rank-transition records, of which 66 are dialogue and 4 are story/quest/locked progression.
 
 | Link / Arcana | Indexed transitions | Classification / limitations |
 |---|---|---|
 | Fool | 3→4 | Story progression, not selectable dialogue optimization |
-| Magician | 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Dialogue; one contiguous indexed chain from 3→10; no indexed 1→2 or 2→3 transitions |
-| Priestess | 3→4, 4→5 | Dialogue; no other ranks indexed |
+| Magician | 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Dialogue; no indexed 1→2 or 2→3 transitions |
+| Priestess | 3→4, 4→5, 7→8, 8→9 | Dialogue; gaps remain at other ranks |
 | Empress | None | No transition record indexed |
-| Emperor | 3→4 | Dialogue; no other ranks indexed |
+| Emperor | 3→4, 6→7, 7→8, 8→9 | Dialogue; gaps remain at other ranks |
 | Hierophant | 3→4, 4→5 | Dialogue; no other ranks indexed |
 | Lovers | 1→2, 2→3, 3→4, 4→5, 5→6 | Dialogue; no 6→10 transitions indexed |
-| Chariot | 2→3 | Dialogue; no other ranks indexed |
-| Justice | 2→3, 3→4, 4→5, 6→7 | Dialogue; 5→6 and 7→10 not indexed |
+| Chariot | 2→3, 7→8, 8→9 | Dialogue; gaps remain at other ranks |
+| Justice | 2→3, 3→4, 4→5, 6→7, 7→8, 8→9, 9→10 | Dialogue; 5→6 remains unindexed |
 | Hermit | 2→3 | Quest progression through shrine requests; no dialogue answer list |
-| Fortune | None | No transition record indexed |
-| Strength | 3→4, 4→5 | Basketball branch only; Soccer branch not indexed |
-| Hanged Man | None | No transition record indexed |
+| Fortune | 7→8, 8→9 | Dialogue; earlier and later ranks remain unindexed |
+| Strength — Basketball / Kou | 3→4, 4→5, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
+| Strength — Soccer / Daisuke | 7→8, 8→9 | Dialogue; source states following rank has no prompts |
+| Hanged Man | 7→8, 8→9, 9→10 | Dialogue; earlier ranks remain unindexed |
 | Death | 1→2 | Dialogue; no other ranks indexed |
-| Temperance | 2→3, 3→4, 6→7 | Dialogue; 4→5 and 5→6 not indexed |
-| Devil | None | No transition record indexed |
+| Temperance | 2→3, 3→4, 6→7, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
+| Devil | 8→9, 9→10 | Dialogue; earlier ranks remain unindexed |
 | Tower | None | No transition record indexed |
 | Star | 3→4 | Automatic/story progression; not selectable dialogue optimization |
 | Moon | None | No transition record indexed |
 | Sun — Music / Ayane | 3→4, 4→5, 6→7, 7→8, 8→9 (romance only) | Friendship Rank 8→9 has no prompts; source states no Rank 9→10 prompts |
 | Sun — Drama / Yumi | 6→7, 7→8, 8→9, 9→10 | Rank 9→10 second prompt depends on selecting the preceding romance choice |
 | Aeon | 4→5 | Locked/story-gated record; no dialogue optimization indexed for this transition |
-| Jester | 2→3, 3→4, 4→5 | Dialogue; separate hard Rank 6 cutoff metadata exists, but no 5→6 dialogue answer record |
+| Jester | 2→3, 3→4, 4→5, 5→6 | Dialogue; later ranks remain story-driven, not dialogue optimization |
 
 ### What this inventory establishes
 
-- Rank 8, 9 and 10 dialogue transitions are currently indexed only for the Magician link. This is a dataset gap for all other links, not evidence that those scenes do not exist.
-- Rank 5–7 coverage is uneven: Lovers has dialogue through 5→6; Justice and Temperance have isolated 6→7 records; Strength and Sun stop at 4→5; other links have earlier or non-dialogue-only coverage.
+- Rank 8–10 dialogue transitions now exist for several links, including Magician, Justice, Hanged Man, Temperance, Devil, Sun Drama and Sun Music romance. Coverage remains uneven and is not a complete per-link chain.
+- Rank 5–7 coverage remains uneven. Several late-rank records were added, but substantial early/middle-rank gaps remain across most links.
 - There is no complete per-link Rank 1–10 chain. In particular, absence of a transition between two indexed ranks must not be filled by interpolation.
 - All currently indexed selectable choices remain attached to their individual prompt records. A scene-level gate, automatic point award, story choice, quest completion or optional hangout must not be fabricated as a selectable CP answer.
-- Current branch-specific answer coverage is Basketball for Strength and Music for Sun. The Soccer and Drama alternatives are not represented by the current records.
+- Current branch-specific answer coverage now includes Basketball and Soccer for Strength, and Music and Drama for Sun. Branch records and saved club identity checks remain independent.
 
 ## Latest UI and test follow-up — 2026-12-06
 
