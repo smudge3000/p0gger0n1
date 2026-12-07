@@ -244,3 +244,21 @@ Additional pages checked to classify exclusions: Teddie/Star is explicitly autom
 ### Audit decision
 
 **Source recovery: PASS WITH PAGE-LEVEL LIMITATIONS.** This registered source family can support base-CP answer records for many P4G rank-up transitions, including listed alternatives and explicit gates. It does not justify a blanket “complete all links/all ranks” claim. The next data pass should compare each source page against the existing canonical inventory transition by transition, starting with missing ranks, and ingest only fully enumerated P4G rank-up sections. No canonical records or CP values were added during this source audit.
+
+
+### Page-level completeness flags found during the deeper read
+
+- **Hanged Man / Naoki:** the P4G rank-up table reaches Rank 10 and includes base CP and explicit Courage 4 / Expression 4 gates, but two Rank 4 answer labels are rendered with empty parentheses (“Talk back to the lady ()” / “Flatter the lady ()”). Preserve the listed CP and gates as source evidence, but do not claim the exact full selectable wording for those two responses until another already-registered source establishes it.
+- **Emperor / Kanji:** the Rank 7 first prompt is explicitly unavailable starting in November and requires Nanako to be available. Preserve this conditional prompt/branch; do not treat the missing prompt as a missing answer or as a universal always-selectable option.
+- **Moon / Ai:** the page distinguishes boyfriend and non-boyfriend routes around the later ranks. Keep these branches and relationship flags separate; relationship-only choices with zero CP are not point optimization.
+- **Chariot / Chie:** preserve the conditional Rank 3 prompt that appears when the rank event occurs after November 7, and the separate friendship/romance Rank 10 scripts. The page also notes a missing P4G winter friendship scene, which is outside ordinary rank-transition dialogue unless separately scoped.
+- **Priestess / Yukiko:** preserve separate friendship/romance Rank 10 scripts. The page's missing optional evening-hangout entries and winter friendship scene are not evidence that those optional scenes do not exist.
+- **Fortune / Naoto:** preserve separate friendship/romance Rank 10 scripts and any path-specific zero-point choices; do not merge them into a single generic transition.
+- **Strength and Sun:** use the separate source pages for Basketball versus Soccer and Music versus Drama. Do not copy choices or point values across branches.
+- **Death / Hisano:** the page explicitly says the link ranks up every time the player meets her, regardless of answers. Although it lists dialogue base points, these do not gate the next rank and are outside rank-up optimization.
+- **Jester / Adachi:** use the listed base-CP dialogue only for the player-initiated rank-up transitions through Rank 6. Later story-driven ranks and route decisions are not dialogue optimization.
+- **Star / Teddie, Fool and Judgement:** automatic story progression, not player-selected answer transitions.
+- **Hermit / Fox and Empress:** quest/request progression, not dialogue-answer transitions.
+- **Aeon / Marie:** the inspected rank-up answer tables list zero-point choices; no point-bearing answer optimization is established by this page.
+
+These flags refine the audit decision: the wiki family is a strong base-CP source, but every transition still needs its own completeness check. A transition with a missing answer label, conditional prompt, branch split or page-level omission cannot be promoted to complete merely because the rest of the page has a full table.
