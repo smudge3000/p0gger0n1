@@ -1,11 +1,11 @@
 ## Social Link systematic answer audit — 2026-12-07
 
-- Added twelve earlier/middle-rank dialogue records from already-registered Gameplay pages: Strength Basketball 1→2 and 2→3; Strength Soccer 1→2 and 2→3; Sun Music 1→2 and 2→3; Sun Drama 1→2 and 2→3; Jester 1→2; Aeon 1→2; Hanged Man 2→3; Tower 2→3.
-- Added a separately classified Strength Soccer 3→4 no-prompt finding. It is not an empty dialogue set.
-- Preserved every listed response and Base CP, Yumi's two prior-answer prompt paths, Tower's option-level Knowledge/Diligence gates, and all club-branch distinctions. Sayoko/Devil 2→3 remains un-ingested as complete because one source-listed answer has a blank CP value.
-- Current inventory: **139 records** (133 rank-transition records: 128 dialogue, 4 story/quest/locked, 1 no-prompt; plus 6 triggered-story/progression metadata records). Per-link coverage remains incomplete.
-- Continue comparing all 22 registered Gameplay pages. Missing transitions are not proof of no scene. Classify automatic, quest/story, no-prompt and non-point progression separately; do not infer missing values or scenes. No new sources or save-schema changes.
-- Actions #3737 / run 47779410248 passed on prior HEAD `db60ccea038c64c7adadd91100fa00e59b6ebe05`; this batch requires fresh exact-HEAD smoke, preview-integrity and desktop/mobile browser QA. No merge/deployment.
+- Expanded early/middle-rank coverage with 28 dialogue transitions from already-registered Gameplay pages: Strength Basketball/Soccer 1→2 and 2→3; Sun Music/Drama 1→2 and 2→3; Jester 1→2; Aeon 1→2, 2→3 and 3→4; Hanged Man 2→3 through 6→7; Tower 2→3 through 6→7; Temperance 4→5 and 5→6; Devil 2→3 and 4→5 through 6→7.
+- Strength Soccer 3→4 remains a separately classified source-listed no-prompt transition. Devil 3→4 is not marked complete because one source-listed response has a blank Base CP value.
+- Hanged Man, Tower and Temperance now have continuous dialogue transition coverage from 1→2 through 9→10. Yumi's answer-dependent Rank 2→3 prompt paths, Tower's Knowledge/Diligence gates, and Hanged Man's Courage/Expression gates remain explicit and separate from rank thresholds.
+- Current inventory: **155 records** (149 rank-transition records: 144 dialogue, 4 story/quest/locked, 1 no-prompt; plus 6 triggered-story/progression metadata records). Other link/rank gaps remain.
+- Updated transition target-rank distribution: Rank 2: 17; Rank 3: 17; Rank 4: 17; Rank 5: 16; Rank 6: 13; Rank 7: 16; Rank 8: 17; Rank 9: 18; Rank 10: 18.
+- Continue comparing all 22 registered Gameplay pages. Missing transitions are not proof of no scene. No new source discovery or save-schema change. Fresh exact-HEAD smoke, preview-integrity and desktop/mobile browser QA required; no merge/deployment.
 ---
 ## Social Link systematic answer audit — 2026-12-07
 
