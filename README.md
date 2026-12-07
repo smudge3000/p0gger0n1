@@ -1737,3 +1737,8 @@ The answer UI now links exact Gameplay pages, shows source notes, guidebook line
 ## Social Link transition audit — 2026-12-07
 
 The transition-classification pass now covers all nine possible rank transitions for each of the 22 already-registered Gameplay pages. The audit distinguishes dialogue, no-prompt, story/automatic, quest, non-point and not-yet-researched transitions. This does **not** mean every answer table is complete: Devil 3→4 still has one blank source-listed Base CP, and several link/rank cells remain not yet researched. The canonical inventory is **166 records**: 160 rank-transition records (154 dialogue, 3 story/quest/locked, 3 no-prompt) plus 6 separate progression/metadata records. See [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md) for the full matrix and evidence limitations. No new sources, save-schema changes, merge or deployment.
+
+
+## Social Link remaining-gap retrieval checkpoint — 2026-12-07
+
+The next pass attempted to continue only the explicit gaps in the 22-page transition matrix. The already-registered Gameplay pages needed for those gaps were not retrievable through the current page access path, and the repository's existing source register did not provide complete replacement tables. No answer rows were added and no missing transition was reclassified as no-prompt. Remaining gaps and the access limitation are recorded in [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md). Do not repeat completed ingestion or use new sources; resume only when the existing registered evidence is accessible. No save-schema change, merge or deployment.
