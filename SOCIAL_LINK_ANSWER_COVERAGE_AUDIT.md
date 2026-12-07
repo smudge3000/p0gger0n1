@@ -2,24 +2,24 @@
 
 ## Plain-English status
 
-The current answer finder is not a complete Social Link answer guide. It has **43 records**: 37 records with rank-transition IDs and 6 separate progression/metadata records. The 37 transition records include dialogue as well as story, quest and locked progression; they must not be presented as 37 dialogue answer sets.
+The current answer finder is not a complete Social Link answer guide. It has **68 records**: 62 records with rank-transition IDs (58 dialogue records and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. These counts are record counts, not proof of complete prompt or all-link coverage.
 
 ## Current canonical data inventory
 
-Source: `data/social-progression.js` at the pre-audit candidate checkpoint `56fc5daedf140996f433baa1dfb87a30a6ada5c6`.
+Source: `data/social-progression.js`, latest data commit `3dee6e41c7771824a69d131e5be5ca34871dec07`.
 
-- Total records: **43** (37 transition records + 6 separate non-dialogue metadata/progression records).
-- Records with rank-transition IDs: **37**.
+- Total records: **68** (62 transition records + 6 separate non-dialogue metadata/progression records).
+- Records with rank-transition IDs: **62** (58 dialogue, 4 story/quest/locked).
 - Separate non-dialogue metadata/progression records: **6** — a post-quest story progression note, a hard cutoff, a conservative target, two temporary lockouts and a general final-window record.
-- Indexed target ranks now span 2–10. Ranks 8, 9 and 10 each have one indexed transition, all on the Magician link; other links remain incomplete.
-- Current target-rank distribution: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 2; Rank 7: 3; Rank 8: 1; Rank 9: 1; Rank 10: 1. This is a record count, not a count of every individual prompt or selectable response.
+- Indexed target ranks span 2–10 across multiple links. Late-rank coverage now includes Chariot, Priestess, Fortune, Emperor, both Strength branches, Temperance, Hanged Man, Devil and Jester, but remains sparse and incomplete.
+- Current target-rank distribution: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 3; Rank 7: 3; Rank 8: 10; Rank 9: 11; Rank 10: 6. This is a record count, not a count of every individual prompt or selectable response.
 - Dialogue records preserve prompt text, selectable answers, source-listed base CP, and stat gates where encoded. Some records are explicitly single-source; do not upgrade them to cross-checked.
-- Rank 6→7 remains a sparse target rank across links; the additional Magician record does not establish complete coverage of the relevant links or ranks.
+- Rank 6→7 remains sparse across links. The new Rank 8–10 records do not establish complete coverage of any link or rank.
 
 ## Coverage gaps and limitations
 
 1. The data is sparse across Arcana and rank transitions. There is no complete per-link Rank 1→10 matrix.
-2. Rank 8–10 answer coverage is present only for the Magician link; all other links remain unindexed at those ranks.
+2. Rank 8–10 answer coverage now appears on several links, but many links and individual transitions remain unindexed; a missing record is not evidence that a scene or answer does not exist.
 3. Rank 5–7 coverage is partial and uneven; records for a target rank do not imply every link reaching that rank is represented.
 4. Existing May 28 save notes are a player-specific next-rank snapshot, not a full progression catalogue. Do not use that snapshot as proof that future rank answers do not exist.
 5. Existing story, quest, lockout and deadline records are not dialogue-answer sets and must remain separately classified.
@@ -302,3 +302,42 @@ Source: [Megami Tensei Wiki — Gameplay: Nanako Dojima](https://megatenwiki.com
 Updated inventory: **46 total records** — 40 rank-transition records (including dialogue and separately classified story/automatic progression) plus 6 progression/metadata records. The three new records add late Justice coverage but do not establish complete Rank 1–10 coverage for Justice or the overall Social Link set. Other links and alternate Strength/Sun branches remain incomplete. Do not claim the answer bank is complete.
 
 Actions #3563 / run 47733433417 passed on the prior documentation HEAD ce7fbdae9b98d5bf35ed07e3ac4e091c37bfbd35; all three jobs checked out that exact SHA. Browser QA passed on desktop/mobile, offline reload passed and browser errors were 0. Screenshot artifact 16022601942 was inspected: desktop Social Links layout is clean; the mobile screenshot captured with the navigation drawer open, consistent with the known screenshot-state issue tracked separately in draft PR #107. The new data commit and documentation updates require a fresh exact-HEAD Actions run. No merge or deployment in this batch.
+
+
+## Late-rank transition expansion — 2026-12-06
+
+Twenty-two additional dialogue transitions have been added from ten already-registered individual Megami Tensei Wiki P4G Gameplay pages. This is a transition-by-transition expansion, not a claim of complete coverage.
+
+**Current inventory:** 68 total records — 62 records with rank-transition IDs (58 dialogue records and 4 separately classified story/quest/locked records), plus 6 separate progression/metadata records. The 22 new records are all dialogue records. Target-rank distribution across the 62 transition records: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 3; Rank 7: 3; Rank 8: 10; Rank 9: 11; Rank 10: 6.
+
+New dialogue transitions:
+
+| Link / branch | Added transitions |
+|---|---|
+| Chariot — Chie | 7→8, 8→9 |
+| Priestess — Yukiko | 7→8, 8→9 |
+| Fortune — Naoto | 7→8, 8→9 |
+| Emperor — Kanji | 7→8, 8→9 |
+| Strength — Basketball / Kou | 7→8, 8→9, 9→10 |
+| Strength — Soccer / Daisuke | 7→8, 8→9 |
+| Temperance — Eri | 7→8, 8→9, 9→10 |
+| Hanged Man — Naoki | 7→8, 8→9, 9→10 |
+| Devil — Sayoko | 8→9, 9→10 |
+| Jester — Adachi | 5→6 |
+
+**Preserved conditions and boundaries:**
+- All source-listed selectable responses and Base CP values are retained, including zero-point alternatives. Rank-point thresholds are stored separately from option-level stat gates.
+- Kanji's Rank 7→8 first prompt is conditional on Nanako being available and is unavailable starting in November. The Rank 8→9 Courage, Knowledge and Expression gates remain attached to their individual choices.
+- Naoto's Rank 7→8 third prompt requires both romance flags; the preceding choice that exposes or skips that prompt remains explicit. Chie and Yukiko relationship-unlock choices are retained as zero-CP branch decisions.
+- Strength Basketball and Soccer remain separate records with distinct characters, branch labels, thresholds and answer tables. The Soccer page's statement that the following rank has no prompts is not converted into a guessed Rank 9→10 answer record.
+- Adachi Rank 5→6 is the final player-initiated dialogue transition indexed here. Later story-driven progression remains outside dialogue optimization.
+- Chie, Yukiko and Naoto Rank 9→10 friendship/romance variants are not added in this batch. Their source pages flag missing or uncertain P4G winter rank-up friendship/romance dialogue; a partial table is not treated as complete branch coverage.
+- Optional hangouts remain metadata-only. Story/automatic, quest-driven and other non-point content remains outside dialogue optimization.
+
+**Source/provenance:** The ten individual Gameplay pages were already registered under the English-language Megami Tensei Wiki source family. Their Golden rank-up tables label Base Points and rank thresholds and attribute the Golden Social Link material to the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff / Kadokawa, 2012). This is guidebook-derived secondary evidence, not independent confirmation of the guidebook or direct North American Switch capture. Exact page links are stored with each new data record. CP confidence remains single-source; do not describe the new records as independently cross-checked.
+
+The app now links each new record to its exact Gameplay page, shows the source note and single-source confidence without incorrectly labelling Megami Tensei Wiki evidence as GameFAQs, and displays relationship/conditional branch labels. The UI also keeps the 1.5× versus 1.51× matching-Arcana discrepancy visible; Base CP values are not changed or reverse-engineered.
+
+Actions #3570 / run 47734421455 passed on the prior baseline SHA `522c96d1be409c631311957fbd033c3ecfd204c5` (smoke 1,213/1,213; preview integrity; desktop/mobile browser QA; offline reload; zero browser errors). Its screenshots were inspected: desktop Social Links is clean; the mobile capture has the navigation drawer open over part of the page. That run predates the 22-record expansion and the app/test updates. A fresh exact-HEAD Actions run and screenshot review are still required.
+
+No save-schema change, merge or deployment. PR #87 remains untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
