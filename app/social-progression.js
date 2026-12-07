@@ -24,7 +24,7 @@ function socialProgressionRecordHtml(r){
   if(state.date<r.unlockAfter)return '<details class="fusion-recipe"><summary>'+esc(displayName)+' · '+esc(r.arcana)+' · '+rank+'</summary><p>Story-gated. This rank becomes available after '+esc(dateLabel(r.unlockAfter))+'. No dialogue answer is indexed because the scene is a story decision, not point optimization.</p></details>';
  }
  const label=r.status==='disputed'?'Source disagreement':r.kind==='dialogue'?'Dialogue answers':r.kind==='story'?'Story progression':r.kind==='quest'?'Quest-based progression':'Not indexed yet';
- const sourceIds=[r.source,...(r.sourceAlso||[])].filter(Boolean),sourceLinks=sourceIds.map(id=>'<a href="'+esc(socialProgressionSources[id].url)+'" target="_blank" rel="noopener noreferrer">'+esc(socialProgressionSources[id].label)+'</a>').join(' ');
+ const sourceIds=[r.source,...(r.sourceAlso||[])].filter(Boolean),sourceLinks=sourceIds.map(id=>'<a href="'+esc(socialProgressionSources[id].url)+'" target="_blank" rel="noopener noreferrer">'+esc(socialProgressionSources[id].label)+'</a>').join(' '),sourceMetadata=sourceIds.map(id=>{const source=socialProgressionSources[id],details=[source.lineage,source.platform].filter(Boolean);return details.length?'<p class="small"><b>Source lineage / platform:</b> '+esc(details.join(' '))+'</p>':''}).join('');
  let body='';
  if(r.kind==='dialogue'){
   const dispute=r.gateDisputed?'<p class="small"><b>Disputed gate:</b> '+esc(r.gateDisputed)+'</p>':'',gate=r.gate?'<p class="small"><b>Rank gate:</b> Requires '+esc(r.gate.stat)+' '+esc(r.gate.rank)+'.</p>':'';
@@ -33,7 +33,7 @@ function socialProgressionRecordHtml(r){
   const classificationNote=(r.classificationNote?'<p class="small">'+esc(r.classificationNote)+'</p>':'')+(r.sourceNote?'<p class="small"><b>Source note:</b> '+esc(r.sourceNote)+'</p>':'');
   body=dispute+gate+personaNote+confidenceNote+classificationNote+r.prompts.map(socialProgressionPromptHtml).join('')+'<p class="small">Optimal answers do not guarantee an immediate rank-up. Hidden relationship points, other activities and rank thresholds still matter.</p>';
  }else body='<p>'+esc(r.note||'No verified dialogue-answer data is indexed for this rank yet.')+'</p>';
- return '<details class="fusion-recipe"><summary><span><b>'+esc(displayName)+'</b> · '+esc(r.arcana)+'</span><span>'+esc(rank)+' · '+esc(label)+'</span></summary><div class="social-answer-body">'+body+(sourceLinks?'<p class="small">Sources: '+sourceLinks+'</p>':'')+'</div></details>';
+ return '<details class="fusion-recipe"><summary><span><b>'+esc(displayName)+'</b> · '+esc(r.arcana)+'</span><span>'+esc(rank)+' · '+esc(label)+'</span></summary><div class="social-answer-body">'+body+(sourceLinks?'<p class="small">Sources: '+sourceLinks+'</p>':'')+sourceMetadata+'</div></details>';
 }
 function socialProgressionPage(){
  const visible=socialProgressionAnswers.filter(socialProgressionIdentityVisible),arcanaOptions=['All',...new Set(visible.map(r=>r.arcana))],selected=socialAnswerArcana==='All'?visible:visible.filter(r=>r.arcana===socialAnswerArcana);
