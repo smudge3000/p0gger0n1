@@ -1,6 +1,6 @@
 ## Social Link answer coverage + full-horizon planning update — 2026-12-06
 
-The canonical Social Link answer bank remains partial. It now contains 76 records: 70 rank-transition records (66 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. Late-rank dialogue transitions now span multiple links, including both Strength branches, but many links and transitions remain incomplete. The registered TenSquare3 page remains inaccessible; the latest data uses already-registered Megami Tensei Wiki Gameplay pages, not a substitute source family. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
+The canonical Social Link answer bank remains partial. It now contains 76 records: 70 rank-transition records (66 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. Late-rank dialogue transitions now span multiple links, including both Strength branches and both Sun branches, but many links and transitions remain incomplete. The registered TenSquare3 page remains inaccessible; the latest data uses already-registered Megami Tensei Wiki Gameplay pages, not a substitute source family. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
 
 The planning UI no longer suppresses practical Social Link milestones, deadlines and temporary lockout/return dates solely because they are more than seven days away. Encounter confirmation remains a separate identity safeguard. Actions #3515 failed on a stale column-label assertion (1,215/1,216); the assertion and full-horizon tests were updated, pending a new exact-head run.
 
