@@ -1,3 +1,12 @@
+## Priority follow-up — full-month visibility and Social Link answer coverage (2026-12-06)
+
+1. Full-month planning visibility: show practical missables, dungeon deadlines, prerequisites and conditional activities across the selected month; the seven-day window must not suppress practical information. Keep plot/scene details behind deliberate spoiler reveal.
+2. Social Link answer bank: keep **Next rank** as default and make **All ranks** bypass current-rank availability filtering. Research every link's progression through Rank 10 using only registered sources; prioritize missing Rank 5–10 answers.
+3. Maintain identity confirmation, Strength/Sun branch separation, source/platform provenance, stat gates, base CP versus matching-Arcana multiplier, and story/quest/non-point classification.
+4. Do not claim completeness until the per-link Rank 1–10 transition audit is source-backed. Current starting gaps are documented in [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md).
+
+---
+
 ## Current-HEAD verification follow-up — 2026-12-06
 
 - Actions [#3501 / 47717669549](https://github.com/smudge3000/p0gger0n1/actions/runs/47717669549) ran on exact documentation HEAD `4191281135946cf00265daf1df9edea3db2b68ee`. All three jobs passed: smoke **1,214/1,214**, preview integrity (**24 scripts / 27 offline assets**), and desktop/mobile Playwright browser QA. Offline reload passed, browser errors **0**, and screenshot artifact [16015719799](https://github.com/smudge3000/p0gger0n1/actions/runs/47717669549/artifacts/16015719799) was uploaded.
