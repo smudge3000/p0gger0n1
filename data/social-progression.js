@@ -3656,7 +3656,6 @@ const socialProgressionAnswers=[
   {text:"I can't... I can't do it...",choices:[{text:"Don't worry, you can do it!",points:5,statGains:['Expression +3']},{text:'But who else is there?',points:0,statGains:['Courage +3']},{text:"It's okay to mess up.",points:15,requires:{stat:'Understanding',rank:3}}]}
  ]},
  {id:'emperor-9-10-no-prompt',arcana:'Emperor',character:'Kanji',rankFrom:9,rankTo:10,kind:'no-prompt',source:'megatenwikiKanji',confidence:'single_source',nextRankPoints:0,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Kanji Tatsumi. The page explicitly states “No prompts” after the ordinary Rank 9 event and before the Rank 10 section. Represent this as a source-listed no-prompt transition, not an empty dialogue record. Target Rank 10 threshold is 0 points. The separate post-max event is excluded.'},
-,
 {id:'strength-9-10-soccer-no-prompt',arcana:'Strength',character:'Daisuke',branch:'soccer',branchLabel:'Soccer club',rankFrom:9,rankTo:10,kind:'no-prompt',source:'megatenwikiDaisuke',confidence:'single_source',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Daisuke Nagase. The page explicitly states that the Soccer Rank 9 event has no prompts for the following rank-up. Represent this as a source-listed no-prompt transition, not an empty dialogue record. Target Rank 10 threshold is 30 points.'}
 ];
 const socialProgressionTriggeredAnswers=[
