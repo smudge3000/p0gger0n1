@@ -2,7 +2,7 @@
 
 - Implemented the practical Social Link full-horizon change: future milestones, hard cutoffs, conservative targets and temporary lockout/return dates are no longer hidden by the seven-day rule. Encounter identity confirmation still gates character-specific details.
 - Updated the stale Social Link column-label assertion and full-horizon regression expectations. Await fresh Actions verification.
-- Research remains incomplete: current transition records cover only a subset of links and ranks, and no Rank 8–10 dialogue transitions are indexed. Continue source-backed research only from registered English sources, preserving platform caveats and not treating inaccessible pages as evidence of absence.
+- Research remains incomplete: late-rank dialogue transitions are now indexed across multiple links, including both Strength branches, but many links and transitions remain unrepresented. Continue source-backed research only from registered English sources, preserving platform caveats and not treating inaccessible pages as evidence of absence.
 
 ## Priority follow-up — full-month visibility and Social Link answer coverage (2026-12-06)
 
@@ -2754,3 +2754,10 @@ The first Magician Rank 6–10 answer-data batch passed Actions #3562 on exact S
 Three late Justice dialogue transitions (7→8, 8→9, 9→10) have been added from the already-registered Megami Tensei Wiki P4G Gameplay page. Base CP and rank thresholds are retained; the Hierophant side effect is kept separate. This is a narrow evidence-backed expansion, not completion of the Social Link answer bank.
 
 Continue the transition-by-transition source audit, preserving all selectable answers, rank-level and option-level gates, conditional prompts, route splits and source disagreements. Do not promote RPG Site's matching-Persona-scaled values to base CP, infer missing options, or merge Basketball/Soccer or Music/Drama branches. Keep Next rank as default and All ranks unrestricted. Fresh exact-HEAD tests and browser QA are required before release; no merge/deployment is authorized by this research update.
+
+
+## Social Link late-rank answer expansion — 2026-12-06
+
+Twenty-two additional dialogue transitions have been added from ten already-registered Megami Tensei Wiki P4G Gameplay pages. The canonical inventory is 68 records: 62 rank-transition records (58 dialogue, 4 story/quest/locked) plus 6 separate progression/metadata records. New coverage includes Chie, Yukiko, Naoto, Kanji, Kou/Basketball, Daisuke/Soccer, Eri, Naoki, Sayoko and Adachi. All listed selectable answers and Base CP are retained; rank thresholds and option-level stat gates remain separate; conditional and relationship branches are labelled; club branches remain separate.
+
+Do not claim all-link or all-rank completeness. Friendship/romance Rank 9→10 variants with source-page winter omissions remain deferred; no no-prompt or story progression is converted into invented dialogue. The answer UI now exposes exact page links, source notes, source-neutral confidence, relationship labels and conditional prompt/skip paths. Keep the 1.5× versus 1.51× discrepancy visible. No save-schema change. Fresh exact-HEAD tests/browser QA and screenshot inspection are required; no merge/deployment until materially complete. PR #87 untouched; PR #107 draft; GitHub Pages only, never Netlify.
