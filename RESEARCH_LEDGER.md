@@ -1,3 +1,5 @@
+Implementation clarification: the Naoki Understanding Rank 3 gate and Eri/Sayoko/Shu job prerequisites are modeled as Social Link start requirements, not rank gates or answer-level stat gates. The UI labels them separately; no save-schema change.
+
 Verification checkpoint: Actions #3718 / run `47778279354` passed on exact candidate HEAD `6edcff76ec3e6d512c619ac741942f041b4e2839` with smoke **1,263/1,263**, preview integrity, desktop/mobile browser QA, offline reload and zero browser errors. Artifact `16040634056` confirms the mobile Social Links navigation drawer is fully closed. A documentation-only refresh follows; reverify its exact HEAD.
 
 ## Social Link answer coverage expansion — 2026-12-07
