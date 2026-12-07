@@ -1,3 +1,13 @@
+## Social Link mid-rank ingestion checkpoint — 2026-12-07
+
+- Latest code/data/test batch: `19914b43b0b9e9f91babc53a0015d0efdfb75162` (test update; data commits immediately preceding it: `d774ae4700e43d1c39ec9281dc70ea3e8478b1ab`, `ed16e756d8a4afeff91c1d681dabf2a7481f79dd`, `014ad8bf08b795aafc2db407a7b5b71483719575`). Documentation commits follow; verify exact branch head and Actions before further edits.
+- Actions #3788 / run `47785098257` passed on prior exact HEAD `3764708b2d7d3bd57b14da71a4ffa99ed74ab2ef`: smoke, preview integrity and desktop/mobile browser QA. It does not verify the new data batch.
+- Newly ingested: Strength Basketball 5→6, 6→7; Strength Soccer 4→5, 5→6, 6→7; Sun Drama 3→4, 4→5, 5→6; Sun Music 5→6. Every source-listed selectable response and Base CP is retained. Music's scene-level choice is separate from the CP-bearing prompt.
+- Newly explicit no-prompt records: Soccer 9→10 and Emperor 9→10. Existing Soccer 3→4 no-prompt record remains. Canonical `socialProgressionAnswers`: 160 records (154 dialogue, 3 story/quest/locked, 3 no-prompt); six triggered-story/progression metadata records remain separate.
+- Devil 3→4 remains unresolved: the registered Sayoko page has one blank Base CP cell; no other registered source supplies a complete Base CP value. Do not infer it.
+- The full per-link gap audit remains open. The 22 already-registered Gameplay pages are the only pages in scope; no new source discovery. Preserve guidebook lineage/platform caveats, branch/route distinctions, option-level gates, stat gains, the 1.5× vs 1.51× discrepancy, and metadata-only optional hangouts.
+- No merge/deployment. PR #87 untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
+
 ## Social Link research continuation — 2026-12-07
 
 - Latest verified prior branch HEAD: `600e1969374e63f30514c18bfb3022cf10f96fd9`; Actions #3786 / run `47782880981` passed on that exact HEAD. Smoke, preview integrity and desktop/mobile browser QA all passed. Screenshot artifact `16044455011` was inspected; the mobile Social Links screenshot shows the navigation drawer closed.
