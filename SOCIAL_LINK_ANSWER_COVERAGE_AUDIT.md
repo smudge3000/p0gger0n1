@@ -1,21 +1,36 @@
-# Social Link answer coverage audit — 2026-12-06
+# Social Link answer coverage audit — 2026-12-07
 
 ## Plain-English status
 
-The current answer finder is not a complete Social Link answer guide. It has **126 records**: 120 records with rank-transition IDs (116 dialogue records and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. These are record counts, not proof of complete prompt or all-link coverage.
+The current answer finder is not a complete Social Link answer guide. It now has **139 total records**: 133 rank-transition records (128 dialogue, 4 story/quest/locked, 1 source-listed no-prompt) plus 6 separate triggered-story/progression metadata records. These are record counts, not proof of complete prompt or all-link coverage.
 
 ## Current canonical data inventory
 
-Source: `data/social-progression.js`, latest answer-data commit `5437f3f2f1a4f804b366c8d72ab0588dfaef5509`.
+Source: `data/social-progression.js`, current answer-data commit `7f1bcd2f8b45f136b6b7a7bd6a5c9928720cd2de`.
 
-- Total records: **126** (120 transition records + 6 separate non-dialogue metadata/progression records).
-- Records with rank-transition IDs: **120** (116 dialogue, 4 story/quest/locked).
-- Separate non-dialogue metadata/progression records: **6** — a post-quest story progression note, a hard cutoff, a conservative target, two temporary lockouts and a general final-window record.
-- Indexed target ranks span 2–10 across multiple links. Late-rank coverage now also includes all listed Lovers transitions through Rank 10 romance, Hierophant Rank 6–10, and separate Chariot, Priestess and Fortune Rank 10 friendship/romance variants. Both Strength branches, both Sun branches, both Moon relationship routes and Tower remain separately represented. Coverage is still sparse and incomplete.
-- Current target-rank distribution across 120 transition records: Rank 2: 11; Rank 3: 9; Rank 4: 13; Rank 5: 12; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18. This is a record count, not a count of every individual prompt or selectable response.
-- Dialogue records preserve prompt text, selectable answers, source-listed base CP, and stat gates where encoded. Some records are explicitly single-source; do not upgrade them to cross-checked.
-- Rank 6→7 remains sparse overall, but is now represented for Chariot, Priestess, Fortune and Lovers. The added Rank 7–10 records do not establish complete coverage of every link or rank.
+- Total records: **139** (133 transition records + 6 separate triggered-story/progression metadata records).
+- Transition records: **133** (128 dialogue, 4 story/quest/locked, 1 no-prompt).
+- Separate metadata/progression records: **6**.
+- Updated target-rank distribution across 133 transition records: Rank 2: 17; Rank 3: 15; Rank 4: 14; Rank 5: 12; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18.
+- The answer bank remains sparse across links and ranks. Missing records do not establish that a game scene, dialogue or answer does not exist.
+- All new dialogue records preserve source-listed Base CP. Rank thresholds, option-level stat gates, Social Link start requirements, conditional prompts and branch distinctions remain separate.
+- All newly added entries remain single-source, guidebook-derived English secondary evidence. They are not independent guidebook corroboration or direct North American Switch capture.
 
+## Latest earlier-rank additions — 2026-12-07
+
+- Strength Basketball: 1→2 and 2→3.
+- Strength Soccer: 1→2 and 2→3.
+- Sun Music: 1→2 and 2→3.
+- Sun Drama: 1→2 and 2→3.
+- Adachi/Jester: 1→2.
+- Marie/Aeon: 1→2.
+- Naoki/Hanged Man: 2→3.
+- Shu/Tower: 2→3.
+- Strength Soccer 3→4: source-listed no-prompt finding, separately classified.
+
+The Yumi Rank 2→3 first response selects which of two later prompts appears. Both prompt paths are labelled with the preceding response; they are not represented as three sequential prompts. The Daisuke no-prompt finding is separate from dialogue optimization. The Sayoko/Devil Rank 2→3 page table contains one response with a blank Base CP cell; it remains an evidence gap and is not ingested as complete.
+
+---
 ## Coverage gaps and limitations
 
 1. The data is sparse across Arcana and rank transitions. There is no complete per-link Rank 1→10 matrix.
