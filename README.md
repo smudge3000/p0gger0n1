@@ -1674,3 +1674,10 @@ The Rank 5–10 evidence pass reused only registered sources. An accessible RPG 
 The previously reviewed Hierophant and Justice evidence remains limited: the former reports matching-Persona-scaled values and omits zero-bonus alternatives; the latter provides best-choice leads and Expression gates but no complete option list or base CP. TenSquare3 XBSX and GameFAQs Vita rank-answer pages remain inaccessible. No canonical answer records were added and no CP was inferred. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md` and `SOCIAL_LINK_PROGRESSION_RESEARCH.md`.
 
 Branch `gameplay-feedback/v0.8.37-persona-qa`, documentation head `77127c7c069672aaea052c82425063b088c0aea4`, Actions #3531 passed. Prior full code/test/browser checkpoint remains #3525 on `3acabcff38dcd997455126c660496dc2cbf33a6d`. No merge or deployment; GitHub Pages only; never Netlify.
+
+
+## Social Link research verification follow-up — 2026-12-06
+
+The registered RPG Site guide family now has accessible point-choice references across additional Arcana, including separate Strength Basketball/Soccer and Sun Music/Drama branches. These references provide selected point-bearing alternatives and some stat gates, but their displayed values include the matching-Arcana Persona bonus; they do not provide source-listed base CP or a literal all-selectable-response matrix. The answer bank remains partial and no missing values were inferred. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
+
+Actions [#3541 / 47725100261](https://github.com/smudge3000/p0gger0n1/actions/runs/47725100261) passed on exact documentation HEAD `e78ed6bec30d29e696cbc5549779f7b2780e1f02`: smoke 1,213/1,213, preview integrity 24 scripts / 27 offline assets, and desktop/mobile browser QA. Offline reload passed, 30 assets cached, browser errors 0; 17 screenshots are in [artifact 16019422667](https://github.com/smudge3000/p0gger0n1/actions/runs/47725100261/artifacts/16019422667). No merge or deployment.
