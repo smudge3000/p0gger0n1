@@ -19,14 +19,14 @@ The product spoiler rule is clarified: show practical missables, deadlines, prer
 
 ## Late-rank transition expansion — 2026-12-06
 
-The canonical inventory is now **68 records**: 62 rank-transition records (58 dialogue and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. The new batch adds 22 source-backed dialogue transitions; this remains a partial answer bank, not an all-rank or all-link completion.
+The canonical inventory is now **69 records**: 63 rank-transition records (59 dialogue and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. The new batch adds 23 source-backed dialogue transitions; this remains a partial answer bank, not an all-rank or all-link completion.
 
 | Link / branch | Added transitions |
 |---|---|
 | Chariot — Chie | 7→8, 8→9 |
 | Priestess — Yukiko | 7→8, 8→9 |
 | Fortune — Naoto | 7→8, 8→9 |
-| Emperor — Kanji | 7→8, 8→9 |
+| Emperor — Kanji | 6→7, 7→8, 8→9 |
 | Strength — Basketball / Kou | 7→8, 8→9, 9→10 |
 | Strength — Soccer / Daisuke | 7→8, 8→9 |
 | Temperance — Eri | 7→8, 8→9, 9→10 |
