@@ -1,11 +1,12 @@
-## Social Link late-rank expansion — 2026-12-07
+## Social Link earlier-rank answer expansion — 2026-12-07
 
-Added 18 dialogue transitions from already-registered Megami Tensei Wiki P4G Gameplay pages. Hierophant now has 5→6 through 9→10; Lovers has 6→7, 7→8, 8→9 and romance-only 9→10; Chariot, Priestess and Fortune each gain 6→7 and separate friendship/romance 9→10 records. Rise's source explicitly says friendship has no prompts at the final rank; no friendship answer row was invented.
+Nine source-backed dialogue records were added from the already-registered Megami Tensei Wiki Gameplay pages: Hierophant 2→3; Emperor 1→2, 2→3, 4→5 and 5→6; Chariot 5→6; Priestess 5→6; and Fortune 4→5 and 5→6. Each record retains every response listed in the applicable P4G rank-up table and its source-labelled Base CP. Target-rank thresholds remain separate from option-level gates. New records retain single-source confidence and P4G guidebook-derived provenance; they are not direct North American Switch capture.
 
-The ordinary Rank 10 friendship/romance tables for Chie, Yukiko and Naoto are now transcribed separately. The source caveats about missing or uncertain winter dialogue refer to the distinct January post-max Ultimate Persona follow-up, which remains excluded; this batch does not fill or infer that follow-up. Chie's conditional fourth romance prompt remains conditional. Source-listed Base CP, rank thresholds, option-level gates and route labels are preserved.
+The Fortune 4→5 record preserves the source-listed relationship-reversal choice. Fortune 5→6 separately marks Romance flag 1; the existing Fortune 7→8 record now separately marks Romance flag 2. Its conditional third prompt requires both flags and remains conditional on choosing Protect Naoto at the preceding prompt. The app renderer now displays the flags, relationship reversal and required-flag condition. No save-schema change or route inference.
 
-Current canonical inventory: **105 records** — 99 transition records (95 dialogue and 4 story/quest/locked) plus 6 metadata/progression records. Target-rank distribution: 2:2; 3:6; 4:12; 5:9; 6:4; 7:13; 8:17; 9:18; 10:18. No full per-link coverage claim. Dojima and Rise link to their exact already-registered Gameplay pages; guidebook lineage and P4G platform ambiguity remain. No new source family, save-schema change, merge or deployment. Fresh exact-HEAD Actions verification required.
+The Emperor Gameplay page's ordinary Rank 9→10 section explicitly says “No prompts.” This is recorded as a no-prompt finding; no empty dialogue record was added. The separate January post-max Ultimate Persona material remains outside dialogue optimization.
 
+Current canonical inventory: **114 records** — 108 transition records (104 dialogue and 4 story/quest/locked) plus 6 separate metadata/progression records. Target-rank distribution: 2:3; 3:8; 4:12; 5:11; 6:8; 7:13; 8:17; 9:18; 10:18. No full per-link coverage claim. No new source family, save-schema change, merge or deployment. Fresh exact-HEAD Actions verification required.
 ---
 
 ## Social Link answer coverage + full-horizon planning update — 2026-12-06
