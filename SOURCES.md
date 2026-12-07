@@ -4131,3 +4131,22 @@ Scope and limits:
 ### Transition-level use — Magician page reviewed 2026-12-07
 
 The already-registered [Gameplay: Yosuke Hanamura](https://megatenwiki.com/wiki/Gameplay:Yosuke_Hanamura) page has now been checked transition by transition. Its P4G Rank 6–10 sections explicitly list Base Points and every response shown in those sections. The rank threshold table lists the required points for target Ranks 7–10. Option gates and the conditional Rank 8 third prompt are recorded at the prompt level. The same page cross-checks the existing Rank 4→5 and Rank 5→6 answers. The later January Ultimate Persona event and evening-hangout content are excluded from rank-up dialogue optimization.
+
+## Social Link late-rank answer ingestion — 2026-12-06
+
+The following individual Gameplay pages were already registered under the Megami Tensei Wiki English-language source family and were used for the latest 22-transition answer-data batch. Exact links are stored in data/social-progression.js source metadata for each new record:
+
+- [Gameplay: Chie Satonaka](https://megatenwiki.com/wiki/Gameplay:Chie_Satonaka)
+- [Gameplay: Yukiko Amagi](https://megatenwiki.com/wiki/Gameplay:Yukiko_Amagi)
+- [Gameplay: Naoto Shirogane](https://megatenwiki.com/wiki/Gameplay:Naoto_Shirogane)
+- [Gameplay: Kanji Tatsumi](https://megatenwiki.com/wiki/Gameplay:Kanji_Tatsumi)
+- [Gameplay: Kou Ichijo — Strength / Basketball](https://megatenwiki.com/wiki/Gameplay:Kou_Ichijo)
+- [Gameplay: Daisuke Nagase — Strength / Soccer](https://megatenwiki.com/wiki/Gameplay:Daisuke_Nagase)
+- [Gameplay: Eri Minami](https://megatenwiki.com/wiki/Gameplay:Eri_Minami)
+- [Gameplay: Naoki Konishi](https://megatenwiki.com/wiki/Gameplay:Naoki_Konishi)
+- [Gameplay: Sayoko Uehara](https://megatenwiki.com/wiki/Gameplay:Sayoko_Uehara)
+- [Gameplay: Tohru Adachi](https://megatenwiki.com/wiki/Gameplay:Tohru_Adachi)
+
+These pages' P4G rank-up tables explicitly label Base Points and rank thresholds. Their Golden Social Link information is attributed to the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff / Kadokawa, 2012). Treat this as guidebook-derived English secondary evidence, not independent guidebook corroboration or direct North American Switch observation. Confidence remains single-source. Some page-level notes flag omitted winter rank-up dialogue, optional evening-hangout text, unexplained stubs or special conditions; only fully enumerated transition sections were ingested. Do not generalize one page's completeness to another.
+
+No new source site or source family was added. TenSquare3 remains separately labelled XBSX shared Golden evidence, and its 1.51× multiplier remains in discrepancy with the Megami Tensei Wiki mechanics page's 1.5× statement. Preserve Base CP separately from either multiplier claim.
