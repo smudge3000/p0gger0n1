@@ -2,11 +2,11 @@
 
 ## Plain-English status
 
-The current answer finder is not a complete Social Link answer guide. It has **114 records**: 108 records with rank-transition IDs (104 dialogue records and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. These are record counts, not proof of complete prompt or all-link coverage.
+The current answer finder is not a complete Social Link answer guide. It has **126 records**: 120 records with rank-transition IDs (116 dialogue records and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. These are record counts, not proof of complete prompt or all-link coverage.
 
 ## Current canonical data inventory
 
-Source: `data/social-progression.js`, latest answer-data commit `30295f8b83ae2a21d37cc2cb685be6b3f7145057`.
+Source: `data/social-progression.js`, latest answer-data commit `30c4112c5e64ffd17c1a2ae90afb63fb8f404916`.
 
 - Total records: **126** (120 transition records + 6 separate non-dialogue metadata/progression records).
 - Records with rank-transition IDs: **120** (116 dialogue, 4 story/quest/locked).
@@ -92,10 +92,10 @@ This is an inventory of what is currently indexed, not a claim that unlisted tra
 | Fortune | 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 (friendship and romance) | Separate ordinary Rank 10 route tables; post-max January event remains excluded |
 | Strength — Basketball / Kou | 3→4, 4→5, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
 | Strength — Soccer / Daisuke | 7→8, 8→9 | Dialogue; source states following rank has no prompts |
-| Hanged Man | 1→2, 7→8, 8→9, 9→10 | Dialogue; earlier ranks remain unindexed |
+| Hanged Man | 1→2, 7→8, 8→9, 9→10 | Dialogue; 2→3 through 6→7 remain unindexed |
 | Death | 1→2 | Dialogue; no other ranks indexed |
 | Temperance | 1→2, 2→3, 3→4, 6→7, 7→8, 8→9, 9→10 | Dialogue; gaps remain at other ranks |
-| Devil | 1→2, 8→9, 9→10 | Dialogue; earlier ranks remain unindexed |
+| Devil | 1→2, 8→9, 9→10 | Dialogue; 2→3 through 7→8 remain unindexed |
 | Tower | 1→2, 7→8, 8→9, 9→10 | Dialogue; separate Rank 8.5 visit scene is story progression, not a rank-up prompt |
 | Star | 3→4 | Automatic/story progression; not selectable dialogue optimization |
 | Moon | 1→2, 6→7, 7→8, 8→9, 9→10 | Boyfriend and non-boyfriend route answer sets are separately labelled; route is not inferred from save data |
