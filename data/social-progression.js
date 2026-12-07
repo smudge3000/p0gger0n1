@@ -19,6 +19,7 @@ const socialProgressionSources={
  ,megatenwikiYumi:{label:'Megami Tensei Wiki · Gameplay: Yumi Ozawa',url:'https://megatenwiki.com/wiki/Gameplay:Yumi_Ozawa',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'}
  ,megatenwikiAi:{label:'Megami Tensei Wiki · Gameplay: Ai Ebihara',url:'https://megatenwiki.com/wiki/Gameplay:Ai_Ebihara',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'}
  ,megatenwikiShu:{label:'Megami Tensei Wiki · Gameplay: Shu Nakajima',url:'https://megatenwiki.com/wiki/Gameplay:Shu_Nakajima',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'},
+ megatenwikiNanako:{label:'Megami Tensei Wiki · Gameplay: Nanako Dojima',url:'https://megatenwiki.com/wiki/Gameplay:Nanako_Dojima',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'},
  megatenwikiDojima:{label:'Megami Tensei Wiki · Gameplay: Ryotaro Dojima',url:'https://megatenwiki.com/wiki/Gameplay:Ryotaro_Dojima',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'},
  megatenwikiRise:{label:'Megami Tensei Wiki · Gameplay: Rise Kujikawa',url:'https://megatenwiki.com/wiki/Gameplay:Rise_Kujikawa',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'}
 };
@@ -1736,6 +1737,22 @@ const socialProgressionAnswers=[
      }
    ]
  }
+ {
+  id:'hierophant-1-2',arcana:'Hierophant',character:'Dojima',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiDojima',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,gate:{stat:'Expression',rank:2},
+  sourceNote:'P4G Gameplay: Ryotaro Dojima. Rank 2 threshold is 0 points with an Expression Rank 2 gate. The Rank 1 event lists two prompts and all six selectable responses; all listed Base CP values are 0. The third choice in prompt 2 separately requires Courage Rank 3.',
+  prompts:[
+   {text:"Uhhh... Well, how's school?",choices:[{text:"It's fun.",points:0},{text:"Meh...",points:0},{text:"It's boring.",points:0}]},
+   {text:"You know what I'm talking about, right?",choices:[{text:"Yes.",points:0},{text:"No.",points:0},{text:"Say it straight out.",points:0,requires:{stat:'Courage',rank:3}}]}
+  ]
+ },
+ {
+  id:'justice-5-6',arcana:'Justice',character:'Nanako',rankFrom:5,rankTo:6,kind:'dialogue',source:'megatenwikiNanako',confidence:'single_source',pointUnit:'CP',nextRankPoints:60,matchingArcanaMultiplier:1.51,gate:{stat:'Expression',rank:5},
+  sourceNote:'P4G Gameplay: Nanako Dojima. Rank 6 threshold is 60 points with an Expression Rank 5 gate. Both listed prompts and all five selectable responses are retained; no option-level stat gate is listed.',
+  prompts:[
+   {text:"> Nanako looks like she's about to cry...",choices:[{text:"Ask what happened",points:0},{text:"Swear to it",points:5}]},
+   {text:"He can't come, huh?",choices:[{text:"He'll come.",points:10},{text:"I don't know.",points:0},{text:"I'll ask him with you.",points:15}]}
+  ]
+ },
 ];
 
 const socialProgressionTriggeredAnswers=[
