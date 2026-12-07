@@ -52,7 +52,7 @@ This audit describes the starting data and the bounded UI correction. It does **
 
 ## Per-link Rank 1–10 transition inventory — updated 2026-12-07
 
-This is an inventory of what is currently indexed, not a claim that unlisted transitions do not exist. “Not indexed” means this canonical file has no transition record for that link/rank; it does not mean the game has no scene. The current canonical file has 70 rank-transition records, of which 66 are dialogue and 4 are story/quest/locked progression.
+This is an inventory of what is currently indexed, not a claim that unlisted transitions do not exist. “Not indexed” means this canonical file has no transition record for that link/rank; it does not mean the game has no scene. The current canonical file has 81 rank-transition records, of which 77 are dialogue and 4 are story/quest/locked progression.
 
 | Link / Arcana | Indexed transitions | Classification / limitations |
 |---|---|---|
