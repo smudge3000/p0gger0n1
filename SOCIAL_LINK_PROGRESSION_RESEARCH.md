@@ -348,3 +348,14 @@ The RPG Site pages list point-impacting options and selected alternatives, and s
 The source pages preserve the Strength and Sun route branches separately. Keep those branches separate in any future research or implementation. Keep automatic/story progression and romance/friendship route flags distinct from point-bearing dialogue choices. The guides are P4G-labelled but do not state a specific platform/build; they are not direct North American Switch observations.
 
 No canonical dialogue records or CP values were added. The registered TenSquare3 XBSX and GameFAQs Vita answer references remain inaccessible on direct retry. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md` and `SOURCES.md`.
+
+
+## 2026-12-06 — Registered source recovery for rank-up answer data
+
+The already-registered Megami Tensei Wiki source family has accessible individual P4G Gameplay pages with answer tables explicitly labelled “Base Points.” The pages also provide rank-up point thresholds and, where recorded, rank-level and option-level stat gates. This is a stronger source for canonical base CP than RPG Site's matching-Persona-scaled score summaries. The wiki's general mechanics page says the character Gameplay pages list points before bonus multipliers.
+
+The individual pages were opened through the registered Social Link index. Coverage includes the player-initiated rank-up links and separate Basketball/Soccer and Music/Drama branch pages. The pages cite the Japanese-language *Persona 4 The Golden: The Complete Guide* as their Golden source, so they are English guidebook-derived secondary evidence, not direct North American Switch capture. The wiki's generic matching-Arcana multiplier is stated as 1.5x, while TenSquare3's registered guide says 1.51x; preserve the discrepancy and keep the answer-table CP separate from the multiplier.
+
+This source family is suitable for a transition-by-transition expansion where the P4G rank-up section lists the full prompt/answer set and any gates. It is not blanket proof of complete coverage: individual pages explicitly omit some optional evening-hangout dialogue and special winter scenes, and some pages contain unexplained stubs or placeholders. No missing data should be inferred. Filter explicit stat gates against the player's actual stats before labelling a best currently selectable answer.
+
+Keep Strength Basketball/Soccer and Sun Music/Drama as distinct branches. Keep story/automatic, quest-driven, non-point, relationship/route-only and optional-hangout material outside dialogue optimization. No canonical records or CP values were added in this source-audit pass.
