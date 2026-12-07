@@ -2,33 +2,36 @@
 
 ## Plain-English status
 
-The current answer finder is not a complete Social Link answer guide. It now has **139 total records**: 133 rank-transition records (128 dialogue, 4 story/quest/locked, 1 source-listed no-prompt) plus 6 separate triggered-story/progression metadata records. These are record counts, not proof of complete prompt or all-link coverage.
+The current answer finder is not a complete Social Link answer guide. It now has **155 total records**: 149 rank-transition records (144 dialogue, 4 story/quest/locked, 1 source-listed no-prompt) plus 6 separate triggered-story/progression metadata records. These are record counts, not proof of complete prompt or all-link coverage.
 
 ## Current canonical data inventory
 
-Source: `data/social-progression.js`, current answer-data commit `7f1bcd2f8b45f136b6b7a7bd6a5c9928720cd2de`.
+Source: `data/social-progression.js`, latest answer-data commit `3d1f5cbc0c2009a8f03d9bb75e3c75323bf76394`.
 
-- Total records: **139** (133 transition records + 6 separate triggered-story/progression metadata records).
-- Transition records: **133** (128 dialogue, 4 story/quest/locked, 1 no-prompt).
+- Total records: **155** (149 transition records + 6 separate triggered-story/progression metadata records).
+- Transition records: **149** (144 dialogue, 4 story/quest/locked, 1 no-prompt).
 - Separate metadata/progression records: **6**.
-- Updated target-rank distribution across 133 transition records: Rank 2: 17; Rank 3: 15; Rank 4: 14; Rank 5: 12; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18.
-- The answer bank remains sparse across links and ranks. Missing records do not establish that a game scene, dialogue or answer does not exist.
+- Updated target-rank distribution across 149 transition records: Rank 2: 17; Rank 3: 17; Rank 4: 17; Rank 5: 16; Rank 6: 13; Rank 7: 16; Rank 8: 17; Rank 9: 18; Rank 10: 18.
+- Hanged Man, Tower and Temperance now have continuous dialogue transition coverage from Rank 1→2 through Rank 9→10. This does not establish that all source variants, platform variants or other link data have been independently verified.
+- The answer bank remains sparse across some other links and ranks. Missing records do not establish that a game scene, dialogue or answer does not exist.
 - All new dialogue records preserve source-listed Base CP. Rank thresholds, option-level stat gates, Social Link start requirements, conditional prompts and branch distinctions remain separate.
 - All newly added entries remain single-source, guidebook-derived English secondary evidence. They are not independent guidebook corroboration or direct North American Switch capture.
 
-## Latest earlier-rank additions — 2026-12-07
+## Latest earlier-/middle-rank additions — 2026-12-07
 
 - Strength Basketball: 1→2 and 2→3.
 - Strength Soccer: 1→2 and 2→3.
 - Sun Music: 1→2 and 2→3.
 - Sun Drama: 1→2 and 2→3.
 - Adachi/Jester: 1→2.
-- Marie/Aeon: 1→2.
-- Naoki/Hanged Man: 2→3.
-- Shu/Tower: 2→3.
+- Marie/Aeon: 1→2, 2→3 and 3→4.
+- Naoki/Hanged Man: 2→3 through 6→7.
+- Shu/Tower: 2→3 through 6→7.
+- Eri/Temperance: 4→5 and 5→6.
+- Sayoko/Devil: 2→3 and 4→5 through 6→7.
 - Strength Soccer 3→4: source-listed no-prompt finding, separately classified.
 
-The Yumi Rank 2→3 first response selects which of two later prompts appears. Both prompt paths are labelled with the preceding response; they are not represented as three sequential prompts. The Daisuke no-prompt finding is separate from dialogue optimization. The Sayoko/Devil Rank 2→3 page table contains one response with a blank Base CP cell; it remains an evidence gap and is not ingested as complete.
+The Yumi Rank 2→3 first response selects which of two later prompts appears. Both prompt paths are labelled with the preceding response; they are not represented as three sequential prompts. The Daisuke no-prompt finding is separate from dialogue optimization. The Devil Rank 3→4 table contains one response with a blank Base CP cell; it remains an evidence gap and is not ingested as complete.
 
 ---
 ## Coverage gaps and limitations
