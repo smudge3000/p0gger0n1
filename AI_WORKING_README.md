@@ -3348,3 +3348,15 @@ See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
 - These RPG Site guides provide useful point-impacting choices, selected alternatives and some stat gates through late ranks, but values are shown with the matching-Arcana Persona bonus. They do not supply source-listed base CP or a literal enumeration of every selectable response; some use “Any Answer” / “Either Answer” shortcuts or omit non-impacting choices. Do not derive base CP by reversing the 1.51× bonus.
 - Strength Basketball/Soccer and Sun Music/Drama remain separate. Automatic/story progression remains outside dialogue optimization. TenSquare3 XBSX and GameFAQs Vita answer pages remain inaccessible on direct retry.
 - No canonical dialogue records or CP values were added. No app, test, save-schema or gameplay data changed. No merge/deployment; PR #87 untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
+
+
+## 2026-12-06 — Social Link source audit recovery and verification
+
+- Exact documentation checkpoint `36ad71b665777bbc2aa8287b67e91203d9b5c27c` on `gameplay-feedback/v0.8.37-persona-qa` is fully verified by Actions #3548 / run `47731218639`: smoke 1,213/1,213; preview integrity 24 scripts / 27 offline assets; desktop/mobile browser QA passed; offline reload passed with 30 cached assets; zero browser errors; 17 screenshots uploaded.
+- Checkout logs prove the runner fetched and checked out the exact SHA above. Artifact: https://github.com/smudge3000/p0gger0n1/actions/runs/47731218639/artifacts/16020714328
+- The existing registered Megami Tensei Wiki source family has accessible P4G individual Gameplay pages with rank-up answer tables explicitly labelled Base Points, rank point thresholds, and option-level/stat gates where recorded. This is a substantial recovery lead for dialogue records; see `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
+- The wiki says its answer tables derive from the Japanese-language `Persona 4 The Golden: The Complete Guide`; treat the English wiki as derivative secondary evidence, not independent confirmation or direct North American Switch capture.
+- Keep the wiki's generic 1.5x multiplier statement distinct from the existing TenSquare3 1.51x source. Use answer-table values as base CP; do not reverse-engineer RPG Site's matching-Persona-scaled values.
+- Page-level omissions remain: optional hangout dialogue, certain winter/special scenes, source placeholders, and non-dialogue progression categories. Only ingest a transition after checking its complete P4G rank-up section and all relevant branch/gate notes.
+- Strength Basketball/Soccer and Sun Music/Drama remain separate. Story/automatic, quest-driven, non-point and optional-hangout content remains outside dialogue optimization.
+- No canonical answer records, app code, tests, save data/schema, or player progress were changed in this source audit. No merge or deployment was performed.
