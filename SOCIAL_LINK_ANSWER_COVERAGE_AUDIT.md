@@ -292,3 +292,13 @@ This batch does not establish coverage for other links or branches. No inference
 - The Magician link now has indexed transitions 3→4 through 9→10 in an unbroken sequence, though the source remains guidebook-derived and platform-ambiguous.
 - Rank 8, 9 and 10 transitions are now indexed only for the Magician link; coverage for all other links remains link/rank-specific and incomplete.
 - The full answer bank remains incomplete. No app UI, save schema, player progress or deployment changes were made.
+
+## Justice late-rank ingestion — 2026-12-07
+
+The canonical answer array now includes three additional Justice dialogue transitions: Rank 7→8, 8→9 and 9→10. Each record preserves every response listed in the registered P4G Gameplay table, source-labelled base CP, and rank-level thresholds (30, 50 and 60 points respectively). The Rank 7→8 record keeps the separate Hierophant side effect as a side effect, not Justice CP. No option-level stat gate is listed for these three transitions; that is recorded conservatively and is not treated as proof that no unlisted gate exists.
+
+Source: [Megami Tensei Wiki — Gameplay: Nanako Dojima](https://megatenwiki.com/wiki/Gameplay:Nanako_Dojima), Rank Up Points and Rank Up Events. The page cites the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff / Kadokawa, 2012). This remains guidebook-derived secondary evidence, not direct North American Switch capture or independent confirmation of the guidebook. Optional garden, shopping, homework and other hangout material is excluded from dialogue optimization.
+
+Updated inventory: **46 total records** — 40 rank-transition records (including dialogue and separately classified story/automatic progression) plus 6 progression/metadata records. The three new records add late Justice coverage but do not establish complete Rank 1–10 coverage for Justice or the overall Social Link set. Other links and alternate Strength/Sun branches remain incomplete. Do not claim the answer bank is complete.
+
+Actions #3563 / run 47733433417 passed on the prior documentation HEAD ce7fbdae9b98d5bf35ed07e3ac4e091c37bfbd35; all three jobs checked out that exact SHA. Browser QA passed on desktop/mobile, offline reload passed and browser errors were 0. Screenshot artifact 16022601942 was inspected: desktop Social Links layout is clean; the mobile screenshot captured with the navigation drawer open, consistent with the known screenshot-state issue tracked separately in draft PR #107. The new data commit and documentation updates require a fresh exact-HEAD Actions run. No merge or deployment in this batch.
