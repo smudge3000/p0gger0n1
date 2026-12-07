@@ -1796,7 +1796,7 @@ const socialProgressionAnswers=[
   ]
  },
  {
-  id:'hanged-man-1-2',arcana:'Hanged Man',character:'Naoki',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiNaoki',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,gate:{stat:'Understanding',rank:3},
+  id:'hanged-man-1-2',arcana:'Hanged Man',character:'Naoki',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiNaoki',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,startGate:{stat:'Understanding',rank:3},
   sourceNote:'P4G Gameplay: Naoki Konishi. Rank 2 threshold is 0 points. The Rank 1 event lists two prompts and all six selectable responses; every listed Base CP value is 0. Understanding Rank 3 is the separate Social Link start gate, not an option-level gate.',
   prompts:[
    {text:'> He expressed his gratitude...',choices:[{text:'No, thank you.',points:0},{text:'Thanks for what...?',points:0},{text:'It was a big help.',points:0}]},
@@ -1804,7 +1804,7 @@ const socialProgressionAnswers=[
   ]
  },
  {
-  id:'temperance-1-2',arcana:'Temperance',character:'Eri',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiEri',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,
+  id:'temperance-1-2',arcana:'Temperance',character:'Eri',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiEri',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,startRequirement:'Work at the daycare once',
   sourceNote:'P4G Gameplay: Eri Minami. Rank 2 threshold is 0 points after the separate daycare-job start requirement. The Rank 1 event lists two prompts and all five selectable responses; every listed Base CP value is 0.',
   prompts:[
    {text:"I've been sitting here all this time...",choices:[{text:'Is something on your mind?',points:0},{text:'Are you feeling sick?',points:0}]},
@@ -1812,14 +1812,14 @@ const socialProgressionAnswers=[
   ]
  },
  {
-  id:'devil-1-2',arcana:'Devil',character:'Sayoko',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiSayoko',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,
+  id:'devil-1-2',arcana:'Devil',character:'Sayoko',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiSayoko',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,startRequirement:'Work at the hospital once',
   sourceNote:'P4G Gameplay: Sayoko Uehara. Rank 2 threshold is 0 points after the separate hospital-job start requirement. The Rank 1 event lists one prompt and all three selectable responses; every listed Base CP value is 0.',
   prompts:[
    {text:"Don't worry, no one'll see...",choices:[{text:'Stop it!',points:0},{text:"I'm not interested.",points:0},{text:'If you insist...',points:0}]}
   ]
  },
  {
-  id:'tower-1-2',arcana:'Tower',character:'Shu',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiShu',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,
+  id:'tower-1-2',arcana:'Tower',character:'Shu',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiShu',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,startRequirement:'Take the tutor job once',
   sourceNote:'P4G Gameplay: Shu Nakajima. Rank 2 threshold is 0 points after the separate tutor-job start requirement. The Rank 1 event lists two prompts and all six selectable responses; the Courage Rank 4 option gate and Diligence +3 stat gain are retained.',
   prompts:[
    {text:'If I think you\'re inadequate, I\'ll have you replaced immediately. Remember that.',choices:[{text:'Nice to meet you.',points:0},{text:"Don't worry about me.",points:0},{text:"Wow, you're a little prick.",points:0,requires:{stat:'Courage',rank:4}}]},
