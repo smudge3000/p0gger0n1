@@ -1,9 +1,8 @@
 ## Social Link answer expansion — 2026-12-07
 
-The answer bank now contains **105 records**: 99 rank-transition records (95 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. Eighteen additional source-backed transitions cover Hierophant 5→10, Lovers 6→10 (romance-only at the final rank), Chariot/Priestess/Fortune 6→7, and separate Chariot/Priestess/Fortune Rank 10 friendship/romance variants. Ordinary Rank 10 dialogue is distinguished from the separate January post-max event; incomplete post-max source sections remain excluded. The answer bank is still partial; see [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md).
+The answer bank now contains **114 records**: 108 rank-transition records (104 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. Nine additional source-backed dialogue transitions fill selected earlier-rank gaps in Hierophant, Emperor, Chariot, Priestess and Fortune. The Fortune records retain the separate relationship-reversal decision and two independently labelled romance flags; the later conditional prompt requires both flags. The Emperor source explicitly lists no ordinary Rank 9→10 prompts, so no dialogue record is invented for that transition.
 
-All new CP values are source-listed Base CP. Rank thresholds and option-level gates remain separate; branch/relationship variants, conditional prompts, platform scope and guidebook lineage are preserved. The relevant Dojima and Lovers Gameplay pages were already registered in SOURCES.md; no source family was added. No save-schema change, merge or deployment. Fresh exact-HEAD smoke, preview-integrity and desktop/mobile browser QA are required.
-
+All new CP values are source-listed Base CP. Rank thresholds and option-level gates remain separate; conditional prompts and relationship decisions are retained. The existing registered Gameplay pages were reused; no source family was added. Coverage remains partial; see [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md). No save-schema change, merge or deployment. Fresh exact-HEAD smoke, preview-integrity and desktop/mobile browser QA are required.
 ---
 
 ## Research and visibility follow-up — 2026-12-06
