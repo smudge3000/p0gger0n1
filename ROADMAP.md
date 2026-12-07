@@ -2727,3 +2727,12 @@ See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
 - Dojima / Hierophant and Nanako / Justice retain their prior evidence limits. No source among the accessible registered pages meets the complete canonical requirement of every selectable response, source-listed base CP, gates and currently selectable alternatives.
 - TenSquare3 XBSX and GameFAQs Vita answer pages remain inaccessible. No source discovery, canonical answer additions or inferred values. Continue to preserve branch/platform distinctions and keep 1.51× separate from base CP.
 - Research remains incomplete; no full answer-bank coverage claim. No application/test/data/save changes, merge or deployment. Documentation head `77127c7c069672aaea052c82425063b088c0aea4` passed Actions #3531; code/test checkpoint #3525 remains the last full browser QA checkpoint.
+
+
+## Social Link source recovery + exact-head verification — 2026-12-06
+
+- Reused the already-registered RPG Site guide family via its existing Social Link index. Accessible rank-choice pages now cover additional Arcana: Chariot, Magician, Priestess, Emperor, Lovers, Fortune, Strength and Sun, alongside the previously documented Tower, Jester and Hierophant pages. ArcanaFuse Justice remains best-answer-only.
+- RPG Site is useful for point-bearing alternatives, some stat gates and late-rank best-answer cross-checks. Its displayed values include the matching-Arcana Persona bonus, and it does not supply source-listed base CP or literal every-selectable-response lists. Do not reverse-engineer base CP from scaled values. Keep Strength Basketball/Soccer and Sun Music/Drama separate.
+- No canonical records or CP values were added. The answer database remains incomplete; TenSquare3 XBSX and GameFAQs Vita answer references remain inaccessible.
+- Exact candidate HEAD `e78ed6bec30d29e696cbc5549779f7b2780e1f02` passed Actions #3541 / 47725100261: smoke 1,213/1,213; preview integrity 24 scripts / 27 offline assets; desktop/mobile browser QA passed; offline reload passed (30 cached assets); browser errors 0; 17 screenshots artifact 16019422667.
+- The #3538 README spoiler failure was caused by unconfirmed character names in an overview note. The README was corrected to Arcana/link labels; the existing test was not changed or weakened. No merge/deployment.
