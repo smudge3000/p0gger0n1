@@ -777,3 +777,8 @@ The wiki's general mechanics page states a 1.5x matching-Arcana multiplier, whil
 Known limitations: some individual pages explicitly omit P4G optional evening-hangout dialogue and/or special winter scenes; some pages contain unexplained stubs or placeholders; story/automatic progression, quest-driven progression and non-point choices are not rank-up optimization records. A page's silence is not evidence that an answer, gate or scene does not exist. No claim of complete all-rank coverage or direct North American Switch verification is made.
 
 No canonical dialogue records, CP values, app code, tests, save structures, player progress, merge or deployment were changed by this research pass.
+
+
+### 2026-12-06 — Page-level gaps retained in the recovered base-CP source
+
+A deeper read of the accessible Megami Tensei Wiki P4G rank-up tables identified specific completeness conditions. The Hanged Man Rank 4 page contains two answer labels with empty parentheses, so their exact wording remains unverified even though the listed CP and Courage 4 / Expression 4 gates are present. The Emperor Rank 7 prompt is conditional on another Social Link being available and is marked unavailable starting in November. Later Moon, Chariot, Priestess and Fortune records have separate relationship/friendship branches that must not be merged. Death ranks on each meeting regardless of answers; the automatic, quest-driven and request-driven links remain outside dialogue optimization. Preserve these as record-level coverage flags; do not infer missing wording, gates or branch behavior.
