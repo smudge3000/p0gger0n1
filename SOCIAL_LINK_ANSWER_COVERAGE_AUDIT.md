@@ -94,3 +94,12 @@ Actions #3515 / run 47719804525 completed with failure on exact head 6908ca59339
 The Social Link planning reference was also changed so practical future milestones, hard cutoffs, conservative targets, and temporary lockout/return dates are not suppressed solely by the seven-day horizon. Encounter confirmation still gates character-specific deadline details. The new exact-head Actions run is required before verification can be claimed.
 
 The registered TenSquare3 rank-answer URL remains inaccessible in the latest browser fetch. The registered Vita GameFAQs Social Links guide remains a separate platform-labelled source and is not silently promoted to direct North American Switch evidence. No new sources or guessed answers were added.
+## Accessible registered-source findings — 2026-12-06
+
+Two already-registered sources were readable in this pass, but neither supplies the complete record shape required for canonical dialogue optimization:
+
+- **Nanako / Justice:** ArcanaFuse provides best-choice entries for Ranks 2–10, including Rank 5–10 leads and the Expression gates for starting Ranks 4 and 6. It does not enumerate every selectable response or provide source-listed base CP values. It is useful for a rank-completeness cross-check, not sufficient by itself to populate every choice/base-CP record. <https://arcanafuse.com/p4-golden/social-links/nanako-dojima/>
+- **Dojima / Hierophant:** RPG Site provides rank-impacting dialogue for Rank 1→2 through Rank 9→10, including the later Rank 5→10 prompts and option-specific Courage 5 requirement. Its point values are expressed with a matching Hierophant Persona already present (+2/+3), not as the base CP values required by the canonical TenSquare3 data model; it also omits choices it says award no bonus. Do not relabel those scaled values as base CP or pretend the list contains every selectable answer. <https://www.rpgsite.net/feature/9839-persona-4-golden-dojima-hierophant-social-link-choices-unlock-guide>
+- The registered TenSquare3 XBSX rank-answer URL and registered GameFAQs Vita Social Links URL both failed direct retrieval in this pass. The Vita source remains platform-labelled supplementary evidence, not direct North American Switch capture.
+- Consequently, no new dialogue records were added from these pages in this batch. Their supported rank/answer leads are preserved here for a later claim-level cross-check; unsupported base CP values, omitted alternatives and unlisted scene choices remain gaps. No source-pool expansion occurred.
+
