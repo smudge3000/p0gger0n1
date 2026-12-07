@@ -6,13 +6,13 @@ The current answer finder is not a complete Social Link answer guide. It has **1
 
 ## Current canonical data inventory
 
-Source: `data/social-progression.js`, latest answer-data commit `8408596fa2fdf2537304e217306b5dd69d5a6349`.
+Source: `data/social-progression.js`, latest answer-data commit `14e85606f0894a3316ff2d74d45b7b4641d90240`.
 
-- Total records: **116** (110 transition records + 6 separate non-dialogue metadata/progression records).
-- Records with rank-transition IDs: **110** (106 dialogue, 4 story/quest/locked).
+- Total records: **121** (115 transition records + 6 separate non-dialogue metadata/progression records).
+- Records with rank-transition IDs: **115** (111 dialogue, 4 story/quest/locked).
 - Separate non-dialogue metadata/progression records: **6** — a post-quest story progression note, a hard cutoff, a conservative target, two temporary lockouts and a general final-window record.
 - Indexed target ranks span 2–10 across multiple links. Late-rank coverage now also includes all listed Lovers transitions through Rank 10 romance, Hierophant Rank 6–10, and separate Chariot, Priestess and Fortune Rank 10 friendship/romance variants. Both Strength branches, both Sun branches, both Moon relationship routes and Tower remain separately represented. Coverage is still sparse and incomplete.
-- Current target-rank distribution across 110 transition records: Rank 2: 4; Rank 3: 8; Rank 4: 12; Rank 5: 11; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18. This is a record count, not a count of every individual prompt or selectable response.
+- Current target-rank distribution across 115 transition records: Rank 2: 6; Rank 3: 9; Rank 4: 13; Rank 5: 12; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18. This is a record count, not a count of every individual prompt or selectable response.
 - Dialogue records preserve prompt text, selectable answers, source-listed base CP, and stat gates where encoded. Some records are explicitly single-source; do not upgrade them to cross-checked.
 - Rank 6→7 remains sparse overall, but is now represented for Chariot, Priestess, Fortune and Lovers. The added Rank 7–10 records do not establish complete coverage of every link or rank.
 
@@ -81,12 +81,12 @@ This is an inventory of what is currently indexed, not a claim that unlisted tra
 |---|---|---|
 | Fool | 3→4 | Story progression, not selectable dialogue optimization |
 | Magician | 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Dialogue; no indexed 1→2 or 2→3 transitions |
-| Priestess | 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Dialogue; Rank 10 friendship and romance tables are separate; the January post-max event is not included |
+| Priestess | 1→2, 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Dialogue; Rank 10 friendship and romance tables are separate; the January post-max event is not included |
 | Empress | None | No transition record indexed |
 | Emperor | 1→2, 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 8→9 | Dialogue; gaps remain at other ranks |
 | Hierophant | 1→2, 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Dialogue; later transitions added from the registered Dojima Gameplay page |
 | Lovers | 1→2, 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 (romance only) | Friendship has no prompts at Rank 9→10; route is not inferred |
-| Chariot | 2→3, 5→6, 6→7, 7→8, 8→9, 9→10 (friendship and romance) | Separate ordinary Rank 10 route tables; post-max January event remains excluded |
+| Chariot | 1→2, 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 (friendship and romance) | Separate ordinary Rank 10 route tables; post-max January event remains excluded |
 | Justice | 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 | Dialogue; the newly indexed 5→6 event has an Expression Rank 5 gate |
 | Hermit | 2→3 | Quest progression through shrine requests; no dialogue answer list |
 | Fortune | 4→5, 5→6, 6→7, 7→8, 8→9, 9→10 (friendship and romance) | Separate ordinary Rank 10 route tables; post-max January event remains excluded |
@@ -114,18 +114,23 @@ This is an inventory of what is currently indexed, not a claim that unlisted tra
 
 ## Additional early/middle-rank coverage — 2026-12-07
 
-Two more dialogue transitions were transcribed from the already-registered individual Gameplay pages:
+Seven additional dialogue transitions have now been transcribed in this follow-up from already-registered individual Gameplay pages:
 
 - **Hierophant 1→2:** two prompts, all six selectable responses at 0 Base CP, target Rank 2 threshold 0, separate Expression Rank 2 rank gate, and the Courage Rank 3 option gate on the third response.
 - **Justice 5→6:** two prompts and all five selectable responses, target Rank 6 threshold 60, and Expression Rank 5 rank gate.
+- **Chariot 1→2:** three prompts and all eight responses, all 0 Base CP.
+- **Chariot 3→4:** the regular prompt plus the source's conditional prompt that appears only when Rank 3 is completed after November 7; both conditional responses and their stat gains are preserved.
+- **Chariot 4→5:** two prompts and all six responses; target Rank 5 threshold 20.
+- **Priestess 1→2:** two prompts and all five responses, all 0 Base CP.
+- **Priestess 2→3:** three prompts and all eight responses; target Rank 3 threshold 10 and the separate Courage Rank 4 option gate.
 
 Both remain single-source, guidebook-derived English secondary evidence. The source tables explicitly label Base Points. The newly added source key for Nanako points to the already-registered Gameplay: Nanako Dojima page; no source family or source discovery was added.
 
-The current canonical inventory is **116 records**: 110 rank-transition records (106 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. Target-rank distribution across transition records: Rank 2: 4; Rank 3: 8; Rank 4: 12; Rank 5: 11; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18.
+The current canonical inventory is **121 records**: 115 rank-transition records (111 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. Target-rank distribution across transition records: Rank 2: 6; Rank 3: 9; Rank 4: 13; Rank 5: 12; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18.
 
 ### Registered Gameplay-page scan disposition
 
-The current matrix is being checked against the 21 individual Gameplay pages already listed in SOURCES.md. This pass confirms two previously unindexed, fully transcribable transitions in the Dojima and Nanako tables. The remaining visible gaps are research leads only: for example, the Chie/Yukiko early-rank rows, Nanako 1→2, and the gaps across the Strength, Sun, Moon and non-party links still need individual transition-level classification. A page's table heading is not enough to assume every rank is a point-bearing dialogue transition; verify rank thresholds, automatic/quest/story sections and no-prompt statements before indexing.
+The current matrix is being checked against the 21 individual Gameplay pages already listed in SOURCES.md. This pass confirms two previously unindexed, fully transcribable transitions in the Dojima and Nanako tables. The remaining visible gaps are research leads only: remaining leads include Nanako 1→2, selected gaps in the Kanji, Justice, Strength, Temperance and other non-party tables, plus links whose Gameplay pages have not yet been fully compared. A page's table heading is not enough to assume every rank is a point-bearing dialogue transition; verify rank thresholds, automatic/quest/story sections and no-prompt statements before indexing.
 
 No missing scene is inferred from an absent record. No save-schema changes, merge or deployment.
 
