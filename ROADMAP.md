@@ -1,3 +1,12 @@
+## Social Link research follow-up — 2026-12-07
+
+- Added 18 registered-source dialogue transitions: Hierophant 5→10; Lovers 6→10 romance/friendship scope; Chariot, Priestess and Fortune 6→7; and separate Chie, Yukiko and Naoto Rank 10 friendship/romance records.
+- Clarified that the source-page winter caveats concern the separate January post-max Ultimate Persona follow-up, not the ordinary Rank 9→10 answer tables. Keep the post-max scene out of dialogue optimization where its source text is incomplete or uncertain.
+- Current inventory: 105 total records (99 transition records: 95 dialogue, 4 story/quest/locked; plus 6 metadata records). Coverage remains incomplete; continue transition-by-transition through the registered pages and preserve no-prompt, route, platform and source limitations.
+- Fresh exact-HEAD smoke, preview integrity and desktop/mobile browser QA are required. No merge/deployment until coverage is materially complete. No save-schema changes.
+
+---
+
 ## Follow-up implementation status — 2026-12-06
 
 - Implemented the practical Social Link full-horizon change: future milestones, hard cutoffs, conservative targets and temporary lockout/return dates are no longer hidden by the seven-day rule. Encounter identity confirmation still gates character-specific details.
