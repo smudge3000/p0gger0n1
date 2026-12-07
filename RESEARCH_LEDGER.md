@@ -1,3 +1,9 @@
+## Pass 2 exact-head verification checkpoint — 2026-12-07
+
+The latest completed documentation/research revision before this checkpoint was `7719a8ea1168549a69bc96696b30302b12daaa95`. Actions #3823 / run `47797979987` was triggered on the earlier documentation commit `8a85320445bc6ff44dcfec63e92cb34305e8abf7`: smoke passed and preview integrity passed, but browser QA was cancelled after subsequent documentation-only commits superseded that head. It is not an exact-head full pass for the latest revision. The current research phase therefore requires a fresh exact-head Actions result before any full verification claim. No application code, gameplay data, UI, tests or save schema changed in the documentation/research commits.
+
+---
+
 ## Social Link research-first Pass 2 — 2026-12-07
 
 The canonical working file is [Inaba_Log_Social_Link_Research_Working_2026-12-07.md](Inaba_Log_Social_Link_Research_Working_2026-12-07.md) at the repository root. Update this one file in place and commit substantive research updates to the active branch; do not rely on chat attachments or create competing working files. The repository copy is authoritative.
