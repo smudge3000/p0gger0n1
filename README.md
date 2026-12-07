@@ -1665,3 +1665,12 @@ Actions #3525 / run `47720264673` passed on exact candidate head `3acabcff38dcd9
 The latest source pass reopened only registered sources. ArcanaFuse's Nanako page supplies best-choice leads for Ranks 2–10 and Expression gates at Ranks 4 and 6, but not every selectable response or base CP. RPG Site's Dojima page covers rank-impacting choices through Rank 9→10, but reports matching-Persona-scaled values and omits zero-bonus alternatives. Neither source meets the canonical all-choice/base-CP record requirements. The registered TenSquare3 XBSX and GameFAQs Vita answer pages remained inaccessible on direct retry. No new source was discovered, no canonical dialogue record was added, and answer coverage remains partial. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
 
 No merge or deployment. GitHub Pages only; never Netlify.
+
+
+## Social Link answer research follow-up — 2026-12-06
+
+The Rank 5–10 evidence pass reused only registered sources. RPG Site's already-registered Shu (Tower) page is accessible and lists rank prompts through 9→10, but its displayed +2/+3 values include a matching Tower Persona bonus and it does not enumerate every selectable alternative. RPG Site's registered Adachi (Jester) page provides partial point-bearing options through Rank 5→6; later ranks are automatic/story progression and are not dialogue optimization. Neither page supplies a complete all-selectable-response plus source-listed base-CP record set.
+
+The previously reviewed Dojima and Nanako limitations remain: Dojima's values include the matching Hierophant Persona and omit zero-bonus alternatives; Nanako is best-choice-only with Expression gates but no complete option list or base CP. TenSquare3 XBSX and GameFAQs Vita rank-answer pages remain inaccessible. No canonical answer records were added and no CP was inferred. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md` and `SOCIAL_LINK_PROGRESSION_RESEARCH.md`.
+
+Branch `gameplay-feedback/v0.8.37-persona-qa`, documentation head `77127c7c069672aaea052c82425063b088c0aea4`, Actions #3531 passed. Prior full code/test/browser checkpoint remains #3525 on `3acabcff38dcd997455126c660496dc2cbf33a6d`. No merge or deployment; GitHub Pages only; never Netlify.
