@@ -2,14 +2,14 @@
 
 ## Plain-English status
 
-The current answer finder is not a complete Social Link answer guide. It now has **155 total records**: 149 rank-transition records (144 dialogue, 4 story/quest/locked, 1 source-listed no-prompt) plus 6 separate triggered-story/progression metadata records. These are record counts, not proof of complete prompt or all-link coverage.
+The current answer finder is not a complete Social Link answer guide. It now has **155 total records**: 149 rank-transition records (145 dialogue, 3 story/quest/locked, 1 source-listed no-prompt) plus 6 separate triggered-story/progression metadata records. These are record counts, not proof of complete prompt or all-link coverage.
 
 ## Current canonical data inventory
 
 Source: `data/social-progression.js`, latest answer-data commit `3d1f5cbc0c2009a8f03d9bb75e3c75323bf76394`.
 
 - Total records: **155** (149 transition records + 6 separate triggered-story/progression metadata records).
-- Transition records: **149** (144 dialogue, 4 story/quest/locked, 1 no-prompt).
+- Transition records: **149** (145 dialogue, 3 story/quest/locked, 1 no-prompt).
 - Separate metadata/progression records: **6**.
 - Updated target-rank distribution across 149 transition records: Rank 2: 17; Rank 3: 17; Rank 4: 17; Rank 5: 16; Rank 6: 13; Rank 7: 16; Rank 8: 17; Rank 9: 18; Rank 10: 18.
 - Hanged Man, Tower and Temperance now have continuous dialogue transition coverage from Rank 1→2 through Rank 9→10. This does not establish that all source variants, platform variants or other link data have been independently verified.
@@ -24,14 +24,14 @@ Source: `data/social-progression.js`, latest answer-data commit `3d1f5cbc0c2009a
 - Sun Music: 1→2 and 2→3.
 - Sun Drama: 1→2 and 2→3.
 - Adachi/Jester: 1→2.
-- Marie/Aeon: 1→2, 2→3 and 3→4.
+- Marie/Aeon: 1→2, 2→3, 3→4 and time-gated 4→5.
 - Naoki/Hanged Man: 2→3 through 6→7.
 - Shu/Tower: 2→3 through 6→7.
 - Eri/Temperance: 4→5 and 5→6.
 - Sayoko/Devil: 2→3 and 4→5 through 6→7.
 - Strength Soccer 3→4: source-listed no-prompt finding, separately classified.
 
-The Yumi Rank 2→3 first response selects which of two later prompts appears. Both prompt paths are labelled with the preceding response; they are not represented as three sequential prompts. The Daisuke no-prompt finding is separate from dialogue optimization. The Devil Rank 3→4 table contains one response with a blank Base CP cell; it remains an evidence gap and is not ingested as complete.
+The Yumi Rank 2→3 first response selects which of two later prompts appears. Both prompt paths are labelled with the preceding response; they are not represented as three sequential prompts. The Daisuke no-prompt finding is separate from dialogue optimization. The Devil Rank 3→4 table contains one response with a blank Base CP cell; it remains an evidence gap and is not ingested as complete. Marie Rank 4→5 is a complete dialogue transition with a separate July 24 time gate.
 
 ---
 ## Coverage gaps and limitations
