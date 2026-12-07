@@ -308,7 +308,7 @@ Actions #3563 / run 47733433417 passed on the prior documentation HEAD ce7fbdae9
 
 Twenty-three additional dialogue transitions have been added from ten already-registered individual Megami Tensei Wiki P4G Gameplay pages. This is a transition-by-transition expansion, not a claim of complete coverage.
 
-**Current inventory:** 68 total records — 62 records with rank-transition IDs (58 dialogue records and 4 separately classified story/quest/locked records), plus 6 separate progression/metadata records. The 23 new records are all dialogue records. Target-rank distribution across the 63 transition records: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 3; Rank 7: 3; Rank 8: 10; Rank 9: 11; Rank 10: 6.
+**Current inventory:** 69 total records — 63 records with rank-transition IDs (59 dialogue records and 4 separately classified story/quest/locked records), plus 6 separate progression/metadata records. The 23 new records are all dialogue records. Target-rank distribution across the 63 transition records: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 3; Rank 7: 4; Rank 8: 10; Rank 9: 11; Rank 10: 6.
 
 New dialogue transitions:
 
