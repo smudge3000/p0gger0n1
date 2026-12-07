@@ -1,3 +1,15 @@
+## Current Social Link answer research checkpoint — 2026-12-06
+
+- Candidate branch: `gameplay-feedback/v0.8.37-persona-qa`. Latest data commit: `3dee6e41c7771824a69d131e5be5ca34871dec07`; latest app relationship/conditional rendering commit: `6b1df1b725d756d776da0f423bc21434625b6d20`; latest test update before the next pass: `8f49112586325544ce91f28e65f683da2bacf94f`.
+- Current `data/social-progression.js` inventory: **68 total records** — 62 rank-transition records (58 dialogue, 4 story/quest/locked) plus 6 separate progression/metadata records. The 22 new dialogue transitions cover Chie, Yukiko, Naoto, Kanji, Kou/Basketball, Daisuke/Soccer, Eri, Naoki, Sayoko and Adachi. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md` for exact transitions, thresholds, source notes and gaps.
+- Do not claim all-rank or all-link coverage. Chie/Yukiko/Naoto Rank 9→10 friendship/romance variants remain deferred because their source pages flag missing or uncertain P4G winter rank-up dialogue. Daisuke/Soccer Rank 9→10 is not invented where the page says the following rank has no prompts. Adachi's later story-driven progression stays outside answer optimization.
+- Preserve all listed choices and Base CP, target-rank thresholds separately from option-level stat gates, conditional prompt dependencies, friendship/romance decisions, Strength Basketball/Soccer and Sun Music/Drama branch separation, guidebook lineage, platform scope, single-source confidence and the 1.5× versus 1.51× multiplier discrepancy. Optional hangouts remain metadata-only; story/automatic, quest-driven and non-point content stays outside dialogue optimization.
+- The app now links exact individual Gameplay pages, displays source notes and source-neutral confidence, and labels relationship unlocks plus conditional prompt/skip paths. No save-schema change.
+- Actions #3570 / run `47734421455` passed on the previous baseline SHA `522c96d1be409c631311957fbd033c3ecfd204c5`, not the current candidate. It checked out that exact SHA; smoke 1,213/1,213, preview integrity, desktop/mobile browser QA, offline reload and zero browser errors. Screenshot artifact 16022952295 was inspected: desktop Social Links is clean; mobile capture has navigation drawer open. Fresh exact-HEAD tests/browser QA and screenshot review are required for current changes.
+- No merge or deployment until answer coverage is materially complete and the exact candidate is verified. PR #87 untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
+
+---
+
 ## Full-month practical visibility implementation follow-up — 2026-12-06
 
 - Actions #3515 / 47719804525 failed on `6908ca593392207fd95f2f55b04bfc1bcc0ffec3` with 1,215/1,216 smoke checks. Preview integrity passed; browser QA was skipped. The sole failure was a stale smoke assertion expecting the former “Next-rank answers” column label; the current Social Link directory correctly labels the column “Choices / answers”.
