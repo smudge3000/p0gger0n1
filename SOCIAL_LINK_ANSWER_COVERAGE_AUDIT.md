@@ -498,3 +498,59 @@ Devil 3→4 remains deliberately un-ingested as complete. The registered Sayoko 
 ### Classification and completeness boundary
 
 The 22 registered individual Gameplay pages have been re-opened and reviewed for rank-up evidence, but the per-link full-gap audit is **still in progress**. Existing source coverage is not uniformly exhaustive: several pages have stubs, missing sections, branch-specific omissions or story/quest-driven progression. Classify explicit no-prompt findings only where the page says so; classify automatic, story, quest and non-point progression separately; keep inaccessible or silent source sections as not yet researched rather than “no event.” Optional hangouts remain metadata-only. The current answer bank is **not complete**, and this ingestion does not authorize merge or deployment.
+
+
+
+## Full 22-page transition classification audit — 2026-12-07
+
+This section supersedes the earlier 133-transition snapshot above. The audit covers all nine possible rank transitions (1→2 through 9→10) for each of the 22 already-registered individual Gameplay pages. It is a classification pass, not a claim that every transition has a complete answer table.
+
+**Classification key:** **Dialogue** = a source-backed point-bearing rank-up answer table is indexed; **No-prompt** = the registered source explicitly says the transition has no prompts; **Story/automatic** = story progression rather than player-selected rank-up answers; **Quest** = request/quest progression; **Non-point** = progression not optimized through dialogue CP; **Not yet researched** = the available registered evidence does not yet establish the transition's full classification. **Dialogue*** means the transition is dialogue, but at least one source-listed Base CP remains blank and the answer record must not be treated as complete.
+
+| Registered Gameplay page / link | 1→2 | 2→3 | 3→4 | 4→5 | 5→6 | 6→7 | 7→8 | 8→9 | 9→10 |
+|---|---|---|---|---|---|---|---|---|---|
+| Yosuke Hanamura / Magician | Not yet researched | Not yet researched | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue |
+| Chie Satonaka / Chariot | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue — friendship and romance variants |
+| Yukiko Amagi / Priestess | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue — friendship and romance variants |
+| Kanji Tatsumi / Emperor | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | No-prompt |
+| Ryotaro Dojima / Hierophant | Dialogue | Dialogue | Dialogue | Dialogue | Not yet researched | Not yet researched | Not yet researched | Not yet researched | Not yet researched |
+| Rise Kujikawa / Lovers | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue — romance; friendship is source-listed no-prompt |
+| Nanako Dojima / Justice | Automatic | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue |
+| Naoto Shirogane / Fortune | Not yet researched | Not yet researched | Not yet researched | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue — friendship and romance variants |
+| Kou Ichijo / Strength — Basketball | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue |
+| Daisuke Nagase / Strength — Soccer | Dialogue | Dialogue | No-prompt | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | No-prompt |
+| Naoki Konishi / Hanged Man | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue |
+| Eri Minami / Temperance | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue |
+| Sayoko Uehara / Devil | Dialogue | Dialogue | Dialogue* | Dialogue | Dialogue | Dialogue | Not yet researched | Dialogue | Dialogue |
+| Shu Nakajima / Tower | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue |
+| Ai Ebihara / Moon | Dialogue | Not yet researched | Not yet researched | Not yet researched | Not yet researched | Dialogue — both routes | Dialogue — both routes | Dialogue — both routes | Dialogue — both routes |
+| Yumi Ozawa / Sun — Drama | Dialogue | Dialogue — preceding-answer branches | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue — second prompt is conditional on the preceding relationship choice |
+| Ayane Matsunaga / Sun — Music | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue — romance; friendship is no-prompt | No-prompt |
+| Hisano Kuroda / Death | Dialogue | Non-point | Non-point | Non-point | Non-point | Non-point | Non-point | Non-point | Non-point |
+| Tohru Adachi / Jester | Dialogue | Dialogue | Dialogue | Dialogue | Dialogue | Story/automatic | Story/automatic | Story/automatic | Story/automatic |
+| Teddie / Star | Not yet researched | Not yet researched | Story/automatic | Not yet researched | Not yet researched | Not yet researched | Not yet researched | Not yet researched | Not yet researched |
+| Marie / Aeon | Dialogue | Dialogue | Dialogue | Dialogue — July 24 time gate | Not yet researched | Not yet researched | Not yet researched | Not yet researched | Not yet researched |
+| Fox / Hermit | Quest | Quest | Quest | Quest | Quest | Quest | Quest | Quest | Quest |
+
+### Audit notes and unresolved cells
+
+- The matrix deliberately distinguishes a transition's broad progression type from completeness of its detailed event/answer record. In particular, Fox is quest-driven throughout, but only the indexed request progression is represented in the canonical transition collection; the remaining request-to-rank mapping still needs claim-level review.
+- Nanako's Rank 1→2 is automatic, not a dialogue answer event. Hisano's later progression is meeting/non-point based; do not treat it as a missing CP answer table.
+- Adachi's later ranks are story/automatic. Teddie's Star link is broadly story/automatic, but only the indexed 3→4 transition is presently mapped at transition level; the other rank-specific cells remain not yet researched rather than being filled by assumption.
+- The Dojima Gameplay page was readable on this pass, but its Social Link section remains a stub. RPG Site's registered guide supplies prompt/best-answer leads through later ranks but uses matching-Persona-scaled values and omits zero-bonus alternatives; ArcanaFuse likewise does not enumerate every selectable response or Base CP. Those sources do not satisfy the canonical all-choice/Base-CP standard for 5→6 through 9→10.
+- Sayoko 3→4 is a real dialogue transition in the registered table, but one selectable response has a blank Base CP. It is marked Dialogue* and remains excluded from a complete canonical answer record. No registered alternative provides the missing Base CP; do not infer or reverse-engineer it. Sayoko 7→8 remains not yet researched.
+- Rise, Chie, Yukiko and Naoto preserve separate friendship/romance variants where registered. Ai's Boyfriend and Non-Boyfriend tables remain separate; the save schema does not track that route. Kou/Daisuke and Ayane/Yumi remain separate club branches.
+- The conditional Yumi 2→3 prompt paths, Yumi 9→10 conditional second prompt, Fortune romance flags/conditional prompt, Chariot's post-November 7 conditional prompt, Kanji's Nanako-availability window, and all option-level stat gates remain attached to their individual prompt/choice records. They are not flattened into unconditional answers.
+- The separate Tower Rank 8.5 visit is story content, not an additional rank transition. Marie's intermediate story visits and time gates are not promoted into dialogue transitions. Optional hangouts remain metadata-only.
+- The 22 source pages remain guidebook-derived English secondary evidence where applicable. They are not independent corroboration of the Japanese guidebook or direct North American Switch capture. TenSquare3 remains XBSX-labelled shared Golden evidence; GameFAQs Vita material remains Vita-labelled. Keep source lineage and platform caveats visible.
+- Preserve the 1.5× generic Megami Tensei Wiki versus 1.51× TenSquare3 matching-Arcana discrepancy. All answer values remain Base CP; no values were multiplied, normalized, reverse-engineered or changed.
+- No new source discovery was performed. The existing registered page set was reopened only. A source stub, silent subsection, missing table or inaccessible registered alternative is not proof that an event or answer does not exist.
+
+### Current canonical inventory and disposition
+
+- `socialProgressionAnswers`: **160 rank-transition records** — **154 dialogue**, **3 story/quest/locked**, and **3 no-prompt**.
+- Separate triggered-story/progression metadata: **6** records.
+- Combined inventory: **166 records**.
+- Devil 3→4 remains an unresolved evidence gap, not a completed answer record. The remaining Not yet researched cells in the matrix are explicit follow-up work, not negative findings.
+- The transition classification pass is complete across the 22 registered pages; exhaustive answer-table coverage is not complete. No merge or deployment is authorized.
+- No save-schema, player-save, or optional-hangout-content changes were made.
