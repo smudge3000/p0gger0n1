@@ -286,7 +286,7 @@ const socialProgressionAnswers=[
   {text:"But I guess that's what it's like for a high schooler. Enjoy it while you can.",choices:[{text:'You slacking off again?',points:0},{text:"I'm busy enough, thanks.",points:0}]},
   {text:"But as long as he's here, I don't have to talk to her, so that's a relief.",choices:[{text:'Good for you.',points:0},{text:'Does it make you sad?',points:0},{text:'What a miserable old woman.',points:0}]},
   {text:"I like being alone. It's easy, and it lets me do whatever I want.",choices:[{text:"That's true.",points:15},{text:"But doesn't it get lonely?",points:0}]}
- }
+ ]}
 ];
 
 const socialProgressionTriggeredAnswers=[
