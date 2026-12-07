@@ -112,6 +112,10 @@ This is an inventory of what is currently indexed, not a claim that unlisted tra
 - All currently indexed selectable choices remain attached to their individual prompt records. A scene-level gate, automatic point award, story choice, quest completion or optional hangout must not be fabricated as a selectable CP answer.
 - Current branch-specific answer coverage now includes Basketball and Soccer for Strength, and Music and Drama for Sun. Branch records and saved club identity checks remain independent.
 
+## Exact-head verification — 2026-12-07
+
+Actions #3718 / run `47778279354` passed on exact candidate HEAD `6edcff76ec3e6d512c619ac741942f041b4e2839`: smoke **1,263/1,263**, preview integrity, desktop/mobile browser QA, offline reload and zero browser errors. Screenshot artifact `16040634056` was inspected; mobile Social Links was captured with the navigation drawer fully closed. The run includes all 12 new dialogue records, the conditional prompt note renderer and their regression checks. No assertions were weakened.
+
 ## Additional early/middle-rank coverage — 2026-12-07
 
 Seven additional dialogue transitions have now been transcribed in this follow-up from already-registered individual Gameplay pages:
@@ -136,7 +140,7 @@ The current canonical inventory is **126 records**: 120 rank-transition records 
 
 ### Registered Gameplay-page scan disposition
 
-The current matrix is being checked against the 21 individual Gameplay pages already listed in SOURCES.md. This pass confirms two previously unindexed, fully transcribable transitions in the Dojima and Nanako tables. The remaining visible gaps are research leads only: remaining leads include additional gaps in the Kanji, Justice, Strength, Temperance and other non-party tables, plus links whose Gameplay pages have not yet been fully compared. A page's table heading is not enough to assume every rank is a point-bearing dialogue transition; verify rank thresholds, automatic/quest/story sections and no-prompt statements before indexing.
+The current matrix is being checked against the 22 individual Gameplay pages already listed in SOURCES.md. This pass confirms two previously unindexed, fully transcribable transitions in the Dojima and Nanako tables. The remaining visible gaps are research leads only: remaining leads include additional gaps in the Kanji, Justice, Strength, Temperance and other non-party tables, plus links whose Gameplay pages have not yet been fully compared. A page's table heading is not enough to assume every rank is a point-bearing dialogue transition; verify rank thresholds, automatic/quest/story sections and no-prompt statements before indexing.
 
 No missing scene is inferred from an absent record. No save-schema changes, merge or deployment.
 
