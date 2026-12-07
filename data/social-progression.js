@@ -164,6 +164,19 @@ const socialProgressionAnswers=[
   {text:"I like you for that, and I'm proud of you... But I guess I was jealous at the same time.",choices:[{text:"I didn't know.",points:0},{text:"It can't be helped.",points:0},{text:"'I guess?'",points:0}]},
   {text:'Will hitting Yosuke make you and him equal...?',choices:[{text:'All right, but you hit me first.',points:0},{text:"Then let's get equal!",points:0}]}
  ]},
+ {id:'justice-7-8',arcana:'Justice',character:'Nanako',rankFrom:7,rankTo:8,kind:'dialogue',source:'megatenwiki',confidence:'single_source',pointUnit:'CP',nextRankPoints:30,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay table explicitly labels Base Points. Justice Rank 8 threshold is 30 points. All listed selectable responses are retained; no option-level stat gate is listed for this transition.',prompts:[
+  {text:'What should I do...? The teacher will yell at me.',choices:[{text:"I'll help you look for it.",points:15},{text:'Nothing you can do now.',points:0}]},
+  {text:"Why did Dad stop smiling...?",choices:[{text:"He's lonely, too.",points:15},{text:"Because you're lonely.",points:15}]}
+ ]},
+ {id:'justice-8-9',arcana:'Justice',character:'Nanako',rankFrom:8,rankTo:9,kind:'dialogue',source:'megatenwiki',confidence:'single_source',pointUnit:'CP',nextRankPoints:50,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay table explicitly labels Base Points. Justice Rank 9 threshold is 50 points. All listed selectable responses are retained; no option-level stat gate is listed for this transition.',prompts:[
+  {text:'Big bro... I love my Dad.',choices:[{text:'I know.',points:10},{text:'He loves you, too.',points:15},{text:'What about me?',points:0}]},
+  {text:'...I feel sorry for him, losing someone he loves.',choices:[{text:'He still has you.',points:10},{text:"She's not lost.",points:10},{text:'I feel sorry for you, too.',points:10}]},
+  {text:'What will you do...?',choices:[{text:'Talk to Nanako',points:10},{text:'Put her to bed',points:0},{text:'Play with her',points:15}]}
+ ]},
+ {id:'justice-9-10',arcana:'Justice',character:'Nanako',rankFrom:9,rankTo:10,kind:'dialogue',source:'megatenwiki',confidence:'single_source',pointUnit:'CP',nextRankPoints:60,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay table explicitly labels Base Points. Justice Rank 10 threshold is 60 points. All listed selectable responses are retained; no option-level stat gate is listed for this transition.',prompts:[
+  {text:'Big bro, can you make a salad?',choices:[{text:'Sure thing.',points:10},{text:'I think...',points:5},{text:'I eat salad for breakfast!',points:0}]},
+  {text:"You're my family, too, so... Let's work hard together!",choices:[{text:"Don't strain yourself.",points:5},{text:"Let's do it.",points:15},{text:"But I'm not your Mom...",points:5}]}
+ ]},
 ];
 
 const socialProgressionTriggeredAnswers=[
