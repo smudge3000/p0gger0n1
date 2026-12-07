@@ -188,3 +188,59 @@ Previously reviewed RPG Site references remain Tower (rank prompts through 9→1
 - **Branch handling:** Strength Basketball/Soccer and Sun Music/Drama remain separate. Automatic/story progression and relationship-path flags are not dialogue point optimization.
 
 No new source site was added; the individual pages belong to the already-registered RPG Site source family. TenSquare3 XBSX and GameFAQs Vita answer pages remain inaccessible on direct retry. No canonical dialogue record, CP value or save-schema field was added. The answer dataset remains incomplete.
+
+
+## 2026-12-06 — Additional registered base-CP reference recovered
+
+### Finding
+
+The already-registered English-language Megami Tensei Wiki source family is a viable source for expanding rank-up answer records. Its individual P4G Gameplay pages contain rank-up dialogue tables with a column explicitly labelled **Base Points**, list the available answer alternatives for many rank-up prompts, and record rank-level point thresholds and stat requirements in the answer notes where applicable. The wiki's general [Social Link mechanics page](https://megatenwiki.com/wiki/Social_Links) states that these character Gameplay pages list the base points before bonus multipliers.
+
+This resolves the central limitation of the RPG Site guide family: RPG Site's displayed +2/+3 values include a matching-Arcana Persona bonus and cannot be converted into base CP. The wiki tables provide base CP directly; do not infer it from RPG Site.
+
+### Pages inspected
+
+Accessible P4G Gameplay pages reached from the already-registered Megami Tensei Wiki Social Link index include:
+
+- Magician: [Gameplay: Yosuke Hanamura](https://megatenwiki.com/wiki/Gameplay:Yosuke_Hanamura)
+- Priestess: [Gameplay: Yukiko Amagi](https://megatenwiki.com/wiki/Gameplay:Yukiko_Amagi)
+- Chariot: [Gameplay: Chie Satonaka](https://megatenwiki.com/wiki/Gameplay:Chie_Satonaka)
+- Emperor: [Gameplay: Kanji Tatsumi](https://megatenwiki.com/wiki/Gameplay:Kanji_Tatsumi)
+- Hierophant: [Gameplay: Ryotaro Dojima](https://megatenwiki.com/wiki/Gameplay:Ryotaro_Dojima)
+- Lovers: [Gameplay: Rise Kujikawa](https://megatenwiki.com/wiki/Gameplay:Rise_Kujikawa)
+- Justice: [Gameplay: Nanako Dojima](https://megatenwiki.com/wiki/Gameplay:Nanako_Dojima)
+- Fortune: [Gameplay: Naoto Shirogane](https://megatenwiki.com/wiki/Gameplay:Naoto_Shir ogane)
+- Strength / Basketball: [Gameplay: Kou Ichijo](https://megatenwiki.com/wiki/Gameplay:Kou_Ichijo)
+- Strength / Soccer: [Gameplay: Daisuke Nagase](https://megatenwiki.com/wiki/Gameplay:Daisuke_Nagase)
+- Hanged Man: [Gameplay: Naoki Konishi](https://megatenwiki.com/wiki/Gameplay:Naoki_Konishi)
+- Temperance: [Gameplay: Eri Minami](https://megatenwiki.com/wiki/Gameplay:Eri_Minami)
+- Devil: [Gameplay: Sayoko Uehara](https://megatenwiki.com/wiki/Gameplay:Sayoko_Uehara)
+- Tower: [Gameplay: Shu Nakajima](https://megatenwiki.com/wiki/Gameplay:Shu_Nakajima)
+- Moon: [Gameplay: Ai Ebihara](https://megatenwiki.com/wiki/Gameplay:Ai_Ebihara)
+- Sun / Drama: [Gameplay: Yumi Ozawa](https://megatenwiki.com/wiki/Gameplay:Yumi_Ozawa)
+- Sun / Music: [Gameplay: Ayane Matsunaga](https://megatenwiki.com/wiki/Gameplay:Ayane_Matsunaga)
+- Death: [Gameplay: Hisano Kuroda](https://megatenwiki.com/wiki/Gameplay:Hisano_Kuroda)
+- Jester: [Gameplay: Tohru Adachi](https://megatenwiki.com/wiki/Gameplay:Tohru_Adachi)
+
+Additional pages checked to classify exclusions: Teddie/Star is explicitly automatic with story progression; Fox/Hermit is quest-driven; Marie/Aeon answer tables show no point-bearing choices; Death/Hisano ranks up each time the player meets her regardless of dialogue choices. These are not ordinary rank-up answer optimization records. Fool and Judgement are also automatic; Empress progression is request-driven.
+
+### What this source can establish
+
+- **Selectable answer alternatives:** the rank-up sections enumerate answer choices for many transitions, including zero-point choices, branching follow-up prompts, and separate friendship/romance or club-route variants where applicable. Only the P4G rank-up sections are in scope.
+- **Base CP:** values are explicitly labelled “Base Points” and are stated to be before bonus multipliers.
+- **Stat gates:** rank-level gates appear in the rank threshold section; option-level gates appear in the answer notes where known. Record the two separately. If a page does not list a gate, do not infer that none exists.
+- **Best currently selectable alternative:** once a player's current stat ranks are known, filter out gated answers and compare the remaining base CP values. The best selectable answer may be lower than a higher-point locked answer; ties must remain ties.
+- **Branching:** Strength Basketball and Soccer are separate pages; Sun Music and Drama are separate pages. Keep branch IDs separate throughout source records and UI.
+
+### Limitations and provenance
+
+- The wiki states that its Golden Social Link information was compiled from *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff, Kadokawa, 2012; Japanese). It is an English-language derivative/community reference, not direct North American Switch capture and not independent verification of the Japanese guidebook.
+- Individual page stubs identify omissions. Examples include optional evening-hangout dialogue, certain special winter scenes, and other page-specific gaps. Some optional-event rows use generic “Option” placeholders. Do not use optional-hangout tables for rank-up answer optimization, and do not mistake placeholders for known selectable wording.
+- Some pages contain unexplained stubs or incomplete side sections. A transition is eligible for canonical ingestion only after its complete P4G rank-up section, rank gate, branch variant and answer alternatives have been inspected. No omitted answer or gate may be reconstructed by guesswork.
+- The wiki's general mechanics page says the matching-Arcana multiplier is 1.5x; the registered TenSquare3 guide states 1.51x. Preserve this source disagreement. Treat the wiki answer values as base CP, keep the project's existing 1.51x multiplier as a separate source-backed modifier, and do not reverse-engineer CP from RPG Site's scaled values.
+- Story/automatic progression, quest progression, relationship/route-only choices, non-point scene branches and optional hangouts remain outside dialogue optimization. Adachi's story-dependent later ranks are not normal dialogue answer transitions.
+- These pages are not direct North American Nintendo Switch observations. Preserve source-family lineage, platform ambiguity, confidence and any disagreement with existing records.
+
+### Audit decision
+
+**Source recovery: PASS WITH PAGE-LEVEL LIMITATIONS.** This registered source family can support base-CP answer records for many P4G rank-up transitions, including listed alternatives and explicit gates. It does not justify a blanket “complete all links/all ranks” claim. The next data pass should compare each source page against the existing canonical inventory transition by transition, starting with missing ranks, and ingest only fully enumerated P4G rank-up sections. No canonical records or CP values were added during this source audit.
