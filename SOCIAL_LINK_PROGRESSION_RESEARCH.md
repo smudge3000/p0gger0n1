@@ -510,3 +510,12 @@ Both pages identify the Japanese *Persona 4 The Golden: The Complete Guide* as t
 Added eight Moon dialogue records from the already-registered Ai Ebihara page: Rank 6→7, 7→8, 8→9 and 9→10, separately for the Boyfriend and Non-Boyfriend routes. Both route variants are shown with explicit labels because the existing save schema does not record which Rank 6 route the player selected; no route is inferred. The source-listed repeat-until-selected behaviors are documented. The Boyfriend Rank 8→9 “Broken” outcome is preserved as a non-numeric result and rendered as “Broken,” not converted into a CP number. The Non-Boyfriend Rank 9→10 romance decision remains a zero-CP relationship unlock.
 
 Added three Tower dialogue records from the already-registered Shu Nakajima page: Rank 7→8, 8→9 and 9→10. All prompts and listed choices are retained; the Expression 5 requirement remains attached only to the relevant option. The intervening Rank 8.5 visit scene is a separate story progression requirement, not a rank-up dialogue prompt, and is excluded. Both pages are guidebook-derived English secondary evidence with no North American Switch build identified. This does not establish complete Moon or Tower coverage.
+
+
+## Mid-rank answer ingestion checkpoint — 2026-12-07
+
+The latest answer-data batch adds the source-listed Basketball 5→6 / 6→7, Soccer 4→5 / 5→6 / 6→7, Drama 3→4 / 4→5 / 5→6 and Music 5→6 tables. Every selectable response and Base CP value is retained, including zero-point responses. The Soccer 5→6 Understanding 4 option gate and Soccer 6→7 Expression +3 gain remain option-level metadata; target-rank thresholds are separate. Music's scene-level choice is stored separately from the CP-bearing dialogue prompt.
+
+Two further source-listed no-prompt transitions are now explicit records: Soccer 9→10 and Emperor 9→10. These are not empty dialogue arrays. The canonical collection now contains 160 rank-transition records: 154 dialogue, 3 story/quest/locked and 3 no-prompt. Six triggered-story/progression metadata records remain in their separate collection.
+
+Devil 3→4 remains incomplete because the registered Sayoko source leaves a selectable response's Base CP blank. No other registered source supplies a complete, independently grounded Base CP value. Do not infer it. The full per-link transition gap audit remains open; no merge or deployment.
