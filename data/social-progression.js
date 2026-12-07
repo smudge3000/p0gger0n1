@@ -1795,6 +1795,46 @@ const socialProgressionAnswers=[
    {text:'W-Will you...?',choices:[{text:'Count me in!',points:15,requires:{stat:'Courage',rank:4}},{text:"I don't mind.",points:5},{text:"I dunno...",points:0}]}
   ]
  },
+ {
+  id:'hanged-man-1-2',arcana:'Hanged Man',character:'Naoki',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiNaoki',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,gate:{stat:'Understanding',rank:3},
+  sourceNote:'P4G Gameplay: Naoki Konishi. Rank 2 threshold is 0 points. The Rank 1 event lists two prompts and all six selectable responses; every listed Base CP value is 0. Understanding Rank 3 is the separate Social Link start gate, not an option-level gate.',
+  prompts:[
+   {text:'> He expressed his gratitude...',choices:[{text:'No, thank you.',points:0},{text:'Thanks for what...?',points:0},{text:'It was a big help.',points:0}]},
+   {text:'Um, I apologize for saying I hated you when I first met you.',choices:[{text:"I didn't mind.",points:0},{text:"You're usually more polite.",points:0},{text:'I was hurt.',points:0}]}
+  ]
+ },
+ {
+  id:'temperance-1-2',arcana:'Temperance',character:'Eri',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiEri',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,
+  sourceNote:'P4G Gameplay: Eri Minami. Rank 2 threshold is 0 points after the separate daycare-job start requirement. The Rank 1 event lists two prompts and all five selectable responses; every listed Base CP value is 0.',
+  prompts:[
+   {text:"I've been sitting here all this time...",choices:[{text:'Is something on your mind?',points:0},{text:'Are you feeling sick?',points:0}]},
+   {text:"My husband is away, so... Heh... It's just the two of us, alone together in a dark house.",choices:[{text:'That sounds tough.',points:0},{text:"Yuuta's a good kid.",points:0},{text:'Just give it some time.',points:0}]}
+  ]
+ },
+ {
+  id:'devil-1-2',arcana:'Devil',character:'Sayoko',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiSayoko',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,
+  sourceNote:'P4G Gameplay: Sayoko Uehara. Rank 2 threshold is 0 points after the separate hospital-job start requirement. The Rank 1 event lists one prompt and all three selectable responses; every listed Base CP value is 0.',
+  prompts:[
+   {text:"Don't worry, no one'll see...",choices:[{text:'Stop it!',points:0},{text:"I'm not interested.",points:0},{text:'If you insist...',points:0}]}
+  ]
+ },
+ {
+  id:'tower-1-2',arcana:'Tower',character:'Shu',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwikiShu',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,
+  sourceNote:'P4G Gameplay: Shu Nakajima. Rank 2 threshold is 0 points after the separate tutor-job start requirement. The Rank 1 event lists two prompts and all six selectable responses; the Courage Rank 4 option gate and Diligence stat gain are retained.',
+  prompts:[
+   {text:'If I think you\'re inadequate, I\'ll have you replaced immediately. Remember that.',choices:[{text:'Nice to meet you.',points:0},{text:"Don't worry about me.",points:0},{text:"Wow, you're a little prick.",points:0,requires:{stat:'Courage',rank:4}}]},
+   {text:'> You feel confident that you should teach him:',choices:[{text:'Math',points:0},{text:'English',points:0},{text:'PE',points:0,statGains:['Diligence']} ]}
+  ]
+ },
+ {
+  id:'moon-1-2',arcana:'Moon',character:'Ai',rankFrom:1,rankTo:2,kind:'dialogue',source:'megatenwiki',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,
+  sourceNote:'P4G Gameplay: Ai Ebihara. Rank 2 threshold is 0 points. The Rank 1 event lists three prompts and all six selectable responses; every listed Base CP value is 0. This is a common Rank 1 event before later relationship-route distinctions; no route is inferred.',
+  prompts:[
+   {text:'Just knowing everyone else is still stuck at school studying makes it feel great to be out here.',choices:[{text:"It's okay once in a while.",points:0},{text:"You shouldn't ditch class.",points:0}]},
+   {text:'> Ai only seems to be concerned about her own shopping...',choices:[{text:'This is boring...',points:0},{text:"Alright, I'll come.",points:0}]},
+   {text:'> Ai paid for everything with a gold card...',choices:[{text:'Got money to burn?',points:0},{text:'...Whose card is that?',points:0}]}
+  ]
+ },
 ];
 
 const socialProgressionTriggeredAnswers=[
