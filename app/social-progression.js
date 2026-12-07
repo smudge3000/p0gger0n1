@@ -2,7 +2,7 @@ let socialAnswerQuery='',socialAnswerArcana='All',socialAnswerRank='Next rank';
 function socialProgressionIdentityVisible(r){
  if(r.branch==='basketball'&&state.club!=='Basketball')return false;
  if(r.branch==='music'&&state.culture!=='Music')return false;
- if(r.branch==='drama'&&state.culture!=='Drama')return false;
+ if(r.branch==='drama'&&!(state.culture==='Drama'&&Number(state.links?.Sun||0)>0))return false;
  if(r.branch==='basketball'&&!(state.club==='Basketball'&&Number(state.links?.Strength||0)>0))return false;
  if(r.branch==='music'&&!(state.culture==='Music'&&Number(state.links?.Sun||0)>0))return false;
  return identityIsConfirmed({name:r.character,type:'social',arcana:r.arcana});
