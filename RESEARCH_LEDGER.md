@@ -850,3 +850,10 @@ Added seven source-backed late-rank dialogue transitions from the already-regist
 ## 2026-12-07 — Moon route and Tower late-rank answer expansion
 
 Added eleven transition-level dialogue records from two already-registered Megami Tensei Wiki P4G Gameplay pages. Moon adds 6→7, 7→8, 8→9 and 9→10 separately for Boyfriend and Non-Boyfriend routes. Both are explicitly labelled and shown; the existing save schema does not record the selected route, so no route is inferred. The “Broken” option is not converted to a numeric CP value. Tower adds 7→8, 8→9 and 9→10; the Rank 8.5 visit scene remains story progression, not dialogue optimization. Source-listed prompt repetition and the Expression 5 option gate are retained. Current inventory: 87 total / 81 transition / 77 dialogue / 4 story-quest-locked / 6 separate metadata. Both pages cite the Japanese Complete Guide and do not identify a North American Switch build. See SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md.
+
+
+## Social Link answer research update — 2026-12-07
+
+Reused the registered Megami Tensei Wiki Gameplay pages to ingest nine complete mid-rank dialogue transitions (Strength Basketball/Soccer and Sun Music/Drama) and two explicit no-prompt transitions (Soccer 9→10; Emperor 9→10). No source discovery or source-family expansion. The current canonical answer collection is 160 rank-transition records: 154 dialogue, 3 story/quest/locked, 3 no-prompt. The separate six triggered-story/progression metadata records remain separate.
+
+The remaining Devil 3→4 Base CP gap is unresolved: the registered Sayoko Gameplay page leaves one response's Base CP blank, and no other registered source provides a complete Base CP value. Full per-link gap classification is ongoing; this batch is not a completion claim. Preserve guidebook lineage, platform caveats, branch/route distinctions, option gates, the 1.5×/1.51× discrepancy, and metadata-only optional hangouts.
