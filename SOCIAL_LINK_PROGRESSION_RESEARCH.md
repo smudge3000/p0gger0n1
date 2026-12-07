@@ -1,23 +1,20 @@
-## Earlier-rank answer coverage expansion — 2026-12-07
+## Earlier- and middle-rank answer coverage expansion — 2026-12-07
 
-Twelve dialogue transitions were added from already-registered individual P4G Gameplay pages:
+Sixteen additional dialogue transitions were added from already-registered individual P4G Gameplay pages:
 
 | Link / branch | Added transitions | Evidence retained |
 |---|---|---|
-| Strength / Basketball (Kou) | 1→2, 2→3 | All Rank 1 and Rank 2 prompts and Base CP |
-| Strength / Soccer (Daisuke) | 1→2, 2→3 | All Rank 1 and Rank 2 prompts and Base CP; following 3→4 no-prompt finding separately classified |
-| Sun / Music (Ayane) | 1→2, 2→3 | Courage/Understanding gates and social-stat gains kept separate |
-| Sun / Drama (Yumi) | 1→2, 2→3 | Courage option gate and both answer-dependent Rank 2 prompt paths retained |
-| Jester / Adachi | 1→2 | Source-listed Rank 1 response pair |
-| Aeon / Marie | 1→2 | All seven prompts and twenty responses; identity and deliberate spoiler reveal remain required |
-| Hanged Man / Naoki | 2→3 | Both prompts and all seven responses; Understanding Rank 3 remains a start gate |
-| Tower / Shu | 2→3 | All three prompts; Knowledge Rank 4 and Diligence Rank 5 remain option-level gates |
+| Hanged Man | 3→4, 4→5, 5→6, 6→7 | All source-listed choices; Courage/Expression option gates remain distinct |
+| Tower | 3→4, 4→5, 5→6, 6→7 | All prompts, Base CP and source-listed stat gains; option gates remain separate |
+| Temperance | 4→5, 5→6 | All source-listed prompts and Base CP |
+| Devil | 2→3, 4→5, 5→6, 6→7 | Complete Rank 2 table; Rank 3→4 deliberately withheld due one blank Base CP cell |
+| Aeon | 2→3, 3→4 | Full prompt/choice tables; source time-gate notes and summer wording variants preserved |
 
-All twelve remain single-source, guidebook-derived English secondary evidence, not direct North American Switch capture. Target-rank thresholds remain distinct from individual response gates. The Basketball/Soccer and Music/Drama branches remain separate.
+With the preceding twelve-record expansion, the latest work adds 28 dialogue transitions. Hanged Man, Tower and Temperance now have continuous dialogue transition coverage from 1→2 through 9→10. The Soccer Strength 3→4 no-prompt finding remains separately classified.
 
-The Daisuke page explicitly states that the subsequent Rank 3 event has no prompts; this is represented as a separate source-listed no-prompt transition, not an empty dialogue record. The Sayoko/Devil Rank 2→3 table is incomplete in the registered page because one selectable response has no Base CP value; it is not added as a complete record.
+All new entries remain single-source, guidebook-derived English secondary evidence, not direct North American Switch capture. Target-rank thresholds remain distinct from individual response gates. The Basketball/Soccer and Music/Drama branches remain separate.
 
-The canonical inventory is now **139 total records**: 133 transition records (128 dialogue, 4 story/quest/locked, 1 no-prompt) plus 6 triggered-story/progression metadata records. Coverage remains incomplete.
+The canonical inventory is now **155 total records**: 149 transition records (144 dialogue, 4 story/quest/locked, 1 no-prompt) plus 6 triggered-story/progression metadata records. Coverage remains incomplete.
 
 ---
 ## Early-rank answer coverage expansion — 2026-12-07
