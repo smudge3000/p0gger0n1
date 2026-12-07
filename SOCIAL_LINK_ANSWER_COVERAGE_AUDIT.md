@@ -209,7 +209,7 @@ Accessible P4G Gameplay pages reached from the already-registered Megami Tensei 
 - Hierophant: [Gameplay: Ryotaro Dojima](https://megatenwiki.com/wiki/Gameplay:Ryotaro_Dojima)
 - Lovers: [Gameplay: Rise Kujikawa](https://megatenwiki.com/wiki/Gameplay:Rise_Kujikawa)
 - Justice: [Gameplay: Nanako Dojima](https://megatenwiki.com/wiki/Gameplay:Nanako_Dojima)
-- Fortune: [Gameplay: Naoto Shirogane](https://megatenwiki.com/wiki/Gameplay:Naoto_Shir ogane)
+- Fortune: [Gameplay: Naoto Shirogane](https://megatenwiki.com/wiki/Gameplay:Naoto_Shirogane)
 - Strength / Basketball: [Gameplay: Kou Ichijo](https://megatenwiki.com/wiki/Gameplay:Kou_Ichijo)
 - Strength / Soccer: [Gameplay: Daisuke Nagase](https://megatenwiki.com/wiki/Gameplay:Daisuke_Nagase)
 - Hanged Man: [Gameplay: Naoki Konishi](https://megatenwiki.com/wiki/Gameplay:Naoki_Konishi)
