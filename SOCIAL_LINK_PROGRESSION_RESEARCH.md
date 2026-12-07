@@ -1,3 +1,17 @@
+## Early-rank answer coverage expansion — 2026-12-07
+
+Five additional dialogue transitions were transcribed from already-registered P4G Gameplay pages:
+
+| Link / Arcana | Added transition(s) | Evidence retained |
+|---|---|---|
+| Chariot / Chie | 1→2, 3→4, 4→5 | Rank 2 has a 0-point threshold; Rank 4 has a 0-point threshold; Rank 5 requires 20 points. The post-November 7 conditional prompt at 3→4 and its Understanding/Courage stat gains are preserved as conditional metadata. |
+| Priestess / Yukiko | 1→2, 2→3 | Rank 2 has a 0-point threshold; Rank 3 requires 10 points. All listed choices and the Courage Rank 4 option gate are retained. |
+
+The Chariot 3→4 prompt renderer now displays a source-specific condition note without pretending that the prompt is always available. All five records remain single-source, guidebook-derived English secondary evidence, not direct North American Switch capture. No source family or save-schema change.
+
+The current inventory is **121 total records**: 115 transition records (111 dialogue, 4 story/quest/locked) plus 6 progression/metadata records. Target-rank distribution: Rank 2: 6; Rank 3: 9; Rank 4: 13; Rank 5: 12; Rank 6: 9; Rank 7: 13; Rank 8: 17; Rank 9: 18; Rank 10: 18. Coverage remains incomplete.
+
+---
 ## Additional early/middle-rank answer expansion — 2026-12-07
 
 Two dialogue transitions were added from already-registered Megami Tensei Wiki Gameplay pages:
