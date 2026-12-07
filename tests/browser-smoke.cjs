@@ -186,6 +186,8 @@ async function goMobile(page, name) {
       await screenshotMenu.click();
     }
     await page.waitForFunction(() => !document.body.classList.contains('navopen'), null, { timeout: 10000 });
+    await page.locator('#nav').waitFor({ state: 'hidden', timeout: 10000 });
+    assert.equal(await page.locator('#nav').evaluate(el => getComputedStyle(el).visibility), 'hidden', 'mobile screenshot waits for the drawer close transition to finish');
     assert.equal(await page.locator('#nav').getAttribute('aria-hidden'), 'true', 'mobile Social Links screenshot captures the closed navigation drawer');
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.screenshot({ path: path.join(output, 'mobile-social-links.png'), fullPage: true });
