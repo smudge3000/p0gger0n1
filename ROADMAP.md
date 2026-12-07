@@ -1,5 +1,13 @@
 ## Social Link systematic answer audit — 2026-12-07
 
+- Added five further Rank 1→2 dialogue records from already-registered Gameplay pages: Hanged Man, Temperance, Devil, Tower and Moon.
+- Preserved every listed response and Base CP, plus the separate Social Link start conditions, Shu's Courage 4 option gate and Diligence +3 gain. Moon Rank 1 remains common before the later relationship routes.
+- Current inventory: **126 records** (120 transition records: 116 dialogue and 4 story/quest/locked; plus 6 progression/metadata records). Per-link coverage remains incomplete.
+- Continue the registered Gameplay comparison, prioritizing fully listed prompts and Base CP. Classify automatic, quest/story, no-prompt and non-point progression separately; do not infer missing scenes. No new sources or save-schema changes.
+- Actions #3684 / run 47740961515 passed on the screenshot-fix HEAD, before the new data/UI/tests. Fresh exact-head smoke, preview integrity and desktop/mobile browser QA are required. No merge/deployment.
+---
+## Social Link systematic answer audit — 2026-12-07
+
 - Added seven fully transcribed earlier/middle-rank transitions from already-registered Gameplay pages: Hierophant 1→2; Justice 5→6; Chariot 1→2, 3→4 and 4→5; Priestess 1→2 and 2→3.
 - Preserved zero-point selectable responses, target-rank thresholds, Expression/Courage gates and source-listed stat gains separately.
 - Chariot 3→4 includes a source-specific conditional prompt that appears only when Rank 3 is completed after November 7; the renderer now visibly displays this condition note.
