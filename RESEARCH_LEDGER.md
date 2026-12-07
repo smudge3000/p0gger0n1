@@ -1,5 +1,12 @@
 ## Social Link answer coverage expansion — 2026-12-07
 
+Five more Rank 1→2 dialogue records were added from already-registered Gameplay pages: Hanged Man, Temperance, Devil, Tower and Moon. All source-listed responses and Base CP are retained. The separate start requirements are not conflated with option gates: Naoki's Understanding Rank 3, the daycare job and hospital job remain start conditions; Shu's Courage Rank 4 requirement applies only to one response, and the Diligence +3 gain is retained. Ai's Rank 1 event is common before later relationship-route distinctions and does not infer the player's route.
+
+Current inventory: **126 records** — 120 transition records (116 dialogue, 4 story/quest/locked) plus 6 separate progression/metadata records. Target-rank distribution: 2:11; 3:9; 4:13; 5:12; 6:9; 7:13; 8:17; 9:18; 10:18. These remain guidebook-derived English secondary evidence, not direct North American Switch capture. No source family or save-schema change, merge or deployment.
+
+---
+## Social Link answer coverage expansion — 2026-12-07
+
 Seven additional dialogue records are now included from already-registered Gameplay pages: Hierophant 1→2, Justice 5→6, Chariot 1→2, 3→4 and 4→5, and Priestess 1→2 and 2→3. Every source-listed prompt, selectable response and Base CP is retained. Hierophant's Expression Rank 2 rank gate is distinct from its Courage Rank 3 option gate; Justice 5→6 retains the Expression Rank 5 rank gate; Priestess 2→3 retains the Courage Rank 4 option gate. Chariot 3→4 preserves the prompt that appears only when Rank 3 is completed after November 7, including the listed stat-gain alternatives. The renderer displays that condition note.
 
 Current inventory: **121 records** — 115 transition records (111 dialogue, 4 story/quest/locked) plus 6 separate progression/metadata records. Target-rank distribution: 2:6; 3:9; 4:13; 5:12; 6:9; 7:13; 8:17; 9:18; 10:18. These remain guidebook-derived English secondary evidence, not direct North American Switch capture. No source family or save-schema change, merge or deployment.
