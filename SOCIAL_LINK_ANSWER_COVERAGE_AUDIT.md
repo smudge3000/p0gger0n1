@@ -114,7 +114,7 @@ This is an inventory of what is currently indexed, not a claim that unlisted tra
 
 ## Exact-head verification — 2026-12-07
 
-Actions #3729 / run `47778769449` passed on exact candidate HEAD `5bf78839c4e27cfd172db65b501a49bc2491443a`: smoke **1,264/1,264**, preview integrity, desktop/mobile browser QA, offline reload and zero browser errors. Screenshot artifact `16040943599` was inspected; mobile Social Links was captured with the navigation drawer fully closed. The run includes all 12 new dialogue records, the conditional prompt note renderer, separate Social Link start-requirement labels and their regression checks. No assertions were weakened.
+Actions #3733 / run `47779088073` passed on final exact documentation HEAD `dd474036e58c6ec67b849e2eec505f3fb1a47842`: smoke **1,264/1,264**, preview integrity, desktop/mobile browser QA, offline reload and zero browser errors. Screenshot artifact `16041961140` was inspected; mobile Social Links was captured with the navigation drawer fully closed. The run includes all 12 new dialogue records, the conditional prompt note renderer, separate Social Link start-requirement labels and their regression checks. No assertions were weakened.
 
 ## Additional early/middle-rank coverage — 2026-12-07
 
