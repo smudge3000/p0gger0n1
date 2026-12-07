@@ -1,6 +1,6 @@
 ## Full-rank inventory and practical visibility follow-up — 2026-12-06
 
-The current canonical inventory is partial and must not be described as a complete Rank 1–10 answer guide. It now has 69 total records: 63 rank-transition records (59 dialogue, 4 story/quest/locked) and 6 separate progression/metadata records. Late-rank transitions are now indexed across multiple links, including both Strength branches; many links and ranks remain incomplete. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
+The current canonical inventory is partial and must not be described as a complete Rank 1–10 answer guide. It now has 76 total records: 70 rank-transition records (66 dialogue, 4 story/quest/locked) and 6 separate progression/metadata records. Late-rank transitions are now indexed across multiple links, including both Strength branches; many links and ranks remain incomplete. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
 
 Practical Social Link milestones, cutoffs, conservative targets and temporary story lockout/return dates remain visible beyond seven days. Encounter identity confirmation still gates character-specific details. Plot/scene details remain protected. The TenSquare3 rank-answer URL remains inaccessible; the already-registered Megami Tensei Wiki Gameplay pages were independently accessible for the specific links listed in the latest audit. No new source family was added and no answers were guessed.
 
@@ -19,7 +19,7 @@ The product spoiler rule is clarified: show practical missables, deadlines, prer
 
 ## Late-rank transition expansion — 2026-12-06
 
-The canonical inventory is now **69 records**: 63 rank-transition records (59 dialogue and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. The new batch adds 23 source-backed dialogue transitions; this remains a partial answer bank, not an all-rank or all-link completion.
+The canonical inventory is now **76 records**: 70 rank-transition records (66 dialogue and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. The late-rank batches add 30 source-backed dialogue transitions; this remains a partial answer bank, not an all-rank or all-link completion.
 
 | Link / branch | Added transitions |
 |---|---|
@@ -407,3 +407,12 @@ Added canonical dialogue records for Justice Rank 7→8, 8→9 and 9→10 from t
 The source page cites the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff / Kadokawa, 2012). Treat it as guidebook-derived secondary evidence, not direct North American Switch capture or independent confirmation of the guidebook. Keep the existing 1.5× versus 1.51× matching-Arcana discrepancy unchanged; base CP remains separate from the multiplier.
 
 This adds three records, not a complete answer guide. Other links, lower-rank gaps, romance/friendship variants and the alternate Strength/Sun branches still require transition-by-transition review. Optional hangouts and story/automatic/quest-driven progress remain outside dialogue optimization.
+
+
+## Sun Music and Drama late-rank answer expansion — 2026-12-07
+
+The two existing registered P4G Gameplay pages were inspected independently: [Ayane Matsunaga / Music](https://megatenwiki.com/wiki/Gameplay:Ayane_Matsunaga) and [Yumi Ozawa / Drama](https://megatenwiki.com/wiki/Gameplay:Yumi_Ozawa). Seven late-rank dialogue records were added: Ayane 6→7, 7→8 and 8→9 (romance only); Yumi 6→7, 7→8, 8→9 and 9→10. Keep branch identity explicit in the data and require the matching saved club choice in the answer finder.
+
+Ayane's page says the friendship route has no prompts for Rank 8→9 and the subsequent rank has no prompts; neither absence was turned into invented dialogue. The romance-only Rank 8→9 prompt and its Courage 5 choice gate are retained. Yumi's Rank 9→10 second prompt is explicitly conditional on choosing “Hug her” in the first prompt; its Courage 5 requirement remains attached only to the final option. All listed Base CP values and rank thresholds are stored separately.
+
+Both pages identify the Japanese *Persona 4 The Golden: The Complete Guide* as their Golden information lineage. They are English guidebook-derived secondary evidence and do not identify a North American Switch build. Optional evening hangout tables remain metadata-only and were not ingested as rank-up answers. This is not complete Sun coverage or complete all-link coverage.
