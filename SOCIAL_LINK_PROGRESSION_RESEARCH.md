@@ -519,3 +519,12 @@ The latest answer-data batch adds the source-listed Basketball 5→6 / 6→7, So
 Two further source-listed no-prompt transitions are now explicit records: Soccer 9→10 and Emperor 9→10. These are not empty dialogue arrays. The canonical collection now contains 160 rank-transition records: 154 dialogue, 3 story/quest/locked and 3 no-prompt. Six triggered-story/progression metadata records remain in their separate collection.
 
 Devil 3→4 remains incomplete because the registered Sayoko source leaves a selectable response's Base CP blank. No other registered source supplies a complete, independently grounded Base CP value. Do not infer it. The full per-link transition gap audit remains open; no merge or deployment.
+
+
+## Full registered-page transition classification — 2026-12-07
+
+The 22-page rank-transition classification pass is complete. The detailed nine-transition-per-page matrix, category definitions, conditional/route caveats and unresolved evidence cells are maintained in [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md). This is a completed classification pass, **not** a complete answer bank: Dojima 5→6 through 9→10, Ai 2→3 through 5→6, Marie 5→6 through 9→10, Sayoko 7→8, the early Yosuke/Naoto cells, and the unmapped Teddie rank cells remain not yet researched. Devil 3→4 remains dialogue with one blank source-listed Base CP; no registered alternative resolves it.
+
+The current inventory is **166 total records**: 160 rank-transition records (154 dialogue, 3 story/quest/locked, 3 no-prompt) plus 6 separate triggered-story/progression metadata records. Fox remains quest-driven; Hisano's later progression is non-point; Adachi's later progression is story/automatic. The matrix does not infer missing events from source stubs or silent sections.
+
+No new source family, save-schema change, merge or deployment. Preserve the guidebook lineage, P4G-only/unspecified platform caveat, XBSX and Vita labels, all conditional and relationship branches, metadata-only optional hangouts, and the 1.5×/1.51× discrepancy.
