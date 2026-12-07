@@ -1,3 +1,15 @@
+## Full-progression answer coverage handoff — 2026-12-06
+
+The May 28 save-specific notes in this document are not a complete all-ranks answer database. The canonical `data/social-progression.js` currently has 39 records: 33 rank-transition records plus six story/quest/deadline/lockout metadata records. Transition targets span Rank 2–7 only; no Rank 8–10 transitions are indexed. Rank 5–7 coverage is partial and uneven. Do not infer that a missing rank record means a Social Link has no scene or no answer.
+
+The Social Link answer finder now has an explicit **All ranks** candidate view, separate from the default **Next rank** shortcut. The all-ranks view must not be constrained by tracked rank + 1. Identity confirmation and Basketball/Soccer Strength and Music/Drama Sun branch safeguards remain. This change does not add researched answer data.
+
+Continue with a per-link Rank 1–10 transition inventory and source-backed prompt/choice coverage, prioritizing Rank 5–10. Preserve source-listed base CP, stat gates, selectable alternatives, story/quest/non-point classification, platform provenance and confidence. The registered TenSquare3 guide is XBSX-labelled shared Golden evidence, not direct Switch capture. No answer should be invented to fill a gap.
+
+The product spoiler rule is clarified: show practical missables, deadlines, prerequisites and conditional opportunities for the full selected month. Keep plot/scene details and dialogue answers behind deliberate reveal controls rather than suppressing useful planning information based on the seven-day horizon.
+
+---
+
 # Social Link and Daily Progression Research: May 28 Save Checkpoint
 
 Research checkpoint: 2026-11-29  
