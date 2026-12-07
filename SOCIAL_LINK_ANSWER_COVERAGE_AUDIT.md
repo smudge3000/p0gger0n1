@@ -2,14 +2,14 @@
 
 ## Plain-English status
 
-The current answer finder is not a complete Social Link answer guide. It has **69 records**: 63 records with rank-transition IDs (59 dialogue records and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. These counts are record counts, not proof of complete prompt or all-link coverage.
+The current answer finder is not a complete Social Link answer guide. It has **76 records**: 70 records with rank-transition IDs (66 dialogue records and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. These counts are record counts, not proof of complete prompt or all-link coverage.
 
 ## Current canonical data inventory
 
 Source: `data/social-progression.js`, latest data commit `3dee6e41c7771824a69d131e5be5ca34871dec07`.
 
 - Total records: **69** (63 transition records + 6 separate non-dialogue metadata/progression records).
-- Records with rank-transition IDs: **63** (59 dialogue, 4 story/quest/locked).
+- Records with rank-transition IDs: **70** (66 dialogue, 4 story/quest/locked).
 - Separate non-dialogue metadata/progression records: **6** — a post-quest story progression note, a hard cutoff, a conservative target, two temporary lockouts and a general final-window record.
 - Indexed target ranks span 2–10 across multiple links. Late-rank coverage now includes Chariot, Priestess, Fortune, Emperor, both Strength branches, Temperance, Hanged Man, Devil and Jester, but remains sparse and incomplete.
 - Current target-rank distribution: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 3; Rank 7: 4; Rank 8: 10; Rank 9: 11; Rank 10: 6. This is a record count, not a count of every individual prompt or selectable response.
@@ -75,7 +75,8 @@ This is an inventory of what is currently indexed, not a claim that unlisted tra
 | Tower | None | No transition record indexed |
 | Star | 3→4 | Automatic/story progression; not selectable dialogue optimization |
 | Moon | None | No transition record indexed |
-| Sun | 3→4, 4→5 | Music branch only; Drama branch not indexed |
+| Sun — Music / Ayane | 3→4, 4→5, 6→7, 7→8, 8→9 (romance only) | Friendship Rank 8→9 has no prompts; source states no Rank 9→10 prompts |
+| Sun — Drama / Yumi | 6→7, 7→8, 8→9, 9→10 | Rank 9→10 second prompt depends on selecting the preceding romance choice |
 | Aeon | 4→5 | Locked/story-gated record; no dialogue optimization indexed for this transition |
 | Jester | 2→3, 3→4, 4→5 | Dialogue; separate hard Rank 6 cutoff metadata exists, but no 5→6 dialogue answer record |
 
@@ -308,7 +309,7 @@ Actions #3563 / run 47733433417 passed on the prior documentation HEAD ce7fbdae9
 
 Twenty-three additional dialogue transitions have been added from ten already-registered individual Megami Tensei Wiki P4G Gameplay pages. This is a transition-by-transition expansion, not a claim of complete coverage.
 
-**Current inventory:** 69 total records — 63 records with rank-transition IDs (59 dialogue records and 4 separately classified story/quest/locked records), plus 6 separate progression/metadata records. The 23 new records are all dialogue records. Target-rank distribution across the 63 transition records: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 3; Rank 7: 4; Rank 8: 10; Rank 9: 11; Rank 10: 6.
+**Current inventory:** 76 total records — 70 records with rank-transition IDs (66 dialogue records and 4 separately classified story/quest/locked records), plus 6 separate progression/metadata records. The original late-rank batch added 23 dialogue transitions; the Sun expansion adds 7 more. Target-rank distribution across the 70 transition records: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 3; Rank 7: 6; Rank 8: 12; Rank 9: 13; Rank 10: 7.
 
 New dialogue transitions:
 
@@ -341,3 +342,15 @@ The app now links each new record to its exact Gameplay page, shows the source n
 Actions #3570 / run 47734421455 passed on the prior baseline SHA `522c96d1be409c631311957fbd033c3ecfd204c5` (smoke 1,213/1,213; preview integrity; desktop/mobile browser QA; offline reload; zero browser errors). Its screenshots were inspected: desktop Social Links is clean; the mobile capture has the navigation drawer open over part of the page. That run predates the 22-record expansion and the app/test updates. A fresh exact-HEAD Actions run and screenshot review are still required.
 
 No save-schema change, merge or deployment. PR #87 remains untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
+
+
+## Sun branch late-rank answer expansion — 2026-12-07
+
+Seven source-backed dialogue transitions have been added from the two already-registered English Megami Tensei Wiki character pages. These are separate branch-specific tables, not shared Sun answers.
+
+| Link / branch | Added transitions | Source coverage note |
+|---|---|---|
+| Sun — Music / Ayane | 6→7, 7→8, 8→9 (romance only) | Friendship 8→9 has no prompts; page states Rank 9→10 has no prompts |
+| Sun — Drama / Yumi | 6→7, 7→8, 8→9, 9→10 | Rank 9→10 second prompt is conditional on selecting “Hug her” first; Courage 5 gate remains option-level |
+
+All listed choices and Base CP are retained. Target-rank thresholds remain separate from individual answer gates. Ayane's relationship choice and Yumi's preceding-answer dependency are preserved. The pages cite the Japanese *Persona 4 The Golden: The Complete Guide* and do not identify a North American Switch build. Optional evening hangouts remain excluded. No no-prompt friendship/story statements were converted into invented dialogue rows. The answer bank remains partial.
