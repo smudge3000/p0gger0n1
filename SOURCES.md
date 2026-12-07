@@ -4197,3 +4197,10 @@ The Emperor Rank 9→10 no-prompt statement applies to the ordinary rank-up tabl
 All pages remain guidebook-derived English secondary evidence citing the Japanese *Persona 4 The Golden: The Complete Guide*. They are not independent corroboration of the underlying guidebook or direct North American Switch capture. The answer records retain single-source confidence and the existing 1.5× versus 1.51× matching-Arcana discrepancy. Optional hangouts and post-max story material remain outside answer optimization.
 
 No new source family, source-pool expansion, or platform claim was added.
+
+
+## Social Link answer ingestion update — 2026-12-07
+
+The existing registered Gameplay sources for Kou Ichijo, Daisuke Nagase, Yumi Ozawa, Ayane Matsunaga and Kanji Tatsumi were reused to ingest the newly confirmed middle-rank tables. No new source family or website was added. Newly represented transitions: Basketball 5→6 and 6→7; Soccer 4→5, 5→6 and 6→7; Drama 3→4, 4→5 and 5→6; Music 5→6. The Music scene-level choice is recorded separately from the CP-bearing prompt. The same pages explicitly support no-prompt classifications for Soccer 9→10 and Emperor 9→10.
+
+All newly ingested Base CP values remain attributed to the guidebook-derived English Gameplay pages. These are not independent corroboration of the Japanese guidebook or direct North American Switch captures. The matching-Arcana multiplier discrepancy (1.5× in the generic wiki mechanics text versus 1.51× in the registered TenSquare3 guide) remains visible. Devil 3→4 remains unresolved because the registered Sayoko table has one blank Base CP cell; other registered sources do not supply a complete Base CP replacement. Do not infer it.
