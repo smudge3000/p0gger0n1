@@ -3313,3 +3313,11 @@ The user authorized implementation after the completed evidence audit. Candidate
 - No new sources, canonical gameplay data, boss mechanics, save fields, PR changes, merges or deployments. No direct North American Switch verification. Manual physical-device/accessibility QA remains outstanding.
 
 See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
+
+## Social Link answer research checkpoint — 2026-12-06
+
+- Exact candidate head `3acabcff38dcd997455126c660496dc2cbf33a6d` passed Actions #3525 / run `47720264673`: smoke, archived preview integrity, and desktop/mobile Playwright browser QA all passed. Browser QA reports offline reload passed with 30 cached assets, zero browser errors, and 17 desktop/mobile screenshots; artifact `16017001854`.
+- Reopened only already-registered answer sources. ArcanaFuse Nanako provides best-choice leads for Ranks 2–10 and Expression start gates at Ranks 4 and 6, but not every selectable response or base CP. RPG Site Dojima provides rank-impacting options through Rank 9→10, but its values assume a matching Hierophant Persona and omit zero-bonus alternatives; do not convert to base CP or claim every selectable response.
+- The registered TenSquare3 XBSX answer page and GameFAQs Vita Social Links page remained inaccessible on direct retry. No new source was discovered or added. No canonical dialogue records were added because the available sources do not meet the complete-choice/base-CP requirements.
+- Keep the per-link matrix and evidence limitations in `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`. Rank 8–10 dialogue remains unindexed in canonical data; the two accessible guides provide partial leads only. Strength Basketball/Soccer and Sun Music/Drama remain separate; matching-Arcana 1.51× remains distinct from base CP.
+- This was a research/documentation-only follow-up. No app, test, canonical gameplay-data or save-schema changes; no merge/deployment. PR #87 untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
