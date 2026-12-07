@@ -6,15 +6,15 @@ The current answer finder is not a complete Social Link answer guide. It has **8
 
 ## Current canonical data inventory
 
-Source: `data/social-progression.js`, latest data commit `3dee6e41c7771824a69d131e5be5ca34871dec07`.
+Source: `data/social-progression.js`, latest data commit `7bae3b8167e10cd3ddb00f3673536f2e2d3e6ff3`.
 
-- Total records: **69** (63 transition records + 6 separate non-dialogue metadata/progression records).
+- Total records: **87** (81 transition records + 6 separate non-dialogue metadata/progression records).
 - Records with rank-transition IDs: **81** (77 dialogue, 4 story/quest/locked).
 - Separate non-dialogue metadata/progression records: **6** — a post-quest story progression note, a hard cutoff, a conservative target, two temporary lockouts and a general final-window record.
-- Indexed target ranks span 2–10 across multiple links. Late-rank coverage now includes Chariot, Priestess, Fortune, Emperor, both Strength branches, Temperance, Hanged Man, Devil and Jester, but remains sparse and incomplete.
-- Current target-rank distribution: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 3; Rank 7: 4; Rank 8: 10; Rank 9: 11; Rank 10: 6. This is a record count, not a count of every individual prompt or selectable response.
+- Indexed target ranks span 2–10 across multiple links. Late-rank coverage now includes Chariot, Priestess, Fortune, Emperor, both Strength branches, Temperance, Hanged Man, Devil, Jester, both Sun branches, both Moon relationship routes and Tower, but remains sparse and incomplete.
+- Current target-rank distribution across 81 transition records: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 3; Rank 7: 8; Rank 8: 15; Rank 9: 16; Rank 10: 10. This is a record count, not a count of every individual prompt or selectable response.
 - Dialogue records preserve prompt text, selectable answers, source-listed base CP, and stat gates where encoded. Some records are explicitly single-source; do not upgrade them to cross-checked.
-- Rank 6→7 remains sparse across links. The new Rank 8–10 records do not establish complete coverage of any link or rank.
+- Rank 6→7 remains sparse across links. The added Rank 7–10 records do not establish complete coverage of any link or rank.
 
 ## Coverage gaps and limitations
 
@@ -23,7 +23,7 @@ Source: `data/social-progression.js`, latest data commit `3dee6e41c7771824a69d13
 3. Rank 5–7 coverage is partial and uneven; records for a target rank do not imply every link reaching that rank is represented.
 4. Existing May 28 save notes are a player-specific next-rank snapshot, not a full progression catalogue. Do not use that snapshot as proof that future rank answers do not exist.
 5. Existing story, quest, lockout and deadline records are not dialogue-answer sets and must remain separately classified.
-6. Basketball/Soccer Strength and Music/Drama Sun branches must remain distinct. An unconfirmed club selection must not cause one branch to be shown as the other.
+6. Basketball/Soccer Strength and Music/Drama Sun branches must remain distinct. Moon Boyfriend and Non-Boyfriend answer sets are separately labelled because the current save schema does not track that route flag; do not infer which route applies.
 7. Existing records preserve source provenance, platform labels and confidence. The TenSquare3 response guide is registered as XBSX-labelled shared Golden evidence, not direct North American Switch capture. Keep base CP separate from the matching-Arcana 1.51× multiplier.
 8. A failed or incomplete source lookup is not evidence that an answer or event does not exist. The registered TenSquare3 answer page could not be retrieved through the current browser fetch attempt; no new source was substituted and no answers were invented.
 
