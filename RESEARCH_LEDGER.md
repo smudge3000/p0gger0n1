@@ -786,3 +786,6 @@ A deeper read of the accessible Megami Tensei Wiki P4G rank-up tables identified
 ### 2026-12-07 — Magician Rank 6–10 transition ingestion
 
 Added four complete P4G rank-up answer records (6→7, 7→8, 8→9, 9→10) from the registered Megami Tensei Wiki Gameplay page. All listed selectable answers and explicit option gates are preserved; the Rank 7→8 third prompt is conditional on the prior Rank 6→7 answer. Rank thresholds and base CP are source-labelled. The same page cross-checks existing Magician 4→5 and 5→6 answer wording/CP. The source is guidebook-derived secondary evidence, not direct Switch capture; retain conservative confidence and the 1.5x versus 1.51x multiplier discrepancy.
+### 2026-12-07 — Exact-head validation of the first Social Link ingestion
+
+Actions #3562 / run 47733185887 passed on exact SHA 6c40f1fb0e28fcf1652d5244ba098f064bdb1e5e: 1,213/1,213 smoke checks, preview integrity 24 scripts / 27 offline assets, desktop/mobile browser QA, offline reload, and zero browser errors. The screenshot artifact contains 17 desktop/mobile captures. Mobile screenshot has the navigation drawer open in the captured state.

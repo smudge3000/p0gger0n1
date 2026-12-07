@@ -2745,3 +2745,6 @@ A registered reference family now provides a stronger route for expanding rank-u
 ### Social Link answer research — first ingestion batch (2026-12-07)
 
 Four source-backed late-rank transitions have been added for one Arcana (target Ranks 7–10), and two existing transitions have a second registered source cross-check. This is the start of transition-level ingestion, not completion. Next: compare the remaining canonical gaps against each registered P4G Gameplay page, preserving all listed responses, rank/option gates, branches, conditions and provenance. No new source sites; no multiplier changes; no merge or deployment.
+### Exact-head validation — 2026-12-07
+
+The first Magician Rank 6–10 answer-data batch passed Actions #3562 on exact SHA 6c40f1fb0e28fcf1652d5244ba098f064bdb1e5e. Smoke: 1,213/1,213; preview integrity: 24 scripts / 27 offline assets; desktop/mobile browser QA passed; offline reload passed; browser errors 0. The answer bank remains partial.

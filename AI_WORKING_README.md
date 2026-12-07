@@ -3369,3 +3369,10 @@ See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
 - Canonical inventory is now 43 records: 37 transition records and 6 non-dialogue metadata/progression records. Rank 8–10 are represented only for the Magician link; all-link coverage remains incomplete.
 - Preserve the conditional third prompt in the Rank 7→8 event, option-level stat gates, base CP, guidebook-derived lineage, platform ambiguity and 1.5x versus 1.51x multiplier disagreement. No live player-stat snapshot is inferred.
 - Data/research-only update; no UI, tests, save schema, player progress, merge or deployment changes. GitHub Pages only; never Netlify.
+## Exact-head answer-data QA — 2026-12-07
+
+- Corrected data HEAD `6c40f1fb0e28fcf1652d5244ba098f064bdb1e5e` passed Actions #3562 / run `47733185887`: smoke **1,213/1,213**, preview integrity passed (**24 scripts / 27 offline assets**), desktop/mobile browser QA passed, offline reload passed, browser errors **0**, and 17 screenshots uploaded.
+- All three job checkout logs independently show the exact SHA. Screenshot artifact: [16022741394](https://github.com/smudge3000/p0gger0n1/actions/runs/47733185887/artifacts/16022741394).
+- Visual review of the Social Links screenshots: desktop layout is clean; mobile sections stack correctly, but the screenshot capture has the navigation drawer open over part of the upper page. This is a capture-state limitation, not a reported browser assertion failure.
+- The earlier #3561 failure was a missing comma at the boundary between existing and newly appended records. It was corrected in `6c40f1f`; no tests were changed or weakened. #3562 is the passing exact-data-head run.
+- The answer inventory is 43 total records (37 transition records and 6 separate metadata/progression records); four Magician Rank 6→10 transitions were added. No merge or deployment.

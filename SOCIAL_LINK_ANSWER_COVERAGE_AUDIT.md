@@ -2,24 +2,24 @@
 
 ## Plain-English status
 
-The current answer finder is not a complete Social Link answer guide. It has 39 records, but those records mix dialogue answer sets with story/quest progression and deadline/lockout metadata. The 39-record total must not be presented as 39 dialogue rank answers.
+The current answer finder is not a complete Social Link answer guide. It has **43 records**: 37 records with rank-transition IDs and 6 separate progression/metadata records. The 37 transition records include dialogue as well as story, quest and locked progression; they must not be presented as 37 dialogue answer sets.
 
 ## Current canonical data inventory
 
 Source: `data/social-progression.js` at the pre-audit candidate checkpoint `56fc5daedf140996f433baa1dfb87a30a6ada5c6`.
 
-- Total records at the original baseline: **39**; after the 2026-12-07 ingestion batch: **43**.
-- Records with rank-transition IDs at baseline: **33**; current: **37**.
+- Total records: **43** (37 transition records + 6 separate non-dialogue metadata/progression records).
+- Records with rank-transition IDs: **37**.
 - Separate non-dialogue metadata/progression records: **6** — a post-quest story progression note, a hard cutoff, a conservative target, two temporary lockouts and a general final-window record.
-- The transition inventory includes target ranks 2–7. The current file has one indexed transition each to Ranks 8, 9 and 10, all on the Magician link; other links remain incomplete.
-- Target-rank distribution previously measured from the structured records: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 2; Rank 7: 2. This is a record count, not a count of every individual prompt or selectable response.
+- Indexed target ranks now span 2–10. Ranks 8, 9 and 10 each have one indexed transition, all on the Magician link; other links remain incomplete.
+- Current target-rank distribution: Rank 2: 2; Rank 3: 6; Rank 4: 12; Rank 5: 9; Rank 6: 2; Rank 7: 3; Rank 8: 1; Rank 9: 1; Rank 10: 1. This is a record count, not a count of every individual prompt or selectable response.
 - Dialogue records preserve prompt text, selectable answers, source-listed base CP, and stat gates where encoded. Some records are explicitly single-source; do not upgrade them to cross-checked.
-- The two Rank 6→7 records are isolated late-rank entries; their existence does not establish complete coverage of the relevant links or ranks.
+- Rank 6→7 remains a sparse target rank across links; the additional Magician record does not establish complete coverage of the relevant links or ranks.
 
 ## Coverage gaps and limitations
 
 1. The data is sparse across Arcana and rank transitions. There is no complete per-link Rank 1→10 matrix.
-2. Rank 8–10 answer coverage is absent from this file.
+2. Rank 8–10 answer coverage is present only for the Magician link; all other links remain unindexed at those ranks.
 3. Rank 5–7 coverage is partial and uneven; records for a target rank do not imply every link reaching that rank is represented.
 4. Existing May 28 save notes are a player-specific next-rank snapshot, not a full progression catalogue. Do not use that snapshot as proof that future rank answers do not exist.
 5. Existing story, quest, lockout and deadline records are not dialogue-answer sets and must remain separately classified.
@@ -119,7 +119,7 @@ The registered TenSquare3 XBSX `Social Links - Rank Up Events: Base Values and R
 
 ### Canonical disposition
 
-No new dialogue records were added in this pass. The accessible pages do not satisfy the required all-selectable-responses plus base-CP evidence standard. The canonical inventory remains 33 transition records plus six separate non-dialogue metadata records, with target ranks 2–7 represented and no Rank 8–10 dialogue transitions indexed. Rank 5–10 leads now exist for Nanako and Dojima, but they are not canonical answer records. No full Rank 1–10 answer coverage claim is warranted.
+No new dialogue records were added in this pass. The accessible pages do not satisfy the required all-selectable-responses plus base-CP evidence standard. At that Dec 6 checkpoint, the canonical inventory was 33 transition records plus six separate non-dialogue metadata records, with target ranks 2–7 represented and no Rank 8–10 dialogue transitions indexed. Rank 5–10 leads now exist for Nanako and Dojima, but they are not canonical answer records. No full Rank 1–10 answer coverage claim is warranted.
 
 Preserve Basketball and Soccer Strength branches separately; preserve Music and Drama Sun branches separately; keep the matching-Arcana 1.51× multiplier separate from base CP. Story, automatic, quest, non-point and optional-hangout records remain outside dialogue optimization.
 
@@ -147,7 +147,7 @@ This follow-up expanded the accessible-source comparison, not the canonical answ
 
 No newly accessible registered source meets the canonical requirement of every selectable response, source-listed base CP, stat gates and best currently selectable alternatives in a rank-complete sequence. No canonical dialogue records were added. No point values were reverse-engineered or inferred. The matching-Arcana 1.51× multiplier remains separate from base CP.
 
-The existing canonical inventory remains **39 total records: 33 transition records and 6 non-dialogue metadata/progression records**. Indexed transition targets remain Ranks 2–7; there are no canonical Rank 8–10 dialogue transitions. Nanako and Dojima now have additional source-supported Rank 5–10 leads, Shu has rank/prompt leads through 9→10, and Adachi has partial point-bearing leads through 5→6 followed by story/automatic progression. These leads are not canonical all-choice answer records.
+At the earlier Dec 6 checkpoint, the canonical inventory was **39 total records: 33 transition records and 6 non-dialogue metadata/progression records**. Indexed transition targets then spanned Ranks 2–7; the Dec 7 Magician batch adds the first Rank 8–10 transitions. Nanako and Dojima now have additional source-supported Rank 5–10 leads, Shu has rank/prompt leads through 9→10, and Adachi has partial point-bearing leads through 5→6 followed by story/automatic progression. These leads are not canonical all-choice answer records.
 
 Preserve Strength Basketball and Soccer branches separately, and Sun Music and Drama branches separately. Story, automatic, quest, non-point and optional-hangout material remains outside dialogue optimization. The seven-day spoiler boundary and deliberate reveal remain. Practical full-month milestones/deadlines remain visible; this was not an exhaustive audit of every calendar, missable or dungeon-planning surface.
 
