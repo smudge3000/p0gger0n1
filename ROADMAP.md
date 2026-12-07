@@ -5,7 +5,7 @@
 - Hanged Man, Tower and Temperance now have continuous dialogue transition coverage from 1→2 through 9→10. Marie Rank 4→5 is a source-listed dialogue transition behind a distinct July 24 time gate. Yumi's answer-dependent Rank 2→3 prompt paths, Tower's Knowledge/Diligence gates, and Hanged Man's Courage/Expression gates remain explicit and separate from rank thresholds.
 - Current inventory: **155 records** (149 rank-transition records: 145 dialogue, 3 story/quest/locked, 1 no-prompt; plus 6 triggered-story/progression metadata records). Other link/rank gaps remain.
 - Updated transition target-rank distribution: Rank 2: 17; Rank 3: 17; Rank 4: 17; Rank 5: 16; Rank 6: 13; Rank 7: 16; Rank 8: 17; Rank 9: 18; Rank 10: 18.
-- Continue comparing all 22 registered Gameplay pages. Missing transitions are not proof of no scene. No new source discovery or save-schema change. Fresh exact-HEAD smoke, preview-integrity and desktop/mobile browser QA required; no merge/deployment.
+- Continue comparing all 22 registered Gameplay pages. Missing transitions are not proof of no scene. No new source discovery or save-schema change. Actions #3780 / run `47782468579` passed on exact code/data HEAD `ddb011757eab3599d44b2bfdf7f269223fde29a5`: smoke 1,277/1,277, preview integrity and desktop/mobile browser QA; offline reload passed with 30 cached assets and zero browser errors. Only documentation-only changes followed; final branch-head verification remains required. No merge/deployment.
 ---
 ## Social Link systematic answer audit — 2026-12-07
 
