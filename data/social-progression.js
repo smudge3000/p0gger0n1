@@ -1837,6 +1837,787 @@ const socialProgressionAnswers=[
  },
 ];
 
+ {
+   "id": "strength-1-2-basketball",
+   "arcana": "Strength",
+   "character": "Kou",
+   "branch": "basketball",
+   "branchLabel": "Basketball club",
+   "rankFrom": 1,
+   "rankTo": 2,
+   "kind": "dialogue",
+   "source": "megatenwikiKou",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 0,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Kou Ichijo. The Rank 1 table lists all three prompts and eight selectable responses; all are 0 Base Points. This is the Basketball branch, separate from Soccer.",
+   "prompts": [
+     {
+       "text": "Here, why don't you say something to the team?",
+       "choices": [
+         {
+           "text": "Hi...",
+           "points": 0
+         },
+         {
+           "text": "Nice to meet you.",
+           "points": 0
+         },
+         {
+           "text": "I'm your new captain.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "...You've played before, right?",
+       "choices": [
+         {
+           "text": "I used to play all the time.",
+           "points": 0
+         },
+         {
+           "text": "A little.",
+           "points": 0
+         },
+         {
+           "text": "Nope, never.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "I'll help you. Let's get this done and get outta here.",
+       "choices": [
+         {
+           "text": "Help out",
+           "points": 0
+         },
+         {
+           "text": "Be an ass and leave",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ }
+ },
+ {
+   "id": "strength-2-3-basketball",
+   "arcana": "Strength",
+   "character": "Kou",
+   "branch": "basketball",
+   "branchLabel": "Basketball club",
+   "rankFrom": 2,
+   "rankTo": 3,
+   "kind": "dialogue",
+   "source": "megatenwikiKou",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 30,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Kou Ichijo. The Rank 2 table lists all three prompts and eight selectable responses with Base CP. Target Rank 3 threshold is 30 points.",
+   "prompts": [
+     {
+       "text": "Hey Protagonist, Aiya or Junes? You decide.",
+       "choices": [
+         {
+           "text": "Aiya.",
+           "points": 15
+         },
+         {
+           "text": "Junes.",
+           "points": 15
+         },
+         {
+           "text": "Let's go home.",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "Well, I do like me some sweets...",
+       "choices": [
+         {
+           "text": "I'm jealous.",
+           "points": 5
+         },
+         {
+           "text": "Not happy about it?",
+           "points": 0
+         },
+         {
+           "text": "Sounds like a pain...",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "You like sweets, Protagonist? Want me to get you some, too?",
+       "choices": [
+         {
+           "text": "Sure.",
+           "points": 5
+         },
+         {
+           "text": "That's okay.",
+           "points": 5
+         }
+       ]
+     }
+   ]
+ }
+ },
+ {
+   "id": "strength-1-2-soccer",
+   "arcana": "Strength",
+   "character": "Daisuke",
+   "branch": "soccer",
+   "branchLabel": "Soccer club",
+   "rankFrom": 1,
+   "rankTo": 2,
+   "kind": "dialogue",
+   "source": "megatenwikiDaisuke",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 0,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Daisuke Nagase. The Rank 1 table lists both prompts and all six selectable responses; all are 0 Base Points. This is the Soccer branch, separate from Basketball.",
+   "prompts": [
+     {
+       "text": "Here, why don't you say something to the team?",
+       "choices": [
+         {
+           "text": "Hi...",
+           "points": 0
+         },
+         {
+           "text": "Nice to meet you.",
+           "points": 0
+         },
+         {
+           "text": "I'm your new captain.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "You played much soccer before, Protagonist?",
+       "choices": [
+         {
+           "text": "Plenty.",
+           "points": 0
+         },
+         {
+           "text": "A little.",
+           "points": 0
+         },
+         {
+           "text": "Not even once.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ }
+ },
+ {
+   "id": "strength-2-3-soccer",
+   "arcana": "Strength",
+   "character": "Daisuke",
+   "branch": "soccer",
+   "branchLabel": "Soccer club",
+   "rankFrom": 2,
+   "rankTo": 3,
+   "kind": "dialogue",
+   "source": "megatenwikiDaisuke",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 20,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Daisuke Nagase. The Rank 2 table lists both prompts and all five selectable responses. The source separately states that the following Rank 3 event has no prompts; that no-prompt finding is not converted into dialogue. Target Rank 3 threshold is 20 points.",
+   "prompts": [
+     {
+       "text": "Hey, Protagonist. Tear down the goals and clean up before you leave, alright?",
+       "choices": [
+         {
+           "text": "Got it.",
+           "points": 0,
+           "statGains": [
+             "Understanding +3"
+           ]
+         },
+         {
+           "text": "Why should I?",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Still, it went pretty fast with three people.",
+       "choices": [
+         {
+           "text": "Thanks for the help.",
+           "points": 15
+         },
+         {
+           "text": "I didn't ask you to do it.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ }
+ },
+ {
+   "id": "sun-1-2-music",
+   "arcana": "Sun",
+   "character": "Ayane",
+   "branch": "music",
+   "branchLabel": "Music club",
+   "rankFrom": 1,
+   "rankTo": 2,
+   "kind": "dialogue",
+   "source": "megatenwikiAyane",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 0,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Ayane Matsunaga. The Rank 1 table lists three prompts and all eight selectable responses; all are 0 Base Points. The Courage Rank 3 option gate and Understanding +3 stat gain are preserved separately. Music remains separate from Drama.",
+   "prompts": [
+     {
+       "text": "So, Protagonist, have any experience with musical instruments?",
+       "choices": [
+         {
+           "text": "I play all the time.",
+           "points": 0
+         },
+         {
+           "text": "Some...",
+           "points": 0
+         },
+         {
+           "text": "Never played in my life.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Do you have any questions, Senpai?",
+       "choices": [
+         {
+           "text": "Where does the club play?",
+           "points": 0
+         },
+         {
+           "text": "Is there any drama here?",
+           "points": 0
+         },
+         {
+           "text": "Do you have a boyfriend?",
+           "points": 0,
+           "requires": {
+             "stat": "Courage",
+             "rank": 3
+           }
+         }
+       ]
+     },
+     {
+       "text": "> Cleanup looks like a big task for just one person...",
+       "choices": [
+         {
+           "text": "Help out",
+           "points": 0,
+           "statGains": [
+             "Understanding +3"
+           ]
+         },
+         {
+           "text": "Watch",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ }
+ },
+ {
+   "id": "sun-2-3-music",
+   "arcana": "Sun",
+   "character": "Ayane",
+   "branch": "music",
+   "branchLabel": "Music club",
+   "rankFrom": 2,
+   "rankTo": 3,
+   "kind": "dialogue",
+   "source": "megatenwikiAyane",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 10,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Ayane Matsunaga. The Rank 2 table lists both prompts and all five selectable responses. Option-level Understanding Rank 3 gate and social-stat gains are retained; Ayane's social-stat gains are not affected by Social Link point modifiers. Target Rank 3 threshold is 10 points.",
+   "prompts": [
+     {
+       "text": "I wish I had as much talent as you.",
+       "choices": [
+         {
+           "text": "Effort is what matters.",
+           "points": 5
+         },
+         {
+           "text": "You do have talent.",
+           "points": 10,
+           "requires": {
+             "stat": "Understanding",
+             "rank": 3
+           }
+         },
+         {
+           "text": "Maybe you should give up.",
+           "points": 0,
+           "statGains": [
+             "Courage +3"
+           ]
+         }
+       ]
+     },
+     {
+       "text": "> Cleanup looks like a big task for just one person...",
+       "choices": [
+         {
+           "text": "Help out",
+           "points": 10,
+           "statGains": [
+             "Understanding +3"
+           ]
+         },
+         {
+           "text": "Watch",
+           "points": 5,
+           "statGains": [
+             "Diligence +3"
+           ]
+         }
+       ]
+     }
+   ]
+ }
+ },
+ {
+   "id": "sun-1-2-drama",
+   "arcana": "Sun",
+   "character": "Yumi",
+   "branch": "drama",
+   "branchLabel": "Drama club",
+   "rankFrom": 1,
+   "rankTo": 2,
+   "kind": "dialogue",
+   "source": "megatenwikiYumi",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 0,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Yumi Ozawa. The Rank 1 table lists both prompts and all six selectable responses; all are 0 Base Points. The Courage Rank 2 requirement remains an option-level gate. Drama remains separate from Music.",
+   "prompts": [
+     {
+       "text": "Push the air out... Now, say \"Ahh\"!",
+       "choices": [
+         {
+           "text": "Ahh...",
+           "points": 0
+         },
+         {
+           "text": "Argh!",
+           "points": 0
+         },
+         {
+           "text": "......",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "I'll see you next time. Come to practice, okay?",
+       "choices": [
+         {
+           "text": "Okay.",
+           "points": 0
+         },
+         {
+           "text": "Yes, Ma'am!",
+           "points": 0
+         },
+         {
+           "text": "I want to quit.",
+           "points": 0,
+           "requires": {
+             "stat": "Courage",
+             "rank": 2
+           }
+         }
+       ]
+     }
+   ]
+ }
+ },
+ {
+   "id": "sun-2-3-drama",
+   "arcana": "Sun",
+   "character": "Yumi",
+   "branch": "drama",
+   "branchLabel": "Drama club",
+   "rankFrom": 2,
+   "rankTo": 3,
+   "kind": "dialogue",
+   "source": "megatenwikiYumi",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 10,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Yumi Ozawa. The Rank 2 table lists all selectable responses and the source's answer-dependent prompt paths. The second prompt appears only after “What craze me is not...”; the third appears after either “What tempts me is not...” or “What taunts me is not...”. Preserve the branching rather than treating all three prompts as sequential. Target Rank 3 threshold is 10 points.",
+   "prompts": [
+     {
+       "text": "The line began...",
+       "choices": [
+         {
+           "text": "What tempts me is not...",
+           "points": 0,
+           "unlocksPrompt": "Prompt 3"
+         },
+         {
+           "text": "What craze me is not...",
+           "points": 0,
+           "unlocksPrompt": "Prompt 2"
+         },
+         {
+           "text": "What taunts me is not...",
+           "points": 0,
+           "unlocksPrompt": "Prompt 3"
+         }
+       ]
+     },
+     {
+       "text": "Then it went...",
+       "conditionNote": "Only appears after choosing “What craze me is not...” in the preceding prompt.",
+       "choices": [
+         {
+           "text": "The light of the moon...",
+           "points": 0
+         },
+         {
+           "text": "The light of the star...",
+           "points": 0
+         },
+         {
+           "text": "The light in the sea...",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "...But I do want us to take it seriously, so give it a shot okay?",
+       "conditionNote": "Only appears after choosing either “What tempts me is not...” or “What taunts me is not...” in the preceding prompt.",
+       "choices": [
+         {
+           "text": "I'll give it my all!",
+           "points": 15
+         },
+         {
+           "text": "I'm not in the mood.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ }
+ },
+ {
+   "id": "jester-1-2",
+   "arcana": "Jester",
+   "character": "Adachi",
+   "rankFrom": 1,
+   "rankTo": 2,
+   "kind": "dialogue",
+   "source": "megatenwikiAdachi",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 0,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Tohru Adachi. The Jester Rank 1 event lists one prompt with both selectable responses, each 0 Base Points. Rank 2 threshold is 0 points. The source's later story-gated progression is not converted into ordinary dialogue ranks.",
+   "prompts": [
+     {
+       "text": "It's not like the city at all.",
+       "choices": [
+         {
+           "text": "You can say that again.",
+           "points": 0
+         },
+         {
+           "text": "It's not so bad.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ }
+ },
+ {
+   "id": "aeon-1-2",
+   "arcana": "Aeon",
+   "character": "Marie",
+   "rankFrom": 1,
+   "rankTo": 2,
+   "kind": "dialogue",
+   "source": "megatenwiki",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 0,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Marie. The Aeon Rank 1 table lists all seven prompts and every selectable response, all at 0 Base Points. Rank 2 threshold is 0 points. Preserve the page's spoiler classification and keep this answer behind the existing deliberate reveal and identity safeguards.",
+   "prompts": [
+     {
+       "text": "Y'know... I feel weird. It's like... nostalgic, for the smell and all.",
+       "choices": [
+         {
+           "text": "Nostalgic?",
+           "points": 0
+         },
+         {
+           "text": "What smell?",
+           "points": 0
+         },
+         {
+           "text": "Because it's the countryside.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "...You can't eat without money?",
+       "choices": [
+         {
+           "text": "Want me to pay for it?",
+           "points": 0
+         },
+         {
+           "text": "We can come back later.",
+           "points": 0
+         },
+         {
+           "text": "You're kidding me, right?",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "What? What's going on here? Who's this!?",
+       "choices": [
+         {
+           "text": "She's an acquaintance.",
+           "points": 0
+         },
+         {
+           "text": "She's a friend.",
+           "points": 0
+         },
+         {
+           "text": "She's my little sister.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "...Is that okay?",
+       "choices": [
+         {
+           "text": "There's no reason to decline.",
+           "points": 0
+         },
+         {
+           "text": "You should reserve yourself.",
+           "points": 0
+         },
+         {
+           "text": "That's great.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Hey, why's it called steak, anyway? Is it short for something?",
+       "choices": [
+         {
+           "text": "It's short for 'Beefsteak.'",
+           "points": 0
+         },
+         {
+           "text": "It's short for 'Steak-out.'",
+           "points": 0
+         },
+         {
+           "text": "It's short for 'Steaaaaaaaaaak.'",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "...Your partner is a funny person.",
+       "choices": [
+         {
+           "text": "That he is.",
+           "points": 0
+         },
+         {
+           "text": "He's just my friend.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Are there any other places we can go? I want to see more.",
+       "choices": [
+         {
+           "text": "I'll show you around.",
+           "points": 0
+         },
+         {
+           "text": "You should go home now...",
+           "points": 0
+         },
+         {
+           "text": "Are you asking me to take you?",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ }
+ },
+ {
+   "id": "hanged-man-2-3",
+   "arcana": "Hanged Man",
+   "character": "Naoki",
+   "rankFrom": 2,
+   "rankTo": 3,
+   "kind": "dialogue",
+   "source": "megatenwikiNaoki",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 0,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Naoki Konishi. The Hanged Man Rank 2 table lists both prompts and all seven selectable responses. Target Rank 3 threshold is 0 points. The Understanding Rank 3 requirement is a separate Social Link start gate, not a rank-up or option-level gate.",
+   "prompts": [
+     {
+       "text": "I usually eat here a lot because it's so close to our place, but for some reason, I haven't eaten here recently.",
+       "choices": [
+         {
+           "text": "Too busy?",
+           "points": 5
+         },
+         {
+           "text": "Tired of the food?",
+           "points": 10
+         },
+         {
+           "text": "Because of the murder?",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "I mean... What exactly is an admirable life, anyway?",
+       "choices": [
+         {
+           "text": "Contributing to society.",
+           "points": 5
+         },
+         {
+           "text": "Making your parents happy.",
+           "points": 10
+         },
+         {
+           "text": "Leaving something behind.",
+           "points": 0
+         },
+         {
+           "text": "I don't know.",
+           "points": 10
+         }
+       ]
+     }
+   ]
+ }
+ },
+ {
+   "id": "tower-2-3",
+   "arcana": "Tower",
+   "character": "Shu",
+   "rankFrom": 2,
+   "rankTo": 3,
+   "kind": "dialogue",
+   "source": "megatenwikiShu",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 10,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Shu Nakajima. The Tower Rank 2 table lists all three prompts and all eight selectable responses. Knowledge Rank 4 and Diligence Rank 5 are separate option-level gates; target Rank 3 threshold is 10 points.",
+   "prompts": [
+     {
+       "text": "...If I get into a good college... Am I really set?",
+       "choices": [
+         {
+           "text": "Of course.",
+           "points": 0
+         },
+         {
+           "text": "I don't know.",
+           "points": 0
+         },
+         {
+           "text": "I don't think so.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "...Do you know what that means?",
+       "choices": [
+         {
+           "text": "Sure I do.",
+           "points": 5,
+           "requires": {
+             "stat": "Knowledge",
+             "rank": 4
+           }
+         },
+         {
+           "text": "No, what?",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "Huh... Time's already up. We were still in the middle of that last question...",
+       "choices": [
+         {
+           "text": "Wait until next time.",
+           "points": 0
+         },
+         {
+           "text": "I'll stay and help you.",
+           "points": 5,
+           "requires": {
+             "stat": "Diligence",
+             "rank": 5
+           }
+         }
+       ]
+     }
+   ]
+ }
+ },
 const socialProgressionTriggeredAnswers=[
  {id:'nanako-post-void-quest-omelette',character:'Nanako',arcana:'Justice',kind:'triggered-story',
   trigger:{type:'dungeon-clear',dungeon:'Void Quest',windowStart:'2011-08-01',windowEnd:'2011-08-12',description:'Appears after the player clears Void Quest; this is a game-state trigger, not a fixed calendar-date event.'},
