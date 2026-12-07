@@ -4128,6 +4128,10 @@ Scope and limits:
 - Hisano/Death advances on meeting her regardless of dialogue; Fox/Hermit is quest-driven; Teddie/Star is story-automatic; Fool/Judgement are automatic; Empress progression is request-driven. Keep these outside rank-up dialogue optimization. Adachi's later progression and route decisions are story-dependent; do not turn them into answer optimization.
 - No new source site was added. These are additional pages within the already-registered Megami Tensei Wiki source family.
 
+### Transition-level use — Sun Music and Drama pages reviewed 2026-12-07
+
+The already-registered [Gameplay: Ayane Matsunaga](https://megatenwiki.com/wiki/Gameplay:Ayane_Matsunaga) and [Gameplay: Yumi Ozawa](https://megatenwiki.com/wiki/Gameplay:Yumi_Ozawa) pages were checked independently for late-rank selectable dialogue. Ayane's Music branch supports Rank 6→7, 7→8 and romance-only 8→9 dialogue; its friendship Rank 8→9 and Rank 9→10 are explicitly no-prompt, so no answer rows are fabricated. Yumi's Drama branch supports Rank 6→7 through 9→10, including the conditional second Rank 9→10 prompt and Courage 5 option gate. Rank thresholds and individual answer requirements remain distinct. All listed responses and Base CP are retained. The pages cite the Japanese *Persona 4 The Golden: The Complete Guide*; treat them as guidebook-derived English secondary evidence, not direct North American Switch capture. Evening hangout sections remain out of answer optimization.
+
 ### Transition-level use — Magician page reviewed 2026-12-07
 
 The already-registered [Gameplay: Yosuke Hanamura](https://megatenwiki.com/wiki/Gameplay:Yosuke_Hanamura) page has now been checked transition by transition. Its P4G Rank 6–10 sections explicitly list Base Points and every response shown in those sections. The rank threshold table lists the required points for target Ranks 7–10. Option gates and the conditional Rank 8 third prompt are recorded at the prompt level. The same page cross-checks the existing Rank 4→5 and Rank 5→6 answers. The later January Ultimate Persona event and evening-hangout content are excluded from rank-up dialogue optimization.
