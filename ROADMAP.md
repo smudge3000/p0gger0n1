@@ -1,5 +1,14 @@
 ## Social Link systematic answer audit — 2026-12-07
 
+- Added seven fully transcribed earlier/middle-rank transitions from already-registered Gameplay pages: Hierophant 1→2; Justice 5→6; Chariot 1→2, 3→4 and 4→5; Priestess 1→2 and 2→3.
+- Preserved zero-point selectable responses, target-rank thresholds, Expression/Courage gates and source-listed stat gains separately.
+- Chariot 3→4 includes a source-specific conditional prompt that appears only when Rank 3 is completed after November 7; the renderer now visibly displays this condition note.
+- Inventory: **121 records** (115 transition records: 111 dialogue and 4 story/quest/locked; plus 6 progression/metadata records). Per-link coverage remains incomplete.
+- Continue the 21-page registered Gameplay comparison. Classify automatic, quest/story, no-prompt and non-point progression separately; do not infer missing scenes. No new sources or save-schema changes.
+- Actions #3684 / run 47740961515 passed on the screenshot-fix HEAD, before these data/UI/test changes. Fresh exact-head smoke, preview integrity and desktop/mobile browser QA are required. No merge/deployment.
+---
+## Social Link systematic answer audit — 2026-12-07
+
 - Added two fully transcribed transitions from already-registered Gameplay pages: Hierophant 1→2 and Justice 5→6.
 - Hierophant 1→2 retains two prompts / six selectable responses (all 0 Base CP), the target Rank 2 threshold of 0, the Expression Rank 2 rank gate and a separate Courage Rank 3 option gate.
 - Justice 5→6 retains two prompts / five selectable responses, the target Rank 6 threshold of 60 and the Expression Rank 5 rank gate.
