@@ -4158,3 +4158,22 @@ The following individual Gameplay pages were already registered under the Megami
 These pages' P4G rank-up tables explicitly label Base Points and rank thresholds. Their Golden Social Link information is attributed to the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff / Kadokawa, 2012). Treat this as guidebook-derived English secondary evidence, not independent guidebook corroboration or direct North American Switch observation. Confidence remains single-source. Some page-level notes flag omitted winter rank-up dialogue, optional evening-hangout text, unexplained stubs or special conditions; only fully enumerated transition sections were ingested. Do not generalize one page's completeness to another.
 
 No new source site or source family was added. TenSquare3 remains separately labelled XBSX shared Golden evidence, and its 1.51× multiplier remains in discrepancy with the Megami Tensei Wiki mechanics page's 1.5× statement. Preserve Base CP separately from either multiplier claim.
+
+
+## Social Link earlier-rank transition review — 2026-12-07
+
+The following already-registered Megami Tensei Wiki Gameplay pages were reopened for the earlier-rank transition audit; no new source was discovered or registered:
+
+- [Gameplay: Ryotaro Dojima](https://megatenwiki.com/wiki/Gameplay:Ryotaro_Dojima): Hierophant Rank 2→3.
+- [Gameplay: Kanji Tatsumi](https://megatenwiki.com/wiki/Gameplay:Kanji_Tatsumi): Emperor Rank 1→2, 2→3, 4→5 and 5→6; the ordinary Rank 9→10 section explicitly states “No prompts.”
+- [Gameplay: Chie Satonaka](https://megatenwiki.com/wiki/Gameplay:Chie_Satonaka): Chariot Rank 5→6.
+- [Gameplay: Yukiko Amagi](https://megatenwiki.com/wiki/Gameplay:Yukiko_Amagi): Priestess Rank 5→6.
+- [Gameplay: Naoto Shirogane](https://megatenwiki.com/wiki/Gameplay:Naoto_Shirogane): Fortune Rank 4→5 and 5→6, plus the existing 7→8 relationship-flag condition.
+
+The tables explicitly label Base Points. The relevant rank-threshold tables provide target-rank point requirements separately from answer-level gates. Fortune's 4→5 “You're on your own.” option reverses the Social Link; the 5→6 “I'm glad you're a girl.” option sets Romance flag 1; the 7→8 “Protect Naoto” option sets Romance flag 2 and exposes the conditional prompt requiring both flags. These are distinct source conditions, not player-progress assumptions.
+
+The Emperor Rank 9→10 no-prompt statement applies to the ordinary rank-up table. The separate post-max Ultimate Persona event is not a normal rank-up answer transition and remains excluded from dialogue optimization.
+
+All pages remain guidebook-derived English secondary evidence citing the Japanese *Persona 4 The Golden: The Complete Guide*. They are not independent corroboration of the underlying guidebook or direct North American Switch capture. The answer records retain single-source confidence and the existing 1.5× versus 1.51× matching-Arcana discrepancy. Optional hangouts and post-max story material remain outside answer optimization.
+
+No new source family, source-pool expansion, or platform claim was added.
