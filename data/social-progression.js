@@ -363,7 +363,7 @@ const socialProgressionAnswers=[
   {text:'Shu looks sad...',choices:[{text:'Have a grand celebration',points:0},{text:'Have a modest celebration',points:0}]},
   {text:'First, you need...',choices:[{text:'Cake',points:0},{text:'Presents',points:0},{text:'Guests',points:0}]},
   {text:'Shu begins to sob...',choices:[{text:'Soothe him',points:0},{text:'Wait for him to calm down',points:0}]},
-  {text:'Shu begins crying again...',choices:[{text:'Comfort him',points:0},{text:'Kindly reason with him',points:0,statGains:['Diligence']},{text:'Sternly scold him',points:0}]}
+  {text:'Shu begins crying again...',choices:[{text:'Comfort him',points:0},{text:'Kindly reason with him',points:0,statGains:['Diligence +3']},{text:'Sternly scold him',points:0}]}
  ]},
  {id:'tower-9-10',arcana:'Tower',character:'Shu',rankFrom:9,rankTo:10,kind:'dialogue',source:'megatenwikiShu',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Shu Nakajima. Rank 10 threshold: 0 points. One prompt and both selectable responses are retained, both 0 Base CP.',prompts:[
   {text:"Thank you for recognizing... me. I wouldn't have been able to talk to Mom if you hadn't.",choices:[{text:"I'm proud of you.",points:0},{text:"No, it's all you.",points:0}]}
@@ -1766,7 +1766,7 @@ const socialProgressionAnswers=[
   id:'chariot-3-4',arcana:'Chariot',character:'Chie',rankFrom:3,rankTo:4,kind:'dialogue',source:'megatenwikiChie',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,
   sourceNote:'P4G Gameplay: Chie Satonaka. Rank 4 threshold is 0 points. The Rank 3 event lists the conditional post-November 7 prompt and the regular prompt; all four listed responses are retained with their source-listed stat gains and Base CP.',
   prompts:[
-   {text:'Prompt',conditionNote:'Only appears if Rank 3 is completed after November 7th.',choices:[{text:'Option 1',points:0,statGains:['Understanding']},{text:'Option 2',points:0,statGains:['Courage']}]},
+   {text:'Prompt',conditionNote:'Only appears if Rank 3 is completed after November 7th.',choices:[{text:'Option 1',points:0,statGains:['Understanding +3']},{text:'Option 2',points:0,statGains:['Courage +3']}]},
    {text:'But me, I totally lose it... Kinda funny, huh?',choices:[{text:"It's cute.",points:15,requires:{stat:'Courage',rank:3}},{text:"It's very feminine.",points:10},{text:"It's hilarious.",points:5}]}
   ]
  },
