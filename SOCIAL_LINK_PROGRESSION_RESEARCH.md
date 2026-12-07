@@ -528,3 +528,9 @@ The 22-page rank-transition classification pass is complete. The detailed nine-t
 The current inventory is **166 total records**: 160 rank-transition records (154 dialogue, 3 story/quest/locked, 3 no-prompt) plus 6 separate triggered-story/progression metadata records. Fox remains quest-driven; Hisano's later progression is non-point; Adachi's later progression is story/automatic. The matrix does not infer missing events from source stubs or silent sections.
 
 No new source family, save-schema change, merge or deployment. Preserve the guidebook lineage, P4G-only/unspecified platform caveat, XBSX and Vita labels, all conditional and relationship branches, metadata-only optional hangouts, and the 1.5×/1.51× discrepancy.
+
+## Follow-up evidence retrieval checkpoint — 2026-12-07
+
+The remaining transition priorities were checked against the canonical answer inventory and registered source register. The registered Gameplay pages for Sayoko, Dojima, Ai, Marie, Yosuke, Naoto, Teddie and Fox could not be retrieved directly during this pass, and the repository's existing source notes do not supply the missing exhaustive tables or Fox request-to-rank crosswalk. No new dialogue records or no-prompt findings were added.
+
+Outstanding: Devil 3→4 blank Base CP and 7→8; Dojima 5→6–9→10; Ai 2→3–5→6; Marie 5→6–9→10; Yosuke 1→2 and 2→3; Naoto 1→2–3→4; Teddie rank-specific story mapping beyond automatic 3→4; Fox request-to-rank mapping. Treat this as an access-limited checkpoint, not completion. Keep all existing provenance, platform and branch caveats; do not infer missing evidence or derive Base CP from scaled values. No new source family, save-schema change, merge or deployment.
