@@ -1,7 +1,7 @@
 ## Current Social Link answer research checkpoint — 2026-12-07
 
 - Candidate branch: `gameplay-feedback/v0.8.37-persona-qa`. Current data/UI/test work is on this branch only; fresh exact-HEAD Actions verification is pending.
-- Current canonical inventory: **126 total records** — 120 rank-transition records (116 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. Latest answer-data commit: `30295f8b83ae2a21d37cc2cb685be6b3f7145057`; latest regression-test commit: `63b7ae084e2d32abf9dda9140a9263220ee88847`.
+- Current canonical inventory: **126 total records** — 120 rank-transition records (116 dialogue and 4 story/quest/locked) plus 6 separate progression/metadata records. Latest answer-data commit: `30c4112c5e64ffd17c1a2ae90afb63fb8f404916`; latest regression-test commit: `f804d14dd183629aa90c0c2414fc36b7d9efa954`.
 - The latest twelve additions cover Hierophant 1→2; Justice 5→6; Chariot 1→2, 3→4, 4→5; Priestess 1→2, 2→3; and Rank 1→2 for Hanged Man, Temperance, Devil, Tower and Moon. All source-listed prompts, responses and Base CP are retained.
 - Rank gates, option-level stat gates and Social Link start requirements remain separate. Chariot 3→4 retains its post-November 7 conditional prompt and its Understanding +3 / Courage +3 stat gains; the renderer displays the condition note. Tower 1→2 retains Courage 4 and Diligence +3. Moon Rank 1 is a common pre-route event; do not infer the later relationship route.
 - The previous batches retain the Emperor ordinary Rank 9→10 no-prompt finding (post-max Ultimate Persona material stays outside ordinary dialogue optimization) and Fortune's separate relationship reversal, Romance flags 1 and 2, and conditional prompt requirements.
