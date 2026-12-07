@@ -734,3 +734,12 @@ The already-registered ArcanaFuse Nanako / Justice page was reopened. It labels 
 The already-registered RPG Site Dojima / Hierophant page was reopened. It enumerates rank-impacting choices from 1→2 through 9→10 and identifies Expression gates (2, 3, 4) and a Courage 5 option gate at 7→8. Its displayed +2/+3 values explicitly assume a matching Hierophant Persona; it says unlisted choices offer no bonus but does not enumerate every selectable response. Preserve these as matching-Persona-scaled values; they cannot be converted to base CP without a documented formula/source basis.
 
 Direct retries of the registered TenSquare3 XBSX rank-answer page and GameFAQs Vita Social Links page again returned inaccessible. This is an access limitation, not evidence of source silence or absence. No new sources were discovered or added, and no canonical dialogue records were added. The source/platform/confidence limits and remaining rank gaps are detailed in `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
+
+
+## 2026-12-06 — Social Link Rank 5–10 evidence recovery
+
+A registered-source-only retry recovered two additional accessible RPG Site pages: Shu Nakajima (Tower) and Adachi (Jester). Shu's page includes rank-specific prompts through 9→10 and some stat/response notes. Its displayed values include the matching Tower Persona bonus; it does not enumerate every selectable response or publish base CP. Adachi's page provides selected point-bearing options through 5→6; it says later ranks progress automatically with the story, so those later ranks are not dialogue optimization records. Its answer coverage is partial and not a source-listed base-CP matrix.
+
+Previously reviewed evidence remains bounded: RPG Site Dojima reports matching-Hierophant-Persona-scaled values and omits zero-bonus options; ArcanaFuse Nanako provides one recommended answer per rank 2–10 and Expression gates at Ranks 4 and 6, but not every choice or base CP. Registered TenSquare3 XBSX and GameFAQs Vita rank-answer pages remained inaccessible on retry. No new source discovery, no canonical answer data changes, and no inferred conversion from matching-Arcana values to base CP. Keep the 1.51× multiplier separate.
+
+The candidate documentation head `77127c7c069672aaea052c82425063b088c0aea4` passed Actions #3531. The previous exact code/test/browser checkpoint remains #3525 on `3acabcff38dcd997455126c660496dc2cbf33a6d`. No merge/deployment; no exhaustive calendar, missable or dungeon audit was performed.
