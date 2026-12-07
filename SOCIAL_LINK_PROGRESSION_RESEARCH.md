@@ -1,6 +1,6 @@
 ## Full-rank inventory and practical visibility follow-up — 2026-12-06
 
-The current canonical inventory is partial and must not be described as a complete Rank 1–10 answer guide. It now has 87 total records: 81 rank-transition records (77 dialogue, 4 story/quest/locked) and 6 separate progression/metadata records. Late-rank transitions are now indexed across multiple links, including both Strength branches and both Sun branches; many links and ranks remain incomplete. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
+The current canonical inventory is partial and must not be described as a complete Rank 1–10 answer guide. It now has 87 total records: 81 rank-transition records (77 dialogue, 4 story/quest/locked) and 6 separate progression/metadata records. Late-rank transitions are now indexed across multiple links, including both Strength branches, both Sun branches, both Moon relationship routes and Tower; many links and ranks remain incomplete. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
 
 Practical Social Link milestones, cutoffs, conservative targets and temporary story lockout/return dates remain visible beyond seven days. Encounter identity confirmation still gates character-specific details. Plot/scene details remain protected. The TenSquare3 rank-answer URL remains inaccessible; the already-registered Megami Tensei Wiki Gameplay pages were independently accessible for the specific links listed in the latest audit. No new source family was added and no answers were guessed.
 
@@ -19,7 +19,7 @@ The product spoiler rule is clarified: show practical missables, deadlines, prer
 
 ## Late-rank transition expansion — 2026-12-06
 
-The canonical inventory is now **76 records**: 70 rank-transition records (66 dialogue and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. The late-rank batches add 30 source-backed dialogue transitions; this remains a partial answer bank, not an all-rank or all-link completion.
+The canonical inventory is now **87 records**: 81 rank-transition records (77 dialogue and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. The late-rank batches add 41 source-backed dialogue transitions; this remains a partial answer bank, not an all-rank or all-link completion.
 
 | Link / branch | Added transitions |
 |---|---|
