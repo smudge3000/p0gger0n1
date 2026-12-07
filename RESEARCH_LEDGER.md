@@ -762,3 +762,18 @@ No new source site was added. No canonical dialogue record or CP value was added
 Actions #3541 / run 47725100261 ran on exact branch head `e78ed6bec30d29e696cbc5549779f7b2780e1f02`. Smoke passed **1,213/1,213**; preview integrity passed (**24 scripts / 27 offline assets**); desktop/mobile browser QA passed; offline reload passed with **30 cached assets**; browser errors **0**; 17 screenshots uploaded as artifact **16019422667**.
 
 Actions #3538 / run 47725016143 failed smoke 1,212/1,213 on the previous documentation head because a README note contained unconfirmed character names. The README wording was corrected in `7ec23d2731e0e3e7cb659bb517fea709cb607d5` to use Arcana/link labels. The spoiler-safety assertion in `tests/smoke.cjs` was retained; no test was weakened. Exact-head #3541 passed all smoke checks. Documentation-only scope; no app, test, gameplay-data or save-schema changes. No merge or deployment.
+
+
+## 2026-12-06 — Social Link answer-source recovery
+
+Exact-head verification for documentation checkpoint `36ad71b665777bbc2aa8287b67e91203d9b5c27c` completed successfully in Actions #3548 / run `47731218639`. The run checked out the exact SHA on `gameplay-feedback/v0.8.37-persona-qa`; smoke passed 1,213/1,213, preview integrity passed (24 scripts / 27 offline assets), desktop/mobile browser QA passed, offline reload passed with 30 cached assets, browser errors were zero, and 17 screenshots were uploaded.
+
+A further pass through the already-registered Megami Tensei Wiki source family recovered directly accessible individual P4G Gameplay pages. Their Social Link rank-up sections use an explicit “Base Points” column, include rank-up point thresholds, and record stat requirements in the answer notes where known. The general Social Link mechanics page says these character-page values are before bonus multipliers. The pages cite the Japanese-language *Persona 4 The Golden: The Complete Guide* as their Golden data source; therefore this is guidebook-derived English secondary evidence, not direct Switch capture and not independent confirmation of that guidebook.
+
+The pages inspected include the player-initiated rank-up links and separate branch pages for Strength Basketball/Soccer and Sun Music/Drama. The accessible material is materially stronger than RPG Site's compact matching-Persona-scaled scores: it can support source-listed base CP and a full answer-choice matrix for many rank-up scenes, with rank-level and option-level gates where the page records them. It also contains non-point scene choices, social-stat rewards, relationship/branch decisions and some page-specific placeholders/omissions. Those must be classified separately rather than folded into dialogue optimization.
+
+The wiki's general mechanics page states a 1.5x matching-Arcana multiplier, while the already-registered TenSquare3 source used by the project states 1.51x. Preserve this disagreement. The new answer-table values are labelled base points; do not alter the project's 1.51x modifier or derive base CP from RPG Site's scaled values.
+
+Known limitations: some individual pages explicitly omit P4G optional evening-hangout dialogue and/or special winter scenes; some pages contain unexplained stubs or placeholders; story/automatic progression, quest-driven progression and non-point choices are not rank-up optimization records. A page's silence is not evidence that an answer, gate or scene does not exist. No claim of complete all-rank coverage or direct North American Switch verification is made.
+
+No canonical dialogue records, CP values, app code, tests, save structures, player progress, merge or deployment were changed by this research pass.
