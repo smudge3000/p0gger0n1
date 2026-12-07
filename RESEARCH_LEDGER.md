@@ -1,3 +1,10 @@
+## Social Link answer coverage follow-up — 2026-12-07
+
+Two further source-backed dialogue records were added from already-registered Gameplay pages: Hierophant 1→2 and Justice 5→6. Dojima's first-rank table contains two prompts and six selectable responses, all 0 Base CP; Rank 2 has a 0-point threshold plus an Expression Rank 2 gate, while one individual answer separately requires Courage Rank 3. Nanako's Rank 5 table contains two prompts and five responses; Rank 6 requires 60 points and Expression Rank 5. All listed Base CP values and rank/option gates are retained.
+
+Current inventory: **116 records** — 110 transition records (106 dialogue, 4 story/quest/locked) plus 6 separate progression/metadata records. These two records remain single-source, guidebook-derived English secondary evidence, not direct North American Switch capture. The Nanako Gameplay page was already registered; no source family was added. No save-schema change, merge or deployment.
+
+---
 ## Social Link earlier-rank answer expansion — 2026-12-07
 
 Nine source-backed dialogue records were added from the already-registered Megami Tensei Wiki Gameplay pages: Hierophant 2→3; Emperor 1→2, 2→3, 4→5 and 5→6; Chariot 5→6; Priestess 5→6; and Fortune 4→5 and 5→6. Each record retains every response listed in the applicable P4G rank-up table and its source-labelled Base CP. Target-rank thresholds remain separate from option-level gates. New records retain single-source confidence and P4G guidebook-derived provenance; they are not direct North American Switch capture.
