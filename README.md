@@ -1,3 +1,9 @@
+## Current product direction — full-month planning and complete Social Link browsing (2026-12-06)
+
+Show the entire selected month of practical planning information, including missables, dungeon deadlines, prerequisites and conditional opportunities regardless of the seven-day horizon. Reserve deliberate spoiler reveals for plot/scene details and dialogue answers rather than hiding useful planning facts. Social Link answers default to **Next rank**, with an explicit **All ranks** view for all researched future answers. The answer dataset remains incomplete; see [SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md](SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md).
+
+---
+
 ## Current-HEAD verification follow-up — 2026-12-06
 
 - Actions [#3501 / 47717669549](https://github.com/smudge3000/p0gger0n1/actions/runs/47717669549) ran on exact documentation HEAD `4191281135946cf00265daf1df9edea3db2b68ee`. All three jobs passed: smoke **1,214/1,214**, preview integrity (**24 scripts / 27 offline assets**), and desktop/mobile Playwright browser QA. Offline reload passed, browser errors **0**, and screenshot artifact [16015719799](https://github.com/smudge3000/p0gger0n1/actions/runs/47717669549/artifacts/16015719799) was uploaded.
