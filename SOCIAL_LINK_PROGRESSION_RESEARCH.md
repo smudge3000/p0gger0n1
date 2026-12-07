@@ -1,12 +1,12 @@
 ## Full-rank inventory and practical visibility follow-up — 2026-12-06
 
-The current canonical inventory is partial and must not be described as a complete Rank 1–10 answer guide. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md` for the per-link transition list and gaps. Existing entries include branch-specific Strength/Basketball and Sun/Music records; the alternate branches remain unresearched in this answer dataset. Story, quest, automatic and locked entries are not dialogue optimization.
+The current canonical inventory is partial and must not be described as a complete Rank 1–10 answer guide. It now has 68 total records: 62 rank-transition records (58 dialogue, 4 story/quest/locked) and 6 separate progression/metadata records. Late-rank transitions are now indexed across multiple links, including both Strength branches; many links and ranks remain incomplete. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
 
-Practical Social Link milestones, cutoffs, conservative targets and temporary story lockout/return dates are now intended to remain visible beyond seven days. Encounter identity confirmation still gates character-specific details. Plot/scene details remain protected. The source URL for the registered TenSquare3 rank-answer guide remains inaccessible in the latest browser attempt; no answers have been guessed.
+Practical Social Link milestones, cutoffs, conservative targets and temporary story lockout/return dates remain visible beyond seven days. Encounter identity confirmation still gates character-specific details. Plot/scene details remain protected. The TenSquare3 rank-answer URL remains inaccessible; the already-registered Megami Tensei Wiki Gameplay pages were independently accessible for the specific links listed in the latest audit. No new source family was added and no answers were guessed.
 
 ## Full-progression answer coverage handoff — 2026-12-06
 
-The May 28 save-specific notes in this document are not a complete all-ranks answer database. The canonical `data/social-progression.js` currently has 39 records: 33 rank-transition records plus six story/quest/deadline/lockout metadata records. Transition targets span Rank 2–7 only; no Rank 8–10 transitions are indexed. Rank 5–7 coverage is partial and uneven. Do not infer that a missing rank record means a Social Link has no scene or no answer.
+The May 28 save-specific notes in this document are not a complete all-ranks answer database. The latest canonical inventory has 68 records: 62 with rank-transition IDs (58 dialogue and 4 story/quest/locked) plus six separate progression/metadata records. Target ranks 2–10 are represented across multiple links, but coverage is partial and uneven. Do not infer that a missing rank record means a Social Link has no scene or no answer.
 
 The Social Link answer finder now has an explicit **All ranks** candidate view, separate from the default **Next rank** shortcut. The all-ranks view must not be constrained by tracked rank + 1. Identity confirmation and Basketball/Soccer Strength and Music/Drama Sun branch safeguards remain. This change does not add researched answer data.
 
@@ -16,6 +16,35 @@ The product spoiler rule is clarified: show practical missables, deadlines, prer
 
 ---
 
+
+## Late-rank transition expansion — 2026-12-06
+
+The canonical inventory is now **68 records**: 62 rank-transition records (58 dialogue and 4 separately classified story/quest/locked records) plus 6 separate progression/metadata records. The new batch adds 22 source-backed dialogue transitions; this remains a partial answer bank, not an all-rank or all-link completion.
+
+| Link / branch | Added transitions |
+|---|---|
+| Chariot — Chie | 7→8, 8→9 |
+| Priestess — Yukiko | 7→8, 8→9 |
+| Fortune — Naoto | 7→8, 8→9 |
+| Emperor — Kanji | 7→8, 8→9 |
+| Strength — Basketball / Kou | 7→8, 8→9, 9→10 |
+| Strength — Soccer / Daisuke | 7→8, 8→9 |
+| Temperance — Eri | 7→8, 8→9, 9→10 |
+| Hanged Man — Naoki | 7→8, 8→9, 9→10 |
+| Devil — Sayoko | 8→9, 9→10 |
+| Jester — Adachi | 5→6 |
+
+The new records retain source-listed Base CP and zero-point alternatives, target-rank thresholds, and option-level stat requirements separately. Kanji's conditional Rank 8 prompt requires Nanako to be available and is unavailable starting in November; Kanji's individual Courage/Knowledge/Expression gates remain on their options. Naoto's conditional Rank 8 prompt requires both romance flags, and the preceding response that exposes or skips it remains distinct. Chie and Yukiko relationship-unlock choices remain zero-CP branch decisions. Strength Basketball and Soccer remain separate. Adachi's 5→6 dialogue is indexed; later story-driven progression remains outside answer optimization.
+
+Do not add incomplete Rank 9→10 friendship/romance variants for Chie, Yukiko or Naoto: their source pages flag missing or uncertain P4G winter rank-up dialogue. Do not infer a Daisuke/Soccer Rank 9→10 answer; the page explicitly states the following rank has no prompts. Optional hangouts remain metadata-only. Story/automatic, quest-driven and non-point content remains outside dialogue optimization.
+
+The source pages were already registered under the English-language Megami Tensei Wiki family. Their P4G rank-up tables label Base Points and target-rank thresholds and attribute the Golden Social Link material to the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff / Kadokawa, 2012). This is guidebook-derived secondary evidence, not independent confirmation or direct North American Switch capture. New records link to their exact individual Gameplay pages and retain single-source confidence. TenSquare3 remains separately labelled XBSX shared Golden evidence; it was not substituted for these pages.
+
+The answer UI now links exact per-character Gameplay pages, displays source notes and source-neutral single-source confidence, and labels relationship unlocks and conditional prompt/skip paths. The matching-Arcana discrepancy remains visible: TenSquare3 uses 1.51× while the Megami Tensei Wiki mechanics page states 1.5×. Base CP is not altered or reverse-engineered.
+
+Actions #3570 / run 47734421455 passed on the prior baseline SHA `522c96d1be409c631311957fbd033c3ecfd204c5` (smoke 1,213/1,213; preview integrity; desktop/mobile browser QA; offline reload; zero browser errors). The desktop Social Links capture is clean; the mobile capture has the navigation drawer open. That run predates this data, app and test expansion. Fresh exact-HEAD Actions verification and screenshot review remain required. No save-schema change, merge or deployment.
+
+---
 # Social Link and Daily Progression Research: May 28 Save Checkpoint
 
 Research checkpoint: 2026-11-29  
