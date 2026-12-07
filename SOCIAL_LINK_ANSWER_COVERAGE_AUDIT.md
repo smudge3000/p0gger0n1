@@ -159,3 +159,32 @@ Documentation branch head `77127c7c069672aaea052c82425063b088c0aea4` passed Acti
 ## Public-document smoke correction — 2026-12-06
 
 Actions #3538 / run `47725016143` ran on documentation head `da69f944410ca706ea1cf0090ed673bae5c20b42`. Preview integrity passed; smoke failed **1,212/1,213** on the existing public-facing overview spoiler-identity check because the newly appended README research note included an unallowlisted character name. The README note was rewritten to use Arcana/link labels; no test was weakened. Corrected current branch head: `7ec23d2731e0e3e7cb659bb517fea709cb607d5e`. No Actions result has yet been returned for this exact corrected head, and #3538 browser QA was skipped. The previous full browser QA checkpoint remains #3525 on `3acabcff38dcd997455126c660496dc2cbf33a6d`.
+
+
+## Additional registered-source review — 2026-12-06
+
+### RPG Site guide-family recovery
+
+Following the already-registered RPG Site Persona 4 Golden Social Link index exposed accessible individual rank-choice pages for additional Arcana. The newly reviewed pages are:
+
+- Chariot — point-impacting options through Rank 9→10; selected alternatives and Courage gates.
+- Magician — point-impacting options through Rank 9→10; several later transitions are marked Any Answer / non-impacting.
+- Priestess — point-impacting options through Rank 9→10; selected alternatives and some Courage gates.
+- Emperor — point-impacting options through Rank 8→9; Rank 9→10 is described as having no point-impacting choices.
+- Lovers — point-impacting options through Rank 8→9; includes Understanding and Courage gates.
+- Fortune — point-impacting options through Rank 8→9; includes late-rank stat and relationship-path conditions.
+- Strength — separate Soccer and Basketball branch tables, with distinct rank answers and progression.
+- Sun — separate Drama and Music branch tables, with distinct rank answers and automatic/relationship-path progression.
+
+Previously reviewed RPG Site references remain Tower (rank prompts through 9→10), Jester (selected point-bearing choices through 5→6; later story/automatic progression), and Hierophant (rank-impacting choices through 9→10). ArcanaFuse Justice remains a best-answer reference through Rank 10 with Expression gates.
+
+### What this evidence can and cannot establish
+
+- **Best-answer alternatives:** useful source-backed selected options and point-bearing alternatives are now available for more links and late ranks. Where multiple alternatives have the same listed value, retain them as tied best choices. Where a stat gate is listed, record it as a gate on that option/rank, not as a universal rank requirement.
+- **Stat gates:** RPG Site and ArcanaFuse list some gates, but this is not proof that every gate or every conditional choice has been enumerated across all links.
+- **Every selectable response:** not established. The guides often use “Any Answer” / “Either Answer” or state that unlisted choices do not affect points instead of enumerating every UI response verbatim.
+- **Base CP:** not established by the newly reviewed RPG Site pages. Their displayed +2/+3-style values include the matching-Arcana Persona bonus. Do not reverse-engineer base CP or conflate scaled values with the separate 1.51× multiplier.
+- **Platform:** these are P4G-labelled English guides with no explicit build/platform statement on the individual pages. They are not direct North American Switch capture.
+- **Branch handling:** Strength Basketball/Soccer and Sun Music/Drama remain separate. Automatic/story progression and relationship-path flags are not dialogue point optimization.
+
+No new source site was added; the individual pages belong to the already-registered RPG Site source family. TenSquare3 XBSX and GameFAQs Vita answer pages remain inaccessible on direct retry. No canonical dialogue record, CP value or save-schema field was added. The answer dataset remains incomplete.
