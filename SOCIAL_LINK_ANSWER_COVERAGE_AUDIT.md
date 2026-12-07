@@ -33,6 +33,10 @@ Source: `data/social-progression.js`, latest answer-data commit `9e960cfe82a7a5a
 
 The Yumi Rank 2→3 first response selects which of two later prompts appears. Both prompt paths are labelled with the preceding response; they are not represented as three sequential prompts. The Daisuke no-prompt finding is separate from dialogue optimization. The Devil Rank 3→4 table contains one response with a blank Base CP cell; it remains an evidence gap and is not ingested as complete. Marie Rank 4→5 is a complete dialogue transition with a separate July 24 time gate.
 
+## Latest code/data verification — 2026-12-07
+
+Actions #3780 / run `47782468579` passed on exact code/data HEAD `ddb011757eab3599d44b2bfdf7f269223fde29a5`: smoke **1,277/1,277**, preview integrity, desktop/mobile browser QA, offline reload (30 cached assets), zero browser errors. Artifact `16043885340` was inspected; the mobile Social Links navigation drawer is closed. Subsequent changes are documentation-only and require final branch-head verification.
+
 ---
 ## Coverage gaps and limitations
 
