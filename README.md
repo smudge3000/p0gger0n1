@@ -1657,3 +1657,11 @@ Enemy cards now link to matching Quest Journal records using exact-name matches 
 - No new sources, canonical gameplay data, boss mechanics, save fields, PR changes, merges or deployments. No direct North American Switch verification. Manual physical-device/accessibility QA remains outstanding.
 
 See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
+
+## Social Link answer research checkpoint — 2026-12-06
+
+Actions #3525 / run `47720264673` passed on exact candidate head `3acabcff38dcd997455126c660496dc2cbf33a6d`: smoke, preview integrity, and desktop/mobile browser QA. Offline reload passed with 30 cached assets, browser errors were 0, and 17 screenshots were uploaded as artifact `16017001854`.
+
+The latest source pass reopened only registered sources. ArcanaFuse's Nanako page supplies best-choice leads for Ranks 2–10 and Expression gates at Ranks 4 and 6, but not every selectable response or base CP. RPG Site's Dojima page covers rank-impacting choices through Rank 9→10, but reports matching-Persona-scaled values and omits zero-bonus alternatives. Neither source meets the canonical all-choice/base-CP record requirements. The registered TenSquare3 XBSX and GameFAQs Vita answer pages remained inaccessible on direct retry. No new source was discovered, no canonical dialogue record was added, and answer coverage remains partial. See `SOCIAL_LINK_ANSWER_COVERAGE_AUDIT.md`.
+
+No merge or deployment. GitHub Pages only; never Netlify.
