@@ -370,3 +370,11 @@ The best listed responses are tied at +15 CP for the second prompt of 6→7, +15
 ## 2026-12-07 — Exact-head verification for the first ingestion batch
 
 Actions #3562 / run 47733185887 passed on exact data HEAD 6c40f1fb0e28fcf1652d5244ba098f064bdb1e5e: smoke 1,213/1,213; preview integrity 24 scripts / 27 offline assets; desktop/mobile browser QA passed; offline reload passed; browser errors 0; 17 screenshots uploaded. The three job logs confirm checkout of the exact SHA. The mobile screenshot capture includes the navigation drawer open over part of the upper page; mobile browser assertions passed. The preceding #3561 syntax failure was fixed at the array insertion boundary without test changes.
+
+## Justice late-rank answer ingestion — 2026-12-07
+
+Added canonical dialogue records for Justice Rank 7→8, 8→9 and 9→10 from the already-registered Megami Tensei Wiki P4G Gameplay page. The tables explicitly label answer values as Base Points and list target-rank thresholds of 30, 50 and 60. All displayed responses are retained. The Rank 7→8 first choice grants a separate Hierophant side effect; it is not counted as Justice CP. No option-level stat gate is listed for these transitions, and no missing gate is inferred.
+
+The source page cites the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff / Kadokawa, 2012). Treat it as guidebook-derived secondary evidence, not direct North American Switch capture or independent confirmation of the guidebook. Keep the existing 1.5× versus 1.51× matching-Arcana discrepancy unchanged; base CP remains separate from the multiplier.
+
+This adds three records, not a complete answer guide. Other links, lower-rank gaps, romance/friendship variants and the alternate Strength/Sun branches still require transition-by-transition review. Optional hangouts and story/automatic/quest-driven progress remain outside dialogue optimization.
