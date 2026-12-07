@@ -3331,3 +3331,10 @@ See BOSS_GUIDE_COVERAGE_AUDIT.md for the full coverage matrix and limitations.
 - Registered TenSquare3 XBSX rank-answer page and GameFAQs Vita Social Links page remain inaccessible on direct retry. No new sources, no canonical dialogue records and no inferred CP values were added. Matching-Arcana 1.51× remains separate from base CP.
 - No full answer coverage claim. Strength Basketball/Soccer and Sun Music/Drama stay separate; story/automatic/quest/non-point/optional-hangout material remains outside dialogue optimization. Full-month practical planning visibility remains; this was not an exhaustive calendar/missable/dungeon audit.
 - Documentation-only follow-up. No application, test, gameplay-data, save-schema or UI changes; no merge/deployment. PR #87 untouched; PR #107 remains draft. GitHub Pages only; never Netlify.
+
+
+## Documentation smoke follow-up — 2026-12-06
+
+- Actions #3538 / run `47725016143` ran on documentation head `da69f944410ca706ea1cf0090ed673bae5c20b42`. Preview integrity passed. Smoke was **1,212/1,213**; the sole failure was the existing regression check that public-facing overview documentation must not contain unconfirmed character names. The newly added README research note named an unallowlisted character.
+- Corrected the public README note to use Arcana/link labels rather than the character's name. The regression test was not weakened. The correction is commit `7ec23d2731e0e3e7cb659bb517fea709cb607d5e`, which is the current candidate branch HEAD. No Actions run has yet been returned for this corrected exact head; do not claim it passed. Browser QA was skipped on #3538 because smoke failed.
+- #3525 remains the previous full desktop/mobile browser QA checkpoint on `3acabcff38dcd997455126c660496dc2cbf33a6d`. No code/test changes were made in this research pass. No merge or deployment.
