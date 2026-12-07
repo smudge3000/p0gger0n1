@@ -879,7 +879,7 @@ The remaining Devil 3→4 Base CP gap is unresolved: the registered Sayoko Gamep
 
 ## Social Link research-first Pass 3 — 2026-12-07
 
-Starting branch HEAD: `5aac255e2d9ca03ff2ce54216a05d882d73b8c21`. Actions #3826 / run `47798151644` succeeded on this exact SHA for Node smoke tests only; this is not a full preview-integrity/browser-QA pass.
+Starting branch HEAD: `5aac255e2d9ca03ff2ce54216a05d882d73b8c21`. Actions #3826 / run `47798151644` completed successfully on this exact starting HEAD. Its three jobs all passed: `smoke`, `preview-integrity`, and `browser-qa` (desktop and mobile). This is a full pass for the starting HEAD `5aac255e2d9ca03ff2ce54216a05d882d73b8c21`, not for the later documentation-only commit. The new documentation commit has no push workflow run returned yet.
 
 
 ## Pass 3 — registered-source recovery and runtime inventory correction (2026-12-07)

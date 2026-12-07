@@ -3434,7 +3434,7 @@ The next pass attempted to continue only the explicit gaps in the 22-page transi
 ## Current Social Link continuation — Pass 3 (2026-12-07)
 
 - Branch `gameplay-feedback/v0.8.37-persona-qa`; starting HEAD `5aac255e2d9ca03ff2ce54216a05d882d73b8c21`.
-- Actions #3826 / run `47798151644` succeeded on exact HEAD for Node smoke tests only; not full preview/browser QA.
+- Actions #3826 / run `47798151644` completed successfully on this exact starting HEAD. Its three jobs all passed: `smoke`, `preview-integrity`, and `browser-qa` (desktop and mobile). This is a full pass for the starting HEAD `5aac255e2d9ca03ff2ce54216a05d882d73b8c21`, not for the later documentation-only commit. The new documentation commit has no push workflow run returned yet.
 - Registered Gameplay pages for Yosuke, Ai, Marie, Naoto, Sayoko and Dojima are accessible again; no new source discovery.
 - Runtime `socialProgressionAnswers` has 104 transition objects, not 160. Only `star-3-4` is a Teddie transition; one triggered-answer record is Nanako and five deadline records are not Teddie metadata. Only three Hierophant records exist, not nine.
 - Marie source disagreement retained; Sayoko blank Base CP unresolved; no-prompt rank mapping requires reconciliation.
