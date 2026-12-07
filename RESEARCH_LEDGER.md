@@ -789,3 +789,9 @@ Added four complete P4G rank-up answer records (6→7, 7→8, 8→9, 9→10) fro
 ### 2026-12-07 — Exact-head validation of the first Social Link ingestion
 
 Actions #3562 / run 47733185887 passed on exact SHA 6c40f1fb0e28fcf1652d5244ba098f064bdb1e5e: 1,213/1,213 smoke checks, preview integrity 24 scripts / 27 offline assets, desktop/mobile browser QA, offline reload, and zero browser errors. The screenshot artifact contains 17 desktop/mobile captures. Mobile screenshot has the navigation drawer open in the captured state.
+
+### Social Link answer coverage — Justice late-rank batch (2026-12-07)
+
+Added three canonical P4G dialogue transitions for Justice: 7→8, 8→9 and 9→10. All displayed choices and base CP are transcribed from the already-registered Megami Tensei Wiki Gameplay page; target-rank thresholds are 30, 50 and 60. The Rank 7→8 Hierophant side effect remains distinct from Justice CP. No option-level stat gates are listed for these transitions; do not infer that unlisted gates cannot exist.
+
+The page attributes its Golden Social Link information to the Japanese *Persona 4 The Golden: The Complete Guide* (Dengeki Playstation Editorial Staff / Kadokawa, 2012). It is derivative secondary evidence, not direct Switch capture or independent confirmation of the guidebook. The overall Social Link answer dataset remains partial; no all-rank completeness claim is warranted. Preserve friendship/romance branches, club alternatives, conditional prompts, source/platform distinctions, and the 1.5× versus 1.51× discrepancy.
