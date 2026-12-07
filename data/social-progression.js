@@ -18,7 +18,8 @@ const socialProgressionSources={
  ,megatenwikiAyane:{label:'Megami Tensei Wiki · Gameplay: Ayane Matsunaga',url:'https://megatenwiki.com/wiki/Gameplay:Ayane_Matsunaga',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'}
  ,megatenwikiYumi:{label:'Megami Tensei Wiki · Gameplay: Yumi Ozawa',url:'https://megatenwiki.com/wiki/Gameplay:Yumi_Ozawa',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'}
  ,megatenwikiAi:{label:'Megami Tensei Wiki · Gameplay: Ai Ebihara',url:'https://megatenwiki.com/wiki/Gameplay:Ai_Ebihara',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'}
- ,megatenwikiShu:{label:'Megami Tensei Wiki · Gameplay: Shu Nakajima',url:'https://megatenwiki.com/wiki/Gameplay:Shu_Nakajima',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'}
+ ,megatenwikiShu:{label:'Megami Tensei Wiki · Gameplay: Shu Nakajima',url:'https://megatenwiki.com/wiki/Gameplay:Shu_Nakajima',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'},
+ megatenwikiDojima:{label:'Megami Tensei Wiki · Gameplay: Ryotaro Dojima',url:'https://megatenwiki.com/wiki/Gameplay:Ryotaro_Dojima',pointBasis:'P4G rank-up table; Base Points before multipliers.',platform:'P4G-labelled; the individual page does not identify a North American Switch build.',lineage:'Guidebook-derived English secondary evidence citing the Japanese Persona 4 The Golden: The Complete Guide (Dengeki Playstation Editorial Staff / Kadokawa, 2012); not independent guidebook corroboration.'}
 };
 const socialProgressionAnswers=[
  {id:'priestess-3-4',arcana:'Priestess',character:'Yukiko',rankFrom:3,rankTo:4,kind:'dialogue',source:'gamefaqs',pointUnit:'CP',prompts:[
@@ -364,7 +365,889 @@ const socialProgressionAnswers=[
  ]},
  {id:'tower-9-10',arcana:'Tower',character:'Shu',rankFrom:9,rankTo:10,kind:'dialogue',source:'megatenwikiShu',confidence:'single_source',pointUnit:'CP',nextRankPoints:0,matchingArcanaMultiplier:1.51,sourceNote:'P4G Gameplay: Shu Nakajima. Rank 10 threshold: 0 points. One prompt and both selectable responses are retained, both 0 Base CP.',prompts:[
   {text:"Thank you for recognizing... me. I wouldn't have been able to talk to Mom if you hadn't.",choices:[{text:"I'm proud of you.",points:0},{text:"No, it's all you.",points:0}]}
- ]}
+ ]},
+ {
+   "id": "hierophant-5-6",
+   "arcana": "Hierophant",
+   "character": "Dojima",
+   "rankFrom": 5,
+   "rankTo": 6,
+   "kind": "dialogue",
+   "source": "megatenwikiDojima",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 30,
+   "gate": {
+     "stat": "Expression",
+     "rank": 4
+   },
+   "sourceNote": "P4G Gameplay: Ryotaro Dojima. Rank 6 threshold is 30 points and requires Expression 4. Both listed prompts and every selectable response are retained; this is guidebook-derived secondary evidence.",
+   "prompts": [
+     {
+       "text": "Let's stop there",
+       "choices": [
+         {
+           "text": "Let's not.",
+           "points": 5
+         },
+         {
+           "text": "Even if it's about family?",
+           "points": 5
+         },
+         {
+           "text": "Then let's go outside.",
+           "points": 10
+         }
+       ]
+     },
+     {
+       "text": "I don't need a private life to do that. ...Nanako will understand.",
+       "choices": [
+         {
+           "text": "You're right.",
+           "points": 0
+         },
+         {
+           "text": "Is this what she wants?",
+           "points": 0
+         },
+         {
+           "text": "That's just an excuse.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "hierophant-6-7",
+   "arcana": "Hierophant",
+   "character": "Dojima",
+   "rankFrom": 6,
+   "rankTo": 7,
+   "kind": "dialogue",
+   "source": "megatenwikiDojima",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 25,
+   "sourceNote": "P4G Gameplay: Ryotaro Dojima. Rank 7 threshold is 25 points. The source lists one prompt and both selectable responses.",
+   "prompts": [
+     {
+       "text": "I can do that anytime...",
+       "choices": [
+         {
+           "text": "When's 'anytime'?",
+           "points": 0
+         },
+         {
+           "text": "This is more important, huh?",
+           "points": 5
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "hierophant-7-8",
+   "arcana": "Hierophant",
+   "character": "Dojima",
+   "rankFrom": 7,
+   "rankTo": 8,
+   "kind": "dialogue",
+   "source": "megatenwikiDojima",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 25,
+   "sourceNote": "P4G Gameplay: Ryotaro Dojima. Rank 8 threshold is 25 points. The Courage 5 requirement belongs only to the individual +15 CP option, not the rank threshold.",
+   "prompts": [
+     {
+       "text": "Sorry, but my hands are full here.",
+       "choices": [
+         {
+           "text": "Working at home again?",
+           "points": 0
+         },
+         {
+           "text": "Buying a new car?",
+           "points": 0
+         },
+         {
+           "text": "Want some coffee?",
+           "points": 10
+         }
+       ]
+     },
+     {
+       "text": "Do you understand why?",
+       "choices": [
+         {
+           "text": "Because of Nanako.",
+           "points": 5
+         },
+         {
+           "text": "Because her killer's loose.",
+           "points": 5
+         },
+         {
+           "text": "Because you're a coward.",
+           "points": 15,
+           "requires": {
+             "stat": "Courage",
+             "rank": 5
+           }
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "hierophant-8-9",
+   "arcana": "Hierophant",
+   "character": "Dojima",
+   "rankFrom": 8,
+   "rankTo": 9,
+   "kind": "dialogue",
+   "source": "megatenwikiDojima",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 30,
+   "sourceNote": "P4G Gameplay: Ryotaro Dojima. Rank 9 threshold is 30 points. Both listed prompts and every selectable response are retained.",
+   "prompts": [
+     {
+       "text": "Er... Sorry about making you go along with this.",
+       "choices": [
+         {
+           "text": "I don't mind.",
+           "points": 5
+         },
+         {
+           "text": "It was fun.",
+           "points": 10
+         },
+         {
+           "text": "Ask me next time.",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "That's why I used revenge as an excuse to not spend time with her...",
+       "choices": [
+         {
+           "text": "Was it hard?",
+           "points": 15
+         },
+         {
+           "text": "Do you regret it now?",
+           "points": 5
+         },
+         {
+           "text": "You've stopped running?",
+           "points": 10
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "hierophant-9-10",
+   "arcana": "Hierophant",
+   "character": "Dojima",
+   "rankFrom": 9,
+   "rankTo": 10,
+   "kind": "dialogue",
+   "source": "megatenwikiDojima",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 40,
+   "sourceNote": "P4G Gameplay: Ryotaro Dojima. Rank 10 threshold is 40 points. Both listed prompts and all six selectable responses are retained.",
+   "prompts": [
+     {
+       "text": "This is your personal mug. Write your name on it later.",
+       "choices": [
+         {
+           "text": "Thank you.",
+           "points": 10
+         },
+         {
+           "text": "What am I using now?",
+           "points": 5
+         },
+         {
+           "text": "My name? That's okay...",
+           "points": 15
+         }
+       ]
+     },
+     {
+       "text": "Sorry, but take care of Nanako.",
+       "choices": [
+         {
+           "text": "Go get 'em.",
+           "points": 15
+         },
+         {
+           "text": "Be careful.",
+           "points": 15
+         },
+         {
+           "text": "Leave it to me.",
+           "points": 15
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "lovers-6-7",
+   "arcana": "Lovers",
+   "character": "Rise",
+   "rankFrom": 6,
+   "rankTo": 7,
+   "kind": "dialogue",
+   "source": "megatenwiki",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 30,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Rise Kujikawa. Rank 7 threshold is 30 points. All three listed prompts and all nine selectable responses are retained, including the Courage 5 option-level gate.",
+   "prompts": [
+     {
+       "text": "Well, she's cute, so it's no surprise that she's getting work.",
+       "choices": [
+         {
+           "text": "She's cute, huh?",
+           "points": 0
+         },
+         {
+           "text": "Jealous?",
+           "points": 0
+         },
+         {
+           "text": "That's good, isn't it?",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "You like having such a cute underclassman, right? I'm an ex-idol, after all.",
+       "choices": [
+         {
+           "text": "I'm happy.",
+           "points": 5
+         },
+         {
+           "text": "I'm miserable.",
+           "points": 0
+         },
+         {
+           "text": "That part doesn't matter.",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "> Rise looks helpless...",
+       "choices": [
+         {
+           "text": "Cheer her up",
+           "points": 5
+         },
+         {
+           "text": "Move closer to her",
+           "points": 5
+         },
+         {
+           "text": "Laugh it off",
+           "points": 15,
+           "requires": {
+             "stat": "Courage",
+             "rank": 5
+           }
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "lovers-7-8",
+   "arcana": "Lovers",
+   "character": "Rise",
+   "rankFrom": 7,
+   "rankTo": 8,
+   "kind": "dialogue",
+   "source": "megatenwiki",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 30,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Rise Kujikawa. Rank 8 threshold is 30 points. Both listed prompts and all four selectable responses are retained; the second prompt records the romance decision.",
+   "prompts": [
+     {
+       "text": "Senpai... I... I don't know why I'm crying...",
+       "choices": [
+         {
+           "text": "You mustn't cry!",
+           "points": 0
+         },
+         {
+           "text": "Cry all you want.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "> ...You sense this is an important moment. There's no turning back.",
+       "choices": [
+         {
+           "text": "Hold her",
+           "points": 0,
+           "unlocksRelationship": "romance"
+         },
+         {
+           "text": "Stand there",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "lovers-8-9",
+   "arcana": "Lovers",
+   "character": "Rise",
+   "rankFrom": 8,
+   "rankTo": 9,
+   "kind": "dialogue",
+   "source": "megatenwiki",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 30,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Rise Kujikawa. Rank 9 threshold is 30 points. All three selectable responses are retained. The page states that friendship has no prompts at this rank; the listed prompt is for the romance route.",
+   "prompts": [
+     {
+       "text": "And yet... I felt so angry about it... Why do you think that is...?",
+       "choices": [
+         {
+           "text": "You regret leaving.",
+           "points": 10
+         },
+         {
+           "text": "You're selfish.",
+           "points": 5
+         },
+         {
+           "text": "\"Risette\" is Rise, too.",
+           "points": 15
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "lovers-9-10-romance",
+   "arcana": "Lovers",
+   "character": "Rise",
+   "branchLabel": "Romance route",
+   "routeVariant": "romance",
+   "rankFrom": 9,
+   "rankTo": 10,
+   "kind": "dialogue",
+   "source": "megatenwiki",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 45,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Rise Kujikawa, Rank 10 Romance. The source explicitly says there are no prompts in Rise's friendship route, only in romance. This record contains the complete listed romance prompt; the separate January post-max Ultimate Persona event is excluded.",
+   "prompts": [
+     {
+       "text": "I'll ask the man himself! So--where do you hide them!?",
+       "choices": [
+         {
+           "text": "What do you mean?",
+           "points": 0
+         },
+         {
+           "text": "You want to see?",
+           "points": 0
+         },
+         {
+           "text": "I don't have any.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "chariot-6-7",
+   "arcana": "Chariot",
+   "character": "Chie",
+   "rankFrom": 6,
+   "rankTo": 7,
+   "kind": "dialogue",
+   "source": "megatenwikiChie",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 20,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Chie Satonaka. Rank 7 threshold is 20 points. Both listed prompts and all five selectable responses are retained; no option-level stat gate is listed.",
+   "prompts": [
+     {
+       "text": "> Things aren't looking good...",
+       "choices": [
+         {
+           "text": "Hold Chie back",
+           "points": 0,
+           "requires": {
+             "stat": "Courage",
+             "rank": 4
+           }
+         },
+         {
+           "text": "Fight them yourself",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "I charged in by myself... Caused you trouble...",
+       "choices": [
+         {
+           "text": "It's no trouble.",
+           "points": 5
+         },
+         {
+           "text": "I'm used to it.",
+           "points": 0
+         },
+         {
+           "text": "Just think next time.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "priestess-6-7",
+   "arcana": "Priestess",
+   "character": "Yukiko",
+   "rankFrom": 6,
+   "rankTo": 7,
+   "kind": "dialogue",
+   "source": "megatenwikiYukiko",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 30,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Yukiko Amagi. Rank 7 threshold is 30 points. Both listed prompts and all five selectable responses are retained.",
+   "prompts": [
+     {
+       "text": "Once I leave this town... I won't be able to come here again, will I...?",
+       "choices": [
+         {
+           "text": "You're not coming back?",
+           "points": 0
+         },
+         {
+           "text": "You're really leaving?",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "They all have the wrong idea... I'm really sorry...",
+       "choices": [
+         {
+           "text": "It's okay.",
+           "points": 5
+         },
+         {
+           "text": "They're not mistaken.",
+           "points": 15
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "fortune-6-7",
+   "arcana": "Fortune",
+   "character": "Naoto",
+   "rankFrom": 6,
+   "rankTo": 7,
+   "kind": "dialogue",
+   "source": "megatenwikiNaoto",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 40,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Naoto Shirogane. Rank 7 threshold is 40 points. Both listed prompts and all six selectable responses are retained.",
+   "prompts": [
+     {
+       "text": "Perhaps the minus part is important...",
+       "choices": [
+         {
+           "text": "Maybe it's a math problem.",
+           "points": 0
+         },
+         {
+           "text": "Check the other cards again?",
+           "points": 0
+         },
+         {
+           "text": "Subtract '40' and '4'?",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "I feel that... I'm undergoing a change.",
+       "choices": [
+         {
+           "text": "You'll still be you.",
+           "points": 0
+         },
+         {
+           "text": "People change.",
+           "points": 0
+         },
+         {
+           "text": "Don't be afraid.",
+           "points": 10
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "chariot-9-10-friendship",
+   "arcana": "Chariot",
+   "character": "Chie",
+   "branchLabel": "Friendship route",
+   "routeVariant": "friendship",
+   "rankFrom": 9,
+   "rankTo": 10,
+   "kind": "dialogue",
+   "source": "megatenwikiChie",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 30,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Chie Satonaka, ordinary Rank 10 Friendship event. The source lists one prompt and both selectable responses. The separate January post-max Ultimate Persona event is excluded; its friendship version is explicitly marked missing on the source page.",
+   "prompts": [
+     {
+       "text": "I mean... we'll always be friends!",
+       "choices": [
+         {
+           "text": "Of course.",
+           "points": 0
+         },
+         {
+           "text": "Maybe not always.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "chariot-9-10-romance",
+   "arcana": "Chariot",
+   "character": "Chie",
+   "branchLabel": "Romance route",
+   "routeVariant": "romance",
+   "rankFrom": 9,
+   "rankTo": 10,
+   "kind": "dialogue",
+   "source": "megatenwikiChie",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 30,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Chie Satonaka, ordinary Rank 10 Romance event. All four listed prompts and every selectable response are retained. The Hug her choice leads to the conditional fourth prompt. The separate January post-max Ultimate Persona event is excluded.",
+   "prompts": [
+     {
+       "text": "Oh, w-well, how did the room you had back home look?",
+       "choices": [
+         {
+           "text": "It was cleaner.",
+           "points": 0
+         },
+         {
+           "text": "It was messier.",
+           "points": 10
+         },
+         {
+           "text": "It was about the same.",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "I was thinking... maybe both of us together...",
+       "choices": [
+         {
+           "text": "That sounds good.",
+           "points": 15
+         },
+         {
+           "text": "You're on your own.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "> What should you do...?",
+       "choices": [
+         {
+           "text": "Hug her",
+           "points": 0,
+           "unlocksPrompt": "chariot-9-10-romance-conditional-4"
+         },
+         {
+           "text": "Do nothing",
+           "points": 0,
+           "skipsPrompt": "chariot-9-10-romance-conditional-4"
+         }
+       ]
+     },
+     {
+       "id": "chariot-9-10-romance-conditional-4",
+       "text": "Conditional prompt: Wh-What am I saying...?",
+       "condition": {
+         "type": "previous-answer",
+         "required": "chariot-9-10-romance-conditional-4"
+       },
+       "choices": [
+         {
+           "text": "Don't worry about it.",
+           "points": 0
+         },
+         {
+           "text": "That's just like you.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "priestess-9-10-friendship",
+   "arcana": "Priestess",
+   "character": "Yukiko",
+   "branchLabel": "Friendship route",
+   "routeVariant": "friendship",
+   "rankFrom": 9,
+   "rankTo": 10,
+   "kind": "dialogue",
+   "source": "megatenwikiYukiko",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 40,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Yukiko Amagi, ordinary Rank 10 Friendship event. Both listed prompts and all five selectable responses are retained. The separate January post-max Ultimate Persona event is not part of this rank-up record.",
+   "prompts": [
+     {
+       "text": "That's why... I'm going to stay here. By my own will.",
+       "choices": [
+         {
+           "text": "That's good.",
+           "points": 0
+         },
+         {
+           "text": "Did you think it over?",
+           "points": 0
+         },
+         {
+           "text": "Good luck.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "It's a charm from that shrine... To protect you.",
+       "choices": [
+         {
+           "text": "Thank you.",
+           "points": 15
+         },
+         {
+           "text": "Relying on the gods?",
+           "points": 5
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "priestess-9-10-romance",
+   "arcana": "Priestess",
+   "character": "Yukiko",
+   "branchLabel": "Romance route",
+   "routeVariant": "romance",
+   "rankFrom": 9,
+   "rankTo": 10,
+   "kind": "dialogue",
+   "source": "megatenwikiYukiko",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 40,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Yukiko Amagi, ordinary Rank 10 Romance event. All three listed prompts and every selectable response are retained. The source's uncertainty about a romance version applies to the separate January post-max Ultimate Persona event, which is excluded here.",
+   "prompts": [
+     {
+       "text": "Umm, sorry... I don't know what to talk about...",
+       "choices": [
+         {
+           "text": "The futon good with you?",
+           "points": 0
+         },
+         {
+           "text": "The sofa good with you?",
+           "points": 0
+         },
+         {
+           "text": "The floor good with you?",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "That's why... I'm going to stay here. By my own will.",
+       "choices": [
+         {
+           "text": "That's good.",
+           "points": 0
+         },
+         {
+           "text": "Did you think it over?",
+           "points": 0
+         },
+         {
+           "text": "Good luck.",
+           "points": 0
+         }
+       ]
+     },
+     {
+       "text": "It's a charm from that shrine... To protect you.",
+       "choices": [
+         {
+           "text": "Thank you.",
+           "points": 0
+         },
+         {
+           "text": "You'll protect me?",
+           "points": 15
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "fortune-9-10-friendship",
+   "arcana": "Fortune",
+   "character": "Naoto",
+   "branchLabel": "Friendship route",
+   "routeVariant": "friendship",
+   "rankFrom": 9,
+   "rankTo": 10,
+   "kind": "dialogue",
+   "source": "megatenwikiNaoto",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 40,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Naoto Shirogane, ordinary Rank 10 Friendship event. Both listed prompts and all six selectable responses are retained. The separate January post-max Ultimate Persona event is excluded; the source flags its friendship dialogue as missing.",
+   "prompts": [
+     {
+       "text": "What about you?",
+       "choices": [
+         {
+           "text": "It was a cinch.",
+           "points": 5
+         },
+         {
+           "text": "It was exciting.",
+           "points": 15
+         },
+         {
+           "text": "I was about to give up.",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "Now you're my assistant, Senpai!",
+       "choices": [
+         {
+           "text": "Leave it to me!",
+           "points": 5
+         },
+         {
+           "text": "I want to be your partner.",
+           "points": 15
+         },
+         {
+           "text": "You're MY assistant.",
+           "points": 15
+         }
+       ]
+     }
+   ]
+ },
+ {
+   "id": "fortune-9-10-romance",
+   "arcana": "Fortune",
+   "character": "Naoto",
+   "branchLabel": "Romance route",
+   "routeVariant": "romance",
+   "rankFrom": 9,
+   "rankTo": 10,
+   "kind": "dialogue",
+   "source": "megatenwikiNaoto",
+   "confidence": "single_source",
+   "pointUnit": "CP",
+   "nextRankPoints": 40,
+   "matchingArcanaMultiplier": 1.51,
+   "sourceNote": "P4G Gameplay: Naoto Shirogane, ordinary Rank 10 Romance event. All listed responses are retained. The source notes that the second prompt's 'I like it higher.' option unlocks the girls uniform at Christmas. The separate January post-max Ultimate Persona event is excluded.",
+   "prompts": [
+     {
+       "text": "Judging by the position of your TV, you regularly watch the Midnight Channel from...",
+       "choices": [
+         {
+           "text": "Is it that interesting?",
+           "points": 15
+         },
+         {
+           "text": "Why don't you sit down?",
+           "points": 10
+         },
+         {
+           "text": "I can't relax...",
+           "points": 5
+         }
+       ]
+     },
+     {
+       "text": "D-Do you find the pitch of my voice strange?",
+       "choices": [
+         {
+           "text": "Whatever you prefer.",
+           "points": 0
+         },
+         {
+           "text": "I like it higher.",
+           "points": 0
+         }
+       ]
+     }
+   ]
+ }
+
 ];
 
 const socialProgressionTriggeredAnswers=[
