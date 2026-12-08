@@ -4,7 +4,6 @@ function socialPlanArcanaConfirmed(arcana){
  return !!link&&identityIsConfirmed({name:link[1],type:'social',arcana});
 }
 function socialPlanMilestoneVisible(m){
- if(m.targetDate&&spoilerFar(m.targetDate))return false;
  if(m.minLinkRank&&Number(state.links?.[m.identityArcana]||0)<m.minLinkRank)return false;
  return true;
 }
@@ -39,27 +38,21 @@ function socialPlanSourceLinks(ids){
 function socialPlanDeadlineDescription(r){
  const date=r.date||r.lockoutAfter;
  if(r.kind==='hard-cutoff'){
-  if(spoilerFar(date))return 'Hard continuation cutoff · date and reward details unlock within seven in-game days.';
   if(state.date>r.date)return Number(state.links?.[r.arcana]||0)>=r.targetRank?'The cutoff date has passed, but your tracked link rank meets the Rank '+r.targetRank+' continuation requirement. The max-rank reward enables Magatsu-Izanagi fusion.':'The cutoff date has passed. If Rank '+r.targetRank+' was not reached by then, the remaining link progression is locked.';
   return 'Reach Rank '+r.targetRank+' by '+dateLabel(r.date)+' to keep the remaining link progression available. Max rank grants the key item used to fuse Magatsu-Izanagi.';
  }
  if(r.kind==='conservative-target'){
-  if(spoilerFar(date))return 'Conservative completion target · date and route reward details unlock within seven in-game days.';
   if(state.date>r.date&&Number(state.links?.[r.arcana]||0)>=10)return 'Your tracked link is already maxed, so no further completion action is needed. The conservative target was December 22; sources differ on the final cutoff. The Old Bamboo Comb enables Kaguya fusion and the Golden bonus route.';
   if(state.date>r.date)return 'The conservative target has passed, but sources disagree on the final cutoff. Do not treat this date alone as proof the link is unavailable; check your current story progression.';
   return 'Aim to reach max rank by '+dateLabel(r.date)+'. This is a conservative target, not a universally confirmed hard cutoff. The reward enables Kaguya fusion and unlocks the Golden bonus route.';
  }
  if(r.kind==='temporary-story-lockout'){
   const lockoutPassed=state.date>r.lockoutAfter;
-  const lockoutNear=!spoilerFar(r.lockoutAfter);
-  const returnNear=!spoilerFar(r.returns);
-  if(!lockoutPassed&&!lockoutNear)return 'Temporary story interruption · dates and return details unlock within seven in-game days.';
   if(state.date>=r.returns)return 'The temporary story lockout ended; this link returned in Golden on '+dateLabel(r.returns)+'. Normal schedules and prerequisites still apply.';
   const startText='Temporarily unavailable after '+dateLabel(r.lockoutAfter)+'.';
-  return startText+(returnNear?' Returns in Golden on '+dateLabel(r.returns)+'.':' The January return date remains hidden until it is within seven in-game days.');
+  return startText+' Returns in Golden on '+dateLabel(r.returns)+'.';
  }
  if(r.kind==='general-availability-window'){
-  if(spoilerFar(r.date))return 'Broad final availability window · date unlocks within seven in-game days. Individual schedules and prerequisites still apply.';
   return state.date>r.date?'The broad final availability window ('+dateLabel(r.date)+') has passed. Individual link status still depends on its rank, story progression and prerequisites.':'Broad final availability window: '+dateLabel(r.date)+'. This is not a guarantee that every optional link is available or completable on that date.';
  }
  return 'Availability details are not indexed.';
@@ -72,7 +65,7 @@ function socialPlanDeadlineGuide(){
   const kind=({'hard-cutoff':'Hard continuation cutoff','temporary-story-lockout':'Temporary story lockout','conservative-target':'Conservative recommended target','general-availability-window':'General final availability window'})[r.kind]||'Reference';
   const hidden=!!r.arcana&&!confirmed;
   const body=hidden?'Character-specific deadline and reward details remain hidden until encounter confirmation.':socialPlanDeadlineDescription(r);
-  const allDates=[r.date,r.lockoutAfter,r.returns].filter(Boolean),datesSafe=!allDates.some(d=>spoilerFar(d)),sources=(!hidden&&datesSafe)?socialPlanSourceLinks(r.sourceIds):'';
+  const sources=!hidden?socialPlanSourceLinks(r.sourceIds):'';
   return '<article class="daily-plan-entry"><div class="row"><b>'+esc(hidden?'Social Link priority':title)+'</b><span class="pill">'+esc(kind)+'</span></div><p>'+esc(body)+'</p><p class="small">Confidence: '+esc(r.confidence||'not rated')+' · Source-backed guidance; check your in-game schedule and prerequisites.</p>'+(sources?'<p class="small">Sources: '+sources+'</p>':'')+'</article>';
  }).join('');
  return '<div>'+rows+'</div><p class="small">Party-member links can unlock follow-up attacks, recovery and survival assists, Persona evolution and ultimate Persona fusion rewards. Their practical value is separate from whether a particular date is available.</p>';
